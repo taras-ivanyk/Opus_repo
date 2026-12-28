@@ -12,5 +12,8 @@
         "keyValueStore": "./key_value_store_schema.json"
     },
     "inputSchema": "./input_schema.json",
-    "outputSchema": "./output_schema.json"
+    "outputSchema": "./output_schema.json",
+    "minMemoryMbytes": 256,
+    "defaultMemoryMbytes": 256,
+    "maxMemoryMbytes": 1024
 }
