@@ -1,0 +1,55 @@
+{
+    "title": "Website speed monitor",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "urls": {
+            "title": "Pages",
+            "type": "array",
+            "description": "Public page addresses, one per line.",
+            "editor": "stringList",
+            "items": {
+                "type": "string"
+            },
+            "prefill": [
+                "https://www.wikipedia.org",
+                "https://apify.com"
+            ],
+            "minItems": 1,
+            "maxItems": 5000
+        },
+        "device": {
+            "title": "Device",
+            "type": "string",
+            "description": "Both means two audits per page, and two charges.",
+            "editor": "select",
+            "enum": [
+                "mobile",
+                "desktop",
+                "both"
+            ],
+            "enumTitles": [
+                "Mobile",
+                "Desktop",
+                "Both"
+            ],
+            "default": "mobile"
+        },
+        "trackChanges": {
+            "title": "Compare with the previous run",
+            "type": "boolean",
+            "description": "Remembers each page's score, so the next run shows what got slower.",
+            "default": false
+        },
+        "googleApiKey": {
+            "title": "Your Google PageSpeed API key (optional)",
+            "type": "string",
+            "description": "Only needed for very large lists or when the shared daily quota is used up.",
+            "editor": "textfield",
+            "isSecret": true
+        }
+    },
+    "required": [
+        "urls"
+    ]
+}

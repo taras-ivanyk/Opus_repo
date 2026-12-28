@@ -1,0 +1,224 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+            "url": {
+                "type": "string",
+                "description": "Page you entered",
+                "nullable": true,
+                "example": "https://example.com/"
+            },
+            "device": {
+                "type": "string",
+                "description": "mobile or desktop",
+                "nullable": true,
+                "example": "mobile"
+            },
+            "status": {
+                "type": "string",
+                "description": "ok or error. Errors are free",
+                "nullable": true,
+                "example": "ok"
+            },
+            "finalUrl": {
+                "type": "string",
+                "description": "Page after redirects",
+                "nullable": true,
+                "example": "https://example.com/"
+            },
+            "performance": {
+                "type": "integer",
+                "description": "Lighthouse performance score, 0 to 100",
+                "nullable": true,
+                "example": 62
+            },
+            "accessibility": {
+                "type": "integer",
+                "description": "Accessibility score",
+                "nullable": true,
+                "example": 91
+            },
+            "bestPractices": {
+                "type": "integer",
+                "description": "Best practices score",
+                "nullable": true,
+                "example": 96
+            },
+            "seo": {
+                "type": "integer",
+                "description": "SEO score",
+                "nullable": true,
+                "example": 100
+            },
+            "passesCoreWebVitals": {
+                "type": "boolean",
+                "description": "Whether real visits meet Google's limits. Null when Google has too little visitor data",
+                "nullable": true,
+                "example": false
+            },
+            "realUsers": {
+                "type": "object",
+                "description": "Measured on real Chrome visits, 75th percentile. Scope is page or whole_site",
+                "nullable": true,
+                "example": {
+                    "scope": "page",
+                    "lcpMs": 3100,
+                    "inpMs": 180,
+                    "cls": 0.04
+                },
+                "properties": {},
+                "required": [],
+                "additionalProperties": true
+            },
+            "labLcpMs": {
+                "type": "integer",
+                "description": "Largest Contentful Paint in the lab test",
+                "nullable": true,
+                "example": 4200
+            },
+            "labCls": {
+                "type": "number",
+                "description": "Layout shift in the lab test",
+                "nullable": true,
+                "example": 0.012
+            },
+            "labTbtMs": {
+                "type": "integer",
+                "description": "Total Blocking Time in the lab test",
+                "nullable": true,
+                "example": 350
+            },
+            "serverResponseMs": {
+                "type": "integer",
+                "description": "Server response time",
+                "nullable": true,
+                "example": 240
+            },
+            "pageKb": {
+                "type": "integer",
+                "description": "Page weight in KB",
+                "nullable": true,
+                "example": 2150
+            },
+            "topFixes": {
+                "type": "array",
+                "description": "Up to five fixes with the largest estimated saving",
+                "nullable": true,
+                "example": [
+                    {
+                        "title": "Reduce unused JavaScript",
+                        "savingMs": 900,
+                        "detail": "Est savings of 310 KiB"
+                    }
+                ],
+                "items": {
+                    "type": "object"
+                }
+            },
+            "previousRunAt": {
+                "type": "string",
+                "description": "When this page was last checked with change tracking on",
+                "nullable": true,
+                "example": "2026-12-21T10:00:00.000Z"
+            },
+            "previousPerformance": {
+                "type": "integer",
+                "description": "Score in that run",
+                "nullable": true,
+                "example": 78
+            },
+            "performanceChange": {
+                "type": "integer",
+                "description": "Change in score",
+                "nullable": true,
+                "example": -16
+            },
+            "gotSlower": {
+                "type": "boolean",
+                "description": "True when the score fell by 10 points or more",
+                "nullable": true,
+                "example": true
+            },
+            "checkedAt": {
+                "type": "string",
+                "description": "When it was checked",
+                "nullable": true,
+                "example": "2026-12-28T10:00:00.000Z"
+            },
+            "message": {
+                "type": "string",
+                "description": "Why the audit failed",
+                "nullable": true,
+                "example": "This is not a public web address."
+            }
+        },
+        "required": [],
+        "additionalProperties": true
+    },
+    "views": {
+        "overview": {
+            "title": "Pages",
+            "transformation": {
+                "fields": [
+                    "url",
+                    "device",
+                    "performance",
+                    "performanceChange",
+                    "gotSlower",
+                    "passesCoreWebVitals",
+                    "realUsers",
+                    "topFixes",
+                    "status",
+                    "message"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "url": {
+                        "label": "Page",
+                        "format": "link"
+                    },
+                    "device": {
+                        "label": "Device",
+                        "format": "text"
+                    },
+                    "performance": {
+                        "label": "Performance",
+                        "format": "number"
+                    },
+                    "performanceChange": {
+                        "label": "Change",
+                        "format": "number"
+                    },
+                    "gotSlower": {
+                        "label": "Got slower",
+                        "format": "boolean"
+                    },
+                    "passesCoreWebVitals": {
+                        "label": "Passes Core Web Vitals",
+                        "format": "boolean"
+                    },
+                    "realUsers": {
+                        "label": "Real visitors",
+                        "format": "object"
+                    },
+                    "topFixes": {
+                        "label": "Top fixes",
+                        "format": "array"
+                    },
+                    "status": {
+                        "label": "Status",
+                        "format": "text"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "format": "text"
+                    }
+                }
+            }
+        }
+    }
+}

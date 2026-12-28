@@ -1,0 +1,14 @@
+{
+    "actorKeyValueStoreSchemaVersion": 1,
+    "title": "Run files",
+    "collections": {
+        "summary": {
+            "title": "Run summary",
+            "description": "How many pages were audited, failed, passed or got slower",
+            "key": "SUMMARY",
+            "contentTypes": [
+                "application/json"
+            ]
+        }
+    }
+}
