@@ -4,7 +4,7 @@ import test from 'node:test';
 
 import { buildingKey } from '../src/address.js';
 import { parseInput, run } from '../src/pipeline.js';
-import { SOURCES, normalize } from '../src/sources.js';
+import { STATES, normalize } from '../src/sources.js';
 import { TRADES, tradeFromNaics, tradeFromName } from '../src/trades.js';
 
 const NOW = Date.parse('2026-12-28T12:00:00Z');
@@ -53,7 +53,7 @@ test('trade detection', () => {
 test('input schema and code agree on trades and states', () => {
     const { properties: p } = JSON.parse(readFileSync(new URL('../.actor/input_schema.json', import.meta.url)));
     assert.deepEqual([...p.trades.items.enum].sort(), [...TRADES].sort());
-    assert.deepEqual(p.states.items.enum, Object.keys(SOURCES));
+    assert.deepEqual(p.states.items.enum, STATES);
     const q = parseInput({}, NOW);
     for (const [k, v] of Object.entries(p)) if ('default' in v && k !== 'formedWithinDays') assert.equal(q[k], v.default, k);
 });
@@ -62,7 +62,7 @@ test('bad input is rejected with a clear message', () => {
     assert.throws(() => parseInput({ states: ['ZZ'] }), /Unsupported state "ZZ"/);
     assert.throws(() => parseInput({ trades: ['wizardry'] }), /Unknown trade/);
     assert.throws(() => parseInput({ maxLeads: 0 }), /maxLeads/);
-    assert.equal(parseInput(null, NOW).states.length, 5);
+    assert.equal(parseInput(null, NOW).states.length, 3);
 });
 
 test('Oregon rows of one business become one lead', () => {
@@ -109,14 +109,14 @@ test('one broken state does not lose the others; throttling is retried', async (
     let throttled = 0;
     const good = fakeCO([co(1)]);
     const f = async (url) => {
-        if (url.host === 'data.ny.gov') return json({ message: 'no such column' }, 400);
+        if (url.host === 'data.texas.gov') return json({ message: 'no such column' }, 400);
         if (!throttled++) return json({}, 429);
         return good(url);
     };
     const out = [];
-    const s = await run(parseInput({ states: ['NY', 'CO'] }, NOW), { push: collect(out), now: NOW, http: http(f), log: {} });
+    const s = await run(parseInput({ states: ['TX', 'CO'] }, NOW), { push: collect(out), now: NOW, http: http(f), log: {} });
     assert.equal(out.length, 1);
-    assert.match(s.failedStates.NY, /HTTP 400/);
+    assert.match(s.failedStates.TX, /HTTP 400/);
     assert.equal(s.failedStates.CO, undefined);
 });
 

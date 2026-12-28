@@ -1,11 +1,11 @@
 ## What does New US Business Leads by Trade do?
 
-Get companies that registered in the last days in **Colorado, Connecticut, New York, Oregon and Texas**, straight from the states' official open data. Pick the trades you sell to, and skip the shell companies that registered at a mail drop.
+Get companies that registered in the last days in **Colorado, Connecticut and Texas**, straight from the states' official open data. Pick the trades you sell to, and skip the shell companies that registered at a mail drop.
 
 ## Why use it
 
 - **Filter by trade.** Construction, cleaning, landscaping, trucking, restaurants, beauty and more. Every lead says how the trade was found and how far to trust it.
-- **Skip mass-registration addresses.** In one recent month 7% to 22% of new companies, depending on the state, registered at a building shared with ten or more other new companies. They are left out by default, and you can turn that off.
+- **Skip mass-registration addresses.** In one recent month 7% to 21% of new companies, depending on the state, registered at a building shared with ten or more other new companies. They are left out by default, and you can turn that off.
 - **Pay once per company.** Turn on `onlyNew` in a scheduled run and you only get, and pay for, leads that were not delivered before.
 - **Check any row.** `sourceUrl` opens the official record.
 
@@ -50,11 +50,9 @@ Get companies that registered in the last days in **Colorado, Connecticut, New Y
 |---|---|---|---|---|
 | Colorado | principal | no | from the name | same day |
 | Connecticut | principal | almost always | official NAICS code | 1 day |
-| New York | where legal papers are served, often not the shop itself | no | from the name | 1 day |
-| Oregon | principal | no | from the name | about 6 days |
 | Texas | taxpayer mailing address | no | from the name | most filings appear after about 11 days |
 
-No state publishes phone numbers here. For Oregon and Texas use a window of 30 days, and `onlyNew` to avoid repeats.
+No state publishes phone numbers here. For Texas use a window of 30 days, and `onlyNew` to avoid repeats.
 
 ## How reliable is the trade?
 

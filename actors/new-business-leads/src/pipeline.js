@@ -1,5 +1,5 @@
 import { buildingKey } from './address.js';
-import { SOURCES, normalize } from './sources.js';
+import { SOURCES, STATES, normalize } from './sources.js';
 import { soda } from './socrata.js';
 import { HIGH_CONFIDENCE, TRADES, tradeFromNaics, tradeFromName } from './trades.js';
 
@@ -11,8 +11,8 @@ const list = (v) => (Array.isArray(v) ? v : []).map((x) => String(x).trim()).fil
 export function parseInput(raw = {}, now = Date.now()) {
     const input = raw ?? {};
     const states = list(input.states).map((s) => s.toUpperCase());
-    const badState = states.find((s) => !SOURCES[s]);
-    if (badState) throw new Error(`Unsupported state "${badState}". Supported: ${Object.keys(SOURCES).join(', ')}.`);
+    const badState = states.find((s) => !STATES.includes(s));
+    if (badState) throw new Error(`Unsupported state "${badState}". Supported: ${STATES.join(', ')}.`);
     const trades = list(input.trades);
     const badTrade = trades.find((t) => !TRADES.includes(t));
     if (badTrade) throw new Error(`Unknown trade "${badTrade}". Supported: ${TRADES.join(', ')}.`);
@@ -23,7 +23,7 @@ export function parseInput(raw = {}, now = Date.now()) {
     };
     const formedWithinDays = int('formedWithinDays', 30, 1, 365);
     return {
-        states: states.length ? [...new Set(states)] : Object.keys(SOURCES),
+        states: states.length ? [...new Set(states)] : STATES,
         trades,
         includeLowConfidenceTrades: input.includeLowConfidenceTrades ?? false,
         entityTypes: list(input.entityTypes),

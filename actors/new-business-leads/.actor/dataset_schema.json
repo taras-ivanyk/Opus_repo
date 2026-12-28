@@ -54,7 +54,7 @@
             },
             "entityType": {
                 "type": "string",
-                "description": "llc, corporation, nonprofit, partnership, dba or other",
+                "description": "llc, corporation, nonprofit, partnership or other",
                 "nullable": true,
                 "example": "llc"
             },
@@ -112,15 +112,9 @@
                 "nullable": true,
                 "example": "06076"
             },
-            "county": {
-                "type": "string",
-                "description": "County, New York only",
-                "nullable": true,
-                "example": "Queens"
-            },
             "addressType": {
                 "type": "string",
-                "description": "What the address is: principal, mailing, taxpayer_mailing or service_of_process",
+                "description": "What the address is: principal or taxpayer_mailing",
                 "nullable": true,
                 "example": "principal"
             },
@@ -129,12 +123,6 @@
                 "description": "Business email, Connecticut only",
                 "nullable": true,
                 "example": "owner@example.com"
-            },
-            "contactName": {
-                "type": "string",
-                "description": "Authorized representative, Oregon only",
-                "nullable": true,
-                "example": "Jane Example"
             },
             "registeredAgent": {
                 "type": "string",

@@ -104,10 +104,13 @@ export const SOURCES = {
     },
 };
 
+// New York and Oregon stay off until their terms for commercial reuse are confirmed.
+export const STATES = ['CO', 'CT', 'TX'];
+
 const EMPTY = {
     name: null, trade: null, tradeSource: null, naics: null, naicsTitle: null, entityType: null, entityTypeRaw: null, isForeign: null,
-    status: null, formedAt: null, street: null, street2: null, city: null, region: null, zip: null, county: null, addressType: null,
-    email: null, contactName: null, registeredAgent: null,
+    status: null, formedAt: null, street: null, street2: null, city: null, region: null, zip: null, addressType: null,
+    email: null, registeredAgent: null,
 };
 
 export function normalize(state, rows) {

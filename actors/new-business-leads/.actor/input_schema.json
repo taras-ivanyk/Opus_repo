@@ -6,22 +6,18 @@
         "states": {
             "title": "States",
             "type": "array",
-            "description": "Which state registries to read. Empty means all five.",
+            "description": "Which state registries to read. Empty means all three.",
             "editor": "select",
             "items": {
                 "type": "string",
                 "enum": [
                     "CO",
                     "CT",
-                    "NY",
-                    "OR",
                     "TX"
                 ],
                 "enumTitles": [
                     "Colorado",
                     "Connecticut",
-                    "New York",
-                    "Oregon",
                     "Texas"
                 ]
             },
@@ -145,7 +141,6 @@
                     "corporation",
                     "nonprofit",
                     "partnership",
-                    "dba",
                     "other"
                 ],
                 "enumTitles": [
@@ -153,7 +148,6 @@
                     "Corporation",
                     "Nonprofit",
                     "Partnership",
-                    "Assumed business name (Oregon)",
                     "Other"
                 ]
             },

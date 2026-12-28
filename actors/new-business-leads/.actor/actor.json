@@ -2,7 +2,7 @@
     "actorSpecification": 1,
     "name": "new-business-leads",
     "title": "New US Business Leads by Trade",
-    "description": "Newly registered companies from five official state registries, sorted by trade, without mass-registration addresses.",
+    "description": "Newly registered companies in Colorado, Connecticut and Texas from official state data, sorted by trade, without mass-registration addresses.",
     "version": "0.1",
     "buildTag": "latest",
     "dockerfile": "./Dockerfile",
