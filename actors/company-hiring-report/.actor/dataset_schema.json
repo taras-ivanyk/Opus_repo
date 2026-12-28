@@ -1,0 +1,267 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+            "input": {
+                "type": "string",
+                "description": "Company as you entered it",
+                "nullable": true,
+                "example": "example.com"
+            },
+            "status": {
+                "type": "string",
+                "description": "found, not_found or error",
+                "nullable": true,
+                "example": "found"
+            },
+            "match": {
+                "type": "string",
+                "description": "exact: you gave the board link. confirmed: the board mentions the website. name: matched by name. unverified: check it, not charged",
+                "nullable": true,
+                "example": "confirmed"
+            },
+            "company": {
+                "type": "string",
+                "description": "Company name, when the hiring system gives it",
+                "nullable": true,
+                "example": "Example Inc"
+            },
+            "ats": {
+                "type": "string",
+                "description": "Hiring system",
+                "nullable": true,
+                "example": "greenhouse"
+            },
+            "boardUrl": {
+                "type": "string",
+                "description": "Public job board",
+                "nullable": true,
+                "example": "https://job-boards.greenhouse.io/example"
+            },
+            "openJobs": {
+                "type": "integer",
+                "description": "Open jobs now",
+                "nullable": true,
+                "example": 120
+            },
+            "postedLast7Days": {
+                "type": "integer",
+                "description": "Open jobs posted in the last 7 days",
+                "nullable": true,
+                "example": 8
+            },
+            "postedLast30Days": {
+                "type": "integer",
+                "description": "Open jobs posted in the last 30 days",
+                "nullable": true,
+                "example": 31
+            },
+            "remoteJobs": {
+                "type": "integer",
+                "description": "Open jobs marked as remote",
+                "nullable": true,
+                "example": 14
+            },
+            "jobsByFunction": {
+                "type": "object",
+                "description": "Open jobs per department, judged by the job title",
+                "nullable": true,
+                "example": {
+                    "sales": 40,
+                    "engineering": 35
+                },
+                "properties": {},
+                "required": [],
+                "additionalProperties": true
+            },
+            "postedLast30DaysByFunction": {
+                "type": "object",
+                "description": "The same for jobs posted in the last 30 days",
+                "nullable": true,
+                "example": {
+                    "sales": 12
+                },
+                "properties": {},
+                "required": [],
+                "additionalProperties": true
+            },
+            "topLocations": {
+                "type": "array",
+                "description": "Five most common locations",
+                "nullable": true,
+                "example": [
+                    {
+                        "location": "New York",
+                        "jobs": 30
+                    }
+                ],
+                "items": {
+                    "type": "object"
+                }
+            },
+            "tools": {
+                "type": "array",
+                "description": "Tools named in job posts, with a quote. Null when job texts are not read",
+                "nullable": true,
+                "example": [
+                    {
+                        "name": "Salesforce",
+                        "jobs": 12,
+                        "jobTitle": "Account Executive",
+                        "jobUrl": "https://example.com/jobs/1",
+                        "quote": "experience with Salesforce and Gong"
+                    }
+                ],
+                "items": {
+                    "type": "object"
+                }
+            },
+            "newestJobs": {
+                "type": "array",
+                "description": "Newest jobs",
+                "nullable": true,
+                "example": [
+                    {
+                        "title": "Account Executive",
+                        "location": "New York",
+                        "url": "https://example.com/jobs/1",
+                        "publishedAt": "2026-12-20T10:00:00.000Z"
+                    }
+                ],
+                "items": {
+                    "type": "object"
+                }
+            },
+            "previousRunAt": {
+                "type": "string",
+                "description": "When this company was last checked with change tracking on",
+                "nullable": true,
+                "example": "2026-12-21T10:00:00.000Z"
+            },
+            "openedSinceLastRun": {
+                "type": "integer",
+                "description": "Jobs opened since then",
+                "nullable": true,
+                "example": 5
+            },
+            "closedSinceLastRun": {
+                "type": "integer",
+                "description": "Jobs closed since then",
+                "nullable": true,
+                "example": 2
+            },
+            "openedJobs": {
+                "type": "array",
+                "description": "Opened jobs",
+                "nullable": true,
+                "example": [
+                    {
+                        "title": "Account Executive",
+                        "location": "New York",
+                        "url": "https://example.com/jobs/1",
+                        "publishedAt": "2026-12-20T10:00:00.000Z"
+                    }
+                ],
+                "items": {
+                    "type": "object"
+                }
+            },
+            "closedJobTitles": {
+                "type": "array",
+                "description": "Titles of closed jobs",
+                "nullable": true,
+                "example": [
+                    "Data Analyst"
+                ],
+                "items": {
+                    "type": "string"
+                }
+            },
+            "checkedAt": {
+                "type": "string",
+                "description": "When the board was read",
+                "nullable": true,
+                "example": "2026-12-28T10:00:00.000Z"
+            },
+            "message": {
+                "type": "string",
+                "description": "Explanation when something needs attention",
+                "nullable": true,
+                "example": "No open jobs found"
+            }
+        },
+        "required": [],
+        "additionalProperties": true
+    },
+    "views": {
+        "overview": {
+            "title": "Companies",
+            "transformation": {
+                "fields": [
+                    "input",
+                    "status",
+                    "match",
+                    "openJobs",
+                    "postedLast7Days",
+                    "postedLast30Days",
+                    "openedSinceLastRun",
+                    "closedSinceLastRun",
+                    "jobsByFunction",
+                    "tools",
+                    "boardUrl"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "input": {
+                        "label": "Company",
+                        "format": "text"
+                    },
+                    "status": {
+                        "label": "Status",
+                        "format": "text"
+                    },
+                    "match": {
+                        "label": "Match",
+                        "format": "text"
+                    },
+                    "openJobs": {
+                        "label": "Open jobs",
+                        "format": "number"
+                    },
+                    "postedLast7Days": {
+                        "label": "Last 7 days",
+                        "format": "number"
+                    },
+                    "postedLast30Days": {
+                        "label": "Last 30 days",
+                        "format": "number"
+                    },
+                    "openedSinceLastRun": {
+                        "label": "Opened since last run",
+                        "format": "number"
+                    },
+                    "closedSinceLastRun": {
+                        "label": "Closed since last run",
+                        "format": "number"
+                    },
+                    "jobsByFunction": {
+                        "label": "By department",
+                        "format": "object"
+                    },
+                    "tools": {
+                        "label": "Tools",
+                        "format": "array"
+                    },
+                    "boardUrl": {
+                        "label": "Board",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

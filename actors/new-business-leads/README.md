@@ -1,4 +1,4 @@
-# New US business leads, sorted by trade
+## What does New US Business Leads by Trade do?
 
 Get companies that registered in the last days in **Colorado, Connecticut, New York, Oregon and Texas**, straight from the states' official open data. Pick the trades you sell to, and skip the shell companies that registered at a mail drop.
 

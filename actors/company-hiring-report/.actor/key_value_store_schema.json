@@ -1,0 +1,14 @@
+{
+    "actorKeyValueStoreSchemaVersion": 1,
+    "title": "Run files",
+    "collections": {
+        "summary": {
+            "title": "Run summary",
+            "description": "How many companies were reported, not found, unverified or failed",
+            "key": "SUMMARY",
+            "contentTypes": [
+                "application/json"
+            ]
+        }
+    }
+}
