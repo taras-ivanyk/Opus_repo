@@ -1,6 +1,163 @@
 {
     "actorSpecification": 1,
-    "fields": {},
+    "fields": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+            "state": {
+                "type": "string",
+                "description": "Registry state",
+                "nullable": true,
+                "example": "CT"
+            },
+            "entityId": {
+                "type": "string",
+                "description": "Official company ID in that state",
+                "nullable": true,
+                "example": "1234567"
+            },
+            "name": {
+                "type": "string",
+                "description": "Company name",
+                "nullable": true,
+                "example": "Example Electric LLC"
+            },
+            "trade": {
+                "type": "string",
+                "description": "Detected trade, or null when unknown",
+                "nullable": true,
+                "example": "construction"
+            },
+            "tradeSource": {
+                "type": "string",
+                "description": "naics for an official code, name for a guess from the company name",
+                "nullable": true,
+                "example": "naics"
+            },
+            "tradeConfidence": {
+                "type": "string",
+                "description": "official, high or low",
+                "nullable": true,
+                "example": "official"
+            },
+            "naics": {
+                "type": "string",
+                "description": "NAICS code, Connecticut only",
+                "nullable": true,
+                "example": "238210"
+            },
+            "naicsTitle": {
+                "type": "string",
+                "description": "NAICS code title",
+                "nullable": true,
+                "example": "Electrical Contractors"
+            },
+            "entityType": {
+                "type": "string",
+                "description": "llc, corporation, nonprofit, partnership, dba or other",
+                "nullable": true,
+                "example": "llc"
+            },
+            "entityTypeRaw": {
+                "type": "string",
+                "description": "Entity type as the state writes it",
+                "nullable": true,
+                "example": "LLC"
+            },
+            "isForeign": {
+                "type": "boolean",
+                "description": "True when formed in another state or country",
+                "nullable": true,
+                "example": false
+            },
+            "status": {
+                "type": "string",
+                "description": "Registry status",
+                "nullable": true,
+                "example": "Active"
+            },
+            "formedAt": {
+                "type": "string",
+                "description": "Registration date",
+                "nullable": true,
+                "example": "2026-12-27"
+            },
+            "street": {
+                "type": "string",
+                "description": "Street address",
+                "nullable": true,
+                "example": "1 Example Rd"
+            },
+            "street2": {
+                "type": "string",
+                "description": "Second address line",
+                "nullable": true,
+                "example": "Unit 2"
+            },
+            "city": {
+                "type": "string",
+                "description": "City",
+                "nullable": true,
+                "example": "Stafford Springs"
+            },
+            "region": {
+                "type": "string",
+                "description": "State or province of the address",
+                "nullable": true,
+                "example": "CT"
+            },
+            "zip": {
+                "type": "string",
+                "description": "ZIP code",
+                "nullable": true,
+                "example": "06076"
+            },
+            "county": {
+                "type": "string",
+                "description": "County, New York only",
+                "nullable": true,
+                "example": "Queens"
+            },
+            "addressType": {
+                "type": "string",
+                "description": "What the address is: principal, mailing, taxpayer_mailing or service_of_process",
+                "nullable": true,
+                "example": "principal"
+            },
+            "email": {
+                "type": "string",
+                "description": "Business email, Connecticut only",
+                "nullable": true,
+                "example": "owner@example.com"
+            },
+            "contactName": {
+                "type": "string",
+                "description": "Authorized representative, Oregon only",
+                "nullable": true,
+                "example": "Jane Example"
+            },
+            "registeredAgent": {
+                "type": "string",
+                "description": "Registered agent",
+                "nullable": true,
+                "example": "Example Agent Inc"
+            },
+            "newCompaniesAtAddress": {
+                "type": "integer",
+                "description": "New companies registered at this building in the last 60 days",
+                "nullable": true,
+                "example": 1
+            },
+            "sourceUrl": {
+                "type": "string",
+                "description": "Official record",
+                "nullable": true,
+                "example": "https://data.ct.gov/resource/n7gp-d28j.json?accountnumber=1234567"
+            }
+        },
+        "required": [],
+        "additionalProperties": true
+    },
     "views": {
         "overview": {
             "title": "Leads",
@@ -23,6 +180,50 @@
             "display": {
                 "component": "table",
                 "properties": {
+                    "name": {
+                        "label": "Company",
+                        "format": "text"
+                    },
+                    "trade": {
+                        "label": "Trade",
+                        "format": "text"
+                    },
+                    "tradeConfidence": {
+                        "label": "Confidence",
+                        "format": "text"
+                    },
+                    "formedAt": {
+                        "label": "Registered",
+                        "format": "date"
+                    },
+                    "state": {
+                        "label": "State",
+                        "format": "text"
+                    },
+                    "city": {
+                        "label": "City",
+                        "format": "text"
+                    },
+                    "street": {
+                        "label": "Street",
+                        "format": "text"
+                    },
+                    "zip": {
+                        "label": "ZIP",
+                        "format": "text"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "format": "text"
+                    },
+                    "entityType": {
+                        "label": "Type",
+                        "format": "text"
+                    },
+                    "newCompaniesAtAddress": {
+                        "label": "New companies at address",
+                        "format": "number"
+                    },
                     "sourceUrl": {
                         "label": "Source",
                         "format": "link"

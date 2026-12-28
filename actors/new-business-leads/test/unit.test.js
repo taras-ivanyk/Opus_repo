@@ -128,3 +128,10 @@ test('low-confidence guesses need an explicit opt-in, official codes do not', as
         assert.equal(out.length, n);
     }
 });
+
+test('dataset schema lists exactly the fields a lead has', async () => {
+    const { fields } = JSON.parse(readFileSync(new URL('../.actor/dataset_schema.json', import.meta.url)));
+    const out = [];
+    await run(parseInput({ states: ['CO'] }, NOW), { push: collect(out), now: NOW, http: http(fakeCO([co(1)])) });
+    assert.deepEqual(Object.keys(out[0]).sort(), Object.keys(fields.properties).sort());
+});
