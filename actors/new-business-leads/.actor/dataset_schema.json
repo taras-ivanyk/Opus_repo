@@ -1,0 +1,34 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Leads",
+            "transformation": {
+                "fields": [
+                    "name",
+                    "trade",
+                    "tradeConfidence",
+                    "formedAt",
+                    "state",
+                    "city",
+                    "street",
+                    "zip",
+                    "email",
+                    "entityType",
+                    "newCompaniesAtAddress",
+                    "sourceUrl"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "sourceUrl": {
+                        "label": "Source",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,196 @@
+{
+    "title": "New US business leads",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "states": {
+            "title": "States",
+            "type": "array",
+            "description": "Which state registries to read. Empty means all five.",
+            "editor": "select",
+            "items": {
+                "type": "string",
+                "enum": [
+                    "CO",
+                    "CT",
+                    "NY",
+                    "OR",
+                    "TX"
+                ],
+                "enumTitles": [
+                    "Colorado",
+                    "Connecticut",
+                    "New York",
+                    "Oregon",
+                    "Texas"
+                ]
+            },
+            "uniqueItems": true,
+            "prefill": [
+                "CO",
+                "CT"
+            ]
+        },
+        "trades": {
+            "title": "Trades",
+            "type": "array",
+            "description": "Only return businesses in these trades. Empty means every business. Connecticut uses the official NAICS code, other states infer the trade from the company name.",
+            "editor": "select",
+            "items": {
+                "type": "string",
+                "enum": [
+                    "construction",
+                    "cleaning",
+                    "landscaping",
+                    "trucking_logistics",
+                    "auto_services",
+                    "food_service",
+                    "beauty",
+                    "legal_accounting",
+                    "finance_insurance",
+                    "real_estate",
+                    "retail",
+                    "health",
+                    "care_services",
+                    "fitness",
+                    "it_software",
+                    "marketing_design",
+                    "consulting",
+                    "education",
+                    "entertainment_media",
+                    "nonprofit_religious",
+                    "holding_company"
+                ],
+                "enumTitles": [
+                    "Construction & home repair",
+                    "Cleaning & junk removal",
+                    "Landscaping & snow",
+                    "Trucking, delivery & logistics",
+                    "Auto repair, detailing & sales",
+                    "Restaurants, cafes & catering",
+                    "Beauty, hair & nails",
+                    "Legal, tax & accounting",
+                    "Finance & insurance",
+                    "Real estate",
+                    "Retail",
+                    "Health practices (low confidence)",
+                    "Child & home care (low confidence)",
+                    "Fitness (low confidence)",
+                    "IT & software (low confidence)",
+                    "Marketing & design (low confidence)",
+                    "Consulting (low confidence)",
+                    "Education (low confidence)",
+                    "Entertainment & media (low confidence)",
+                    "Nonprofit & religious (low confidence)",
+                    "Holding companies (low confidence)"
+                ]
+            },
+            "uniqueItems": true,
+            "prefill": [
+                "construction",
+                "cleaning"
+            ]
+        },
+        "formedWithinDays": {
+            "title": "Formed within the last (days)",
+            "type": "integer",
+            "description": "Counted back from the day of the run.",
+            "default": 30,
+            "minimum": 1,
+            "maximum": 365
+        },
+        "maxLeads": {
+            "title": "Maximum leads",
+            "type": "integer",
+            "description": "Upper limit for the whole run, shared across the selected states.",
+            "default": 100,
+            "minimum": 1,
+            "maximum": 100000
+        },
+        "onlyNew": {
+            "title": "Only leads not delivered before",
+            "type": "boolean",
+            "description": "Turn on for scheduled runs. Each filter combination remembers what it already delivered, so you never pay twice for the same company.",
+            "default": false
+        },
+        "excludeSharedAddresses": {
+            "title": "Skip mass-registration addresses",
+            "type": "boolean",
+            "description": "Leaves out companies registered at a building where many others registered in the last 60 days: registered agent services, virtual offices and mail drops.",
+            "default": true
+        },
+        "sharedAddressThreshold": {
+            "title": "Mass-registration threshold",
+            "type": "integer",
+            "description": "How many new companies at one building in 60 days make it a mass-registration address.",
+            "default": 10,
+            "minimum": 2,
+            "maximum": 1000
+        },
+        "includeLowConfidenceTrades": {
+            "title": "Include low-confidence trade guesses",
+            "type": "boolean",
+            "description": "Applies when trades are selected. Low-confidence guesses are wrong about a third to a half of the time, or more.",
+            "default": false
+        },
+        "entityTypes": {
+            "title": "Entity types",
+            "type": "array",
+            "description": "Empty means all types.",
+            "editor": "select",
+            "items": {
+                "type": "string",
+                "enum": [
+                    "llc",
+                    "corporation",
+                    "nonprofit",
+                    "partnership",
+                    "dba",
+                    "other"
+                ],
+                "enumTitles": [
+                    "LLC",
+                    "Corporation",
+                    "Nonprofit",
+                    "Partnership",
+                    "Assumed business name (Oregon)",
+                    "Other"
+                ]
+            },
+            "uniqueItems": true
+        },
+        "nameKeywords": {
+            "title": "Company name contains",
+            "type": "array",
+            "description": "Return only names with at least one of these words.",
+            "editor": "stringList",
+            "items": {
+                "type": "string"
+            }
+        },
+        "cities": {
+            "title": "Cities",
+            "type": "array",
+            "description": "Exact city names, any letter case.",
+            "editor": "stringList",
+            "items": {
+                "type": "string"
+            }
+        },
+        "zipPrefixes": {
+            "title": "ZIP codes or prefixes",
+            "type": "array",
+            "description": "For example 802 for every 802xx ZIP code.",
+            "editor": "stringList",
+            "items": {
+                "type": "string"
+            }
+        },
+        "requireEmail": {
+            "title": "Only leads with an email",
+            "type": "boolean",
+            "description": "Only Connecticut publishes business emails.",
+            "default": false
+        }
+    }
+}

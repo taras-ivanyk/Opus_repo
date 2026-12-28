@@ -1,0 +1,14 @@
+{
+    "actorSpecification": 1,
+    "name": "new-business-leads",
+    "title": "New US Business Leads by Trade",
+    "description": "Newly registered companies from five official state registries, sorted by trade, without mass-registration addresses.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "input": "./input_schema.json",
+    "dockerfile": "./Dockerfile",
+    "readme": "../README.md",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    }
+}

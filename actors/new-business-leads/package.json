@@ -1,0 +1,13 @@
+{
+  "name": "new-business-leads",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.15.0" },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js",
+    "eval:trades": "node scripts/eval-trades.js"
+  },
+  "dependencies": { "apify": "^4.0.0" }
+}
