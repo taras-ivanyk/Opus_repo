@@ -1,0 +1,34 @@
+{
+ "title": "You Can't Build a 20 km Mountain",
+ "description": "Why can't a mountain on Earth be 20 kilometres tall? The rock at the bottom can't carry it.\n\nPast roughly ten kilometres the base starts to give way: it slowly squashes and spreads, so new rock on top only makes the mountain wider. Gravity decides the limit. On Mars it is about a third as strong, and Olympus Mons really is about 22 km high. On a neutron star it is around a hundred billion times stronger, and the tallest possible mountain is less than a millimetre.\n\nSources: Earth Date, \"How tall can Earth's mountains get?\"; Royal Astronomical Society, 2021, on mountains on neutron stars.\n\nThe pictures are AI-generated photos, edited and animated. Real pictures: the Earth from 36,000 km (NASA/NOAA), Mars and Olympus Mons (Viking), the Crab Nebula with its neutron star (Hubble), all NASA; the truck and the rockfall, Pexels.\n\nMusic: \"Hard Boiled\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #space #mountains",
+ "tags": [
+  "science",
+  "science explained",
+  "mountain",
+  "Mars",
+  "Olympus Mons",
+  "neutron star",
+  "gravity",
+  "geology"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "Mountains on Earth stop at around ten kilometres",
+   "source": "earthdate.org, How tall can Earth's mountains get?"
+  },
+  {
+   "claim": "Gravity on Mars is about a third of Earth's",
+   "source": "NASA Mars fact sheet: 3.71 m/s2, 0.38 g"
+  },
+  {
+   "claim": "Olympus Mons is about 22 km high",
+   "source": "NASA/USGS: 21.9 km above the Martian datum"
+  },
+  {
+   "claim": "Neutron star gravity is about a hundred billion times stronger, mountains are under a millimetre",
+   "source": "ras.ac.uk, A bug's life: millimetre-tall mountains on neutron stars (2021)"
+  }
+ ]
+}
