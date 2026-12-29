@@ -4,7 +4,7 @@ It slowly squashes, and spreads. Every truck you add on top, just makes the base
 Use stronger rock? You gain a little. Then it sinks again.|.25
 The problem isn't the rock. It's the planet.|.3
 So change the planet.|.2
-On Mars, gravity is about a third as strong. And there stands Olympus Mons. Twenty two kilometres.|.3
+On Mars, gravity is about a third as strong. And there stands Olympus Mons. Twenty-two kilometres.|.3
 Now go the other way. A neutron star. Gravity, a hundred billion times stronger.|.25
 The tallest mountain there,|.3
 is less than a millimetre.|.4

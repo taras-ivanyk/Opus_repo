@@ -361,7 +361,13 @@ def hud(img, t, items):
             paste(img, text_layer(((h['l1'], ACC['white']),), 74, 600, 900), W / 2, y - 62, s, al)
             paste(img, text_layer(((h['l2'], c),), h.get('s2', 190), 800, 940), W / 2, y + 70, s, al)
         elif h['type'] == 'tag':                             # small label at a given place in the picture
-            paste(img, text_layer(((h['l1'], c),), h.get('s1', 72), 800, 460), h['x'], h['at'], s, al)
+            L = text_layer(((h['l1'], c),), h.get('s1', 72), 800, 460)
+            if h.get('point'):                                   # "point": [x, y] in output pixels: a thin arrow from the label to a thing that is easy to miss
+                p0, p1 = np.array([h['x'], h['at']], 'f4'), np.array(h['point'], 'f4'); d = p1 - p0; p0 = p0 + d * min(1, min((L.shape[1] / 2 - 26) / max(1, abs(d[0])), (L.shape[0] / 2 - 26) / max(1, abs(d[1])))); q = p0 + (p1 - p0) * ease((t - a) / .35); e = d / np.linalg.norm(d); n = np.array([-e[1], e[0]])
+                for col, w in (((0., 0., 0.), 13), (tuple(float(v) for v in c[::-1]), 7)):
+                    for r in (p0, q - e * 26 + n * 18, q - e * 26 - n * 18):
+                        cv2.line(img, tuple(int(v) for v in r), tuple(int(v) for v in q), col, w, cv2.LINE_AA)
+            paste(img, L, h['x'], h['at'], s, al)
         elif h['type'] == 'line':
             q = ease((t - a) / .5); yy = int(h['at']); x1 = int(90 + (W - 180) * q); n = 0
             for x in range(90, x1, 46):
@@ -499,7 +505,12 @@ def sound(P, E, dur):
         a = int(f['at'] * SR); L = int(f.get('len', 1.0) * SR); L = min(L, n - a); T = np.arange(L) / SR
         if L <= 0:
             continue
-        if f['name'] == 'rain':
+        if f['name'] == 'file':                             # a recorded sound: {"name": "file", "src": "surf.wav", "in": 0, "at": 12.9, "len": 3.1, "db": -20}
+            x = dec(os.path.join(P, f['src']), ['-ss', str(f.get('in', 0)), '-t', str(L / SR)])[:L]
+            if len(x) < 2400:
+                raise SystemExit(f"{f['src']} gives no sound")
+            L = len(x); x = x / max(rms(x), 1e-5); q = min(int(.15 * SR), L // 3); x[:q] *= np.linspace(0, 1, q)[:, None]
+        elif f['name'] == 'rain':
             z = rng.standard_normal((L, 2)); lo = np.stack([smooth(z[:, c], .00025) for c in (0, 1)], 1); x = lo * .9 + z * .10; dr = (rng.random((L, 2)) > .9994) * rng.random((L, 2)); x += np.stack([np.convolve(dr[:, c], np.exp(-np.arange(400) / 60), 'same') for c in (0, 1)], 1) * 1.6; x = x / rms(x) * np.minimum(1, T / .5)[:, None]
         elif f['name'] == 'whoosh':
             z = rng.standard_normal(L); x = smooth(z, .0009) * np.sin(np.pi * T / T[-1]) ** 2; x = np.stack([x, x], 1); x /= rms(x)

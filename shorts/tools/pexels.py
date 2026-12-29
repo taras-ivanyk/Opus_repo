@@ -5,6 +5,7 @@
   2. pexels.py sheet OUT.jpg ID ID ...        three frames of each clip, its biggest file and length ("nothing": uploads after about 2024 have other file names)
   3. pexels.py cut ID START SECONDS OUT.mp4   cut a piece out of the biggest file without downloading it (at most 4K)
      pexels.py times ID OUT.jpg [step]        contact sheet with exact seconds
+     pexels.py sound ID START SECONDS OUT.wav  only the sound of a clip (surf, engine, falling rock), when it has any
 Not allowed: recognisable people in a bad light, brand names, selling the clip unchanged.
 """
 import sys, os, re, subprocess, urllib.request
@@ -76,6 +77,8 @@ if __name__ == '__main__':
     elif c == 'times':
         u = min(find(a[0]), key=lambda x: x[1])[0]; st = float(a[2]) if len(a) > 2 else 2.0; d = seconds(u); n = int(d / st) + 1
         ff([], u, ['-vf', f"fps={1 / st}:start_time=0:round=near,scale=300:-2,drawtext=fontfile={FONT}:text='%{{pts\\:flt}}':x=6:y=4:fontsize=24:fontcolor=yellow:box=1:boxcolor=black@0.65,tile=6x{(n + 5) // 6}", '-frames:v', '1', '-q:v', '4', a[1]]); print(u, f'{d:.1f} s')
+    elif c == 'sound':
+        u = min(find(a[0]), key=lambda x: x[1])[0]; r = ff(['-ss', a[1]], u, ['-t', a[2], '-vn', '-ac', '2', '-ar', '48000', a[3]]); print(r.stderr.strip()[:200] or a[3])
     elif c == 'cut':
         u = find(a[0])[0][0]; w, h, f = size(u); r = ff(['-ss', a[1]], u, ['-t', a[2], '-an', '-c:v', 'libx264', '-crf', '14', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', a[3]]); print(r.stderr.strip() or a[3], f'{w}x{h} {f}fps from {u}')
     else:

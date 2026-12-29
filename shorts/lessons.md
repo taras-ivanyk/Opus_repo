@@ -21,6 +21,9 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Archive clips often start or end in a dissolve: look at the first and the last frames of every cut.
 - The view must fit the height that is talked about: no view from orbit under a number for 12 km.
 - The last frame decides the ending: the object of the punchline must still be visible in it.
+- When something in a photo sinks, grows or breaks, only that thing may move: cut it out with `tools/layers.py`. Horizon, houses, fields and surf stay where they are. Squeezing the whole photo is noticed at once.
+- A size nobody can imagine (under a millimetre, as wide as a city) needs a known object next to it, true to scale, with a small label and an arrow (`"type": "tag"` with `"point"`): a mountain next to grains of salt.
+- Look at every generated vehicle, device and sign at four times its size: badges, number plates and nonsense letters are painted out.
 
 **Text**
 - One idea on screen at a time. If the voice says it, the title may go; labels stay.
@@ -33,6 +36,9 @@ General rules learned from reviews and from the owner. Read before every Short, 
 **Facts**
 - Separate dates that belong to different steps (launch and first flight).
 - Say 'official record' when a higher unofficial one is reported.
+- Every number in the voice needs a source that says this very number, with the address in `meta.json`. A press release that only talks around it is not enough.
+- Records get old: search once for a newer one before the video goes out (the longest nanotube grew from 55 to 65 cm).
+- If a number comes from computer models, the description says so.
 
 **Sound and rights**
 - The mix is measured, not believed: `qa.py` checks that the pauses are not silent. A whole render once went out without its music because of a wrong path.

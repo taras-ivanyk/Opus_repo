@@ -8,6 +8,7 @@ tools/tts.py        script.txt  -> voice.wav, seg.json
 tools/nasa.py       real 4K footage, public domain
 tools/pexels.py     real 4K stock footage (Pexels licence), ids come from a web search
 tools/photo.py      photorealistic pictures on the CPU (tools/photo_setup.sh first)
+tools/layers.py     one thing in a photo moves (a mountain sinks), the rest stands still
 tools/compose.py    edit.json   -> final.mp4, or previews with --stills
 tools/qa.py         technical check and frames for the reviewer
 topics.json  music.json  lessons.md
