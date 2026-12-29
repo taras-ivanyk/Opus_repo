@@ -16,6 +16,12 @@ The scheduled prompt gives you the publishing data (accounts, slot, time zone, p
 3. `shorts/topics.json`: a topic with status `making` and a `since` less than 3 hours old belongs to another run: stop. An older one was interrupted: take it over.
 4. Take a `ready` topic first (its files are in `shorts/projects/`, footage is cut again with the commands in `sources.json`), otherwise the next `todo`. Set it to `making` with `since` (UTC), commit and push before you start.
 
+## 0b. What did the last videos teach?
+
+A separate evening task collects the numbers and writes its advice into `topics.json` → `advice`: which hook, which length, which topics. Read it and follow it when you choose. The numbers themselves are private and never go into this repo.
+
+The evening task works like this: get views, likes, comments, shares and average view duration of every published video (Metricool `getAnalyticsDataByMetrics`, connector `all videos`), write them to `rows.json` as described in `tools/stats.py`, run `python3 tools/stats.py stats.json rows.json`. Compare only videos of the same age and change one thing at a time. One video proves nothing: no rule from fewer than two videos of a kind. Every Monday one lesson from the numbers goes into `lessons.md`: what the best video did differently, without view counts.
+
 ## 1. Prepare
 
 `shorts/setup.sh`, then read `shorts/lessons.md` and `shorts/README.md`. Commands run from `shorts/` with `.cache/venv/bin/python`. Project folder: `shorts/work/NN-name`.
@@ -31,6 +37,13 @@ Script in `script.txt`, 75-105 words, 30-46 seconds, English:
 - the last line turns the idea around in at most eight words. Nothing after it.
 - No "did you know", no questions to the viewer, no request to subscribe, no religion.
 
+**Three hooks, all inside the first two seconds.** They work together and never say the same thing twice:
+1. Picture: something happens in the first second. It breaks, falls, sinks, snaps, or the camera dives in. Never a still picture with a title.
+2. Text: at most six words that open a question. Not the sentence of the voice; the captions already show that one.
+3. Voice: the claim, from the first tenth of a second.
+
+Write three versions of the text hook, one of each kind: `disaster` (THEN THE ENGINE DIED), `contradiction` (MOONLIGHT IS SUNLIGHT. SO WHY NO FIRE?), `number` (20 YEARS OF DRILLING. 0.1 % OF THE WAY). Take the kind that `stats.py` recommends, otherwise the one that was used least. Write the kind into `topics.json` as `hook`. A text hook is a claim: it needs a source like any number.
+
 Every number gets a source in `meta.json` → `facts` (search the web, two sources for the risky ones). `tools/tts.py PROJECT` makes the voice and prints the seconds.
 
 ## 3. Pictures
@@ -39,7 +52,7 @@ Write a shot list before looking for anything: for every 2-4 seconds, what a str
 
 1. **Real footage.** `tools/nasa.py` (space, Earth, aircraft, rockets, Moon, Mars, labs). Search, `sheet`, `cut`. `tools/pexels.py` (animals, nature, sea, fire, industry, cities, sport): web search `pexels video SUBJECT` with `allowed_domains` pexels.com, take the ids from the addresses, `sheet`, `cut`. Most shots of a video should come from here.
 2. **AI video**, if a connector for it is available in this session (Canva `create-video`, Hugging Face Spaces, Kaggle). Free quotas are small: keep them for the shots nothing else can give. Never buy anything.
-3. **Photo.** `tools/photo.py`: any realistic picture, no quota, slow start (5 minutes of set-up, then 2-4 minutes per picture: start all of them early, in the background). A photo never stands still: `tools/depth.py`, then `dolly`, `pan`, `wind`, `fx`. The one thing the story is about must be seen happening: `move` (sink, spin, close, slide) or a small script like `projects/02-tree/straw.py`. At most 3.5 seconds per photo.
+3. **Photo.** `tools/photo.py`: any realistic picture, no quota, slow start (5 minutes of set-up, then 2-4 minutes per picture: start all of them early, in the background). A photo never stands still: `tools/depth.py`, then `dolly`, `pan`, `wind`, `fx`. The same tool edits a photo (`"ref"`): the place without the object, the object cut open, the same hand after the squeeze. The one thing the story is about must be seen happening: `move` (sink, spin, close, slide) or a small script like `projects/02-tree/straw.py`. At most 3.5 seconds per photo.
 
 No 3D models and no drawings. No faces, logos, children. Note the origin of every file in `sources.json`.
 
@@ -47,7 +60,7 @@ No 3D models and no drawings. No faces, logos, children. Note the origin of ever
 
 1. `edit.json` (format in the README), music from `music.json` that fits the mood and was not used in the last three videos.
 2. `compose.py PROJECT --stills ...` at one moment per shot; look at the pictures, correct.
-3. `compose.py PROJECT` in the background, then `qa.py PROJECT`. Errors are fixed before the review.
+3. `compose.py PROJECT` in the background, then `qa.py PROJECT` and `.cache/ai/bin/python tools/listen.py PROJECT` (nobody else hears the voice). Errors and words that were heard wrongly are fixed before the review: say the line in other words, or turn the music down.
 4. Agent `short-reviewer` with the project folder only, no opinion of yours. If that agent type is missing, give a general-purpose agent the text of `.claude/agents/short-reviewer.md`.
 5. Verdict `fix`: agent `short-improver` with the reviewer's JSON, then a new review by a fresh reviewer. Three rounds at most.
 6. Verdict `reject`, or blockers after round three: publish nothing, put the reason into `topics.json`.
@@ -63,8 +76,7 @@ Only after `publish` from the reviewer. The permission in the prompt covers exac
 
 ## 6. Finish
 
-1. `topics.json`: status `scheduled` with date and time; copy `script.txt`, `edit.json`, `meta.json`, `sources.json` to `shorts/projects/NN-name/`. No videos in git, nothing about the owner, no account ids.
+1. `topics.json`: status `scheduled` with `date` ("2027-01-08 09:20"), `length` in seconds and `hook`; copy `script.txt`, `edit.json`, `meta.json`, `sources.json` to `shorts/projects/NN-name/`. No videos in git, nothing about the owner, no account ids.
 2. Commit and push to the same branch.
 3. Report to the owner in Ukrainian, at most five lines: what is scheduled and when, how yesterday's video did (views from Metricool analytics, only if there are numbers), what did not work. No praise.
 
-Once a week (Monday): compare views of all published videos, write one lesson about what the best one did differently.

@@ -1,14 +1,16 @@
 {
- "b1.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ "burn.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+ },
+ "h_spot.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+  "from": "photo made for this video, the spot of light is added"
  },
  "city.mp4": {
   "licence": "Pexels and AI",
   "from": "video 5746458, the full Moon, behind a generated landscape (FLUX.2 klein 4B)",
   "url": "https://www.pexels.com/video/5746458/"
- },
- "burn.mp4": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
  "flame.mp4": {
   "licence": "Pexels",

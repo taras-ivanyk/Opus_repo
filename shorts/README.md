@@ -14,6 +14,8 @@ tools/upscale.py    makes a generated photo sharp and up to four times as large 
 tools/globe.py      a real full-disc photo of a planet becomes a turning globe
 tools/compose.py    edit.json   -> final.mp4, or previews with --stills
 tools/qa.py         technical check and frames for the reviewer
+tools/listen.py     speech recognition listens to the finished video: is every word understood over the music?
+tools/stats.py      compares the published videos at the same age and says which hook works
 topics.json  music.json  lessons.md
 projects/           script, edit and sources of every video    work/  files, not in git
 ```

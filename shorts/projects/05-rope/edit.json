@@ -26,7 +26,7 @@
  },
  "shots": [
   {
-   "src": "drop.mp4",
+   "src": "h_drop.mp4",
    "in": 0,
    "from": 0.0,
    "to": 2.4167,
@@ -201,10 +201,11 @@
    "type": "hook",
    "from": 0,
    "to": 2.35,
-   "l1": "YOU CAN'T HANG",
-   "l2": "A CABLE FROM SPACE",
+   "l1": "AN ELEVATOR TO SPACE",
+   "l2": "ONE HEAVY PROBLEM",
    "color": "yellow",
-   "s2": 125
+   "s1": 112,
+   "s2": 130
   },
   {
    "type": "stat",
@@ -341,27 +342,33 @@
   },
   {
    "name": "rocks",
-   "at": 0.95,
-   "len": 0.5,
-   "db": -14
+   "at": 0.55,
+   "len": 0.45,
+   "db": -15
   },
   {
    "name": "boom",
-   "at": 0.95,
-   "len": 0.9,
-   "db": -12
-  },
-  {
-   "name": "whoosh",
-   "at": 1.6,
+   "at": 0.55,
    "len": 0.8,
    "db": -14
   },
   {
-   "name": "rocks",
-   "at": 1.9,
-   "len": 0.6,
+   "name": "snap",
+   "at": 1.02,
+   "len": 0.4,
    "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": 1.02,
+   "len": 0.8,
+   "db": -15
+  },
+  {
+   "name": "rocks",
+   "at": 1.3,
+   "len": 0.7,
+   "db": -13
   },
   {
    "name": "wind",

@@ -1,6 +1,8 @@
 {
- "drop.mp4": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+ "h_drop.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+  "from": "photo made for this video, the cable is drawn and falls by calculation"
  },
  "sat.mp4": {
   "licence": "public domain (NASA) and AI",

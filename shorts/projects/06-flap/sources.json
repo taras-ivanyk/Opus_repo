@@ -1,6 +1,8 @@
 {
- "flap.mp4": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, animated"
+ "h_flap.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+  "from": "photo made for this video, cut into layers and animated"
  },
  "weak.mp4": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, animated"

@@ -1,0 +1,42 @@
+{
+ "title": "You Can't Build a Balloon Full of Nothing",
+ "description": "Helium floats because it is lighter than air. Nothing at all is lighter still. So why don't we fly balloons full of vacuum?\n\nBecause the air outside pushes in with about ten tonnes on every square metre. A wall thick enough to hold is too heavy to float. A wall light enough to float crumples like a can. Even a perfect simple shell of diamond buckles at about a fifth of the pressure of the air. The idea is from 1670, and nobody has flown one yet.\n\nSource: A. Akhmeteli and A. Gavrilin, \"Vacuum Balloon: a 350-Year-Old Dream\", Eng, 2021. They think a sandwich of ceramic and honeycomb could work one day.\n\nThe pictures are AI-generated photos, edited and animated. The dents in the steel ball come from our own simulation of a thin shell. Real footage: the white balloon on the airfield is a NASA super pressure balloon (Wanaka, 2016). The foundry, the diamonds and the blackboard are stock footage (Pexels).\n\nMusic: \"Airport Lounge\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #physics #flying",
+ "tags": [
+  "science",
+  "science explained",
+  "vacuum",
+  "balloon",
+  "helium",
+  "air pressure",
+  "diamond",
+  "physics"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "Air pushes with ten tonnes on every square metre",
+   "source": "standard air pressure 101,325 Pa = 10.3 tonnes per square metre; en.wikipedia.org/wiki/Standard_atmosphere_(unit)"
+  },
+  {
+   "claim": "One cubic metre of air weighs 1.2 kg, of helium 0.17 kg",
+   "source": "densities at 20 degrees C and normal pressure: air 1.204 kg/m3, helium 0.166 kg/m3; en.wikipedia.org/wiki/Density_of_air and en.wikipedia.org/wiki/Helium"
+  },
+  {
+   "claim": "A simple diamond shell still buckles",
+   "source": "arxiv.org/abs/1903.05171 (Eng 2021, 2, 480-491): even the maximally optimized homogeneous diamond shell of ideally spherical shape would inevitably fail already at ~0.2 atmospheric pressure"
+  },
+  {
+   "claim": "The idea is from 1670",
+   "source": "same paper: Francesco Lana di Terzi, 1670, an airship under evacuated copper spheres"
+  },
+  {
+   "claim": "The lightest thing that holds back the air today is more gas",
+   "source": "same paper: the shell it proposes (2.5 m radius) weighs 75.7 kg; the helium for this volume weighs about 11 kg (65.4 m3 x 0.166 kg/m3)"
+  },
+  {
+   "claim": "Nobody has flown one",
+   "source": "same paper: the idea has not materialized yet; Los Alamos only tests hollow spheres, www.lanl.gov/media/publications/1663/0821-lighter-than-air"
+  }
+ ]
+}

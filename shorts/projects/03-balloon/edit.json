@@ -1,0 +1,482 @@
+{
+ "title": "You Can't Build a Balloon Full of Nothing",
+ "highlight": [
+  "nothing",
+  "best",
+  "lighter",
+  "pump",
+  "problem",
+  "ten",
+  "tonnes",
+  "thicker",
+  "heavy",
+  "thinner",
+  "crumples",
+  "diamond",
+  "buckles",
+  "seventy",
+  "nobody",
+  "gas",
+  "helium"
+ ],
+ "music": {
+  "file": "../../.cache/music/03.mp3",
+  "start": 0,
+  "db": -13
+ },
+ "shots": [
+  {
+   "src": "hook.mp4",
+   "in": 0,
+   "from": 0.0,
+   "to": 2.3333,
+   "sound_db": null
+  },
+  {
+   "src": "spb_up.mp4",
+   "in": 0,
+   "from": 2.3333,
+   "to": 3.375,
+   "sound_db": null,
+   "px": 0.858
+  },
+  {
+   "src": "best.mp4",
+   "in": 0,
+   "from": 3.375,
+   "to": 5.7083,
+   "sound_db": null
+  },
+  {
+   "src": "near.mp4",
+   "in": 0,
+   "from": 5.7083,
+   "to": 8.0,
+   "sound_db": null
+  },
+  {
+   "src": "empty.mp4",
+   "in": 0,
+   "from": 8.0,
+   "to": 10.4583,
+   "sound_db": null
+  },
+  {
+   "src": "plain.mp4",
+   "in": 0,
+   "from": 10.4583,
+   "to": 11.7917,
+   "sound_db": null
+  },
+  {
+   "src": "gauge.mp4",
+   "in": 0,
+   "from": 11.7917,
+   "to": 13.0833,
+   "sound_db": null
+  },
+  {
+   "src": "press.mp4",
+   "in": 0,
+   "from": 13.0833,
+   "to": 15.4167,
+   "sound_db": null
+  },
+  {
+   "src": "dents.mp4",
+   "in": 0,
+   "from": 15.4167,
+   "to": 17.9583,
+   "sound_db": null
+  },
+  {
+   "src": "pour.mp4",
+   "in": 0,
+   "from": 17.9583,
+   "to": 19.2083,
+   "sound_db": null,
+   "px": 0.646
+  },
+  {
+   "src": "hold.mp4",
+   "in": 0,
+   "from": 19.2083,
+   "to": 20.0417,
+   "sound_db": null
+  },
+  {
+   "src": "push.mp4",
+   "in": 0,
+   "from": 20.0417,
+   "to": 21.7917,
+   "sound_db": null
+  },
+  {
+   "src": "thin.mp4",
+   "in": 0,
+   "from": 21.7917,
+   "to": 22.75,
+   "sound_db": null
+  },
+  {
+   "src": "rise.mp4",
+   "in": 0.95,
+   "from": 22.75,
+   "to": 24.5833,
+   "sound_db": null
+  },
+  {
+   "src": "can.mp4",
+   "in": 0,
+   "from": 24.5833,
+   "to": 25.4583,
+   "sound_db": null
+  },
+  {
+   "src": "dia.mp4",
+   "in": 0,
+   "from": 25.4583,
+   "to": 27.0,
+   "sound_db": null,
+   "px": 0.456
+  },
+  {
+   "src": "maths.mp4",
+   "in": 0,
+   "from": 27.0,
+   "to": 28.4167,
+   "sound_db": null
+  },
+  {
+   "src": "diamond.mp4",
+   "in": 0,
+   "from": 28.4167,
+   "to": 31.0417,
+   "sound_db": null
+  },
+  {
+   "src": "boat.mp4",
+   "in": 0,
+   "from": 31.0417,
+   "to": 35.1667,
+   "sound_db": null
+  },
+  {
+   "src": "spb.mp4",
+   "in": 0,
+   "from": 35.1667,
+   "to": 36.2917,
+   "sound_db": null,
+   "px": [
+    0.522,
+    0.566
+   ]
+  },
+  {
+   "src": "fin.mp4",
+   "in": 0,
+   "from": 36.2917,
+   "to": 41.8333,
+   "sound_db": null
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.25,
+   "l1": "A VACUUM INSIDE",
+   "l2": "LIGHTER THAN HELIUM",
+   "color": "yellow",
+   "s1": 140,
+   "s2": 122
+  },
+  {
+   "type": "stat",
+   "from": 6.0,
+   "to": 7.95,
+   "l1": "1 m\u00b3 OF AIR 1.2 kg",
+   "l2": "HELIUM 0.17 kg",
+   "color": "yellow",
+   "s2": 140
+  },
+  {
+   "type": "stat",
+   "from": 8.7,
+   "to": 10.35,
+   "l1": "THE SAME SPACE, EMPTY",
+   "l2": "0 kg",
+   "color": "blue"
+  },
+  {
+   "type": "stat",
+   "from": 15.9,
+   "to": 17.9,
+   "l1": "ON EVERY SQUARE METRE",
+   "l2": "10 TONNES",
+   "color": "red",
+   "s2": 165
+  },
+  {
+   "type": "stat",
+   "from": 19.22,
+   "to": 20.04,
+   "l1": "THICK WALL",
+   "l2": "HOLDS",
+   "color": "green"
+  },
+  {
+   "type": "stat",
+   "from": 20.4,
+   "to": 21.75,
+   "l1": "THICK WALL",
+   "l2": "TOO HEAVY",
+   "color": "red",
+   "s2": 170
+  },
+  {
+   "type": "stat",
+   "from": 22.95,
+   "to": 23.8,
+   "l1": "THIN WALL",
+   "l2": "FLOATS",
+   "color": "green"
+  },
+  {
+   "type": "stat",
+   "from": 29.75,
+   "to": 31.0,
+   "l1": "DIAMOND HOLDS ONLY",
+   "l2": "2 OF 10 TONNES",
+   "color": "red",
+   "s2": 128
+  },
+  {
+   "type": "tag",
+   "from": 34.5,
+   "l1": "NOT YET",
+   "x": 540,
+   "at": 330,
+   "s1": 150,
+   "color": "yellow",
+   "to": 35.14
+  },
+  {
+   "type": "tag",
+   "from": 32.15,
+   "l1": "FIRST DRAWN IN",
+   "x": 864,
+   "at": 632,
+   "s1": 58,
+   "color": "white",
+   "to": 33.7
+  },
+  {
+   "type": "tag",
+   "from": 32.15,
+   "l1": "1670",
+   "x": 864,
+   "at": 742,
+   "s1": 150,
+   "color": "yellow",
+   "to": 33.7
+  }
+ ],
+ "sfx": [
+  {
+   "name": "snap",
+   "at": 0.85,
+   "len": 0.4,
+   "db": -8
+  },
+  {
+   "name": "boom",
+   "at": 0.86,
+   "len": 0.9,
+   "db": -12
+  },
+  {
+   "name": "boom",
+   "at": 1.4,
+   "len": 0.4,
+   "db": -15
+  },
+  {
+   "name": "wind",
+   "at": 0,
+   "len": 5.7,
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": 3.38,
+   "len": 1.1,
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": 8.6,
+   "len": 1.6,
+   "db": -17
+  },
+  {
+   "name": "whoosh",
+   "at": 11.85,
+   "len": 1.2,
+   "db": -14
+  },
+  {
+   "name": "wind",
+   "at": 13.1,
+   "len": 2.3,
+   "db": -14
+  },
+  {
+   "name": "snap",
+   "at": 15.867,
+   "len": 0.3,
+   "db": -9
+  },
+  {
+   "name": "snap",
+   "at": 16.234,
+   "len": 0.3,
+   "db": -9
+  },
+  {
+   "name": "snap",
+   "at": 16.601,
+   "len": 0.3,
+   "db": -9
+  },
+  {
+   "name": "snap",
+   "at": 16.968,
+   "len": 0.3,
+   "db": -9
+  },
+  {
+   "name": "snap",
+   "at": 17.335,
+   "len": 0.3,
+   "db": -9
+  },
+  {
+   "name": "snap",
+   "at": 17.701999999999998,
+   "len": 0.3,
+   "db": -9
+  },
+  {
+   "name": "boom",
+   "at": 15.87,
+   "len": 1.9,
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": 22.9,
+   "len": 1.2,
+   "db": -16
+  },
+  {
+   "name": "boom",
+   "at": 24.13,
+   "len": 1.1,
+   "db": -12
+  },
+  {
+   "name": "snap",
+   "at": 24.13,
+   "len": 0.4,
+   "db": -13
+  },
+  {
+   "name": "snap",
+   "at": 24.86,
+   "len": 0.4,
+   "db": -6
+  },
+  {
+   "name": "snap",
+   "at": 24.95,
+   "len": 0.3,
+   "db": -9
+  },
+  {
+   "name": "snap",
+   "at": 29.64,
+   "len": 0.4,
+   "db": -8
+  },
+  {
+   "name": "snap",
+   "at": 29.92,
+   "len": 0.5,
+   "db": -7
+  },
+  {
+   "name": "boom",
+   "at": 29.92,
+   "len": 1.1,
+   "db": -10
+  },
+  {
+   "name": "wind",
+   "at": 31.05,
+   "len": 4.1,
+   "db": -15
+  },
+  {
+   "name": "snap",
+   "at": 33.75,
+   "len": 0.4,
+   "db": -11
+  },
+  {
+   "name": "boom",
+   "at": 33.76,
+   "len": 0.8,
+   "db": -16
+  },
+  {
+   "name": "snap",
+   "at": 33.92,
+   "len": 0.4,
+   "db": -12
+  },
+  {
+   "name": "snap",
+   "at": 34.09,
+   "len": 0.4,
+   "db": -11
+  },
+  {
+   "name": "snap",
+   "at": 34.25,
+   "len": 0.4,
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": 34.0,
+   "len": 1.3,
+   "db": -15
+  },
+  {
+   "name": "wind",
+   "at": 35.15,
+   "len": 6.6,
+   "db": -16
+  }
+ ],
+ "shake": [],
+ "cap_at": {},
+ "cap_y": {},
+ "cap_off": [
+  [
+   0,
+   2.42
+  ]
+ ]
+}

@@ -188,11 +188,11 @@
    "type": "hook",
    "from": 0,
    "to": 2.25,
-   "l1": "YOU CAN'T BUILD A WHEEL",
-   "l2": "THAT SPINS FOREVER",
+   "l1": "ALMOST 900 YEARS OF TRYING",
+   "l2": "IT STILL STOPS",
    "color": "yellow",
-   "s1": 112,
-   "s2": 136
+   "s1": 94,
+   "s2": 160
   },
   {
    "type": "stat",

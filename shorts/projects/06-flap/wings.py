@@ -1,5 +1,5 @@
 """the man with wings: flap = he runs to the edge and beats his wings, span = how wide they would have to be, heavy = giant wooden wings that cannot be lifted.  wings.py flap|span|heavy [seconds ... preview]"""
-import sys;mode=sys.argv[1];A_=sys.argv[2:];sys.argv=['x','glide','0'];sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','tools'))
+import os,sys;mode=sys.argv[1];A_=sys.argv[2:];sys.argv=['x','glide','0'];sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','tools'))
 from layers import *
 gy,gx=np.mgrid[0:H,0:W].astype('f4');rn=np.random.default_rng(3);SEC=dict(flap=3.0,weak=1.7,span=3.4,heavy=2.15)[mode];G='photos/'
 def poly(P,s=1.):m=np.zeros((H,W),'u1');cv2.fillPoly(m,[np.int32(P)],255,cv2.LINE_AA);return cv2.GaussianBlur(m.astype('f4')/255,(0,0),s)

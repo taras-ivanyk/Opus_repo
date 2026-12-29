@@ -1,6 +1,8 @@
 {
- "m1b.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ "h_sink.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+  "from": "two photos made for this video (with and without the mountain), cut into layers and animated"
  },
  "pile.mp4": {
   "licence": "Pexels",

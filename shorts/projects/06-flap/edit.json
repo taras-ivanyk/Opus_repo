@@ -28,7 +28,7 @@
  },
  "shots": [
   {
-   "src": "flap.mp4",
+   "src": "h_flap.mp4",
    "in": 0,
    "from": 0.0,
    "to": 2.9167,
@@ -159,9 +159,11 @@
    "type": "hook",
    "from": 0,
    "to": 2.85,
-   "l1": "YOU CAN'T FLAP",
-   "l2": "INTO THE SKY",
-   "color": "yellow"
+   "l1": "YOU WOULD NEED WINGS",
+   "l2": "25 m WIDE",
+   "color": "yellow",
+   "s1": 112,
+   "s2": 200
   },
   {
    "type": "stat",

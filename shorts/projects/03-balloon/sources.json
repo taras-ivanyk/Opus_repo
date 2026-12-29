@@ -1,0 +1,107 @@
+{
+ "hook.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video, cut into layers and animated",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "spb_up.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20160519_SPB_m12262_Balloons: super pressure balloon, Wanaka, 17 May 2016, NASA Goddard; 16-20 s",
+  "url": "https://images.nasa.gov"
+ },
+ "best.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photos made for this video, cut into layers and animated",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "near.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20160519_SPB_m12262_Balloons: super pressure balloon, Wanaka, 17 May 2016, NASA Goddard; 13-16 s, the caption painted out",
+  "url": "https://images.nasa.gov"
+ },
+ "empty.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video, cut into layers and animated",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "plain.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "gauge.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video, the pointer is drawn",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "press.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video, arrows added",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "dents.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video; the dents come from our own simulation of a thin shell and are drawn with the steel of the photo",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "pour.mp4": {
+  "licence": "Pexels",
+  "from": "video 5121743",
+  "url": "https://www.pexels.com/video/5121743/"
+ },
+ "hold.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video, arrows added",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "push.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video; the body rocks, the ball stays",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "thin.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "rise.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video; the collapse comes from our own simulation of a thin shell and is drawn with the steel of the photo",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "can.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "two photos made for this video",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "dia.mp4": {
+  "licence": "Pexels",
+  "from": "video 5106444",
+  "url": "https://www.pexels.com/video/5106444/"
+ },
+ "maths.mp4": {
+  "licence": "Pexels",
+  "from": "video 6272048",
+  "url": "https://www.pexels.com/video/6272048/"
+ },
+ "diamond.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video, cut into pieces and animated",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "boat.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video, cut into layers and animated",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ },
+ "spb.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20160519_SPB_m12262_Balloons: super pressure balloon, Wanaka, 17 May 2016, NASA Goddard; 0-4.6 s",
+  "url": "https://images.nasa.gov"
+ },
+ "fin.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0)",
+  "from": "photo made for this video, arrows added",
+  "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+ }
+}

@@ -100,5 +100,10 @@
   "from": "video 4393703",
   "url": "https://www.pexels.com/video/a-helicopter-flying-in-the-sky-4393703/",
   "about": "emblem and letters painted over (unmark.py)"
+ },
+ "h_high.mp4": {
+  "licence": "public domain (NASA) and AI",
+  "from": "the real helicopter of cloud.mp4 (HAATSTRAINING-VOY_UHD-80Mbps), cut out; the sky is generated (FLUX.2 klein 4B)",
+  "url": "https://images.nasa.gov"
  }
 }

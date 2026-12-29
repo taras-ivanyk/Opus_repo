@@ -1,67 +1,90 @@
 {
  "about": "status: todo, ready (final.mp4 passed the review), scheduled, published, idea (facts not checked yet)",
+ "advice": {
+  "hook": "no numbers yet: use the kind that was used least",
+  "length": "35-45 s until the numbers say otherwise",
+  "updated": "2026-12-29"
+ },
  "topics": [
   {
    "id": "01",
    "title": "You Can't Build a Giant Ant",
    "status": "scheduled",
-   "note": "2027-01-04 09:20"
+   "date": "2027-01-04 09:20",
+   "length": 44.2,
+   "hook": "disaster"
   },
   {
    "id": "02",
    "title": "You Can't Grow a 200-Metre Tree",
    "status": "published",
-   "note": "2026-12-29 09:20, youtube.com/shorts/X_zd9OKcMxI"
+   "date": "2026-12-29 09:20",
+   "length": 41.8,
+   "hook": "repeat"
   },
   {
    "id": "03",
    "title": "You Can't Build a Balloon Full of Nothing",
-   "status": "making",
-   "note": "Vacuum airship; the shell always buckles. NASA balloon launch and NASA tank test. Planned for 2027-01-06.",
-   "since": "2026-12-29T16:00Z"
+   "status": "scheduled",
+   "date": "2027-01-06 09:20",
+   "length": 41.8,
+   "hook": "contradiction"
   },
   {
    "id": "04",
    "title": "You Can't Dig Through the Earth",
    "status": "scheduled",
-   "note": "2027-01-01 09:20"
+   "date": "2027-01-01 09:20",
+   "length": 39.0,
+   "hook": "number"
   },
   {
    "id": "05",
    "title": "You Can't Hang a Rope From Space",
    "status": "scheduled",
-   "note": "2027-01-02 09:20"
+   "date": "2027-01-02 09:20",
+   "length": 42.4,
+   "hook": "disaster"
   },
   {
    "id": "06",
    "title": "You Can't Flap Your Way Off the Ground",
    "status": "scheduled",
-   "note": "2027-01-05 09:20"
+   "date": "2027-01-05 09:20",
+   "length": 40.5,
+   "hook": "number"
   },
   {
    "id": "07",
    "title": "You Can't Build a Wheel That Spins Forever",
-   "status": "making",
-   "note": "Overbalanced wheel: photo parts moved by a simulation. Planned for 2027-01-07.",
-   "since": "2026-12-29T16:00Z"
+   "status": "scheduled",
+   "date": "2027-01-07 09:20",
+   "length": 38.7,
+   "hook": "number"
   },
   {
    "id": "08",
    "title": "You Can't Light a Fire With Moonlight",
    "status": "scheduled",
-   "note": "2027-01-03 09:20"
+   "date": "2027-01-03 09:20",
+   "length": 41.6,
+   "hook": "contradiction"
   },
   {
    "id": "09",
    "title": "You Can't Build a 20 km Mountain",
    "status": "scheduled",
-   "note": "2026-12-31 09:20"
+   "date": "2026-12-31 09:20",
+   "length": 38.4,
+   "hook": "contradiction"
   },
   {
    "id": "10",
    "title": "You Can't Fly a Helicopter to Space",
    "status": "scheduled",
-   "note": "2026-12-30 09:20"
+   "date": "2026-12-30 09:20",
+   "length": 46.0,
+   "hook": "disaster"
   },
   {
    "id": "11",

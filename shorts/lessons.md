@@ -42,7 +42,20 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Keep the light where it is when a round thing turns: even out its own shading before turning, put the light of the room back afterwards, draw the metal hub without turning it.
 - The last shot is the strongest one. A black silhouette in front of the Sun beats a detailed cut-out with a wrong light.
 - Every generated photo goes through `tools/upscale.py` before it is animated or enlarged.
+- Before a thing leaves its place in a photo, make the same photo without it: `tools/photo.py` with `"ref": [photo]` and "Remove the ship. Keep the camera, the light and every building exactly where they are". It fits pixel by pixel; blurred or mirrored patches leave a ghost.
+- Metal is crushed by a small simulation, not by a filter (`projects/03-balloon/shell.py`): compute the thin shell, then colour every point with the spot of the photographed ball that faces the same way (`metal.py`). The first frame must equal the photo.
+- Balls in generated photos are slightly egg-shaped. Fit an ellipse to the edge before replacing one, otherwise a thin arc of the old ball stays in the air.
+- Thick against thin, full against empty: cut the object open. Two edited photos from the same camera explain it faster than a label.
+- Squeezing works as a warp of the photo: waist and fingers move in together within a tenth of a second, the folds come from an edited second photo (`projects/03-balloon/can.py`).
+- Tiny people from the generator look like dolls. Leave the basket, the deck or the cabin empty.
+- Real test footage that nobody can name is worse than a plain photo of the thing the voice talks about.
+- A person who pushes or pulls rocks with the whole body: hands and feet stay fixed, back and hips move a few pixels (`projects/03-balloon/push.py`).
 - One strip of texture tiled side by side shows its seams. Draw strands, bricks or scales from a formula, or blend the tiles.
+
+**Hook**
+- The first nine videos opened with a title that repeated the voice, four of them over a still picture. All were cut again: picture, text and voice each bring something of their own (`daily-short`, step 2).
+- Show the failure first: the balloon is crushed at 1.1 s, the legs of the giant ant snap at 0.95 s, the mountain sinks from 0.45 s. The explanation comes afterwards.
+- A text hook over modern footage must not claim that this machine did it. "RECORD: 12.4 km UP / THEN THE ENGINE DIED" is safe, "HIS ENGINE DIED" is not.
 
 **Text**
 - One idea on screen at a time. If the voice says it, the title may go; labels stay.
@@ -55,6 +68,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 
 **Facts**
 - Separate dates that belong to different steps (launch and first flight).
+- An example must really prove the sentence. A mill driven by a river says nothing about a machine that drives itself; the same goes for a car tyre that stands for a magnet.
 - Say 'official record' when a higher unofficial one is reported.
 - Every number in the voice needs a source that says this very number, with the address in `meta.json`. A press release that only talks around it is not enough.
 - Records get old: search once for a newer one before the video goes out (the longest nanotube: 55 cm in 2013, up to 65 cm reported in 2019).
@@ -63,6 +77,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - After shots were swapped, read the description again: it names as real footage only what is still in the film.
 
 **Sound and rights**
+- Let the machine listen too: `tools/listen.py` writes down what it hears over the music. All ten first videos passed; one number ("a hundred and sixteen") was heard as sixty. Put such a number on the screen or say it differently.
 - The mix is measured, not believed: `qa.py` checks that the pauses are not silent. A whole render once went out without its music because of a wrong path.
 - Stock clips often carry an empty sound track. Places get their own sound from the mixer: `surf`, `wind`, `rocks` at about -10 to -14 dB; below -18 dB nobody hears them under the voice.
 - Music comes from `music.json`, never generated. Its credit goes into the description word for word.
