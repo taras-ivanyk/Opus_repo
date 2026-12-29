@@ -16,10 +16,11 @@ R4=cv2.resize(M[int(Y-R)-4:int(Y+R)+4,int(X-R)-4:int(X+R)+4],None,fx=2,fy=2,inte
 st=np.zeros((H,W),'f4')
 for _ in range(420):st[rn.integers(0,H),rn.integers(0,W)]=rn.random()**3*820
 st=cv2.GaussianBlur(st,(0,0),.85)[...,None];ez=lambda u:(lambda v:v*v*(3-2*v))(np.clip(u,0,1));edge=np.clip(cv2.GaussianBlur(F[...,0],(0,0),5)-F[...,0],0,1)[...,None]
+hz_=cv2.GaussianBlur(cv2.dilate(fg.argmax(0).astype('f4')[None],np.ones((1,131),'u1')),(0,0),30)[0]
 def frame(t):
-    q=ez((t-.15)/2.35);r=78*np.exp(np.log(1750/78)*q)*(1+.012*max(0,t-2.5));cy=(.34*(1-q)+.50*q)*H;cx=.5*W;kk=r/RR;A=np.float32([[kk,0,cx-RX*kk],[0,kk,cy-RY*kk]]);src=R4 if kk>.8 else cv2.GaussianBlur(R4,(0,0),min(9,.42/kk));m=cv2.warpAffine(src,A,(W,H),flags=cv2.INTER_LINEAR)
-    d=np.hypot(xx-cx,yy-cy);a=np.clip((r-d)/1.4+.5,0,1)[...,None];sky=np.array([26,18,13],'f4')*(1.05-.3*(yy/H))[...,None]+st+(np.exp(-np.clip(d-r,0,None)/(40+.18*r))*(d>r-2))[...,None]*np.array([56,46,38],'f4');o=sky*(1-a)+m*a*.98
-    w=min(1.,(r/620)**1.2);fgc=dark*(.75+.5*w)+edge*np.array([120,118,112],'f4')*w*1.1*(1-F);o=o*(1-F)+fgc*F;o=o+edge*np.array([80,78,74],'f4')*w*.8*F;return np.clip(o+rn.normal(0,1.4,(H,W,1)),0,255).astype('u1')
+    q=np.clip(t/2.5,0,1);q=q*q*(3-2*q)*.72+q*.28;r=160*np.exp(np.log(1750/160)*q)*(1+.012*max(0,t-2.5));cy=(.37*(1-q)+.50*q)*H;cx=.5*W;kk=r/RR;A=np.float32([[kk,0,cx-RX*kk],[0,kk,cy-RY*kk]]);src=R4 if kk>.8 else cv2.GaussianBlur(R4,(0,0),min(9,.42/kk));m=cv2.warpAffine(src,A,(W,H),flags=cv2.INTER_LINEAR)
+    d=np.hypot(xx-cx,yy-cy);a=np.clip((r-d)/1.4+.5,0,1)[...,None];sky=np.array([26,18,13],'f4')*(1.05-.3*(yy/H))[...,None]+st+(np.exp(-np.clip(d-r,0,None)/(40+.18*r))*(d>r-2))[...,None]*np.array([56,46,38],'f4');sky=sky+(np.exp(-np.clip(hz_[None]-yy,0,None)/230)*.9)[...,None]*np.array([86,52,27],'f4');o=sky*(1-a)+m*a*.98
+    w=min(1.,(r/620)**1.2);fgc=dark*(.30+.70*w)+edge*np.array([120,118,112],'f4')*w*1.1*(1-F);o=o*(1-F)+fgc*F;o=o+edge*np.array([80,78,74],'f4')*w*.8*F;return np.clip(o+rn.normal(0,1.4,(H,W,1)),0,255).astype('u1')
 A_=sys.argv[1:]
 if A_:cv2.imwrite('t1.jpg',np.hstack([cv2.resize(frame(float(t)),(400,711),interpolation=cv2.INTER_AREA) for t in A_]),[1,90])
 else:

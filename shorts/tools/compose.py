@@ -405,7 +405,7 @@ PIC = 13                                                    # raise this number 
 
 def shot_key(P, E, i, caps):
     sh = E['shots'][i]; a, b = sh['from'], sh['to']; near = lambda x, y: x < b and y > a; f = os.path.join(P, sh['src'])
-    return hashlib.sha1(json.dumps([sh, [h for h in E.get('hud', []) if near(h['from'], h['to'])], [c for c in caps if near(c[0], c[1])], E.get('caption_y', CAP_Y), [q for q in E.get('shake', []) if near(q['at'], q['at'] + q.get('len', .8))],
+    return hashlib.sha1(json.dumps([sh, [h for h in E.get('hud', []) if near(h['from'], h['to'])], [c for c in caps if near(c[0], c[1])], E.get('caption_y', CAP_Y), E.get('cap_y'), E.get('cap_off'), [q for q in E.get('shake', []) if near(q['at'], q['at'] + q.get('len', .8))],
                                     os.path.getsize(f), int(os.path.getmtime(f)), PIC], sort_keys=True).encode()).hexdigest()[:16]
 
 
@@ -446,7 +446,9 @@ def render_shot(job):
             im = hud(im, t, E.get('hud', []))
         for x, y, parts in caps:
             if x <= t < y and not clean:
-                paste(im, text_layer(parts, 98, 800, CAP_W, stroke=9, shadow=10), W / 2, E.get('caption_y', CAP_Y), .9 + .1 * back((t - x) / .12), 1)
+                cy_ = E.get('cap_y', {}).get(''.join(q[0] for q in parts), E.get('caption_y', CAP_Y))                 # "cap_y": {"So just make the lens": 1000} moves one caption away from the thing it would hide
+                if not any(u <= t < v for u, v in E.get('cap_off', [])):                                    # "cap_off": [[0, 2.45]] = no captions while the title says the same words
+                    paste(im, text_layer(parts, 98, 800, CAP_W, stroke=9, shadow=10), W / 2, cy_, .9 + .1 * back((t - x) / .12), 1)
         im = np.clip(im, 0, 255).astype('u1')
         if ff:
             ff.stdin.write(im.tobytes())

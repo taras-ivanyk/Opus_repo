@@ -2,8 +2,10 @@
  "b1.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
  },
- "b2.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ "city.mp4": {
+  "licence": "Pexels and AI",
+  "from": "video 5746458, the full Moon, behind a generated landscape (FLUX.2 klein 4B)",
+  "url": "https://www.pexels.com/video/5746458/"
  },
  "burn.mp4": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
@@ -15,41 +17,36 @@
  },
  "dim.mp4": {
   "licence": "Pexels, edited",
-  "from": "video of the full Moon (Pexels), the rest is drawn",
-  "url": "https://www.pexels.com"
+  "from": "video 5746458, the full Moon; the rest is drawn",
+  "url": "https://www.pexels.com/video/5746458/"
  },
  "grow.mp4": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
- "moon2.mp4": {
-  "licence": "Pexels",
-  "from": "video 3579501",
-  "url": "https://www.pexels.com/video/3579501/"
- },
  "glass.mp4": {
   "licence": "Pexels, edited",
-  "from": "video of the full Moon (Pexels), the rest is drawn",
-  "url": "https://www.pexels.com"
+  "from": "video 5746458, the full Moon; the rest is drawn",
+  "url": "https://www.pexels.com/video/5746458/"
  },
- "crat.mp4": {
+ "crat_bw.mp4": {
   "licence": "Pexels",
   "from": "video 10149059",
   "url": "https://www.pexels.com/video/10149059/"
  },
  "sky.mp4": {
   "licence": "Pexels and AI",
-  "from": "video of the full Moon (Pexels) behind a generated landscape (FLUX.2 klein 4B)",
-  "url": "https://www.pexels.com"
+  "from": "video 5746458, the full Moon, behind a generated landscape (FLUX.2 klein 4B)",
+  "url": "https://www.pexels.com/video/5746458/"
  },
  "dome.mp4": {
   "licence": "Pexels and AI",
-  "from": "video of the full Moon (Pexels) behind a generated landscape (FLUX.2 klein 4B)",
-  "url": "https://www.pexels.com"
+  "from": "video 5746458, the full Moon, behind a generated landscape (FLUX.2 klein 4B)",
+  "url": "https://www.pexels.com/video/5746458/"
  },
- "b9b.png": {
+ "b9c.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
  },
- "lee.mp4": {
+ "lee_g.mp4": {
   "licence": "public domain (NASA)",
   "from": "GSFC_20190513_m4714: Lee Lincoln Scarp, flyover made from the photos and heights of the Lunar Reconnaissance Orbiter, NASA/GSFC/ASU",
   "url": "https://images.nasa.gov"
@@ -61,6 +58,8 @@
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
  },
  "kettle.mp4": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+  "licence": "Pexels and AI",
+  "from": "video 5746458, the full Moon, behind a generated landscape (FLUX.2 klein 4B)",
+  "url": "https://www.pexels.com/video/5746458/"
  }
 }

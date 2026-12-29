@@ -13,7 +13,7 @@ for q in us:
     s=np.linspace(.26*W,.46*W,160);prof.append(cv2.remap(im,(L0[0]+s*tx+q*nx).astype('f4')[None],(L0[1]+s*ty+q*ny).astype('f4')[None],cv2.INTER_LINEAR)[0].mean(0))
 prof=np.array(prof,'f4');R=1.40;ez=lambda q:(lambda z:z*z*(3-2*z))(np.clip(q,0,1));rg=np.random.default_rng(3);tw=cv2.resize(rg.normal(0,1,(9,260)).astype('f4'),(3000,64),interpolation=cv2.INTER_CUBIC)
 def frame(t):
-    q=ez((t-.25)/1.1);off=-190.;end=-.15*W+(1-q)*W*1.0;w=wd*R;d=v-off;o=im.copy()
+    q=ez((t-.08)/.95);off=-190.;end=-.15*W+(1-q)*W*1.0;w=wd*R;d=v-off;o=im.copy()
     s=np.exp(-((d-w*1.05)/(w*.62))**2)*np.clip((u-end-6)/30,0,1)*.40;o=o*(1-s[...,None]*np.array([.72,.80,.88],'f4'))
     k=np.clip((d/R-us[0])/(us[-1]-us[0])*60,0,60);i=k.astype(int).clip(0,59);fr=(k-i)[...,None];c=prof[i]*(1-fr)+prof[i+1]*fr;c=c*(1+.05*cv2.remap(tw,((u-end)*1.0%2999).astype('f4'),(k+1).astype('f4'),cv2.INTER_LINEAR)[...,None])
     cap=end+3.5*np.sqrt(np.clip(1-(d/(w*.5))**2,0,1))*-1;a=(np.clip((w*.5-abs(d))/1.2+.5,0,1)*np.clip((u-cap)/1.4+.5,0,1))[...,None];o=o*(1-a)+c*a;z=1+.03*t;M=np.float32([[z,0,.62*W*(1-z)],[0,z,.56*H*(1-z)]]);return np.clip(cv2.warpAffine(o,M,(W,H),flags=cv2.INTER_LINEAR),0,255).astype('u1')

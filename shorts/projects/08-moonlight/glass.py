@@ -10,7 +10,7 @@ base=sky(xx,yy,2)
 RG=392.;ez=lambda u:(lambda v:v*v*(3-2*v))(np.clip(u,0,1))
 def frame(t):
     q=ez(t/1.15);gx=CX+(1-q)*980+6*np.sin(t*1.7);gy=CY+(1-q)*620+7*np.sin(t*1.3+1);dx,dy=xx-gx,yy-gy;d=np.hypot(dx,dy)/RG;ins=np.clip((1-d)*RG/1.5+.5,0,1)[...,None]
-    mag=2.12;f=1/(mag*(1-.10*np.clip(d,0,1)**4));inn=sky(gx+dx*f,gy+dy*f,1);an=np.arctan2(dy,dx);inn=inn*(1-.35*np.clip((d-.86)/.14,0,1)**2)[...,None];arc=np.exp(-((d-.90)/.022)**2)*(np.clip(np.cos(an+2.25),0,1)**10*.9+np.clip(np.cos(an-.85),0,1)**16*.5);inn=inn+(arc*70)[...,None]+(np.exp(-((dx+.40*RG)**2/(60**2)+(dy+.52*RG)**2/(26**2)))*20)[...,None]
+    mag=2.12+.30*ez((t-1.15)/1.9);f=1/(mag*(1-.10*np.clip(d,0,1)**4));inn=sky(gx+dx*f,gy+dy*f,1);an=np.arctan2(dy,dx);inn=inn*(1-.35*np.clip((d-.86)/.14,0,1)**2)[...,None];arc=np.exp(-((d-.90)/.022)**2)*(np.clip(np.cos(an+2.25),0,1)**10*.9+np.clip(np.cos(an-.85),0,1)**16*.5);inn=inn+(arc*70)[...,None]+(np.exp(-((dx+.40*RG)**2/(60**2)+(dy+.52*RG)**2/(26**2)))*20)[...,None]
     o=base*(1-ins)+inn*ins
     # the handle, then the rim: black lacquer and steel, lit by the Moon from the upper left
     ha=np.deg2rad(52);al=dx*np.cos(ha)+dy*np.sin(ha);ac=-dx*np.sin(ha)+dy*np.cos(ha);hw=np.interp(al,[RG+20,RG+70,RG+95,RG+260,RG+900],[17,17,34,41,44]);hm=np.clip((hw-abs(ac))/1.5+.5,0,1)*(al>RG+8);e=np.clip(ac/hw,-1,1);hl=20+66*np.exp(-((e+.48)/.13)**2)+22*np.exp(-((e-.62)/.12)**2);hl=np.where(al<RG+92,hl*1.9+18,hl);hc=hl[...,None]*np.array([1.03,1.0,.97]);sh=np.clip(np.hypot(dx-14,dy-20)/RG,0,3);o=o*(1-hm[...,None])+hc*hm[...,None]

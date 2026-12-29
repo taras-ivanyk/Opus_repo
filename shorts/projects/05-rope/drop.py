@@ -26,15 +26,15 @@ def frame(t):
     T=.95;U=1.60;o=P.copy();q=np.clip(t/T,0,1);ye=(.30*H+(G-.30*H)*q**1.7) if t<T else G;sw=1-q
     if t>.45:                                                   # shadow on the sand, sharper the closer the weight is
         k=np.clip((t-.45)/.5,0,1);S=np.exp(-((xx-xb-30-22*k)/(58+46*(1-k)))**2-((yy-G-3)/(8+8*(1-k)))**2)[...,None]*.55*k;o=o*(1-S)
-    s=t-U;top=-40. if s<0 else -60+3300*s*s
+    s=t-U;top=-40. if s<0 else -60+5900*s*s
     if s>0:
-        k=min(1,s/.72);
+        k=min(1,s/.53);
         for j,(cx,cy,a_,b_,r_,st_,ln) in enumerate(coil):
             v=np.clip(k*len(coil)*1.05-j,0,1)
             if v>0:
                 e=np.deg2rad(np.linspace(st_,st_+ln*v,46));c_,s_=np.cos(np.deg2rad(r_)),np.sin(np.deg2rad(r_));X_,Y_=a_*np.cos(e),b_*np.sin(e);sh=np.zeros((H,W),'f4');o=steel(o*(1-(np.exp(-((xx-xb-cx-12)/(a_*1.05))**2-((yy-G-cy-10)/(b_+4))**2)*.16*v)[...,None]),np.stack([xb+cx+X_*c_-Y_*s_,G-8+cy+X_*s_+Y_*c_],1),9)
     if top<ye-96:
-        ys=np.linspace(top,ye-92,120);A=18*sw+(5*np.exp(-(t-T)/.3)*np.sin((t-T)*24) if T<t<U else 0)+(150*min(1,s/.6)**1.3 if s>0 else 0);h_=np.clip((ys-top)/max(1,ye-92-top),0,1);env=np.clip(ys/H,0,1)**1.3 if s<=0 else np.sin(np.pi*np.clip(h_,0,1))**.8
+        ys=np.linspace(top,ye-92,120);A=18*sw+(5*np.exp(-(t-T)/.3)*np.sin((t-T)*24) if T<t<U else 0)+(70*min(1,s/.5)**1.3 if s>0 else 0);h_=np.clip((ys-top)/max(1,ye-92-top),0,1);env=np.clip(ys/H,0,1)**1.3 if s<=0 else np.sin(np.pi*np.clip(h_,0,1))**.8
         xs=mx(ys)+A*np.sin(ys/H*(4.2 if s<=0 else 9.5)+t*(5.2 if s<=0 else 9))*env;o=steel(o,np.stack([xs,ys],1))
     o=plumb(o,mx(ye),ye)
     for t0,n_,big in ((T,30,1.),(U+.18,30,1.25)):

@@ -13,5 +13,5 @@ A_=sys.argv[1:]
 if A_:cv2.imwrite('t1.jpg',np.hstack([cv2.resize(frame(float(t)),(400,711),interpolation=cv2.INTER_AREA) for t in A_]),[1,90])
 else:
     p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','14','-preset','fast','-pix_fmt','yuv420p','dim.mp4'],stdin=subprocess.PIPE)
-    for i in range(108):p.stdin.write(frame(i/30).tobytes())
+    for i in range(128):p.stdin.write(frame(i/30).tobytes())
     p.stdin.close();p.wait()
