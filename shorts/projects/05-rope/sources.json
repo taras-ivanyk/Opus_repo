@@ -1,0 +1,51 @@
+{
+ "drop.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+ },
+ "geo.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20171208_Archive_e002012: GOES-13 full disk, 28 May 2010, NASA/NOAA; taken from geostationary height",
+  "url": "https://images.nasa.gov"
+ },
+ "hook.mp4": {
+  "licence": "Pexels",
+  "from": "video 6160043",
+  "url": "https://www.pexels.com/video/6160043/"
+ },
+ "lift.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+ },
+ "r4.png": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ },
+ "snap.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+ },
+ "thick.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+ },
+ "r7.png": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ },
+ "solar.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+ },
+ "tube.mp4": {
+  "licence": "own drawing",
+  "from": "the real lattice of a carbon nanotube (armchair 9,9), calculated and drawn for this video"
+ },
+ "r10.png": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ },
+ "scale.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20171208_Archive_e002012: GOES-13 full disk, NASA/NOAA; the cable is drawn to scale",
+  "url": "https://images.nasa.gov"
+ },
+ "r12.png": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ },
+ "arm.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
+ }
+}

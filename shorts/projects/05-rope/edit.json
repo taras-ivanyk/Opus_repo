@@ -1,0 +1,458 @@
+{
+ "title": "You Can't Hang a Rope From Space",
+ "highlight": [
+  "space",
+  "thirty-six",
+  "thousand",
+  "elevator",
+  "itself",
+  "snaps",
+  "thicker",
+  "heavier",
+  "pencil",
+  "wider",
+  "solar",
+  "system",
+  "nanotubes",
+  "longest",
+  "arm"
+ ],
+ "music": {
+  "file": "../../.cache/music/05.mp3",
+  "start": 0,
+  "db": -13
+ },
+ "shots": [
+  {
+   "src": "drop.mp4",
+   "in": 0,
+   "from": 0.0,
+   "to": 2.4167,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "py": 1.0
+  },
+  {
+   "src": "geo.jpg",
+   "in": 0,
+   "from": 2.4167,
+   "to": 5.5,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "py": 0.55
+  },
+  {
+   "src": "hook.mp4",
+   "in": 0.2,
+   "from": 5.5,
+   "to": 7.2917,
+   "sound_db": null,
+   "px": [
+    0.178,
+    0.222
+   ]
+  },
+  {
+   "src": "lift.mp4",
+   "in": 0,
+   "from": 7.2917,
+   "to": 9.0,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "src": "r4.png",
+   "in": 0,
+   "from": 9.0,
+   "to": 11.5833,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.16
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "fx": [
+    {
+     "name": "fog",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.4
+    }
+   ]
+  },
+  {
+   "src": "snap.mp4",
+   "in": 0,
+   "from": 11.5833,
+   "to": 13.5833,
+   "sound_db": null
+  },
+  {
+   "src": "thick.mp4",
+   "in": 0,
+   "from": 13.5833,
+   "to": 19.5,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "px": 0.5,
+   "py": 0.25
+  },
+  {
+   "src": "r7.png",
+   "in": 0,
+   "from": 19.5,
+   "to": 22.3333,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.2
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ]
+  },
+  {
+   "src": "solar.mp4",
+   "in": 0,
+   "from": 22.3333,
+   "to": 25.5,
+   "sound_db": null,
+   "zoom": [
+    1.32,
+    1.0
+   ],
+   "px": 0.55,
+   "py": 0.38
+  },
+  {
+   "src": "tube.mp4",
+   "in": 0,
+   "from": 25.5,
+   "to": 29.0,
+   "sound_db": null
+  },
+  {
+   "src": "r10.png",
+   "in": 0,
+   "from": 29.0,
+   "to": 32.0833,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.13
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "fx": [
+    {
+     "name": "fog",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.4
+    }
+   ],
+   "wind": {
+    "k": 7,
+    "area": [
+     [
+      0,
+      0.62,
+      1,
+      1
+     ]
+    ]
+   },
+   "zoom": [
+    1.28,
+    1.34
+   ],
+   "py": 1.0
+  },
+  {
+   "src": "scale.mp4",
+   "in": 0,
+   "from": 32.0833,
+   "to": 36.6667,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "px": 0.5,
+   "py": 0.62
+  },
+  {
+   "src": "r12.png",
+   "in": 0,
+   "from": 36.6667,
+   "to": 39.0417,
+   "sound_db": null,
+   "dolly": [
+    0.13,
+    0.02
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ],
+   "fx": [
+    {
+     "name": "fog",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.15
+    }
+   ]
+  },
+  {
+   "src": "arm.mp4",
+   "in": 0,
+   "from": 39.0417,
+   "to": 41.7917,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.35,
+   "l1": "YOU CAN'T HANG",
+   "l2": "A ROPE FROM SPACE",
+   "color": "yellow",
+   "s2": 135
+  },
+  {
+   "type": "stat",
+   "from": 3.6,
+   "to": 5.45,
+   "l1": "SATELLITE HEIGHT",
+   "l2": "36,000 km",
+   "color": "blue",
+   "s2": 165
+  },
+  {
+   "type": "stat",
+   "from": 12.32,
+   "to": 13.55,
+   "l1": "STEEL CABLE",
+   "l2": "SNAPS",
+   "color": "red"
+  },
+  {
+   "type": "stat",
+   "from": 20.9,
+   "to": 22.3,
+   "l1": "AT THE BOTTOM",
+   "l2": "PENCIL LEAD",
+   "color": "yellow",
+   "s2": 160
+  },
+  {
+   "type": "stat",
+   "from": 23.6,
+   "to": 25.45,
+   "l1": "AT THE TOP: WIDER THAN",
+   "l2": "THE SOLAR SYSTEM",
+   "color": "red",
+   "s2": 135
+  },
+  {
+   "type": "stat",
+   "from": 27.5,
+   "to": 28.95,
+   "l1": "THE ONLY HOPE",
+   "l2": "NANOTUBES",
+   "color": "blue",
+   "s2": 170
+  },
+  {
+   "type": "stat",
+   "from": 39.9,
+   "to": 41.6,
+   "l1": "LONGEST EVER MADE",
+   "l2": "65 cm",
+   "color": "red"
+  },
+  {
+   "type": "tag",
+   "from": 3.6,
+   "l1": "REAL PHOTO FROM THIS HEIGHT",
+   "x": 540,
+   "at": 1445,
+   "s1": 70,
+   "color": "white",
+   "to": 5.45
+  },
+  {
+   "type": "tag",
+   "from": 9.75,
+   "l1": "ITS OWN WEIGHT",
+   "x": 800,
+   "at": 930,
+   "s1": 62,
+   "color": "yellow",
+   "to": 11.55,
+   "point": [
+    800,
+    1230
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 22.8,
+   "l1": "THE SUN",
+   "x": 760,
+   "at": 640,
+   "s1": 56,
+   "color": "yellow",
+   "to": 25.4,
+   "point": [
+    640,
+    960
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 35.0,
+   "l1": "36,000 km",
+   "x": 800,
+   "at": 780,
+   "s1": 120,
+   "color": "yellow",
+   "to": 36.62
+  },
+  {
+   "type": "tag",
+   "from": 35.0,
+   "l1": "TRUE SCALE",
+   "x": 800,
+   "at": 880,
+   "s1": 62,
+   "color": "white",
+   "to": 36.62
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wind",
+   "at": 0,
+   "len": 2.4,
+   "db": -15
+  },
+  {
+   "name": "wind",
+   "at": 9.0,
+   "len": 2.3,
+   "db": -14
+  },
+  {
+   "name": "rocks",
+   "at": 0.95,
+   "len": 0.5,
+   "db": -14
+  },
+  {
+   "name": "boom",
+   "at": 0.95,
+   "len": 0.9,
+   "db": -12
+  },
+  {
+   "name": "snap",
+   "at": 12.25,
+   "len": 0.4,
+   "db": -6
+  },
+  {
+   "name": "boom",
+   "at": 12.25,
+   "len": 1.2,
+   "db": -9
+  },
+  {
+   "name": "surf",
+   "at": 13.6,
+   "len": 5.9,
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": 16.3,
+   "len": 2.8,
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": 22.5,
+   "len": 2.0,
+   "db": -14
+  },
+  {
+   "name": "surf",
+   "at": 29.0,
+   "len": 3.1,
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": 32.5,
+   "len": 2.6,
+   "db": -15
+  }
+ ],
+ "shake": [
+  {
+   "at": 12.25,
+   "k": 18,
+   "len": 0.8
+  }
+ ],
+ "cap_at": {}
+}

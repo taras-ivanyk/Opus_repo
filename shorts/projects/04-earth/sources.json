@@ -1,32 +1,31 @@
 {
- "d1.png": {
+ "d1b.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
  },
- "d2b.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ "fall.mp4": {
+  "licence": "public domain (NASA) and AI",
+  "from": "GSFC_20171208_Archive_e001016: Blue Marble, March 2014; the tunnel and the man are generated (FLUX.2 klein 4B) and animated",
+  "url": "https://images.nasa.gov"
  },
- "rig.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ "pipe.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
  "d3.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
  },
  "globe.mp4": {
   "licence": "public domain (NASA)",
-  "from": "GSFC_20171208_Archive_e001788: Eastern Hemisphere, Blue Marble 2012, Suomi NPP; the photo is turned like a globe",
+  "from": "GSFC_20171208_Archive_e001016: Blue Marble, Eastern Hemisphere, March 2014; the photo is turned like a globe",
   "url": "https://images.nasa.gov"
  },
- "d4.png": {
+ "d4b.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
  },
  "gauge.mp4": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
- "d5.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
- },
- "d12.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ "bulge.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
  "d8.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
@@ -36,20 +35,20 @@
   "from": "video 5121751",
   "url": "https://www.pexels.com/video/5121751/"
  },
- "d9b.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ "core.mp4": {
+  "licence": "public domain (NASA) and AI",
+  "from": "GSFC_20171208_Archive_e001016: Blue Marble, March 2014; the tunnel and the man are generated (FLUX.2 klein 4B) and animated",
+  "url": "https://images.nasa.gov"
  },
  "sun.mp4": {
   "licence": "public domain (NASA)",
   "from": "Solar Dynamics Observatory",
   "url": "https://images.nasa.gov"
  },
- "lava.mp4": {
-  "licence": "Pexels",
-  "from": "video 13456698",
-  "url": "https://www.pexels.com/video/13456698/"
+ "press.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
- "d11.png": {
+ "d11c.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
  },
  "closing.mp4": {

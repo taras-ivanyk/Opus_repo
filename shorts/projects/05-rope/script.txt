@@ -1,11 +1,11 @@
 You can't hang a steel cable from space.|.2
-Park a satellite thirty six thousand kilometres up, and lower a cable to the ground. Free elevator.|.25
+Park a satellite thirty-six thousand kilometres up, and lower a cable to the ground. Free elevator.|.25
 Except the cable has to hold up itself. And steel snaps under its own weight.|.25
 So make it thicker at the top. But the thicker part is heavier, so the part above must be thicker still.|.25
 Start with a cable as thin as a pencil lead.|.2
 By the top, it has to be wider than the solar system.|.4
 There is a material that could work. Carbon nanotubes.
 The top would only be a few times thicker than the bottom.|.25
-One problem. The cable has to be thirty six thousand kilometres long.|.25
+One problem. The cable has to be thirty-six thousand kilometres long.|.25
 The longest nanotube we've ever made,|.3
 is about as long as your arm.|.9
