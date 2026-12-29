@@ -1,0 +1,34 @@
+{
+ "title": "You Can't Build a Giant Ant",
+ "description": "What if an ant was the size of an elephant? Its legs would break first.\n\nMake it a thousand times longer and its legs get a million times stronger, but its body gets a billion times heavier. Fix that, and it suffocates: ants have no lungs, air just seeps in through holes in their sides. Fix that, and it overheats. Every fix turns the ant into something that already exists.\n\nSources: J. B. S. Haldane, \"On Being the Right Size\", 1926; BBC Science Focus, \"How do ants breathe?\"; University of Notre Dame, \"How the Largest Land Animal Stays Cool\".\n\nReal footage (Pexels): the ant, which we cut out and enlarged, and the elephants; one of them was cut out too, and the giant got its legs and ears. The savanna, the tourist, the ant on the fingertip, the blood cells and the close-ups of legs and breathing holes are AI-generated photos, animated by us. The thermal picture is a simulation.\n\nMusic: \"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #animals #biology",
+ "tags": [
+  "science",
+  "science explained",
+  "ant",
+  "elephant",
+  "giant insects",
+  "square cube law",
+  "biology",
+  "animals"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "Length x 1,000: strength x a million, weight x a billion",
+   "source": "square-cube law: strength grows with the cross-section (1,000 x 1,000), weight with the volume (1,000 x 1,000 x 1,000); J. B. S. Haldane, On Being the Right Size, www.marxists.org/archive/haldane/works/1920s/right-size.htm"
+  },
+  {
+   "claim": "Ants have no lungs, air comes in through holes in their sides, and that only works for small bodies",
+   "source": "www.sciencefocus.com/nature/how-do-ants-breathe: nine or ten pairs of openings (spiracles) along the sides; the air reaches the cells by diffusion; Haldane says why this only works for thin bodies: a quarter of an inch from the air is already too far"
+  },
+  {
+   "claim": "A big body makes more heat than its skin can lose",
+   "source": "surface grows a million times, weight a billion times; same essay by Haldane; sites.nd.edu/biomechanics-in-the-wild/2021/04/06/how-the-largest-land-animal-stays-cool-and-what-we-can-learn-from-it"
+  },
+  {
+   "claim": "Elephant ears work like radiators",
+   "source": "same page of the University of Notre Dame: large thin ears full of blood vessels, the blood comes back cooler"
+  }
+ ]
+}

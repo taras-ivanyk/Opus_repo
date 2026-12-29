@@ -28,6 +28,14 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - A hole needs light on one wall and shadow on the other, and its end off the middle. Even rings around a light in the centre read as a slice of a tree trunk.
 - A comparison of length shows both ends of the thing inside the frame.
 - Steam, smoke, water and flames in a photo never stand still while something else moves: let two copies drift, half a period apart, and cross-fade them.
+- The generator cannot draw a known animal in an unknown size: a giant ant came out as an elephant with feelers. Cut the real animal out of real footage (`tools/matte.py`) and put it into a generated landscape. Same for aircraft from NASA photos over real sea footage.
+- A cut-out looks like a sticker until four things are done: shrink the mask by 2-3 pixels and take the colour of the edge from inside; make the background around it as soft as the object; put a shadow on the ground; let bright blades of the photo's own grass cover the feet (see `projects/01-ant/scene.py`).
+- Cut-out parts end where the source ends: take legs from a picture that shows whole feet, a back from one that shows the whole back. Rags and flat cuts are seen at once, most of all in the last frame.
+- Source frames are played once, forwards, slowed down with in-between frames. Playing ten frames back and forth moves like a wind-up toy, starting them again is a visible jump.
+- If the voice says it snaps, the picture shows it snapping, on the same animal the viewer has followed so far.
+- Five shots of the same thing in the same place are one shot. Change the distance, the light and what is seen; put a macro or real footage in between.
+- Keep the object of the punchline out of the picture until the last line: before it, show only the parts.
+- Never place a real person from a photo in a scene that did not happen to them: take the person out or show a faceless shape.
 - One strip of texture tiled side by side shows its seams. Draw strands, bricks or scales from a formula, or blend the tiles.
 
 **Text**

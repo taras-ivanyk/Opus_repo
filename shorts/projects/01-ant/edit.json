@@ -1,0 +1,486 @@
+{
+ "title": "You Can't Build a Giant Ant",
+ "highlight": [
+  "ant",
+  "elephant",
+  "thousand",
+  "million",
+  "billion",
+  "snap",
+  "thicker",
+  "suffocating",
+  "lungs",
+  "holes",
+  "slow",
+  "oxygen",
+  "cooking",
+  "heat",
+  "ears",
+  "radiators",
+  "giant"
+ ],
+ "music": {
+  "file": "../../.cache/music/01.mp3",
+  "start": 0,
+  "db": -13
+ },
+ "shots": [
+  {
+   "src": "hero.mp4",
+   "in": 0,
+   "from": 0.0,
+   "to": 2.5,
+   "sound_db": null
+  },
+  {
+   "src": "tip.mp4",
+   "in": 0,
+   "from": 2.5,
+   "to": 3.4167,
+   "sound_db": null
+  },
+  {
+   "src": "grow1.mp4",
+   "in": 0,
+   "from": 3.4167,
+   "to": 4.6667,
+   "sound_db": null
+  },
+  {
+   "src": "legs2.mp4",
+   "in": 0,
+   "from": 4.6667,
+   "to": 7.0417,
+   "sound_db": null
+  },
+  {
+   "src": "body2.mp4",
+   "in": 0,
+   "from": 7.0417,
+   "to": 9.5,
+   "sound_db": null
+  },
+  {
+   "src": "crack.mp4",
+   "in": 0,
+   "from": 9.5,
+   "to": 12.6667,
+   "sound_db": null,
+   "zoom": 1.35,
+   "px": 0.62,
+   "py": 0.8
+  },
+  {
+   "src": "snap.mp4",
+   "in": 0,
+   "from": 12.6667,
+   "to": 13.7083,
+   "sound_db": null
+  },
+  {
+   "src": "fix1.mp4",
+   "in": 0,
+   "from": 13.7083,
+   "to": 15.2917,
+   "sound_db": null
+  },
+  {
+   "src": "gasp.mp4",
+   "in": 0,
+   "from": 15.2917,
+   "to": 17.4167,
+   "sound_db": null
+  },
+  {
+   "src": "ant.mp4",
+   "in": 4.3,
+   "from": 17.4167,
+   "to": 18.75,
+   "sound_db": null,
+   "px": 0.529
+  },
+  {
+   "src": "holes.mp4",
+   "in": 0,
+   "from": 18.75,
+   "to": 21.9583,
+   "sound_db": null
+  },
+  {
+   "src": "slow.mp4",
+   "in": 0,
+   "from": 21.9583,
+   "to": 24.1667,
+   "sound_db": null
+  },
+  {
+   "src": "lungs.mp4",
+   "in": 0,
+   "from": 24.1667,
+   "to": 25.5833,
+   "sound_db": null
+  },
+  {
+   "src": "rbc.mp4",
+   "in": 0,
+   "from": 25.5833,
+   "to": 27.4583,
+   "sound_db": null
+  },
+  {
+   "src": "heat.mp4",
+   "in": 0,
+   "from": 27.4583,
+   "to": 29.875,
+   "sound_db": null
+  },
+  {
+   "src": "therm.mp4",
+   "in": 0,
+   "from": 29.875,
+   "to": 33.1667,
+   "sound_db": null
+  },
+  {
+   "src": "ears.mp4",
+   "in": 0,
+   "from": 33.1667,
+   "to": 35.25,
+   "sound_db": null
+  },
+  {
+   "src": "ear.mp4",
+   "in": 0,
+   "from": 35.25,
+   "to": 37.1667,
+   "sound_db": null,
+   "px": 0.368,
+   "zoom": 1.75,
+   "py": 0.42
+  },
+  {
+   "src": "leg.mp4",
+   "in": 0,
+   "from": 37.1667,
+   "to": 38.3333,
+   "sound_db": null
+  },
+  {
+   "src": "side.mp4",
+   "in": 0.2,
+   "from": 38.3333,
+   "to": 39.0833,
+   "sound_db": null,
+   "px": 0.763,
+   "zoom": 1.0
+  },
+  {
+   "src": "ear.mp4",
+   "in": 2.3,
+   "from": 39.0833,
+   "to": 40.0417,
+   "sound_db": null,
+   "px": [
+    0.383,
+    0.389
+   ],
+   "zoom": 1.7,
+   "py": 0.42
+  },
+  {
+   "src": "same.mp4",
+   "in": 0,
+   "from": 40.0417,
+   "to": 41.875,
+   "sound_db": null
+  },
+  {
+   "src": "ele.mp4",
+   "in": 0,
+   "from": 41.875,
+   "to": 44.2083,
+   "sound_db": null
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.45,
+   "l1": "YOU CAN'T BUILD",
+   "l2": "A GIANT ANT",
+   "color": "yellow",
+   "scrim": 0.22
+  },
+  {
+   "type": "stat",
+   "from": 5.7,
+   "to": 6.98,
+   "l1": "LEGS",
+   "l2": "1,000,000x STRONGER",
+   "color": "yellow",
+   "s2": 120,
+   "scrim": 0.1
+  },
+  {
+   "type": "stat",
+   "from": 8.2,
+   "to": 9.45,
+   "l1": "BODY",
+   "l2": "1,000,000,000x HEAVIER",
+   "color": "red",
+   "s2": 105,
+   "scrim": 0.1
+  },
+  {
+   "type": "stat",
+   "from": 10.8,
+   "to": 12.55,
+   "l1": "STRESS ON EVERY LEG",
+   "l2": "1,000x",
+   "color": "red"
+  },
+  {
+   "type": "stat",
+   "from": 14.3,
+   "to": 15.25,
+   "l1": "FIX 1",
+   "l2": "THICK LEGS",
+   "color": "yellow",
+   "s2": 170,
+   "scrim": 0.1
+  },
+  {
+   "type": "stat",
+   "from": 24.9,
+   "to": 27.35,
+   "l1": "FIX 2",
+   "l2": "LUNGS AND BLOOD",
+   "color": "yellow",
+   "s2": 140,
+   "scrim": 0.1
+  },
+  {
+   "type": "stat",
+   "from": 34.1,
+   "to": 35.2,
+   "l1": "FIX 3",
+   "l2": "BIG THIN EARS",
+   "color": "yellow",
+   "s2": 150,
+   "scrim": 0.1
+  },
+  {
+   "type": "tag",
+   "from": 2.6,
+   "l1": "5 MILLIMETRES",
+   "x": 735,
+   "at": 790,
+   "s1": 64,
+   "color": "white",
+   "to": 3.4,
+   "point": [
+    575,
+    935
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 3.95,
+   "l1": "5 METRES",
+   "x": 540,
+   "at": 470,
+   "s1": 100,
+   "color": "yellow",
+   "to": 5.6
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wind",
+   "at": 0,
+   "len": 2.5,
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": 3.42,
+   "len": 1.0,
+   "db": -12
+  },
+  {
+   "name": "boom",
+   "at": 4.25,
+   "len": 1.0,
+   "db": -10
+  },
+  {
+   "name": "rocks",
+   "at": 7.35,
+   "len": 2.0,
+   "db": -15
+  },
+  {
+   "name": "boom",
+   "at": 7.6,
+   "len": 1.8,
+   "db": -14
+  },
+  {
+   "name": "snap",
+   "at": 10.45,
+   "len": 0.3,
+   "db": -10
+  },
+  {
+   "name": "snap",
+   "at": 11.25,
+   "len": 0.3,
+   "db": -9
+  },
+  {
+   "name": "snap",
+   "at": 11.85,
+   "len": 0.35,
+   "db": -8
+  },
+  {
+   "name": "snap",
+   "at": 12.7,
+   "len": 0.4,
+   "db": -5
+  },
+  {
+   "name": "boom",
+   "at": 12.95,
+   "len": 1.4,
+   "db": -7
+  },
+  {
+   "name": "whoosh",
+   "at": 13.95,
+   "len": 0.7,
+   "db": -14
+  },
+  {
+   "name": "boom",
+   "at": 14.45,
+   "len": 1.0,
+   "db": -11
+  },
+  {
+   "name": "wind",
+   "at": 21.95,
+   "len": 2.2,
+   "db": -14
+  },
+  {
+   "name": "wind",
+   "at": 24.65,
+   "len": 0.9,
+   "db": -9
+  },
+  {
+   "name": "surf",
+   "at": 25.6,
+   "len": 1.8,
+   "db": -17
+  },
+  {
+   "name": "surf",
+   "at": 27.5,
+   "len": 2.3,
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": 33.72,
+   "len": 0.6,
+   "db": -11
+  },
+  {
+   "name": "boom",
+   "at": 34.1,
+   "len": 0.8,
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": 41.55,
+   "len": 0.6,
+   "db": -12
+  },
+  {
+   "name": "boom",
+   "at": 41.9,
+   "len": 1.4,
+   "db": -9
+  }
+ ],
+ "shake": [
+  {
+   "at": 4.25,
+   "k": 8,
+   "len": 0.4
+  },
+  {
+   "at": 10.45,
+   "k": 6,
+   "len": 0.3
+  },
+  {
+   "at": 11.25,
+   "k": 8,
+   "len": 0.35
+  },
+  {
+   "at": 11.85,
+   "k": 10,
+   "len": 0.4
+  },
+  {
+   "at": 12.72,
+   "k": 8,
+   "len": 0.3
+  },
+  {
+   "at": 12.98,
+   "k": 18,
+   "len": 0.8
+  },
+  {
+   "at": 14.45,
+   "k": 9,
+   "len": 0.5
+  },
+  {
+   "at": 41.9,
+   "k": 6,
+   "len": 0.4
+  }
+ ],
+ "cap_at": {},
+ "cap_y": {
+  "and its legs get a": 640,
+  "million times stronger.": 640,
+  "But its body gets a": 640,
+  "billion times heavier.": 640,
+  "Every leg now carries": 640,
+  "They snap.": 640,
+  "Now it stands.": 640,
+  "But it's suffocating.": 640,
+  "Fix two.": 640,
+  "Lungs,": 640,
+  "Now it breathes.": 640,
+  "But it's cooking itself.": 640,
+  "Fix three.": 640,
+  "Huge,": 640,
+  "thin ears,": 640
+ },
+ "cap_off": [
+  [
+   10.75,
+   12.6
+  ]
+ ]
+}
