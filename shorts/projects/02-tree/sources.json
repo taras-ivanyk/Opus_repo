@@ -26,5 +26,14 @@
  "dead2.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
   "about": "dead redwood in the rain"
+ },
+ "B9.mp4": {
+  "licence": "AI: Canva H3 Max, generated on the owner's account",
+  "about": "dry treetop above the clouds, taken from B.mp4, stray marks in the sky painted out (sky.py)"
+ },
+ "roots1.mp4": {
+  "licence": "Pexels",
+  "from": "video 5596921, cut 2.0-5.4 s",
+  "url": "https://www.pexels.com/video/close-up-view-of-flowing-water-in-a-forest-5596921/"
  }
 }

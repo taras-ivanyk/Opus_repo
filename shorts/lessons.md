@@ -3,7 +3,7 @@
 General rules learned from reviews and from the owner. Read before every Short, add one line when something can happen again.
 
 **Picture**
-- Real 4K footage beats AI, AI photo footage beats 3D. Plastic 3D models were rejected by the owner ("what the hell are these lines and grass on top").
+- Real 4K footage beats AI, AI photo footage beats 3D. Look at Pexels (`tools/pexels.py`) and NASA (`tools/nasa.py`) before drawing anything; AI photos are for things that do not exist. Plastic 3D models were rejected by the owner ("what the hell are these lines and grass on top").
 - A picture that needs explaining is replaced, not explained.
 - Keep the main object inside the middle third of a 16:9 frame before cropping to 9:16, and follow it with `px`.
 - Never bring the first shot back near the end: in a looping feed it looks as if the video has started again.
@@ -35,6 +35,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Say 'official record' when a higher unofficial one is reported.
 
 **Sound and rights**
+- The mix is measured, not believed: `qa.py` checks that the pauses are not silent. A whole render once went out without its music because of a wrong path.
 - Music comes from `music.json`, never generated. Its credit goes into the description word for word.
 - Say honestly in the description what the footage shows when it is not the event itself.
 

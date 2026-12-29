@@ -37,9 +37,9 @@ Every number gets a source in `meta.json` → `facts` (search the web, two sourc
 
 Write a shot list before looking for anything: for every 2-4 seconds, what a stranger must see. Then go down this list, for each shot separately:
 
-1. **Real footage.** `tools/nasa.py` (space, Earth, aircraft, rockets, Moon, Mars, labs). Search, `sheet`, `cut`.
+1. **Real footage.** `tools/nasa.py` (space, Earth, aircraft, rockets, Moon, Mars, labs). Search, `sheet`, `cut`. `tools/pexels.py` (animals, nature, sea, fire, industry, cities, sport): web search `pexels video SUBJECT` with `allowed_domains` pexels.com, take the ids from the addresses, `sheet`, `cut`. Most shots of a video should come from here.
 2. **AI video**, if a connector for it is available in this session (Canva `create-video`, Hugging Face Spaces, Kaggle). Free quotas are small: keep them for the shots nothing else can give. Never buy anything.
-3. **Photo.** `tools/photo.py`: any realistic picture, no quota, slow start (5 minutes of set-up). Give it slow movement (`zoom`, `px`) and at most 3 seconds.
+3. **Photo.** `tools/photo.py`: any realistic picture, no quota, slow start (5 minutes of set-up, then 2-4 minutes per picture: start all of them early, in the background). A photo never stands still: `tools/depth.py`, then `dolly`, `pan`, `wind`, `fx`. The one thing the story is about must be seen happening: `move` (sink, spin, close, slide) or a small script like `projects/02-tree/straw.py`. At most 3.5 seconds per photo.
 
 No 3D models and no drawings. No faces, logos, children. Note the origin of every file in `sources.json`.
 

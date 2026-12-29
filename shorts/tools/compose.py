@@ -72,7 +72,7 @@ def paste(img, layer, cx, cy, scale=1.0, alpha=1.0):
     r *= 1 - l[..., 3:] * alpha; r += l[..., :3] * 255 * alpha
 
 
-def captions(seg, hl):
+def captions(seg, hl, shots=(), at=None):
     """Split narration into short groups with approximate timing inside every sentence."""
     out = []; hl = {w.lower() for w in hl}
     for s in seg:
@@ -98,8 +98,17 @@ def captions(seg, hl):
             d = (s['end'] - s['start']) * (len(' '.join(g)) + 2) / n
             parts = [(w + (' ' if k < len(g) - 1 else ''), ACC['yellow'] if w.strip('.,:?!').lower() in hl else ACC['white']) for k, w in enumerate(g)]
             out.append([t, t + d, tuple(parts)]); t += d
+    for i, c in enumerate(out):                             # "cap_at": {"water snap.": 28.1} in edit.json moves one caption to the exact moment of its word
+        for text, when in (at or {}).items():
+            if ''.join(p[0] for p in c[2]) == text:
+                c[0] = when
+                if i:
+                    out[i - 1][1] = min(out[i - 1][1], when)
+    cuts = [s['from'] for s in shots][1:]
     for a, b in zip(out, out[1:]):
-        a[1] = b[0] if b[0] - a[1] < .6 else a[1] + .25
+        e = a[1]; a[1] = b[0] if b[0] - a[1] < .6 else a[1] + .25
+        if ''.join(p[0] for p in a[2])[-1] in '.?!':        # the end of a sentence does not hang over the next shot
+            a[1] = min([a[1]] + [x for x in cuts if e - .04 <= x < a[1]])
     out[-1][1] += .45
     return out
 
@@ -237,12 +246,44 @@ def fit(img, z, px, py, flip, shift):
     return out
 
 
-def dolly(img, dep, z, pan, zoom, px, py, sway=None):
+def moves(mx, my, w, h, M, u, t):
+    """Things that really move inside a photo. mx, my = photo coordinates that the output looks up; everything is given in 0..1 of the photo, k and deg may be [a, b]
+    spin   {"type": "spin", "c": [x, y], "r": .3, "ratio": 1, "deg": [0, 200]}: a wheel or a disc turns; r in photo widths, ratio = height / width of the ellipse
+    squash {"type": "squash", "x": .5, "peak": .2, "base": .75, "k": [0, .4], "wide": .5}: the thing between peak and base sinks and spreads
+    close  {"type": "close", "c": [x, y], "r": .2, "ratio": 1, "k": [0, .9]}: a hole gets narrower (k = 1 is shut); r = its radius now
+    drop   {"type": "drop", "box": [x0, y0, x1, y1], "dx": 0, "dy": [0, .1], "soft": .03}: a part of the photo slides"""
+    for m in M:
+        T = min(1, max(0, (t - m['from']) / max(.01, m['to'] - m['from']))) if 'from' in m else u; T = {'in': T * T, 'out': 1 - (1 - T) ** 2, 'line': T}.get(m.get('ease'), ease(T)); q = m['type']
+        if q in ('spin', 'close'):
+            cx, cy = m['c'][0] * w, m['c'][1] * h; r = m['r'] * w; dx, dy = (mx - cx) / r, (my - cy) / (r * m.get('ratio', 1)); d = np.sqrt(dx * dx + dy * dy)
+            if q == 'spin':
+                a = -np.deg2rad(lerp(m['deg'], T, 0)); g = d < 1; c, n = np.cos(a), np.sin(a)
+                mx = np.where(g, cx + (dx * c - dy * n) * r, mx).astype('f4'); my = np.where(g, cy + (dx * n + dy * c) * r * m.get('ratio', 1), my).astype('f4')
+            else:
+                k = lerp(m['k'], T, 0); far = m.get('far', 2.6); e = np.clip((far - d) / (far - 1), 0, 1); e = e * e * (3 - 2 * e); r1 = max(.02, 1 - k)            # rock at distance r1 comes from distance 1
+                f = np.where(d < r1, 1 / r1, 1 + (1 / np.maximum(d, 1e-3)) * (1 - r1) * e); mx = (cx + (mx - cx) * f).astype('f4'); my = (cy + (my - cy) * f).astype('f4')
+        elif q == 'squash':
+            k = lerp(m['k'], T, 0); p, b, cx = m['peak'] * h, m['base'] * h, m['x'] * w; y = (b - my) / (b - p); g = np.clip(y, 0, None); up = np.clip(1.6 - g * .6, 0, 1)
+            s1 = np.where(g <= 1 - k, g / (1 - k), 1 + (g - (1 - k)) * 1.0); wide = 1 + m.get('wide', .4) * k / .4 * np.clip(1 - g / (1 - k), 0, 1) ** 1.5 * (y > -.6) * np.clip(1 + y / .6, 0, 1)
+            my = np.where(y > 0, b - s1 * (b - p), my).astype('f4'); mx = (cx + (mx - cx) / wide).astype('f4')
+        elif q == 'drop':
+            x0, y0, x1, y1 = m['box']; so = m.get('soft', .03); X, Y = mx / w, my / h; g = np.clip(np.minimum(X - x0, x1 - X) / so + .5, 0, 1) * np.clip(np.minimum(Y - y0, y1 - Y) / so + .5, 0, 1)
+            mx = (mx - g * lerp(m.get('dx'), T, 0) * w).astype('f4'); my = (my - g * lerp(m.get('dy'), T, 0) * h).astype('f4')
+        else:
+            raise SystemExit(f'unknown move {q}')
+    return mx, my
+
+
+def dolly(img, dep, z, pan, zoom, px, py, sway=None, mv=None):
     """Moves the camera into a photo: near parts grow faster than far ones. z = strength, pan = (x, y) in output pixels for the nearest part"""
     h, w = img.shape[:2]; s = max(W / w, H / h) * zoom; x0, y0 = (w - W / s) * px, (h - H / s) * py
     gx, gy = np.meshgrid(np.arange(W, dtype='f4') / s + x0, np.arange(H, dtype='f4') / s + y0); d = cv2.remap(dep, gx, gy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
     k = 1 + z * (.22 + .78 * d); cx, cy = x0 + W / s / 2, y0 + H / s * .52; ox, oy = sway if sway else (0, 0)
-    return cv2.remap(img, (cx + (gx - cx) / k - (pan[0] * (d - .35) + ox) / s).astype('f4'), (cy + (gy - cy) / k - (pan[1] * (d - .35) + oy) / s).astype('f4'), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
+    mx, my = (cx + (gx - cx) / k - (pan[0] * (d - .35) + ox) / s).astype('f4'), (cy + (gy - cy) / k - (pan[1] * (d - .35) + oy) / s).astype('f4')
+    if not mv:
+        return cv2.remap(img, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
+    M, us = mv; o = [cv2.remap(img, *moves(mx, my, w, h, M, u, t), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101) for u, t in us]                      # several moments in one frame = motion blur
+    return o[0] if len(o) == 1 else np.mean(np.stack(o).astype('f4'), 0).clip(0, 255).astype('u1')
 
 
 _spk = {}
@@ -289,6 +330,7 @@ def hud(img, t, items):
         a, b = h['from'], h['to']
         if not a <= t < b:
             continue
+        b = 1e9 if h.get('hold') else b                     # hold: stays to the last frame without fading
         p = min(1, (t - a) / .24); s = .82 + .18 * back(p); al = min(1, (t - a) / .1, (b - t) / .14) if a > 0 else min(1, (b - t) / .14)
         if a <= 0:
             s = 1
@@ -332,10 +374,13 @@ def wmask(sh, src, i, t):
     return ox * _wm[i], oy * _wm[i]
 
 
+PIC = 10                                                    # raise this number when the drawing code changes: finished shots are then made again
+
+
 def shot_key(P, E, i, caps):
     sh = E['shots'][i]; a, b = sh['from'], sh['to']; near = lambda x, y: x < b and y > a; f = os.path.join(P, sh['src'])
-    return hashlib.sha1(json.dumps([sh, [h for h in E.get('hud', []) if near(h['from'], h['to'])], [c for c in caps if near(c[0], c[1])], E.get('caption_y', CAP_Y),
-                                    os.path.getsize(f), int(os.path.getmtime(f)), os.path.getsize(__file__)], sort_keys=True).encode()).hexdigest()[:16]
+    return hashlib.sha1(json.dumps([sh, [h for h in E.get('hud', []) if near(h['from'], h['to'])], [c for c in caps if near(c[0], c[1])], E.get('caption_y', CAP_Y), [q for q in E.get('shake', []) if near(q['at'], q['at'] + q.get('len', .8))],
+                                    os.path.getsize(f), int(os.path.getmtime(f)), PIC], sort_keys=True).encode()).hexdigest()[:16]
 
 
 def render_shot(job):
@@ -355,10 +400,15 @@ def render_shot(job):
         if src.img and 'dolly' in sh and src.dep is None:
             raise SystemExit(f"{sh['src']} has no depth map: run tools/depth.py {sh['src']} first")
         if src.img and 'dolly' in sh:
-            pan = sh.get('pan', [[0, 0], [0, 0]]); sway = (7 * np.sin(t * 1.9 + i), 6 * np.sin(t * 2.6 + 2 * i))      # a hand-held camera is never quite still
-            im = dolly(im, src.dep, lerp(sh['dolly'], e, 0), [pan[0][c] + (pan[1][c] - pan[0][c]) * e + sway[c] for c in (0, 1)], lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5), wmask(sh, src, i, t))
+            nb = sh.get('blur', 1); pan = sh.get('pan', [[0, 0], [0, 0]]); sway = (7 * np.sin(t * 1.9 + i), 6 * np.sin(t * 2.6 + 2 * i))      # a hand-held camera is never quite still
+            im = dolly(im, src.dep, lerp(sh['dolly'], e, 0), [pan[0][c] + (pan[1][c] - pan[0][c]) * e + sway[c] for c in (0, 1)], lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5), wmask(sh, src, i, t),
+                       (sh['move'], [(min(1, u + j / FPS / (b - a) / 2 / nb), t + j / FPS / 2 / nb) for j in range(nb)]) if 'move' in sh else None)
         else:
             im = fit(im, lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5), sh.get('flip'), lerp(sh.get('shift'), e, 0))
+        for q in E.get('shake', []):                          # the camera is hit: {"at": 5.4, "k": 14, "len": 0.9}
+            p = (t - q['at']) / q.get('len', .8)
+            if 0 <= p < 1:
+                v = q.get('k', 12) * (1 - p) ** 2; im = cv2.warpAffine(im, np.array([[1, 0, v * np.sin(p * 41)], [0, 1, v * np.cos(p * 33 + 1)]], 'f4'), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
         im = cv2.addWeighted(im, 1.45, cv2.GaussianBlur(im, (0, 0), 1.6), -.45, 0).astype('f4')      # gives back crispness lost in upscaling
         for g in sh.get('grade', []):
             im = grade(im, g['name'], lerp(g.get('k'), min(1, max(0, (t - g.get('from', a)) / max(.01, g.get('to', b) - g.get('from', a)))), 1.0), g.get('box'))
@@ -405,7 +455,12 @@ def sound(P, E, dur):
     env = smooth(np.abs(v).max(1), .18); talk = v[np.abs(v).max(1) > .02]; ref = rms(talk); duck = 1 - .45 * np.clip(env / .05, 0, 1); y = v.copy()
     m = E.get('music')
     if m:
-        x = dec(os.path.join(P, m['file']), ['-ss', str(m.get('start', 0)), '-t', str(dur + 1)])[:n]
+        f = os.path.normpath(os.path.join(os.path.abspath(P), m['file']))                     # normpath, because work/NAME may be a link to another disk
+        if not os.path.exists(f):
+            raise SystemExit(f'music file {f} is missing: run setup.sh')
+        x = dec(f, ['-ss', str(m.get('start', 0)), '-t', str(dur + 1)])[:n]
+        if len(x) < 5 * SR:
+            raise SystemExit(f'{f} gives no sound')
         if len(x) < n:
             x = np.vstack([x, np.zeros((n - len(x), 2), 'f4')])
         x *= ref / rms(x) * 10 ** (m.get('db', -14) / 20); x *= duck[:, None]
@@ -450,7 +505,7 @@ def main():
         raise SystemExit(f"picture ends at {dur}, narration at {seg[-1]['end']}")
     if '--stills' in sys.argv:
         stills = [round(float(x) * FPS) / FPS for x in sys.argv[sys.argv.index('--stills') + 1].split(',')]
-    caps = captions(seg, E.get('highlight', []))
+    caps = captions(seg, E.get('highlight', []), shots, E.get('cap_at'))
     clean = '--clean' in sys.argv; os.makedirs(os.path.join(P, '.shots'), exist_ok=True)
     if clean and stills is None:
         raise SystemExit('--clean is a preview option, use it with --stills')

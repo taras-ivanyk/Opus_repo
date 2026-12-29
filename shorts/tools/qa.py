@@ -45,6 +45,10 @@ if peak > -.8: warn(f'true peak {peak} dB, better below -1')
 if seg[0]['start'] > .4: err('the voice starts late')
 if dur - seg[-1]['end'] > 1.6: warn(f"{dur - seg[-1]['end']:.1f} s of silence after the last word")
 if not E.get('music'): err('no music')
+pcm = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', video, '-vn', '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], capture_output=True).stdout, 'f4')
+gaps = [pcm[int((x['end'] + .05) * 16000):int((y['start'] - .04) * 16000)] for x, y in zip(seg, seg[1:])]; gaps = [20 * np.log10(np.sqrt((g ** 2).mean()) + 1e-9) for g in gaps if len(g) > 1200]
+out['facts']['music_in_pauses_db'] = round(float(np.median(gaps)), 1) if gaps else None
+if gaps and np.median(gaps) < -48: err(f'the pauses between sentences are silent ({np.median(gaps):.0f} dB): the music is not in the mix')
 
 # ---------- picture ----------
 r = run('ffmpeg', '-hide_banner', '-i', video, '-vf', 'blackdetect=d=0.12:pix_th=0.08,freezedetect=n=-55dB:d=0.9', '-an', '-f', 'null', '-')
@@ -68,7 +72,7 @@ c = cv2.VideoCapture(video); ok, f0 = c.read(); cv2.imwrite(os.path.join(Q, 'fir
 if f0.mean() < 28: err('the first frame is almost black')
 
 # ---------- words on screen ----------
-cy = E.get('caption_y', compose.CAP_Y); caps = compose.captions(seg, E.get('highlight', []))
+cy = E.get('caption_y', compose.CAP_Y); caps = compose.captions(seg, E.get('highlight', []), shots, E.get('cap_at'))
 for s, e, parts in caps:
     t = ''.join(p[0] for p in parts)
     if e - s < .3: warn(f'caption "{t}" stays only {e - s:.2f} s')
