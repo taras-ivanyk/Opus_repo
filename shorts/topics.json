@@ -4,8 +4,9 @@
   {
    "id": "01",
    "title": "You Can't Build a Giant Ant",
-   "status": "todo",
-   "note": "Ant scaled to an elephant; every fix turns it into an elephant. Needs AI shots."
+   "status": "making",
+   "note": "Ant scaled to an elephant; every fix turns it into an elephant. Needs AI shots.",
+   "since": "2026-12-29T05:50Z"
   },
   {
    "id": "02",
@@ -16,50 +17,57 @@
   {
    "id": "03",
    "title": "You Can't Build a Balloon Full of Nothing",
-   "status": "todo",
-   "note": "Vacuum airship; the shell always buckles. NASA vacuum chamber, balloon launches, crushed can."
+   "status": "making",
+   "note": "Vacuum airship; the shell always buckles. NASA vacuum chamber, balloon launches, crushed can.",
+   "since": "2026-12-29T05:50Z"
   },
   {
    "id": "04",
    "title": "You Can't Dig Through the Earth",
-   "status": "todo",
-   "note": "Kola borehole; the rock closes the hole. Drill rig photo, lava, Earth from orbit."
+   "status": "making",
+   "note": "Kola borehole; the rock closes the hole. Drill rig photo, lava, Earth from orbit.",
+   "since": "2026-12-29T05:50Z"
   },
   {
    "id": "05",
    "title": "You Can't Hang a Rope From Space",
-   "status": "todo",
-   "note": "Space elevator; steel cable wider than the solar system. ISS and rocket footage."
+   "status": "making",
+   "note": "Space elevator; steel cable wider than the solar system. ISS and rocket footage.",
+   "since": "2026-12-29T05:50Z"
   },
   {
    "id": "06",
    "title": "You Can't Flap Your Way Off the Ground",
-   "status": "todo",
-   "note": "Daedalus 88: you become the engine. NASA Dryden photos, early flyers."
+   "status": "making",
+   "note": "Daedalus 88: you become the engine. NASA Dryden photos, early flyers.",
+   "since": "2026-12-29T05:50Z"
   },
   {
    "id": "07",
    "title": "You Can't Build a Wheel That Spins Forever",
-   "status": "todo",
-   "note": "Overbalanced wheel. Needs a photoreal wheel."
+   "status": "making",
+   "note": "Overbalanced wheel. Needs a photoreal wheel.",
+   "since": "2026-12-29T05:50Z"
   },
   {
    "id": "08",
    "title": "You Can't Light a Fire With Moonlight",
-   "status": "todo",
-   "note": "A lens cannot outshine its source. NASA Moon footage, magnifying glass."
+   "status": "making",
+   "note": "A lens cannot outshine its source. NASA Moon footage, magnifying glass.",
+   "since": "2026-12-29T05:50Z"
   },
   {
    "id": "09",
    "title": "You Can't Build a 20 km Mountain",
-   "status": "todo",
-   "note": "Rock flows; Olympus Mons 22 km; neutron star under 1 mm. NASA Mars footage, mountains."
+   "status": "making",
+   "note": "Rock flows; Olympus Mons 22 km; neutron star under 1 mm. NASA Mars footage, mountains.",
+   "since": "2026-12-29T05:50Z"
   },
   {
    "id": "10",
    "title": "You Can't Fly a Helicopter to Space",
-   "status": "ready",
-   "note": "All footage is real NASA 4K."
+   "status": "scheduled",
+   "note": "2026-12-30 09:20"
   },
   {
    "id": "11",
