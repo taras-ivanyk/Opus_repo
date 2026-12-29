@@ -130,6 +130,8 @@ def grade(img, name, k, box=None):
         o = (img * .45 + g[..., None] * .55) * np.array([.86, .74, .66], 'f4'); o = 255 * (o / 255) ** 1.12
     elif name == 'cold':
         o = img * np.array([1.08, .96, .86], 'f4')
+    elif name == 'deep':                                    # darker, more contrast: for bright space pictures
+        o = 255 * (img / 255) ** 1.75
     elif name == 'warm':
         o = img * np.array([.88, .99, 1.08], 'f4')
     elif name == 'brown':                                   # living green turns into dry rust

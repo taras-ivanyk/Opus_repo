@@ -29,11 +29,6 @@
   "from": "JPL-20200730-M2020f-0003 (Perseverance launch)",
   "url": "https://images.nasa.gov"
  },
- "ing.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "Mars Helicopter Flights VF 929 (Mastcam-Z)",
-  "url": "https://images.nasa.gov"
- },
  "land.mp4": {
   "licence": "public domain (NASA)",
   "from": "HAATSTRAINING-VOY_UHD-80Mbps",
@@ -74,26 +69,6 @@
   "from": "HAATSTRAINING-VOY_UHD-80Mbps",
   "url": "https://images.nasa.gov"
  },
- "clouds.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "jsc2021m000138 4K Earth Views",
-  "url": "https://images.nasa.gov"
- },
- "mesa.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
-  "url": "https://images.nasa.gov"
- },
- "vista.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
-  "url": "https://images.nasa.gov"
- },
- "hangar.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
-  "url": "https://images.nasa.gov"
- },
  "field.mp4": {
   "licence": "public domain (NASA)",
   "from": "HAATSTRAINING-VOY_UHD-80Mbps",
@@ -103,5 +78,27 @@
   "licence": "public domain (NASA)",
   "from": "HAATSTRAINING-VOY_UHD-80Mbps",
   "url": "https://images.nasa.gov"
+ },
+ "ing2.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "Mars Helicopter Flights VF 929 (Mastcam-Z)",
+  "url": "https://images.nasa.gov",
+  "about": "the real pictures of the Mars camera (6.7 a second), time between them filled by mars.py: the helicopter cut out of each picture and moved along its path"
+ },
+ "jet.mp4": {
+  "licence": "Pexels",
+  "from": "video 15172694",
+  "url": "https://www.pexels.com/video/jet-plane-flying-on-blue-sky-15172694/"
+ },
+ "air.mp4": {
+  "licence": "Pexels",
+  "from": "video 13846345",
+  "url": "https://www.pexels.com/video/view-from-a-plane-flying-above-white-clouds-13846345/"
+ },
+ "red2.mp4": {
+  "licence": "Pexels",
+  "from": "video 4393703",
+  "url": "https://www.pexels.com/video/a-helicopter-flying-in-the-sky-4393703/",
+  "about": "emblem and letters painted over (unmark.py)"
  }
 }
