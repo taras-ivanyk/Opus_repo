@@ -297,7 +297,7 @@ def render_shot(job):
         if stills is not None and not any(abs(t - s) < .5 / FPS for s in stills):
             continue
         u = (t - a) / max(.001, b - a); off = (t - a) * sp; ts = sh['in'] + (L - off - 1 / FPS if sh.get('reverse') else off)
-        im = src.at(max(0, ts), sp < .97 or sh.get('smooth')); e = ease(u) * .4 + u * .6
+        im = src.at(max(0, ts), sh.get('smooth', sp < .97)); e = ease(u) * .4 + u * .6
         if src.img and src.dep is not None and 'dolly' in sh:
             pan = sh.get('pan', [[0, 0], [0, 0]]); im = dolly(im, src.dep, lerp(sh['dolly'], e, 0), [pan[0][c] + (pan[1][c] - pan[0][c]) * e for c in (0, 1)], lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5))
         else:
@@ -307,7 +307,7 @@ def render_shot(job):
             im = grade(im, g['name'], lerp(g.get('k'), min(1, max(0, (t - g.get('from', a)) / max(.01, g.get('to', b) - g.get('from', a)))), 1.0), g.get('box'))
         for fx in sh.get('fx', []):
             k = min(1, max(0, (t - fx.get('from', a)) / fx.get('fade', .5)))
-            im = rain(im, t, k) if fx['name'] == 'rain' else fog(im, t, k * fx.get('k', 1)) if fx['name'] == 'fog' else specks(im, t, k * fx.get('k', 1), fx['name'])
+            im = rain(im, t, k * fx.get('k', 1)) if fx['name'] == 'rain' else fog(im, t, k * fx.get('k', 1)) if fx['name'] == 'fog' else specks(im, t, k * fx.get('k', 1), fx['name'])
         if not clean:
             im = hud(im, t, E.get('hud', []))
         for x, y, parts in caps:

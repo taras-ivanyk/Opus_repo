@@ -12,10 +12,22 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Letterboxed sources (NASA Earth views) need `zoom` 1.08 or black bars show at the bottom.
 - `fps=1/3` contact sheets are up to 1.5 s off. Use `nasa.py sheet`, which prints exact seconds.
 
+- No slow motion on clips with a turning rotor, wheel or propeller: in-between frames tear it apart. Play them at speed 1.0 or use a 60 fps source.
+- Look for cuts inside a clip (`nasa.py scenes`) before choosing `in`: a stray cut flashes like a glitch.
+- Check rockets, planes and clothes for brand names; crop them out.
+- The last frame decides the ending: the object of the punchline must still be visible in it.
+
 **Text**
 - One idea on screen at a time. If the voice says it, the title may go; labels stay.
 - Numbers go above the object, never on the spot the number is about.
 - The word on the screen appears with the spoken word, not before it.
+
+- When an object moves through the picture, keep it beside the captions, not behind them (`px` decides).
+- A modern stand-in for a historic machine gets a small label on screen.
+
+**Facts**
+- Separate dates that belong to different steps (launch and first flight).
+- Say 'official record' when a higher unofficial one is reported.
 
 **Sound and rights**
 - Music comes from `music.json`, never generated. Its credit goes into the description word for word.
