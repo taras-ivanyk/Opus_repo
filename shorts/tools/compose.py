@@ -8,7 +8,7 @@
 PROJECT/edit.json    shots, on-screen text, music (format: shorts/README.md)
 PROJECT/voice.wav    narration, PROJECT/seg.json its timed sentences (made by tts.py)
 """
-import sys, os, json, subprocess, math, multiprocessing as mp
+import sys, os, json, hashlib, subprocess, multiprocessing as mp
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -141,16 +141,16 @@ def rain(img, t, k):
     global _rain
     if _rain is None:
         rng = np.random.default_rng(7); _rain = []
-        for n, ln, th, v in ((520, 46, 1, 1900), (260, 90, 2, 2700), (70, 170, 3, 3600)):
+        for n, ln, th, v in ((2600, 26, 1, 1500), (900, 54, 1, 2300), (90, 150, 2, 3300)):
             L = np.zeros((H, W + 200), 'f4')
             for _ in range(n):
                 x, y = int(rng.integers(0, W + 200)), int(rng.integers(0, H)); q = float(rng.uniform(.35, 1))
                 for off in (0, -H):
-                    cv2.line(L, (x, y + off), (x - int(ln * .10), y + off + ln), q, th, cv2.LINE_AA)
-            _rain.append((cv2.GaussianBlur(L, (0, 0), .8 + th * .35), v))
+                    cv2.line(L, (x, y + off), (x - int(ln * .16), y + off + ln), q, th, cv2.LINE_AA)
+            _rain.append((cv2.GaussianBlur(L, (0, 0), (.6, .8, 2.2)[len(_rain)]), v))
     s = np.zeros((H, W), 'f4')
     for i, (L, v) in enumerate(_rain):
-        s += np.roll(L, int(t * v) % H, 0)[:, 40 * i:40 * i + W] * (.20, .30, .26)[i]
+        s += np.roll(L, int(t * v) % H, 0)[:, 40 * i:40 * i + W] * (.13, .17, .10)[i]
     haze = np.linspace(.26, .10, H, dtype='f4')[:, None, None] * k
     img = img * (1 - haze) + np.array([150, 142, 134], 'f4') * haze
     return img + s[..., None] * np.array([235, 228, 220], 'f4') * k
@@ -173,7 +173,7 @@ class Source:
     def __init__(s, path, a, b):
         s.img = path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
         if s.img:
-            s.f = [cv2.imread(path)]; s.fps = 1; s.i0 = 0; return
+            s.f = [cv2.imread(path)]; s.fps = 1; s.i0 = 0; d = os.path.splitext(path)[0] + '.depth.png'; s.dep = cv2.imread(d, 0).astype('f4') / 255 if os.path.exists(d) else None; return
         c = cv2.VideoCapture(path); s.fps = c.get(cv2.CAP_PROP_FPS) or 24; n = int(c.get(cv2.CAP_PROP_FRAME_COUNT)); s.i0 = max(0, int(a * s.fps) - 1); i1 = min(n - 1, int(b * s.fps) + 2); s.f = []; i = 0
         while i <= i1:
             ok = c.grab()
@@ -203,6 +203,41 @@ def fit(img, z, px, py, flip, shift):
     if shift > 0:
         n = int(shift) + 40; band = cv2.GaussianBlur(out[:n + 60], (0, 0), 24); m = np.clip((n - np.arange(n + 60)) / 60, 0, 1)[:, None, None]; out[:n + 60] = (band * m + out[:n + 60] * (1 - m)).astype('u1')
     return out
+
+
+def dolly(img, dep, z, pan, zoom, px, py):
+    """Moves the camera into a photo: near parts grow faster than far ones. z = strength, pan = (x, y) in output pixels for the nearest part"""
+    h, w = img.shape[:2]; s = max(W / w, H / h) * zoom; x0, y0 = (w - W / s) * px, (h - H / s) * py
+    gx, gy = np.meshgrid(np.arange(W, dtype='f4') / s + x0, np.arange(H, dtype='f4') / s + y0); d = cv2.remap(dep, gx, gy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    k = 1 + z * (.22 + .78 * d); cx, cy = x0 + W / s / 2, y0 + H / s * .52
+    return cv2.remap(img, (cx + (gx - cx) / k - pan[0] * (d - .35) / s).astype('f4'), (cy + (gy - cy) / k - pan[1] * (d - .35) / s).astype('f4'), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
+
+
+_spk = {}
+
+
+def specks(img, t, k, name):
+    """snow, dust or embers floating at several distances"""
+    if name not in _spk:
+        r = np.random.default_rng(5); n = dict(snow=420, dust=150, embers=130)[name]; _spk[name] = (r.random((n, 2)), r.random(n), r.random((n, 2)))
+    pos, dist, ph = _spk[name]; L = np.zeros((H // 2, W // 2), 'f4')
+    vy, vx, r0, r1 = dict(snow=(.10, .03, .8, 5.0), dust=(-.012, .015, .7, 3.0), embers=(-.16, .02, .7, 2.6))[name]
+    for (x, y), q, (a, b) in zip(pos, dist, ph):
+        sp = .35 + q; X = (x + vx * sp * t + .012 * np.sin(t * (1 + a) + 6 * b)) % 1; Y = (y + vy * sp * t) % 1; rad = r0 + (r1 - r0) * q ** 3; lum = (.75 - .5 * q) * (.6 + .4 * np.sin(t * (2 + 5 * a) + 9 * b) if name == 'embers' else 1)
+        cv2.circle(L, (int(X * W / 2 * 16), int(Y * H / 2 * 16)), int(rad * 16), float(lum), -1, cv2.LINE_AA, 4)
+    L = cv2.resize(cv2.GaussianBlur(L, (0, 0), 1.0), (W, H))[..., None] * k; c = np.array(dict(snow=(255, 250, 245), dust=(190, 215, 235), embers=(40, 140, 255))[name], 'f4')
+    return img + L * c * (1.0 if name == 'embers' else .8)
+
+
+_fog = None
+
+
+def fog(img, t, k):
+    global _fog
+    if _fog is None:
+        r = np.random.default_rng(9); f = sum(cv2.resize(r.random((6 * 2 ** o, 8 * 2 ** o)).astype('f4'), (W * 2, H // 2), interpolation=cv2.INTER_CUBIC) * .5 ** o for o in range(5)); f = (f - f.min()) / (f.max() - f.min()); _fog = np.clip((f - .42) * 2.6, 0, 1)
+    x = int(t * 42) % W; m = cv2.resize(_fog[:, x:x + W], (W, H)) * np.linspace(.15, 1, H, dtype='f4')[:, None]
+    return img + (np.array([214, 206, 198], 'f4') - img) * (m * .34 * k)[..., None]
 
 
 def lerp(v, k, d):
@@ -243,26 +278,36 @@ def hud(img, t, items):
     return img
 
 
+def shot_key(P, E, i, caps):
+    sh = E['shots'][i]; a, b = sh['from'], sh['to']; near = lambda x, y: x < b and y > a; f = os.path.join(P, sh['src'])
+    return hashlib.sha1(json.dumps([sh, [h for h in E.get('hud', []) if near(h['from'], h['to'])], [c for c in caps if near(c[0], c[1])], E.get('caption_y', CAP_Y),
+                                    os.path.getsize(f), int(os.path.getmtime(f)), os.path.getsize(__file__)], sort_keys=True).encode()).hexdigest()[:16]
+
+
 def render_shot(job):
     P, E, i, caps, stills, clean = job
     cv2.setNumThreads(1); sh = E['shots'][i]; a, b = sh['from'], sh['to']; sp = sh.get('speed', 1); L = (b - a) * sp; src = Source(os.path.join(P, sh['src']), sh['in'], sh['in'] + L)
-    f0, f1 = round(a * FPS), round(b * FPS); ff = None; out = os.path.join(P, f'.shot{i:02d}.mp4')
+    f0, f1 = round(a * FPS), round(b * FPS); ff = None; out = os.path.join(P, '.shots', shot_key(P, E, i, caps) + '.mp4')
+    if stills is None and os.path.exists(out):                # unchanged since the last render
+        return out
     if stills is None:
-        ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-threads', '2', out], stdin=subprocess.PIPE)
+        ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-threads', '2', '-f', 'mp4', out + '.part'], stdin=subprocess.PIPE)
     for n in range(f0, f1):
         t = n / FPS
         if stills is not None and not any(abs(t - s) < .5 / FPS for s in stills):
             continue
         u = (t - a) / max(.001, b - a); off = (t - a) * sp; ts = sh['in'] + (L - off - 1 / FPS if sh.get('reverse') else off)
         im = src.at(max(0, ts), sp < .97 or sh.get('smooth')); e = ease(u) * .4 + u * .6
-        im = fit(im, lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5), sh.get('flip'), lerp(sh.get('shift'), e, 0))
+        if src.img and src.dep is not None and 'dolly' in sh:
+            pan = sh.get('pan', [[0, 0], [0, 0]]); im = dolly(im, src.dep, lerp(sh['dolly'], e, 0), [pan[0][c] + (pan[1][c] - pan[0][c]) * e for c in (0, 1)], lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5))
+        else:
+            im = fit(im, lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5), sh.get('flip'), lerp(sh.get('shift'), e, 0))
         im = cv2.addWeighted(im, 1.45, cv2.GaussianBlur(im, (0, 0), 1.6), -.45, 0).astype('f4')      # gives back crispness lost in upscaling
         for g in sh.get('grade', []):
             im = grade(im, g['name'], lerp(g.get('k'), min(1, max(0, (t - g.get('from', a)) / max(.01, g.get('to', b) - g.get('from', a)))), 1.0), g.get('box'))
         for fx in sh.get('fx', []):
             k = min(1, max(0, (t - fx.get('from', a)) / fx.get('fade', .5)))
-            if fx['name'] == 'rain':
-                im = rain(im, t, k)
+            im = rain(im, t, k) if fx['name'] == 'rain' else fog(im, t, k * fx.get('k', 1)) if fx['name'] == 'fog' else specks(im, t, k * fx.get('k', 1), fx['name'])
         if not clean:
             im = hud(im, t, E.get('hud', []))
         for x, y, parts in caps:
@@ -274,7 +319,10 @@ def render_shot(job):
         else:
             cv2.imwrite(os.path.join(P, f"{'clean' if clean else 'still'}_{t:04.1f}.jpg"), im, [cv2.IMWRITE_JPEG_QUALITY, 92])
     if ff:
-        ff.stdin.close(); ff.wait()
+        ff.stdin.close()
+        if ff.wait():
+            raise SystemExit(f'ffmpeg failed on shot {i + 1}')
+        os.replace(out + '.part', out)
     return out
 
 
@@ -346,7 +394,7 @@ def main():
     if '--stills' in sys.argv:
         stills = [round(float(x) * FPS) / FPS for x in sys.argv[sys.argv.index('--stills') + 1].split(',')]
     caps = captions(seg, E.get('highlight', []))
-    clean = '--clean' in sys.argv
+    clean = '--clean' in sys.argv; os.makedirs(os.path.join(P, '.shots'), exist_ok=True)
     if clean and stills is None:
         raise SystemExit('--clean is a preview option, use it with --stills')
     jobs = [(P, E, i, caps, stills, clean) for i, s in enumerate(shots) if stills is None or any(s['from'] <= x < s['to'] for x in stills)]
@@ -360,7 +408,7 @@ def main():
     ln += f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mix, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1,scale=216:-2,tile=10x6', '-frames:v', '1', '-q:v', '3', os.path.join(P, 'sheet.jpg')], check=True)
-    for p in parts + [lst, mix]:
+    for p in [lst, mix] + [os.path.join(P, '.shots', f) for f in os.listdir(os.path.join(P, '.shots')) if os.path.join(P, '.shots', f) not in parts]:
         os.remove(p)
     print('done', out, round(dur, 2), 's', round(os.path.getsize(out) / 1e6, 1), 'MB')
 

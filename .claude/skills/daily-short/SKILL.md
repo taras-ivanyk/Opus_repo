@@ -13,7 +13,8 @@ The scheduled prompt gives you the publishing data (accounts, slot, time zone, p
 
 1. Look at the scheduled posts of the next 36 hours (Metricool `getScheduledPosts`, Buffer `list_posts`). If the next slot already has a video, stop: one line of report.
 2. Look at the last published post. If it failed, schedule the same file for the next slot and stop.
-3. `shorts/topics.json`: if a topic is `ready` or half done, continue with it.
+3. `shorts/topics.json`: a topic with status `making` and a `since` less than 3 hours old belongs to another run: stop. An older one was interrupted: take it over.
+4. Take a `ready` topic first (its files are in `shorts/projects/`, footage is cut again with the commands in `sources.json`), otherwise the next `todo`. Set it to `making` with `since` (UTC), commit and push before you start.
 
 ## 1. Prepare
 

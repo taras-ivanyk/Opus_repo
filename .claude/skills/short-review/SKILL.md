@@ -46,6 +46,8 @@ Zoom in when in doubt: `ffmpeg -ss 12.5 -i PROJECT/final.mp4 -frames:v 1 /tmp/x.
 
 Check at least the two riskiest facts against a source, not from memory.
 
+Budget: about 25 tool calls. Look closer only at shots you doubt, and stop when you know what is wrong. Do not design the replacement footage in detail, one sentence is enough.
+
 ## 5. Scores
 
 Give 1 to 10, where 7 means "I would not be ashamed to have made this" and 9 means "I would send it to a friend": `hook`, `clarity`, `beauty`, `realism`, `pacing`, `payoff`, `originality`.
