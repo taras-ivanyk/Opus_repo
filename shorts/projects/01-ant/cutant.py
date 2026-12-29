@@ -1,5 +1,5 @@
 """the real ant cut out frame by frame (BiRefNet lite, MIT) in stabilised coordinates -> real/NNN.png (BGRA crop)"""
-import sys;sys.path.insert(0,'/tmp/claude-0/s/886548919345/scratchpad/gen')
+import os,sys;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','tools'))
 import cv2,numpy as np,os,time
 from matte import alpha
 T=np.load('stab.npy');c=cv2.VideoCapture('ant.mp4');want=[int(a) for a in sys.argv[1:]] if len(sys.argv)>1 else []

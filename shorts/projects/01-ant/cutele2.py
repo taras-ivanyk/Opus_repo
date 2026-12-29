@@ -1,5 +1,5 @@
 """the real elephant of end.mp4 (4K, front view) cut out -> ele2/NNN.png: BGRA, crop x 60..1960, y 780..3560 of the 2160x4096 frame, stored at half size (950x1390)"""
-import sys;sys.path.insert(0,'/tmp/claude-0/s/886548919345/scratchpad/gen')
+import os,sys;sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','tools'))
 import cv2,numpy as np,os,time
 from matte import alpha
 os.makedirs('ele2',exist_ok=True);c=cv2.VideoCapture('end.mp4');i=-1;t=time.time();a0,a1=int(sys.argv[1]),int(sys.argv[2])
