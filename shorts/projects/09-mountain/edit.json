@@ -431,7 +431,7 @@
    "name": "rocks",
    "at": 5.5,
    "len": 1.75,
-   "db": -9
+   "db": -13
   },
   {
    "name": "rocks",
@@ -443,7 +443,7 @@
    "name": "rocks",
    "at": 11.5,
    "len": 1.5,
-   "db": -14
+   "db": -18
   },
   {
    "name": "boom",
