@@ -253,12 +253,21 @@
   {
    "type": "stat",
    "from": 24.9,
+   "to": 25.6,
+   "l1": "FIX 2",
+   "l2": "LUNGS",
+   "color": "yellow",
+   "scrim": 0.1
+  },
+  {
+   "type": "stat",
+   "from": 25.6,
    "to": 27.35,
    "l1": "FIX 2",
    "l2": "LUNGS AND BLOOD",
    "color": "yellow",
    "s2": 140,
-   "scrim": 0.1
+   "scrim": 0.3
   },
   {
    "type": "stat",

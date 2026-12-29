@@ -16,7 +16,7 @@ for a,b,c,sg in FARL:
     q=band([a,b,c],13)*np.clip((yy-a[1])/3+.5,0,1);m=np.maximum(m,q);parts.append((rest*q[...,None]*np.array([.8,.8,.8,1],'f4'),a,c,sg))
 rest=rest*(1-m[...,None]);r=np.random.default_rng(9);DU=[];CH=[]
 for a,b,c,sg in FARL+[x[:4] for x in LOW]:
-    for k in range(9):CH.append((a[0]+r.uniform(-8,8),a[1]+r.uniform(-14,14),r.uniform(-330,330),r.uniform(-520,-40),r.uniform(3,8.5),r.uniform(-10,10),r.uniform(0,.05)))
+    for k in range(4):CH.append((a[0]+r.uniform(-8,8),a[1]+r.uniform(-14,14),r.uniform(-330,330),r.uniform(-520,-40),r.uniform(3,8.5),r.uniform(-10,10),r.uniform(0,.05)))
 for k in range(64):x=r.uniform(120,960);DU.append(dict(t=.30+r.uniform(0,.12),l=r.uniform(.8,1.5),x=SX+.88*x,y=SY+.88*(430+r.uniform(-14,40)),vx=(x-540)*r.uniform(.15,.55),vy=-r.uniform(20,150),r0=16,r1=r.uniform(60,150),a=r.uniform(.22,.5),p=r.uniform(0,900)))
 def frame(t):
     T=.05;u=np.clip((t-T)/.26,0,1);dr=112*u*u-(9*np.exp(-(t-.31)/.09)*np.cos((t-.31)*34) if t>.31 else 0);tr=2.2*np.sin(t*90) if t<T else 0;O=np.zeros((700,1280,4),'f4')
@@ -29,7 +29,7 @@ def frame(t):
         if q<0:continue
         X,Y=SX+.88*x+vx*q,SY+.88*y+vy*q+900*q*q
         if Y>SY+.88*470:continue
-        a=w*q;P=np.array([[-s,-s*.5],[s*.9,-s*.7],[s*.6,s*.6],[-s*.7,s*.5]]);R=np.array([[np.cos(a),-np.sin(a)],[np.sin(a),np.cos(a)]]);cv2.fillPoly(o,[np.round((P@R.T+(X,Y))*8).astype('i4')],(22,20,24),cv2.LINE_AA,3)
+        a=w*q;P=np.array([[-s*2.3,-s*.22],[s*1.4,-s*.42],[s*2.6,s*.05],[s*.6,s*.34],[-s*1.8,s*.30]]);R=np.array([[np.cos(a),-np.sin(a)],[np.sin(a),np.cos(a)]]);cv2.fillPoly(o,[np.round((P@R.T+(X,Y))*8).astype('i4')],(26,24,44),cv2.LINE_AA,3)
     return cam(puffs(o.astype('f4'),t,DU,(138,176,210)),1.10+.05*t,.44*W,.56*H)
 if __name__=='__main__':
     if _a:cv2.imwrite('t1.jpg',np.hstack([cv2.resize(frame(float(t)).astype('u1')[700:1500,60:1020],(640,533),interpolation=cv2.INTER_AREA) for t in _a]),[1,90])

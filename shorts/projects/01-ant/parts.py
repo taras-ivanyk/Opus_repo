@@ -25,11 +25,11 @@ def body(f):
         for p,q in zip(P,P[1:]):
             v=np.array(q,'f4')-p;u=np.clip(((xx-p[0])*v[0]+(yy-p[1])*v[1])/(v@v),0,1);d=np.minimum(d,np.hypot(xx-p[0]-u*v[0],yy-p[1]-u*v[1]))
         return d<r
-    rm=(band([(262,306),(195,390),(100,445)],22)|((xx<330)&(yy>304))|((xx>508)&(xx<604)&(yy>280+15*np.cos(np.clip((xx-556)/48,-1,1)*np.pi/2)))|band([(744,252),(764,274),(812,342),(864,410),(918,444)],21)|((xx>835)&(yy>392)&(xx<960))|((xx>414)&(xx<484)&(yy>300+13*np.cos(np.clip((xx-449)/35,-1,1)*np.pi/2)))|((xx>680)&(xx<760)&(yy>288)))
+    rm=(band([(262,306),(195,390),(100,445)],22)|((xx<330)&(yy>304))|((xx>=480)&(xx<604)&(yy>280+15*np.cos(np.clip((xx-548)/62,-1,1)*np.pi/2)))|band([(744,252),(764,274),(812,342),(864,410),(918,444)],21)|((xx>835)&(yy>392)&(xx<960))|((xx>414)&(xx<484)&(yy>300+13*np.cos(np.clip((xx-449)/35,-1,1)*np.pi/2)))|((xx>680)&(xx<760)&(yy>288)))
     ar=np.zeros((700,1280),'u1');cv2.fillPoly(ar,[np.int32([(462,60),(530,60),(524,170),(508,200),(484,206)])],1);rm|=ar>0;a=a*(1-cv2.GaussianBlur(rm.astype('f4'),(0,0),1.1))
     n,l,st,_=cv2.connectedComponentsWithStats((a>.4).astype('u1'));k=l==1+st[1:,4].argmax();a=a*cv2.GaussianBlur(cv2.dilate(k.astype('u1'),np.ones((7,7),'u1')).astype('f4'),(0,0),1)
-    k=(band([(424,172),(350,232),(272,294)],15)&(a>.5)).astype('u1');c=cv2.inpaint(np.clip(A[...,:3],0,255).astype('u1'),k*255,6,cv2.INPAINT_TELEA).astype('f4');q=cv2.GaussianBlur(k.astype('f4'),(0,0),1.2)[...,None];return np.dstack([(A[...,:3]*(1-q)+c*q)*a[...,None],a]).astype('f4')
-NEAR=[(352,252,482,1.0,1),(556,252,540,1.12,-1),(690,254,494,1.0,1)];FAR=[(262,238,444,.80,-1),(456,250,446,.80,1),(632,250,448,.80,-1)]
+    k=(band([(424,172),(350,232),(272,294)],15)&(a>.5)).astype('u1');c=cv2.inpaint(np.clip(A[...,:3],0,255).astype('u1'),k*255,6,cv2.INPAINT_TELEA).astype('f4');w_=(a>.6).astype('f4');cb=cv2.GaussianBlur(c*w_[...,None],(0,0),17)/(cv2.GaussianBlur(w_,(0,0),17)[...,None]+1e-3);c=c*.35+cb*.65;q=cv2.GaussianBlur(cv2.dilate(k,np.ones((9,9),'u1')).astype('f4'),(0,0),6)[...,None];return np.dstack([(A[...,:3]*(1-q)+c*q)*a[...,None],a]).astype('f4')
+NEAR=[(352,226,482,1.0,1),(556,214,540,1.12,1),(668,206,494,1.0,1)];FAR=[(262,226,444,.80,1),(456,226,446,.80,1),(612,222,448,.80,1)]
 FOOT=(np.arange(0,1280,4.),np.array([min(((abs(x-p[0]),p[2]) for p in NEAR+FAR))[1] for x in np.arange(0,1280,4.)],'f4'))
 _b={}
 def hybrid(f,K=1,drop=0,ear=0,flap=0,heave=0,dark=1.,lean=0):
@@ -47,10 +47,11 @@ def hybrid(f,K=1,drop=0,ear=0,flap=0,heave=0,dark=1.,lean=0):
             s=.40*wd;sy=max(.03,foot-top-drop)/h;sx=s*(.18+.82*K);bx=(150 if mi>0 else w-150)*sx;L=LEG if mi>0 else LEG[:,::-1];O=_put(O,_bl(L,s)*np.array([d]*3+[1],'f4')*min(1,K*4),[[sx,lean*.12*(1 if d>.8 else .7),x-bx-lean*.12*(foot-top)],[0,sy,top+drop]])
         return O
     def ears(O,near):
-        h,w=EAR.shape[:2];s=.60*ear*(1 if near else .90);bx,by=(806,150+drop) if near else (838,138+drop);g=1-.34*max(0,flap) if near else 1-.30*max(0,-flap);g*=1. if near else .80;return _put(O,_bl(EAR,max(s,.02))*np.array([(1.05 if near else .62)*dark]*3+[1],'f4'),[[s*g,-.10*s*flap,bx-356*s*g+.10*s*flap*180],[.05*s*flap,s,by-190*s]])
+        h,w=EAR.shape[:2];s=.60*ear*(1 if near else .78);bx,by=(806,150+drop) if near else (828,166+drop);g=1-.34*max(0,flap) if near else 1-.30*max(0,-flap);g*=1. if near else .80;return _put(O,_bl(EAR,max(s,.02))*np.array([(1.05 if near else .62)*dark]*3+[1],'f4'),[[s*g,-.10*s*flap,bx-356*s*g+.10*s*flap*180],[.05*s*flap,s,by-190*s]])
     if K>0:O=legs(FAR,O,.62*dark)
     if ear>0:O=ears(O,False)
     if K>0:O=legs(NEAR,O,1.*dark)                            # all legs come out from under the body
     O=_put(O,B,[[1,0,0],[0,1,drop]])
-    if ear>0:O=ears(O,True)
+    if ear>0:                                                # soft shadow of the near ear on the head
+        sh=np.exp(-(((xx-(812))/26)**2+((yy-(178+drop))/95)**2))*.55*min(1,ear);O[...,:3]*=(1-sh)[...,None];O=ears(O,True)
     a=O[...,3:];return np.dstack([np.divide(O[...,:3],np.maximum(a,1e-3)),a])

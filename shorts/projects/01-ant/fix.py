@@ -6,6 +6,7 @@ BG=load('bg1.png').astype('f4');ez=lambda u:(lambda v:v*v*(3-2*v))(np.clip(u,0,1
 def breeze(t,b=None):
     dx,dy=wind(W,H,t,1);return cv2.remap(BG if b is None else b,(gx-dx*lo).astype('f4'),(gy-dy*lo*.4).astype('f4'),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
 r=np.random.default_rng(5);F_=np.fft.rfft2(r.normal(0,1,(H,W)));ky,kx=np.fft.fftfreq(H)[:,None]*H,np.fft.rfftfreq(W)[None]*W;kk=np.hypot(ky,kx*H/W);N=np.fft.irfft2(F_*np.where(kk>6,1/np.maximum(kk,1)**1.75,0)*np.exp(-(kk/420)**2),s=(H,W)).astype('f4');N/=N.std()
+NS=cv2.GaussianBlur(np.concatenate([N[-60:],N,N[:60]]),(0,0),11)[60:-60];NS/=NS.std()
 def puffs(o,t,P,col):                                        # soft clouds of dust or steam: dicts with t,l,x,y,vx,vy,r0,r1,a,p
     B=np.zeros((H,W),'f4')
     for p in P:
@@ -21,6 +22,7 @@ def near(z0):                                                # the same place se
     b=cv2.warpAffine(BG,np.float32([[z0,0,-.24*W*(z0-1)/.42],[0,z0,1000-979*z0]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT_101);f=np.clip((1230-gy)/260,0,1)[...,None];return cv2.GaussianBlur(b,(0,0),2.6)*f+b*(1-f)
 FEET=[(262,452),(500,512),(690,468),(240,416),(440,418),(620,420)];DU=[]
 if mode=='fix1':
+    for k in range(70):x=r.uniform(120,960);DU.append(dict(t=-r.uniform(.42,.78),l=r.uniform(1.1,1.7),x=SX+.88*x,y=SY+.88*(430+r.uniform(-14,40)),vx=(x-540)*r.uniform(.15,.55),vy=-r.uniform(20,150),r0=16,r1=r.uniform(70,150),a=r.uniform(.24,.5),p=r.uniform(0,900)))          # the dust of the fall hangs on
     for j,(x,y) in enumerate(FEET):
         for k in range(9):DU.append(dict(t=.32+.05*j+r.uniform(0,.12),l=r.uniform(.7,1.2),x=SX+.88*x+r.uniform(-24,24),y=SY+.88*y+r.uniform(-8,8),vx=r.uniform(-90,90),vy=-r.uniform(5,60),r0=12,r1=r.uniform(50,110),a=r.uniform(.25,.5),p=r.uniform(0,900)))
 if mode=='lungs':
@@ -36,18 +38,16 @@ HY=dict(FL=FOOT,hide=44)
 def frame(t):
     if mode=='fix1':
         o=breeze(t)
-        if t<.30:o=stand(o,150,.88,SX,SY,A=giant.ant(150),sink=112,bow=26)
-        else:
-            u=np.clip((t-.30)/.55,0,1);e=ez(u)+(.10*np.exp(-(t-.85)/.12)*np.sin((t-.85)*26) if t>.85 else 0);o=stand(o,150,.88,SX,SY,A=hybrid(go(t,150,8),K=min(1,e),drop=112*(1-e)),**HY)
+        u=np.clip((t-.30)/.55,0,1);e=(ez(u)+(.10*np.exp(-(t-.85)/.12)*np.sin((t-.85)*26) if t>.85 else 0)) if t>.30 else 0;o=stand(o,150,.88,SX,SY,A=hybrid(go(t,150,8),K=min(1,e),drop=112*(1-e)),**HY)
         return cam(puffs(o,t,DU,(138,176,210)),1.10+.04*t,.44*W,.56*H)
     if mode=='gasp':
         h=np.sin(t*9.5);o=stand(near(1.42)if 0 else breeze(t,NB),160,1.36,-300,652,A=hybrid(go(t,142,9),drop=22*ez(t/2)+5*h,heave=1.5*h),haze=11,**HY);v=np.clip(np.hypot((gx-.52*W)/(.62*W),(gy-.55*H)/(.42*H)),0,2);d=ez((t-.2)/2)*(.75+.25*np.sin(t*9.5+.6));o=o*(1-d*np.clip(v-.35,0,1)*.92)[...,None];m=o.mean(2,keepdims=True);o=m+(o-m)*(1-.55*d);return cam(o,1+.03*t,.5*W,.56*H)
     if mode=='slow':
         u=ez((t-.15)/1.9);o=stand(breeze(t),150,.88,SX,SY,A=hybrid(go(t,144,6),drop=105*ez((t-.35)/1.7)),**HY,sh=.62*(1-.6*u),rim=.55*(1-u));m=o.mean(2,keepdims=True);n=(m*.55+o*.45)*np.array([.60,.42,.31],'f4')+np.array([12,6,3],'f4');o=o*(1-u)+n*u;o=o+(ST*skym*np.clip((u-.45)/.5,0,1)*.9)[...,None]*np.array([1.,.97,.93],'f4')*(o.mean(2,keepdims=True)<110);return cam(o,1.04+.03*t,.44*W,.56*H)
     if mode=='lungs':
-        h=np.sin((t-.05)*np.pi*2/1.5);o=stand(breeze(t,NB),150,1.36,-352,652,A=hybrid(go(t,146,7.5),heave=2.7*h,drop=-9*h),haze=11,**HY);o=o*np.array([1.05,1.0,.95],'f4');return cam(puffs(o,t,DU,(244,240,232)),1+.022*t,.6*W,.58*H)
+        h=np.sin((t-.05)*np.pi*2/1.5);o=stand(breeze(t,NB),150,1.36,-352,652,A=hybrid(go(t,146,7.5),heave=1.9*h,drop=-7*h),haze=11,**HY);o=o*np.array([1.05,1.0,.95],'f4');return cam(puffs(o,t,DU,(222,236,248)),1+.022*t,.6*W,.58*H)
     if mode=='heat':
-        k=ez(t/1.1);b=breeze(t,NB);b=b+(255-b)*np.array([.08,.24,.42],'f4')*k*np.clip((1100-gy)/900,0,1)[...,None];b=b*np.array([1-.24*k,1-.03*k,1+.10*k],'f4');A=hybrid(go(t,145,7),heave=.8*np.sin(t*6.4));A=np.dstack([A[...,:3]*np.array([1-.18*k,1-.03*k,1+.12*k],'f4')+np.array([0,3,16],'f4')*k*(.8+.2*np.sin(t*7)),A[...,3]]);o=stand(b,150,2.05,-1010,560,A=A,haze=12,FL=FOOT,hide=44);o=puffs(o,t,DU,(250,250,248));w=np.clip((1500-gy)/200,0,1)*np.clip((gy-250)/200,0,1);o=cv2.remap(o.astype('f4'),(gx+w*k*5.2*N[((gy+t*420)%H).astype(int),(gx*.8).astype(int)%W]).astype('f4'),(gy+w*k*3.4*N[((gy+t*380+500)%H).astype(int),(gx*.8+300).astype(int)%W]).astype('f4'),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101);return cam(o,1.02+.035*t,.5*W,.5*H)
+        k=ez(t/1.1);b=breeze(t,NB);b=b+(255-b)*np.array([.08,.24,.42],'f4')*k*np.clip((1100-gy)/900,0,1)[...,None];b=b*np.array([1-.24*k,1-.03*k,1+.10*k],'f4');A=hybrid(go(t,145,7),heave=.8*np.sin(t*6.4));A=np.dstack([A[...,:3]*np.array([1-.18*k,1-.03*k,1+.12*k],'f4')+np.array([0,3,16],'f4')*k*(.8+.2*np.sin(t*7)),A[...,3]]);o=stand(b,150,2.05,-1010,560,A=A,haze=12,FL=FOOT,hide=44);o=puffs(o,t,DU,(250,250,248));w=np.clip((1500-gy)/200,0,1)*np.clip((gy-250)/200,0,1);o=cv2.remap(o.astype('f4'),(gx+w*k*5*NS[((gy+t*420)%H).astype(int),(gx*.8).astype(int)%W]).astype('f4'),(gy+w*k*4*NS[((gy+t*380+500)%H).astype(int),(gx*.8+300).astype(int)%W]).astype('f4'),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101);return cam(o,1.02+.035*t,.5*W,.5*H)
     if mode=='therm':
         A=hybrid(go(t,142,6));q=cv2.warpAffine(A[...,3].astype('f4'),np.float32([[.88,0,SX],[0,.88,SY]]),(W,H));B=_b150();lum=cv2.warpAffine((A[...,:3].mean(2)*A[...,3]).astype('f4'),np.float32([[.88,0,SX],[0,.88,SY]]),(W,H));k=ez(t/2.9);bd=np.exp(-((gx-SX-.88*600)/(210))**2-((gy-SY-.88*205)/110)**2)+np.exp(-((gx-SX-.88*330)/150)**2-((gy-SY-.88*205)/110)**2)
         g=BG.mean(2);sky=skym;T=.10+.24*(g/255)*(1-sky)+.018*N*(1-sky);T=T*(1-sky)+(.045+.03*np.clip((gy-600)/400,0,1))*sky;hot=.50+.10*k+(.20+.26*k)*np.clip(bd,0,1)+.035*N+.06*np.clip(lum/90,0,1);T=T*(1-q)+hot*q;T=cv2.GaussianBlur(T,(0,0),2.6);T=T+.35*cv2.GaussianBlur(q,(0,0),26)*(1-q)*.35*k;rn=np.random.default_rng(int(t*24));T=T+cv2.resize(rn.normal(0,.012,(H//4,W//4)).astype('f4'),(W,H),interpolation=cv2.INTER_NEAREST);o=cv2.applyColorMap((np.clip(T,0,1)*255).astype('u1'),cv2.COLORMAP_INFERNO).astype('f4');return cam(o,1.04+.03*t,.45*W,.54*H)
