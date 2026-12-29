@@ -1,0 +1,17 @@
+{
+ "checkedAt": "2026-12-29T00:13:52Z",
+ "verdict": "Дві програми продаються. Покупців ще немає",
+ "programs": [
+  {"name": "New US Business Leads", "url": "https://apify.com/tarasdata/new-business-leads", "public": true, "inSearch": false, "price": "3 $ за 1000 фірм"},
+  {"name": "Company Hiring Report", "url": "https://apify.com/tarasdata/company-hiring-report", "public": true, "inSearch": false, "price": "10 $ за 1000 звітів"},
+  {"name": "Website Speed Monitor", "url": null, "public": false, "inSearch": false, "price": "4 $ за 1000 перевірок", "note": "На паузі: потрібен ключ Google"}
+ ],
+ "history": [
+  {"date": "2026-12-29", "users": [0, 0, 0]}
+ ],
+ "tasks": [
+  {"who": "Ти", "text": "Завантаж фото документа в Apify (Verify identity), якщо ще не зробив. Перевірка триває до 5 робочих днів."},
+  {"who": "Claude", "text": "Стежу, коли програми з'являться в пошуку магазину. Apify перевіряє нові програми до 3 робочих днів."},
+  {"who": "Пауза", "text": "Ключ Google для третьої програми."}
+ ]
+}

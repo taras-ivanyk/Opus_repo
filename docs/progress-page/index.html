@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><title>Прогрес програм Apify</title>
+<meta name="claude:search" content="Сторінка стану трьох програм в Apify Store: скільки людей ними користувалося за 30 днів, чи видно їх у пошуку магазину, ціни, що зробити далі та дати перевірок. Статус-дашборд, трекер продажів.">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#f3efe9);--panel:light-dark(#fff,#24211e);--hot:light-dark(#c8371e,#ff7a5f);--soft:light-dark(#5c564f,#b5ada3);--line:light-dark(#cbc5bc,#443f39)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1000px;margin:auto}
+.top{background:#c8371e;color:#fff}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:800;margin:0 0 24px;max-width:18ch;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;margin:0 0 16px}
+.big{display:flex;align-items:end;gap:16px}.big b{font-size:clamp(96px,24vw,180px);line-height:.8;font-weight:800}
+.track{height:18px;background:#8e2412;margin-top:32px;position:relative}.track i{display:block;height:100%;background:#fff}
+.ends{display:flex;justify-content:space-between;gap:16px;margin-top:8px}.ends span:last-child{text-align:right}
+.panel{background:var(--panel)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:18px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row b{font-size:18px}.row .n{font-size:32px;font-weight:800;line-height:1;text-align:right}.row small,.soft{color:var(--soft);font-size:14px}.row small:last-child{text-align:right}
+a{color:var(--hot)}a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.do{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.do b{color:var(--hot)}
+p{max-width:68ch}
+</style></head><body>
+<header class="band top"><div class="in"><h1 id="v">Завантажую дані…</h1>
+<div class="big"><b id="u">–</b><span>сторонніх користувачів<br>за 30 днів, разом</span></div>
+<div class="track"><i id="t" style="width:0"></i></div>
+<div class="ends"><span>Старт<br>29 грудня</span><span id="d"></span><span>Рішення<br>27 лютого</span></div></div></header>
+<main><section class="band panel"><div class="in"><h2>Програми</h2><div id="p"></div>
+<p class="soft">Число праворуч: користувачі за 30 днів. Скільки з них заплатили, ця сторінка не знає: дохід видно в Apify, у розділі Payouts.</p></div></section>
+<section class="band"><div class="in"><h2>Що далі</h2><div id="k"></div></div></section>
+<section class="band panel"><div class="in"><h2>Коли вирішуємо</h2>
+<div class="do"><b>12 січня</b><span>Перший підсумок: чи є програми в пошуку, чи хтось їх запускав, що змінити.</span></div>
+<div class="do"><b>27 лютого</b><span>Якщо за 60 днів не зароблено 20 $, проєкт закриваємо.</span></div>
+<p><b>Сума (яку треба заплатити) - 0 $.</b></p><p class="soft" id="c"></p></div></section></main>
+<script>{
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const day=Math.min(60,Math.max(0,Math.floor((Date.now()-new Date(2026,11,29))/864e5)));
+$('t').style.width=day/60*100+'%';$('d').textContent='День '+day+' із 60';
+fetch('data.json').then(r=>r.json()).then(D=>{
+ const last=D.history.at(-1).users,prev=D.history.at(-2)?.users;
+ $('v').textContent=D.verdict;$('u').textContent=last.reduce((a,b)=>a+b,0);
+ D.programs.forEach((p,i)=>{const r=el('div',null,'row'),h=el('b');
+  if(p.url){const a=el('a',p.name);a.href=p.url;h.append(a)}else h.textContent=p.name;
+  const ch=prev?last[i]-prev[i]:0;
+  r.append(h,el('span',last[i],'n'),el('small',(p.note||(p.public?'Опублікована. ':'Приватна. ')+(p.inSearch?'Є в пошуку':'У пошуку ще немає'))+' · '+p.price),el('small',ch?(ch>0?'+':'')+ch+' з минулої перевірки':''));$('p').append(r)});
+ D.tasks.forEach(t=>{const r=el('div',null,'do');r.append(el('b',t.who),el('span',t.text));$('k').append(r)});
+ $('c').textContent='Перевірено: '+new Date(D.checkedAt).toLocaleString('uk',{dateStyle:'long',timeStyle:'short'})+'. Claude оновлює сторінку щопонеділка, щосереди й щоп\'ятниці.';
+}).catch(()=>{$('v').textContent='Не вдалося завантажити дані. Онови сторінку'});
+}</script></body></html>
