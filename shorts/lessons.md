@@ -42,6 +42,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 
 **Sound and rights**
 - The mix is measured, not believed: `qa.py` checks that the pauses are not silent. A whole render once went out without its music because of a wrong path.
+- Stock clips often carry an empty sound track. Places get their own sound from the mixer: `surf`, `wind`, `rocks` at about -10 to -14 dB; below -18 dB nobody hears them under the voice.
 - Music comes from `music.json`, never generated. Its credit goes into the description word for word.
 - Say honestly in the description what the footage shows when it is not the event itself.
 

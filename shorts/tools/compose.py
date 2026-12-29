@@ -509,9 +509,22 @@ def sound(P, E, dur):
             x = dec(os.path.join(P, f['src']), ['-ss', str(f.get('in', 0)), '-t', str(L / SR)])[:L]
             if len(x) < 2400:
                 raise SystemExit(f"{f['src']} gives no sound")
-            L = len(x); x = x / max(rms(x), 1e-5); q = min(int(.15 * SR), L // 3); x[:q] *= np.linspace(0, 1, q)[:, None]
+            if rms(x) < 1e-3:
+                raise SystemExit(f"{f['src']} is silent: many stock clips have an empty sound track, use surf, rocks or wind instead")
+            L = len(x); x = x / rms(x); q = min(int(.15 * SR), L // 3); x[:q] *= np.linspace(0, 1, q)[:, None]
         elif f['name'] == 'rain':
             z = rng.standard_normal((L, 2)); lo = np.stack([smooth(z[:, c], .00025) for c in (0, 1)], 1); x = lo * .9 + z * .10; dr = (rng.random((L, 2)) > .9994) * rng.random((L, 2)); x += np.stack([np.convolve(dr[:, c], np.exp(-np.arange(400) / 60), 'same') for c in (0, 1)], 1) * 1.6; x = x / rms(x) * np.minimum(1, T / .5)[:, None]
+        elif f['name'] in ('surf', 'wind'):                 # waves that come and go; wind over a ridge
+            hi, lo = (.00012, .0011) if f['name'] == 'surf' else (.0007, .006); x = np.zeros((L, 2))
+            for c in (0, 1):
+                z = rng.standard_normal(L); w = .5 + .5 * np.sin(2 * np.pi * T / (3.4 if f['name'] == 'surf' else 5.2) + 1.1 + .5 * c); x[:, c] = smooth(z, lo) * 5 * (.45 + .55 * w) + (smooth(z, hi) - smooth(z, hi * 4)) * w ** 3 * 1.5
+            x /= rms(x); q = min(int(.2 * SR), L // 3); x[:q] *= np.linspace(0, 1, q)[:, None]
+        elif f['name'] == 'rocks':                          # falling stones: a low rumble and many short knocks of different size
+            z = rng.standard_normal((L, 2)); env = np.minimum(1, T / .12) * np.exp(-T / (T[-1] * .75)); x = np.stack([smooth(z[:, c], .0035) for c in (0, 1)], 1) * 3.2 * env[:, None]
+            for _ in range(int(46 * T[-1])):
+                i = int(rng.random() ** 1.2 * (L - 4000)); m = int(SR * rng.uniform(.012, .07)); m = min(m, L - i); g = rng.pareto(2.2) + .25; k = np.exp(-np.arange(m) / (m * .22)); h = smooth(rng.standard_normal(m), rng.uniform(.0001, .0009)); h = h / (np.abs(h).max() + 1e-6) * k * min(g, 3.2) * env[i]; pan = rng.uniform(.25, .75)
+                x[i:i + m, 0] += h * (1 - pan) * 2; x[i:i + m, 1] += h * pan * 2
+            x /= rms(x)
         elif f['name'] == 'whoosh':
             z = rng.standard_normal(L); x = smooth(z, .0009) * np.sin(np.pi * T / T[-1]) ** 2; x = np.stack([x, x], 1); x /= rms(x)
         elif f['name'] == 'snap':

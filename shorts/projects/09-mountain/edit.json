@@ -52,7 +52,7 @@
    "from": 2.75,
    "to": 4.0,
    "sound_db": null,
-   "px": 0.646
+   "px": 0.368
   },
   {
    "src": "m2b.png",
@@ -210,7 +210,7 @@
    ]
   },
   {
-   "src": "m9b.png",
+   "src": "m9c.png",
    "in": 0,
    "from": 23.4167,
    "to": 25.2083,
@@ -416,12 +416,10 @@
  ],
  "sfx": [
   {
-   "name": "file",
-   "at": 2.8,
-   "len": 1.2,
-   "db": -22,
-   "src": "pile.wav",
-   "in": 0
+   "name": "rocks",
+   "at": 2.75,
+   "len": 1.25,
+   "db": -11
   },
   {
    "name": "boom",
@@ -430,12 +428,22 @@
    "db": -9
   },
   {
-   "name": "file",
+   "name": "rocks",
    "at": 5.5,
-   "len": 1.6,
-   "db": -20,
-   "src": "pile.wav",
-   "in": 0.6
+   "len": 1.75,
+   "db": -9
+  },
+  {
+   "name": "rocks",
+   "at": 7.35,
+   "len": 2.6,
+   "db": -14
+  },
+  {
+   "name": "rocks",
+   "at": 11.5,
+   "len": 1.5,
+   "db": -14
   },
   {
    "name": "boom",
@@ -456,12 +464,10 @@
    "db": -15
   },
   {
-   "name": "file",
+   "name": "surf",
    "at": 12.9,
-   "len": 3.1,
-   "db": -20,
-   "src": "surf.wav",
-   "in": 0
+   "len": 3.25,
+   "db": -10
   },
   {
    "name": "boom",

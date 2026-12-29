@@ -1,7 +1,7 @@
 """Only one thing in a photo moves, everything else stays where it is: the thing is cut out as a layer, the place behind it is filled in, the ground, the houses and the water stay in front.
 Use it from a small script next to the photo, see projects/09-mountain/sink.py (a rock sinks into the sea) and squash.py (a tower sinks behind its own foot, the foot spreads):
   im = load(photo); M = mask of the thing; F = mask of all that stays in front; P = plate(im, M | F); render('clip.mp4', im, M, F, P, inverse_map, seconds)
-load: the photo as 1080x1920; line: a polyline in 0..1 as y for every column; top: first dark row of a column; soft: a mask with a soft edge
+cut: the exact outline of a thing from a rough polygon; load: the photo as 1080x1920; line: a polyline in 0..1 as y for every column; top: first dark row of a column; soft: a mask with a soft edge
 plate: what is behind the layer, both sides of the picture mirrored inwards row by row (pad = how far around the layer the old picture is not trusted)
 render: inv(x, y, t) says where the layer takes its pixel from; sway = (k, mask) lets water or leaves move; preview = [frames] writes t4.jpg instead of the clip"""
 import os,sys,cv2,numpy as np,subprocess
@@ -25,6 +25,12 @@ def plate(im,M,grain=1.5,flat=0,pad=25):                            # what is be
         idx=np.arange(n);tl=L[len(L)-1-np.abs((idx+len(L))%(2*len(L))-len(L)).clip(0,len(L)-1)] if L is not None else None;tr=R[np.abs((n-1-idx+len(R))%(2*len(R))-len(R)).clip(0,len(R)-1)] if R is not None else None
         w=np.clip(1-idx/n,0,1)[:,None];w=w*w*(3-2*w);P[y,a:b+1]=tl if tr is None else tr if tl is None else tl*w+tr*(1-w)
     B=cv2.GaussianBlur(P,(0,0),sigmaX=26,sigmaY=5) if flat else cv2.GaussianBlur(P,(0,0),sigmaX=9,sigmaY=3);q=soft(m,6);P=P*(1-q)+B*q+np.random.default_rng(2).normal(0,grain,(H,W,1))*q;return P
+def cut(im,polys,out=16,inn=22,it=6):                       # exact outline of a thing from a rough polygon (0..1 of the frame): outside +out px is surely background, inside -inn px surely the thing
+    q=np.zeros((H,W),'u1')
+    for L in polys:cv2.fillPoly(q,[np.round(np.array(L,'f4')*(W,H)).astype('i4')],1)
+    k=lambda r:cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*r+1,2*r+1));big=cv2.dilate(q,k(out));core=cv2.erode(q,k(inn));m=np.full((H,W),cv2.GC_BGD,'u1');m[big>0]=cv2.GC_PR_BGD;m[q>0]=cv2.GC_PR_FGD;m[core>0]=cv2.GC_FGD
+    y,x=np.where(big);y0,y1,x0,x1=max(0,y.min()-90),min(H,y.max()+90),max(0,x.min()-90),min(W,x.max()+90);c=m[y0:y1,x0:x1].copy();cv2.grabCut(im[y0:y1,x0:x1].copy(),c,None,np.zeros((1,65)),np.zeros((1,65)),it,cv2.GC_INIT_WITH_MASK)
+    r=np.zeros((H,W),'u1');r[y0:y1,x0:x1]=(c==1)|(c==3);r=cv2.morphologyEx(r,cv2.MORPH_OPEN,k(1));n,l,st,_=cv2.connectedComponentsWithStats(r);return np.isin(l,[i for i in range(1,n) if st[i,4]>.02*st[1:,4].max()]) if n>1 else r>0
 def render(out,im,M,F,P,inv,sec,sway=None,over=None,preview=()):
     gx,gy=np.meshgrid(np.arange(W,dtype='f4'),np.arange(H,dtype='f4'));A=np.dstack([im.astype('f4')*soft(M,.9),soft(M,.9)]);Fs=soft(F,1.1);p=None;keep=[]
     if not preview:p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','24','-i','-','-c:v','libx264','-crf','12','-preset','fast','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)

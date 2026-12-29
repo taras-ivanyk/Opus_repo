@@ -79,6 +79,9 @@ if __name__ == '__main__':
         ff([], u, ['-vf', f"fps={1 / st}:start_time=0:round=near,scale=300:-2,drawtext=fontfile={FONT}:text='%{{pts\\:flt}}':x=6:y=4:fontsize=24:fontcolor=yellow:box=1:boxcolor=black@0.65,tile=6x{(n + 5) // 6}", '-frames:v', '1', '-q:v', '4', a[1]]); print(u, f'{d:.1f} s')
     elif c == 'sound':
         u = min(find(a[0]), key=lambda x: x[1])[0]; r = ff(['-ss', a[1]], u, ['-t', a[2], '-vn', '-ac', '2', '-ar', '48000', a[3]]); print(r.stderr.strip()[:200] or a[3])
+        v = subprocess.run(['ffmpeg', '-hide_banner', '-i', a[3], '-af', 'volumedetect', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        if 'max_volume: -91' in v or 'max_volume' not in v:                               # most clips carry an empty sound track
+            os.remove(a[3]); raise SystemExit('this clip has no sound: use surf, rocks or wind of compose.py')
     elif c == 'cut':
         u = find(a[0])[0][0]; w, h, f = size(u); r = ff(['-ss', a[1]], u, ['-t', a[2], '-an', '-c:v', 'libx264', '-crf', '14', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', a[3]]); print(r.stderr.strip() or a[3], f'{w}x{h} {f}fps from {u}')
     else:
