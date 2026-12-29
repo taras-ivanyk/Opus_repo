@@ -283,11 +283,25 @@
   },
   {
    "type": "tag",
+   "from": 9.85,
+   "l1": "ITS OWN WEIGHT",
+   "x": 812,
+   "at": 800,
+   "s1": 62,
+   "color": "yellow",
+   "to": 11.6,
+   "point": [
+    572,
+    980
+   ]
+  },
+  {
+   "type": "tag",
    "from": 26.0,
    "l1": "50,000x THINNER THAN A HAIR",
    "x": 540,
-   "at": 470,
-   "s1": 74,
+   "at": 420,
+   "s1": 76,
    "color": "yellow",
    "to": 27.45
   },

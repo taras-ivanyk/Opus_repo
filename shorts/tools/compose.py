@@ -362,7 +362,7 @@ def hud(img, t, items):
             paste(img, text_layer(((h['l1'], ACC['white']),), 74, 600, 900), W / 2, y - 62, s, al)
             paste(img, text_layer(((h['l2'], c),), h.get('s2', 190), 800, 940), W / 2, y + 70, s, al)
         elif h['type'] == 'tag':                             # small label at a given place in the picture
-            L = text_layer(((h['l1'], c),), h.get('s1', 72), 800, 460)
+            L = text_layer(((h['l1'], c),), h.get('s1', 72), 800, int(min(900, max(460, 2 * min(h['x'], W - h['x']) - 120))))      # a label in the middle may be wide, one at the side stays small
             if h.get('point'):                                   # "point": [x, y] in output pixels: a thin arrow from the label to a thing that is easy to miss
                 p0, p1 = np.array([h['x'], h['at']], 'f4'), np.array(h['point'], 'f4'); d = p1 - p0; p0 = p0 + d * min(1, min((L.shape[1] / 2 - 26) / max(1, abs(d[0])), (L.shape[0] / 2 - 26) / max(1, abs(d[1])))); q = p0 + (p1 - p0) * ease((t - a) / .35); e = d / np.linalg.norm(d); n = np.array([-e[1], e[0]])
                 for col, w in (((0., 0., 0.), 13), (tuple(float(v) for v in c[::-1]), 7)):
@@ -400,7 +400,7 @@ def wmask(sh, src, i, t):
     return ox * _wm[i], oy * _wm[i]
 
 
-PIC = 12                                                    # raise this number when the drawing code changes: finished shots are then made again
+PIC = 13                                                    # raise this number when the drawing code changes: finished shots are then made again
 
 
 def shot_key(P, E, i, caps):

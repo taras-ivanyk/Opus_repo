@@ -2,9 +2,9 @@
  "drop.mp4": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
- "geo.jpg": {
-  "licence": "public domain (NASA)",
-  "from": "GSFC_20171208_Archive_e002012: GOES-13 full disk, 28 May 2010, NASA/NOAA; taken from geostationary height",
+ "sat.mp4": {
+  "licence": "public domain (NASA) and AI",
+  "from": "GSFC_20171208_Archive_e002012: GOES-13 full disk, NASA/NOAA; the satellite is generated (FLUX.2 klein 4B)",
   "url": "https://images.nasa.gov"
  },
  "hook.mp4": {
@@ -15,7 +15,7 @@
  "lift.mp4": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
- "r4.png": {
+ "r4b.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
  },
  "snap.mp4": {
@@ -34,8 +34,8 @@
   "licence": "own drawing",
   "from": "the real lattice of a carbon nanotube (armchair 9,9), calculated and drawn for this video"
  },
- "r10.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video"
+ "wires.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, moved in layers"
  },
  "scale.mp4": {
   "licence": "public domain (NASA)",
