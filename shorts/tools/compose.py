@@ -8,7 +8,8 @@
 PROJECT/edit.json    shots, on-screen text, music (format: shorts/README.md)
 PROJECT/voice.wav    narration, PROJECT/seg.json its timed sentences (made by tts.py)
 """
-import sys, os, json, hashlib, subprocess, multiprocessing as mp
+import sys, os, json, hashlib, subprocess
+from concurrent.futures import ProcessPoolExecutor
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -185,26 +186,38 @@ def calm(d):
 
 
 class Source:
-    def __init__(s, path, a, b):
-        s.img = path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
+    """Keeps only the frames that will be shown, already reduced to the size that is needed: 4K at 60 frames a second would not fit into memory"""
+
+    def __init__(s, path, times, smooth, zoom=1.0):
+        s.img = path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')); s.smooth = smooth
         if s.img:
-            s.f = [cv2.imread(path)]; s.fps = 1; s.i0 = 0; d = os.path.splitext(path)[0] + '.depth.png'; s.dep = calm(cv2.imread(d, 0)) if os.path.exists(d) else None; return
-        c = cv2.VideoCapture(path); s.fps = c.get(cv2.CAP_PROP_FPS) or 24; n = int(c.get(cv2.CAP_PROP_FRAME_COUNT)); s.i0 = max(0, int(a * s.fps) - 1); i1 = min(n - 1, int(b * s.fps) + 2); s.f = []; i = 0
-        while i <= i1:
-            ok = c.grab()
-            if not ok:
+            s.f = {0: cv2.imread(path)}; d = os.path.splitext(path)[0] + '.depth.png'; s.dep = calm(cv2.imread(d, 0)) if os.path.exists(d) else None
+            if s.f[0] is None:
+                raise SystemExit(f'cannot read {path}')
+            return
+        c = cv2.VideoCapture(path); s.fps = c.get(cv2.CAP_PROP_FPS) or 24; n = int(c.get(cv2.CAP_PROP_FRAME_COUNT)); w, h = c.get(3), c.get(4); s.f = {}; need = set()
+        for t in times:
+            i = max(0, int(t * s.fps + 1e-4)); need.add(i)
+            if smooth:
+                need.add(i + 1)
+        q = max(W / max(w, 1), H / max(h, 1)) * zoom; i = 0
+        while i <= max(need):
+            if not c.grab():
                 break
-            if i >= s.i0:
-                s.f.append(c.retrieve()[1])
+            if i in need:
+                im = c.retrieve()[1]; s.f[i] = cv2.resize(im, None, fx=q, fy=q, interpolation=cv2.INTER_AREA) if q < .95 else im
             i += 1
         if not s.f:
-            raise SystemExit(f'no frames in {path} between {a} and {b}')
+            raise SystemExit(f'no frames in {path} between {min(times)} and {max(times)}')
+        s.last = max(s.f)
 
-    def at(s, t, smooth):
+    def at(s, t):
         if s.img:
             return s.f[0]
-        x = t * s.fps - s.i0 + 1e-4; i = min(len(s.f) - 1, max(0, int(x))); j = min(len(s.f) - 1, i + 1)
-        return flowmix(s.f[i], s.f[j], x - i) if smooth and j > i else s.f[i]
+        x = t * s.fps + 1e-4; i = min(int(x), s.last)
+        while i not in s.f:
+            i -= 1
+        j = min(s.last, i + 1); return flowmix(s.f[i], s.f[j], x - i) if s.smooth and j > i and j in s.f else s.f[i]
 
 
 def _grain(n):
@@ -239,6 +252,10 @@ def fit(img, z, px, py, flip, shift):
     x = (w - cw) * px; y = (h - ch) * py
     M = np.array([[s, 0, -x * s], [0, s, -y * s + shift]], 'f4')
     out = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
+    for n, edge in ((int(-x * s), 0), (int(-(w - cw - x) * s), 1)):       # px outside 0..1 adds plain sky or darkness at that side; smoothed, so that no stripes show
+        if n > 2:
+            q = out[:, :n + 40] if edge == 0 else out[:, W - n - 40:]; k = np.clip((n + 38 - np.arange(q.shape[1])) / 36, 0, 1).astype('f4'); k = (k if edge == 0 else k[::-1])[None, :, None]
+            q[:] = np.clip(cv2.GaussianBlur(q, (0, 0), sigmaX=8, sigmaY=30).astype('f4') * k + q * (1 - k) + np.random.default_rng(n).normal(0, 1.5, q.shape[:2] + (1,)).astype('f4') * k, 0, 255).astype('u1')
     if shift > 0:                                            # new sky above the picture: its own top edge, stretched, blurred until no stripe is left, with faint clouds
         n = int(shift); up = cv2.resize(out[n + 2:n + 50][::-1], (W, n), interpolation=cv2.INTER_LINEAR); j = np.vstack([up, out[n:n + 260]]).astype('f4')
         q = cv2.resize(cv2.GaussianBlur(cv2.resize(j, (W // 8, len(j) // 8), interpolation=cv2.INTER_AREA), (0, 0), 16, borderType=cv2.BORDER_REPLICATE), (W, len(j)), interpolation=cv2.INTER_CUBIC) + _cloud(len(j))
@@ -374,7 +391,7 @@ def wmask(sh, src, i, t):
     return ox * _wm[i], oy * _wm[i]
 
 
-PIC = 10                                                    # raise this number when the drawing code changes: finished shots are then made again
+PIC = 11                                                    # raise this number when the drawing code changes: finished shots are then made again
 
 
 def shot_key(P, E, i, caps):
@@ -385,18 +402,19 @@ def shot_key(P, E, i, caps):
 
 def render_shot(job):
     P, E, i, caps, stills, clean = job
-    cv2.setNumThreads(1); sh = E['shots'][i]; a, b = sh['from'], sh['to']; sp = sh.get('speed', 1); L = (b - a) * sp; src = Source(os.path.join(P, sh['src']), sh['in'], sh['in'] + L)
+    cv2.setNumThreads(1); sh = E['shots'][i]; a, b = sh['from'], sh['to']; sp = sh.get('speed', 1); L = (b - a) * sp
     f0, f1 = round(a * FPS), round(b * FPS); ff = None; out = os.path.join(P, '.shots', shot_key(P, E, i, caps) + '.mp4')
     if stills is None and os.path.exists(out):                # unchanged since the last render
         return out
     if stills is None:
         ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-threads', '2', '-f', 'mp4', out + '.part'], stdin=subprocess.PIPE)
-    for n in range(f0, f1):
+    show = [n for n in range(f0, f1) if stills is None or any(abs(n / FPS - s) < .5 / FPS for s in stills)]; when = lambda t: max(0, sh['in'] + (L - (t - a) * sp - 1 / FPS if sh.get('reverse') else (t - a) * sp)); z = sh.get('zoom', 1.0)
+    src = Source(os.path.join(P, sh['src']), [when(n / FPS) for n in show] or [sh['in']], sh.get('smooth', sp < .97), max(z) if isinstance(z, list) else z or 1.0)
+    for n in show:
         t = n / FPS
         if stills is not None and not any(abs(t - s) < .5 / FPS for s in stills):
             continue
-        u = (t - a) / max(.001, b - a); off = (t - a) * sp; ts = sh['in'] + (L - off - 1 / FPS if sh.get('reverse') else off)
-        im = src.at(max(0, ts), sh.get('smooth', sp < .97)); e = ease(u) * .4 + u * .6
+        u = (t - a) / max(.001, b - a); im = src.at(when(t)); e = ease(u) * .4 + u * .6
         if src.img and 'dolly' in sh and src.dep is None:
             raise SystemExit(f"{sh['src']} has no depth map: run tools/depth.py {sh['src']} first")
         if src.img and 'dolly' in sh:
@@ -510,8 +528,8 @@ def main():
     if clean and stills is None:
         raise SystemExit('--clean is a preview option, use it with --stills')
     jobs = [(P, E, i, caps, stills, clean) for i, s in enumerate(shots) if stills is None or any(s['from'] <= x < s['to'] for x in stills)]
-    with mp.Pool(int(os.environ.get('JOBS', os.cpu_count() or 4))) as pool:
-        parts = pool.map(render_shot, jobs, 1)
+    with ProcessPoolExecutor(int(os.environ.get('JOBS', os.cpu_count() or 4))) as pool:            # unlike mp.Pool it stops with an error when a worker is killed for memory
+        parts = list(pool.map(render_shot, jobs))
     if stills is not None:
         return
     lst = os.path.join(P, '.parts.txt'); open(lst, 'w').write(''.join(f"file '{os.path.abspath(p)}'\n" for p in parts)); mix = sound(P, E, dur); out = os.path.join(P, 'final.mp4')
