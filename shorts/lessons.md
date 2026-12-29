@@ -36,11 +36,18 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Five shots of the same thing in the same place are one shot. Change the distance, the light and what is seen; put a macro or real footage in between.
 - Keep the object of the punchline out of the picture until the last line: before it, show only the parts.
 - Never place a real person from a photo in a scene that did not happen to them: take the person out or show a faceless shape.
+- What moves needs a visible cause. Wings that beat while the arms hang idle look like a trick; put the arms into the wings and turn both as one piece.
+- A label with a size must be true in the picture: 25 m next to a man of 1.78 m are fourteen men. When something grows, pull back the camera and the ground together with the person, otherwise the person seems to shrink.
+- Machines are built from photos and moved by a small simulation (`projects/07-wheel`): one photo of the wheel from the front, one of the same place without it (the generator can remove it), one of a loose part. Cut the parts out, let gravity move them, and the viewer sees that it is true.
+- Keep the light where it is when a round thing turns: even out its own shading before turning, put the light of the room back afterwards, draw the metal hub without turning it.
+- The last shot is the strongest one. A black silhouette in front of the Sun beats a detailed cut-out with a wrong light.
+- Every generated photo goes through `tools/upscale.py` before it is animated or enlarged.
 - One strip of texture tiled side by side shows its seams. Draw strands, bricks or scales from a formula, or blend the tiles.
 
 **Text**
 - One idea on screen at a time. If the voice says it, the title may go; labels stay.
 - Numbers go above the object, never on the spot the number is about.
+- Nothing to read below y 1480: the name of the channel and the title lie there on a phone. If a caption hides the thing it talks about, move the picture up, not the caption down.
 - The word on the screen appears with the spoken word, not before it. This includes the answer in a label: start it when the voice says it.
 
 - When an object moves through the picture, keep it beside the captions, not behind them (`px` decides).

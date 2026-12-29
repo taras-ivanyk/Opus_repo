@@ -10,6 +10,7 @@ tools/pexels.py     real 4K stock footage (Pexels licence), ids come from a web 
 tools/photo.py      photorealistic pictures on the CPU (tools/photo_setup.sh first)
 tools/layers.py     one thing in a photo moves (a mountain sinks), the rest stands still
 tools/matte.py      cuts a real animal, aircraft or person out of a photo or clip (BiRefNet, needs 7 GB of memory)
+tools/upscale.py    makes a generated photo sharp and up to four times as large (Real-ESRGAN, some seconds)
 tools/globe.py      a real full-disc photo of a planet becomes a turning globe
 tools/compose.py    edit.json   -> final.mp4, or previews with --stills
 tools/qa.py         technical check and frames for the reviewer

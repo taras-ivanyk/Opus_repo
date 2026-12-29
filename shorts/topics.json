@@ -4,9 +4,8 @@
   {
    "id": "01",
    "title": "You Can't Build a Giant Ant",
-   "status": "making",
-   "note": "Ant scaled to an elephant; every fix turns it into an elephant. Needs AI shots.",
-   "since": "2026-12-29T11:25Z"
+   "status": "scheduled",
+   "note": "2027-01-04 09:20"
   },
   {
    "id": "02",
@@ -18,8 +17,8 @@
    "id": "03",
    "title": "You Can't Build a Balloon Full of Nothing",
    "status": "making",
-   "note": "Vacuum airship; the shell always buckles. NASA vacuum chamber, balloon launches, crushed can.",
-   "since": "2026-12-29T11:25Z"
+   "note": "Vacuum airship; the shell always buckles. NASA balloon launch and NASA tank test. Planned for 2027-01-06.",
+   "since": "2026-12-29T16:00Z"
   },
   {
    "id": "04",
@@ -36,16 +35,15 @@
   {
    "id": "06",
    "title": "You Can't Flap Your Way Off the Ground",
-   "status": "making",
-   "note": "Daedalus 88: you become the engine. NASA Dryden photos, early flyers.",
-   "since": "2026-12-29T11:25Z"
+   "status": "scheduled",
+   "note": "2027-01-05 09:20"
   },
   {
    "id": "07",
    "title": "You Can't Build a Wheel That Spins Forever",
    "status": "making",
-   "note": "Overbalanced wheel. Needs a photoreal wheel.",
-   "since": "2026-12-29T11:25Z"
+   "note": "Overbalanced wheel: photo parts moved by a simulation. Planned for 2027-01-07.",
+   "since": "2026-12-29T16:00Z"
   },
   {
    "id": "08",

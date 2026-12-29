@@ -1,0 +1,358 @@
+{
+ "title": "You Can't Flap Your Way Off the Ground",
+ "highlight": [
+  "wings",
+  "flap",
+  "weak",
+  "legs",
+  "stronger",
+  "twenty-five",
+  "heavy",
+  "fixed",
+  "propeller",
+  "flies",
+  "half",
+  "exactly",
+  "Greek",
+  "hundred",
+  "fifteen",
+  "four",
+  "fly",
+  "bird",
+  "engine"
+ ],
+ "music": {
+  "file": "../../.cache/music/06.mp3",
+  "start": 0,
+  "db": -13
+ },
+ "shots": [
+  {
+   "src": "flap.mp4",
+   "in": 0,
+   "from": 0.0,
+   "to": 2.9167,
+   "sound_db": null
+  },
+  {
+   "src": "weak.mp4",
+   "in": 0,
+   "from": 2.9167,
+   "to": 4.4167,
+   "sound_db": null
+  },
+  {
+   "src": "ride2.mp4",
+   "in": 0,
+   "from": 4.4167,
+   "to": 7.2083,
+   "sound_db": null,
+   "px": [
+    0.003,
+    0.02
+   ],
+   "zoom": 1.0
+  },
+  {
+   "src": "span.mp4",
+   "in": 0,
+   "from": 7.2083,
+   "to": 10.4583,
+   "sound_db": null
+  },
+  {
+   "src": "heavy.mp4",
+   "in": 0,
+   "from": 10.4583,
+   "to": 12.4583,
+   "sound_db": null
+  },
+  {
+   "src": "fly_glide.mp4",
+   "in": 0,
+   "from": 12.4583,
+   "to": 14.9583,
+   "sound_db": null
+  },
+  {
+   "src": "fly_cab.mp4",
+   "in": 0,
+   "from": 14.9583,
+   "to": 17.5833,
+   "sound_db": null
+  },
+  {
+   "src": "fly_fly88.mp4",
+   "in": 0,
+   "from": 17.5833,
+   "to": 20.2917,
+   "sound_db": null
+  },
+  {
+   "src": "fly_shadow.mp4",
+   "in": 0,
+   "from": 20.2917,
+   "to": 22.5833,
+   "sound_db": null
+  },
+  {
+   "src": "ec88.jpg",
+   "in": 0,
+   "from": 22.5833,
+   "to": 25.9583,
+   "sound_db": null,
+   "zoom": [
+    1.1,
+    1.16
+   ],
+   "px": 0.66,
+   "py": 1.0
+  },
+  {
+   "src": "fly_open.mp4",
+   "in": 0,
+   "from": 25.9583,
+   "to": 28.5417,
+   "sound_db": null
+  },
+  {
+   "src": "fly_wide.mp4",
+   "in": 0,
+   "from": 28.5417,
+   "to": 30.6667,
+   "sound_db": null
+  },
+  {
+   "src": "fly_ter.mp4",
+   "in": 0,
+   "from": 30.6667,
+   "to": 33.0417,
+   "sound_db": null
+  },
+  {
+   "src": "fly_sun.mp4",
+   "in": 0,
+   "from": 33.0417,
+   "to": 36.375,
+   "sound_db": null
+  },
+  {
+   "src": "gull.mp4",
+   "in": 1.15,
+   "from": 36.375,
+   "to": 38.2917,
+   "sound_db": null,
+   "zoom": 1.35,
+   "px": 0.62,
+   "py": 0.62
+  },
+  {
+   "src": "fly_engine.mp4",
+   "in": 0,
+   "from": 38.2917,
+   "to": 40.5417,
+   "sound_db": null
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.85,
+   "l1": "YOU CAN'T FLAP",
+   "l2": "INTO THE SKY",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 9.2,
+   "to": 10.4,
+   "l1": "WINGS YOU NEED",
+   "l2": "25 m",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 18.9,
+   "to": 20.95,
+   "l1": "WHOLE AIRCRAFT",
+   "l2": "31 kg",
+   "color": "blue"
+  },
+  {
+   "type": "stat",
+   "from": 21.15,
+   "to": 22.55,
+   "l1": "AIRCRAFT 31 kg",
+   "l2": "PILOT 71 kg",
+   "color": "yellow",
+   "s2": 150
+  },
+  {
+   "type": "stat",
+   "from": 23.0,
+   "to": 25.9,
+   "l1": "NASA PHOTO",
+   "l2": "1988",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 28.95,
+   "to": 30.6,
+   "l1": "CRETE TO SANTORINI",
+   "l2": "115 km",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 31.3,
+   "to": 33.0,
+   "l1": "FLIGHT TIME",
+   "l2": "3 h 54 min",
+   "color": "blue",
+   "s2": 170
+  },
+  {
+   "type": "tag",
+   "from": 9.0,
+   "l1": "YOU",
+   "x": 540,
+   "at": 1430,
+   "s1": 80,
+   "color": "white",
+   "to": 10.4,
+   "point": [
+    540,
+    1268
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 13.3,
+   "l1": "FIXED WING",
+   "x": 300,
+   "at": 430,
+   "s1": 72,
+   "color": "yellow",
+   "to": 14.9,
+   "point": [
+    330,
+    640
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 16.35,
+   "l1": "PROPELLER",
+   "x": 760,
+   "at": 430,
+   "s1": 72,
+   "color": "yellow",
+   "to": 17.55,
+   "point": [
+    836,
+    590
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "name": "surf",
+   "at": 0,
+   "len": 2.9,
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": 0.2,
+   "len": 1.0,
+   "db": -14
+  },
+  {
+   "name": "whoosh",
+   "at": 1.3,
+   "len": 1.0,
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": 7.6,
+   "len": 1.7,
+   "db": -14
+  },
+  {
+   "name": "boom",
+   "at": 11.6,
+   "len": 1.2,
+   "db": -9
+  },
+  {
+   "name": "rocks",
+   "at": 11.62,
+   "len": 0.8,
+   "db": -15
+  },
+  {
+   "name": "wind",
+   "at": 12.45,
+   "len": 2.5,
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": 15.0,
+   "len": 2.5,
+   "db": -17
+  },
+  {
+   "name": "wind",
+   "at": 17.6,
+   "len": 2.7,
+   "db": -13
+  },
+  {
+   "name": "whoosh",
+   "at": 20.3,
+   "len": 2.2,
+   "db": -15
+  },
+  {
+   "name": "surf",
+   "at": 25.95,
+   "len": 4.7,
+   "db": -12
+  },
+  {
+   "name": "wind",
+   "at": 25.95,
+   "len": 2.6,
+   "db": -16
+  },
+  {
+   "name": "surf",
+   "at": 30.65,
+   "len": 2.4,
+   "db": -15
+  },
+  {
+   "name": "wind",
+   "at": 33.05,
+   "len": 3.3,
+   "db": -13
+  }
+ ],
+ "shake": [],
+ "cap_at": {},
+ "cap_y": {
+  "But you still need": 850,
+  "wings about": 850,
+  "twenty-five metres": 850,
+  "twenty-five": 850,
+  "metres": 850,
+  "across.": 850,
+  "And now they're too": 850,
+  "heavy to flap.": 850
+ },
+ "cap_off": []
+}

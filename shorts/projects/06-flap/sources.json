@@ -1,0 +1,78 @@
+{
+ "flap.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, animated"
+ },
+ "weak.mp4": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video, animated"
+ },
+ "ride2.mp4": {
+  "licence": "Pexels",
+  "from": "video 14610894",
+  "url": "https://www.pexels.com/video/14610894/"
+ },
+ "span.mp4": {
+  "licence": "public domain (NASA) and AI",
+  "from": "EC87-0014-8, the dry lake; the man and the wings are generated (FLUX.2 klein 4B) and animated",
+  "url": "https://images.nasa.gov"
+ },
+ "heavy.mp4": {
+  "licence": "public domain (NASA) and AI",
+  "from": "EC87-0014-8, the dry lake; the man and the wings are generated (FLUX.2 klein 4B) and animated",
+  "url": "https://images.nasa.gov"
+ },
+ "fly_glide.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "EC87-0014-8, NASA Dryden, Daedalus project 1987: the aircraft of the photo, cut out, over the same dry lake, advertising removed",
+  "url": "https://images.nasa.gov"
+ },
+ "fly_cab.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "EC87-0014-8, NASA Dryden, Daedalus project 1987: the aircraft of the photo, cut out, over the same dry lake, advertising removed",
+  "url": "https://images.nasa.gov"
+ },
+ "fly_fly88.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "EC88-0059-002, Daedalus 88, cut out, with a faceless figure in the cabin, over the dry lake of EC87-0014-8",
+  "url": "https://images.nasa.gov"
+ },
+ "fly_shadow.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "EC87-0014-8, the ground of the dry lake; the shadow is drawn at the real proportions of Daedalus 88",
+  "url": "https://images.nasa.gov"
+ },
+ "ec88.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "EC88-0059-002, NASA Dryden, Daedalus 88, 17 March 1988; the sign of a sponsor is painted out",
+  "url": "https://images.nasa.gov"
+ },
+ "fly_open.mp4": {
+  "licence": "public domain (NASA) and Pexels",
+  "from": "EC88-0059-002, NASA Dryden, Daedalus 88, cut out, with a faceless figure in the cabin; video 3638130, the sea",
+  "url": "https://www.pexels.com/video/3638130/"
+ },
+ "fly_wide.mp4": {
+  "licence": "public domain (NASA) and Pexels",
+  "from": "EC88-0059-002, NASA Dryden, Daedalus 88, cut out, with a faceless figure in the cabin; video 9209847, the sea",
+  "url": "https://www.pexels.com/video/9209847/"
+ },
+ "fly_ter.mp4": {
+  "licence": "public domain (NASA) and Pexels",
+  "from": "EC88-0059-002, NASA Dryden, Daedalus 88, cut out, with a faceless figure in the cabin; video 5220600, Santorini",
+  "url": "https://www.pexels.com/video/5220600/"
+ },
+ "fly_sun.mp4": {
+  "licence": "public domain (NASA) and Pexels",
+  "from": "EC88-0059-002, NASA Dryden, Daedalus 88, cut out, with a faceless figure in the cabin; video 3568022, the Sun over the sea",
+  "url": "https://www.pexels.com/video/3568022/"
+ },
+ "gull.mp4": {
+  "licence": "Pexels",
+  "from": "video 17662346",
+  "url": "https://www.pexels.com/video/17662346/"
+ },
+ "fly_engine.mp4": {
+  "licence": "public domain (NASA) and Pexels",
+  "from": "EC88-0059-002, NASA Dryden, Daedalus 88, cut out, with a faceless figure in the cabin; video 3568022, the Sun over the sea",
+  "url": "https://www.pexels.com/video/3568022/"
+ }
+}

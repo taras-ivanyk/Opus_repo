@@ -77,11 +77,14 @@ for s, e, parts in caps:
     t = ''.join(p[0] for p in parts)
     if e - s < .3: warn(f'caption "{t}" stays only {e - s:.2f} s')
 if not 1100 <= cy <= 1400: err(f'captions at y={cy}: keep them between 1100 and 1400')
+for t, v in E.get('cap_y', {}).items():
+    if not 560 <= v <= 1440: err(f'caption "{t}" at y={v}: keep it between 560 and 1440, below lies the YouTube interface')
 if not any(h['type'] == 'hook' and h['from'] <= .05 for h in E.get('hud', [])): err('no hook text on the first frame')
 for h in E.get('hud', []):
     y = h.get('at') if h['type'] in ('tag', 'line') else h.get('y', compose.HUD_Y); half = 48 if h['type'] == 'tag' else 10 if h['type'] == 'line' else 185
     if y - half < 140 or (h['type'] != 'line' and y + half > 1520): err(f"text \"{h.get('l1', '')} {h.get('l2', '')}\" is under the YouTube interface (y={y})")
-    if h['type'] != 'line' and abs(y - cy) < half + 58: err(f"text \"{h.get('l1', '')}\" overlaps the captions")
+    cys = [E.get('cap_y', {}).get(''.join(p[0] for p in parts), cy) for s, e, parts in caps if s < h['to'] - .05 and e > h['from'] + .05]                # a caption may have been moved away from its usual height
+    if h['type'] != 'line' and any(abs(y - v) < half + 58 for v in cys): err(f"text \"{h.get('l1', '')}\" overlaps the captions")
     if h['type'] == 'tag' and not 110 <= h['x'] <= 900: err(f"label \"{h['l1']}\" is too close to the edge or under the buttons (x={h['x']})")
     if h['to'] - h['from'] < .8: warn(f"text \"{h.get('l1', '')} {h.get('l2', '')}\" stays only {h['to'] - h['from']:.1f} s")
     if h['to'] > dur + .1: err(f"text \"{h.get('l1', '')}\" runs past the end")

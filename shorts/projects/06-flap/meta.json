@@ -1,0 +1,42 @@
+{
+ "title": "You Can't Flap Your Way Off the Ground",
+ "description": "Can a human fly under their own power? Yes. Just not by flapping.\n\nOur arms are far too weak. Even with the legs the wings would have to be about 25 metres across, and then they are too heavy to flap. What works is a fixed wing, a propeller and very strong legs. On 23 April 1988 the Greek cyclist Kanellos Kanellopoulos pedalled the 31 kg MIT Daedalus 115 km across the sea from Crete to Santorini in 3 hours 54 minutes. It was not the first pedal plane (the Gossamer Albatross crossed the English Channel in 1979), but it flew the farthest. (In 2010 the Snowbird did flap for 19.3 seconds, but only after a car had towed it into the air.)\n\nSources: MIT School of Engineering, \"Can humans fly like birds?\"; FAI and MIT News on the Daedalus flight; TIME, 1988, on the weight of the pilot; University of Toronto on the Snowbird.\n\nThe pictures are AI-generated photos, edited and animated. The aircraft comes from two real NASA photos of 1987 and 1988 (sponsor signs removed); its flight over the desert and over the sea is a montage of these photos and real footage, with a nameless figure in the cabin over the sea. The cyclist, the sea, Santorini, the sunset and the bird are real footage (Pexels).\n\nMusic: \"Sidewalk Shade\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #aviation #flying",
+ "tags": [
+  "science",
+  "science explained",
+  "human powered flight",
+  "Daedalus",
+  "flying",
+  "aviation",
+  "engineering",
+  "cycling"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "Arms are too weak, legs would need wings about 25 m across, and the wings must be very light",
+   "source": "engineering.mit.edu/ask-an-engineer/can-humans-fly-like-birds (Mark Drela): at least 80 feet (24 m) or so, and the wings would have to weigh significantly less than the human; nobody has managed that"
+  },
+  {
+   "claim": "What works is a fixed wing and a propeller turned by the legs",
+   "source": "same page: about 100 such aircraft have flown"
+  },
+  {
+   "claim": "The whole aircraft weighs less than half as much as its pilot",
+   "source": "Daedalus 88: 31 kg empty; en.wikipedia.org/wiki/MIT_Daedalus and nasa.gov/image-article/daedalus-human-powered-aircraft (69 pounds); the pilot weighed 156 pounds, 71 kg: time.com/archive/6712134/science-on-the-wings-of-mythology"
+  },
+  {
+   "claim": "Daedalus holds the distance record, but was not the first",
+   "source": "www.fai.org/news/thirty-years-longest-human-powered-flight-history; www.guinnessworldrecords.com/world-records/76071-longest-time-flying-in-a-human-powered-vehicle"
+  },
+  {
+   "claim": "In 1988 a Greek cyclist flew 115 km in just under four hours",
+   "source": "en.wikipedia.org/wiki/MIT_Daedalus: Kanellos Kanellopoulos, 23 April 1988, 115.11 km, 3 h 54 min, Crete to Santorini; news.mit.edu/2008/daedalus-0422"
+  },
+  {
+   "claim": "The Snowbird",
+   "source": "en.wikipedia.org/wiki/UTIAS_Snowbird: 2 August 2010, 19.3 s, needed a tow at launch"
+  }
+ ]
+}
