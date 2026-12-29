@@ -1,5 +1,5 @@
 You can't build a wheel that turns forever.|.2
-But this one looks like it should. And the idea is almost nine hundred years old.|.25
+But this one looks like it should. India knew it almost nine hundred years ago.|.25
 Weights hang on hinged arms.
 On the right, they swing out, far from the centre, so they push harder.
 On the left, they fold in, and push less.|.2
@@ -7,7 +7,7 @@ So the right side always wins. Right?|.35
 Count them.|.3
 On the right, a few weights, far out. On the left, more weights, close in.|.2
 Few, but far. Many, but close. It balances. And it stops.|.3
-Add more arms. Same. Use water. Same. Use magnets. Same.|.25
+Add more arms. Same. Use magnets. Same.|.25
 Every design hides the same trick. You found the push. You missed the push back.|.3
 The wheel isn't broken.|.3
 It's just keeping score.|.9

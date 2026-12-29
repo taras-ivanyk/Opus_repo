@@ -1,0 +1,34 @@
+{
+ "title": "You Can't Build a Wheel That Spins Forever",
+ "description": "This wheel looks as if it must turn forever. Bhaskara II described such a wheel in India about 1150, and other Indian texts are even older. It has never worked.\n\nWeights on hinged arms swing far out on one side and fold in on the other, so the far side should always win. But count them: there are fewer weights far out and more weights close in. It balances, and it stops. Every \"perpetual motion\" design hides the same trick: lifting the weights back costs at least as much as they gave.\n\nSources: Bhaskara's wheel, about 1150; Donald Simanek, \"The Museum of Unworkable Devices\".\n\nThe pictures are AI-generated photos, edited and animated. The wheel and the beam move according to our own physical simulation: the wheel gets one push at the start, after that only gravity and friction move it.\n\nMusic: \"George Street Shuffle\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #physics #engineering",
+ "tags": [
+  "science",
+  "science explained",
+  "perpetual motion",
+  "free energy",
+  "wheel",
+  "physics",
+  "inventions",
+  "history of science"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "India knew such a wheel almost nine hundred years ago",
+   "source": "en.wikipedia.org/wiki/Bhaskara%27s_wheel: Bhaskara II, about 1150; mostre.museogalileo.it/motoperpetuo/en/before-leonardo/indian-and-arab-origins.html: the oldest description is from 7th-century India (Brahmagupta), so the sentence is true whatever is counted"
+  },
+  {
+   "claim": "Few weights far out balance many weights close in",
+   "source": "dsimanek.vialattea.net/museum/unwork.htm: fewer balls on one side, with larger lever arms; the torques are balanced and the wheel soon stops"
+  },
+  {
+   "claim": "Magnets do not help",
+   "source": "dsimanek.vialattea.net/museum/unwork.htm: the versions with magnets do not run either"
+  },
+  {
+   "claim": "Every design hides the same trick",
+   "source": "dsimanek.vialattea.net/museum/themes/whynot.htm: the work to shift the weights back is at least as great as the work they provide"
+  }
+ ]
+}
