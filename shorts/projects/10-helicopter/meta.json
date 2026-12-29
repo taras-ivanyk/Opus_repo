@@ -1,14 +1,50 @@
 {
  "title": "You Can't Fly a Helicopter to Space",
- "description": "In 1972 a helicopter climbed to 12,442 metres, higher than most airliners fly. Then the engine died, and the pilot glided it all the way down. No helicopter has beaten that record since. The reason is the air: a rotor pushes air down to stay up, and near the edge of space there is almost nothing left to push.\n\nAnd yet a helicopter did go to space. As cargo. In 2021 it flew on Mars.\n\nFootage: NASA (public domain). The helicopter shots show modern high-altitude training in Colorado, not the 1972 record flight. The Mars shot is real: NASA's Ingenuity, filmed by the Perseverance rover.\n\nMusic: \"Off to Osaka\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #helicopter",
- "tags": ["helicopter", "space", "Mars helicopter", "Ingenuity", "aviation", "physics", "altitude record", "science explained"],
+ "description": "In 1972 Jean Boulet took a helicopter to 12,442 metres, higher than most airliners fly. It is still the official world record (FAI). Then the engine died, and the pilot glided it all the way down. The reason is the air: a rotor pushes air down to stay up, and near the edge of space there is almost nothing left to push.\n\nAnd yet a helicopter did go to space, as cargo. It left Earth on a rocket in July 2020 and flew on Mars in April 2021.\n\nFootage: NASA (public domain). The helicopter shots show modern high-altitude training in Colorado, not the 1972 record flight. The views of Earth from above the clouds are filmed from the International Space Station. The Mars shot is real: NASA's Ingenuity, filmed by the Perseverance rover.\n\nMusic: \"Off to Osaka\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #helicopter",
+ "tags": [
+  "helicopter",
+  "space",
+  "Mars helicopter",
+  "Ingenuity",
+  "aviation",
+  "physics",
+  "altitude record",
+  "science explained"
+ ],
  "category": "EDUCATION",
  "ai": false,
  "facts": [
-  {"claim": "In 1972 Jean Boulet reached 12,442 m, still the helicopter altitude record", "source": "FAI record, 21 June 1972, Aerospatiale SA 315B Lama, 12,442 m"},
-  {"claim": "At -63 C the engine died and he glided down", "source": "accounts of the record flight: flame-out at -63 C, longest autorotation descent"},
-  {"claim": "At 12.4 km about a quarter of the air is left", "source": "ISA standard atmosphere: density about 0.30 kg/m3 against 1.225 at sea level, 24-25%"},
-  {"claim": "At the edge of space (100 km) the air is about two million times thinner", "source": "US Standard Atmosphere 1976: about 5.6e-7 kg/m3 at 100 km, 1.225 / 5.6e-7 = 2.2 million"},
-  {"claim": "In 2021 a helicopter flew on Mars", "source": "NASA/JPL: Ingenuity, first flight 19 April 2021"}
+  {
+   "claim": "At -63 C the engine died and he glided down",
+   "source": "thisdayinaviation.com, 21 June 1972: flame-out at -63 C, longest autorotation descent"
+  },
+  {
+   "claim": "At 12.4 km about a quarter of the air is left",
+   "source": "ISA standard atmosphere: density about 0.30 kg/m3 against 1.225 at sea level, 24-25%"
+  },
+  {
+   "claim": "At the edge of space (100 km) the air is about two million times thinner",
+   "source": "US Standard Atmosphere 1976: about 5.6e-7 kg/m3 at 100 km, 1.225 / 5.6e-7 = 2.2 million"
+  },
+  {
+   "claim": "12,442 m on 21 June 1972 is still the official helicopter altitude record",
+   "source": "FAI and Guinness World Records. A 2002 flight to 12,954 m is reported but not registered, so the video says 'official record'"
+  },
+  {
+   "claim": "He stripped out everything he didn't need",
+   "source": "thisdayinaviation.com, 21 June 1972"
+  },
+  {
+   "claim": "Higher than most airliners",
+   "source": "typical cruise 9,000-12,000 m (30,000-39,000 ft)"
+  },
+  {
+   "claim": "Bigger blades are too heavy, faster tips reach the speed of sound",
+   "source": "rotor limits: tip Mach number, FAA Helicopter Flying Handbook, chapter on aerodynamics"
+  },
+  {
+   "claim": "The Mars helicopter was launched on 30 July 2020 and first flew on 19 April 2021",
+   "source": "NASA/JPL press releases"
+  }
  ]
 }

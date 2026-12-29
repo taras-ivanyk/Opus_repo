@@ -15,15 +15,20 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - No slow motion on clips with a turning rotor, wheel or propeller: in-between frames tear it apart. Play them at speed 1.0 or use a 60 fps source.
 - Look for cuts inside a clip (`nasa.py scenes`) before choosing `in`: a stray cut flashes like a glitch.
 - Check rockets, planes and clothes for brand names; crop them out.
+- A photo is never shown standing still: `tools/depth.py`, then `dolly` + `pan`, plus `wind`, `fx` (rain, dust, fog) where the scene has them. Anything that flies in the photo itself (leaves, birds, raindrops) gives it away: ask for a photo without them.
+- A thing that breaks, fills or falls must be seen doing it. Take one photo, animate the part that changes from the photo's own pixels (see `projects/02-tree/straw.py`), and keep the look of the object the viewer already knows.
+- Do not play a shot backwards or mirrored to stretch a story: viewers recognise it.
+- Archive clips often start or end in a dissolve: look at the first and the last frames of every cut.
+- The view must fit the height that is talked about: no view from orbit under a number for 12 km.
 - The last frame decides the ending: the object of the punchline must still be visible in it.
 
 **Text**
 - One idea on screen at a time. If the voice says it, the title may go; labels stay.
 - Numbers go above the object, never on the spot the number is about.
-- The word on the screen appears with the spoken word, not before it.
+- The word on the screen appears with the spoken word, not before it. This includes the answer in a label: start it when the voice says it.
 
 - When an object moves through the picture, keep it beside the captions, not behind them (`px` decides).
-- A modern stand-in for a historic machine gets a small label on screen.
+- A modern stand-in for a historic machine gets a small label on screen, every time it plays the old one, and dates on it are hidden.
 
 **Facts**
 - Separate dates that belong to different steps (launch and first flight).

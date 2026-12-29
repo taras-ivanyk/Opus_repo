@@ -9,4 +9,5 @@ Bigger blades? Too heavy. Faster blades? The tips hit the speed of sound.|.25
 At the edge of space, the air is about two million times thinner.|.25
 So no helicopter will ever fly to space.|.3
 Unless you carry it there in a rocket.|.25
-In twenty twenty one, we did. It flew on Mars.|.9
+We did.|.3
+In twenty twenty one, it flew on Mars.|.6

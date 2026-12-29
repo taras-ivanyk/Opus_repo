@@ -1,6 +1,6 @@
 {
  "title": "You Can't Grow a 200-Metre Tree",
- "description": "Why can't a tree grow 200 metres tall? The trunk could hold itself up. The water can't get there.\n\nA tree has no pump. Its leaves pull water up in thin, unbroken threads, and the higher it goes, the harder gravity pulls back. Past a certain height the threads snap. Researchers put the limit at roughly 122-130 m (Koch et al., The limits to tree height, Nature, 2004). The tallest living tree, Hyperion, is about 116 m.\n\nThe visuals are AI-generated and edited.\n\nMusic: \"Cool Vibes\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #trees",
+ "description": "Why can't a tree grow 200 metres tall? The trunk isn't what sets the limit. The water is.\n\nA tree has no pump. Its leaves pull water up in thin, unbroken threads, and the higher it goes, the harder gravity pulls back. Past a certain height the threads snap. Researchers put the limit at roughly 122-130 m (Koch et al., The limits to tree height, Nature, 2004). The tallest living tree, Hyperion, is about 116 m.\n\nThe visuals are AI-generated and edited.\n\nMusic: \"Cool Vibes\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #trees",
  "tags": [
   "science",
   "trees",
@@ -16,7 +16,7 @@
  "facts": [
   {
    "claim": "The tallest living tree is about 116 m",
-   "source": "Hyperion, coast redwood, 115.9-116.1 m (measured 2006-2019)"
+   "source": "Hyperion, coast redwood, 115.55 m (2006), 116.07 m (2019), Guinness World Records"
   },
   {
    "claim": "The limit is around 130 m",
@@ -32,7 +32,7 @@
   },
   {
    "claim": "The trunk is not the limit",
-   "source": "self-buckling height (Greenhill) for a trunk 5 m thick of green wood is over 200 m"
+   "source": "Niklas & Spatz, PNAS 101:15661 (2004): growth and hydraulic, not mechanical, constraints govern tree height"
   }
  ]
 }

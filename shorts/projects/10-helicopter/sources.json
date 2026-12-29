@@ -34,11 +34,6 @@
   "from": "Mars Helicopter Flights VF 929 (Mastcam-Z)",
   "url": "https://images.nasa.gov"
  },
- "iss.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "jsc2021m000138 4K Earth Views",
-  "url": "https://images.nasa.gov"
- },
  "land.mp4": {
   "licence": "public domain (NASA)",
   "from": "HAATSTRAINING-VOY_UHD-80Mbps",
@@ -59,11 +54,6 @@
   "from": "HAATSTRAINING-VOY_UHD-80Mbps",
   "url": "https://images.nasa.gov"
  },
- "pines.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
-  "url": "https://images.nasa.gov"
- },
  "rocket.mp4": {
   "licence": "public domain (NASA)",
   "from": "JPL-20200730-M2020f-0003 (Perseverance launch)",
@@ -74,17 +64,42 @@
   "from": "MAF_20250910_HAATS_Overview-notextmusic",
   "url": "https://images.nasa.gov"
  },
- "snow.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
-  "url": "https://images.nasa.gov"
- },
  "storm.mp4": {
   "licence": "public domain (NASA)",
   "from": "HAATSTRAINING-VOY_UHD-80Mbps",
   "url": "https://images.nasa.gov"
  },
+ "rotor.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
+  "url": "https://images.nasa.gov"
+ },
+ "clouds.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "jsc2021m000138 4K Earth Views",
+  "url": "https://images.nasa.gov"
+ },
+ "mesa.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
+  "url": "https://images.nasa.gov"
+ },
  "vista.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
+  "url": "https://images.nasa.gov"
+ },
+ "hangar.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
+  "url": "https://images.nasa.gov"
+ },
+ "field.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "HAATSTRAINING-VOY_UHD-80Mbps",
+  "url": "https://images.nasa.gov"
+ },
+ "cockpit2.mp4": {
   "licence": "public domain (NASA)",
   "from": "HAATSTRAINING-VOY_UHD-80Mbps",
   "url": "https://images.nasa.gov"

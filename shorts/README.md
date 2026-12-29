@@ -32,6 +32,7 @@ projects/           script, edit and sources of every video    work/  files, not
 - Shots follow each other without gaps. `[a, b]` means a slow change from a to b during the shot.
 - A 16:9 source is cut to its middle third. `px` = (centre of the object, 0-1, minus 0.158) / 0.684.
 - `shift` moves the picture down by that many pixels and stretches the sky above it, to make room for text.
+- Photos: run `tools/depth.py photo.png` first, then give the shot `"dolly": [0, 0.14]` (camera moves in, `[0.14, 0]` out), `"pan": [[-14, 0], [14, 0]]` (sideways, in pixels) and, for leaves, grass or water, `"wind": 6` or `{"k": 12, "area": [[0, 0, 0.35, 1]], "root": 1.0}` (only in those boxes, still at the root). `fx` puts rain, snow, dust, embers or fog into the air; `k` is the strength.
 - `speed` below 0.97 adds in-between frames. Below 0.5 it shows.
 - Texts: `hook`, `stat` (small line, big line), `tag` (label at `x`, `at`), `line` (dashed line at `at`). Free zone: 140-1520 px from the top, captions sit at 1330.
 - Grades: cold, warm, storm, dead, brown. Sounds: whoosh, boom, snap, rain.

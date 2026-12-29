@@ -169,11 +169,17 @@ def flowmix(a, b, f):
     return cv2.addWeighted(wa, 1 - f, wb, f, 0)
 
 
+def calm(d):
+    """Depth without sharp steps: neighbours move together, so thin branches, ropes and edges are never bent or smeared"""
+    w = d.shape[1]; k = max(3, w // 45) | 1
+    return cv2.GaussianBlur(cv2.dilate(d.astype('f4') / 255, np.ones((k, k))), (0, 0), w * .05)
+
+
 class Source:
     def __init__(s, path, a, b):
         s.img = path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
         if s.img:
-            s.f = [cv2.imread(path)]; s.fps = 1; s.i0 = 0; d = os.path.splitext(path)[0] + '.depth.png'; s.dep = cv2.imread(d, 0).astype('f4') / 255 if os.path.exists(d) else None; return
+            s.f = [cv2.imread(path)]; s.fps = 1; s.i0 = 0; d = os.path.splitext(path)[0] + '.depth.png'; s.dep = calm(cv2.imread(d, 0)) if os.path.exists(d) else None; return
         c = cv2.VideoCapture(path); s.fps = c.get(cv2.CAP_PROP_FPS) or 24; n = int(c.get(cv2.CAP_PROP_FRAME_COUNT)); s.i0 = max(0, int(a * s.fps) - 1); i1 = min(n - 1, int(b * s.fps) + 2); s.f = []; i = 0
         while i <= i1:
             ok = c.grab()
@@ -192,6 +198,30 @@ class Source:
         return flowmix(s.f[i], s.f[j], x - i) if smooth and j > i else s.f[i]
 
 
+def _grain(n):
+    return np.random.default_rng(3).normal(0, 1.6, (n, W, 1)).astype('f4')
+
+
+_cl = {}
+
+
+def _cloud(n):
+    if n not in _cl:
+        r = np.random.default_rng(21); c = sum(cv2.resize(r.random((2 * 2 ** o, 3 * 2 ** o)).astype('f4'), (W, n), interpolation=cv2.INTER_CUBIC) * .5 ** o for o in range(4)); _cl[n] = ((c - c.mean()) * 11)[..., None]
+    return _cl[n]
+
+
+_wind = {}
+
+
+def wind(w, h, t, k):
+    """Leaves, branches or water moving in a still photo: a slow sway that neighbours share plus a small quick flutter. k = pixels in the output frame"""
+    if not _wind:
+        r = np.random.default_rng(11); up = lambda a, b: cv2.resize(r.random((a, b)).astype('f4'), (W, H), interpolation=cv2.INTER_CUBIC); _wind.update(p=up(4, 3) * 3.2, q=up(18, 11) * 11, a=.55 + .45 * up(5, 4))
+    g = .7 + .3 * np.sin(t * .9) + .25 * np.sin(t * 2.3 + 1); p, q, a = _wind['p'], _wind['q'], _wind['a']; f = min(1.6, .16 * k)
+    return k * g * a * (.35 + .65 * np.sin(t * 2.1 + p)) + f * np.sin(t * 8.3 + q), .22 * k * g * a * np.sin(t * 2.9 + p) + .6 * f * np.sin(t * 9.7 + 1.7 * q)
+
+
 def fit(img, z, px, py, flip, shift):
     """cover the frame, zoom z around (px,py); shift>0 moves the picture down and extends the sky"""
     if flip:
@@ -200,17 +230,19 @@ def fit(img, z, px, py, flip, shift):
     x = (w - cw) * px; y = (h - ch) * py
     M = np.array([[s, 0, -x * s], [0, s, -y * s + shift]], 'f4')
     out = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
-    if shift > 0:
-        n = int(shift) + 40; band = cv2.GaussianBlur(out[:n + 60], (0, 0), 24); m = np.clip((n - np.arange(n + 60)) / 60, 0, 1)[:, None, None]; out[:n + 60] = (band * m + out[:n + 60] * (1 - m)).astype('u1')
+    if shift > 0:                                            # new sky above the picture: its own top edge, stretched, blurred until no stripe is left, with faint clouds
+        n = int(shift); up = cv2.resize(out[n + 2:n + 50][::-1], (W, n), interpolation=cv2.INTER_LINEAR); j = np.vstack([up, out[n:n + 260]]).astype('f4')
+        q = cv2.resize(cv2.GaussianBlur(cv2.resize(j, (W // 8, len(j) // 8), interpolation=cv2.INTER_AREA), (0, 0), 16, borderType=cv2.BORDER_REPLICATE), (W, len(j)), interpolation=cv2.INTER_CUBIC) + _cloud(len(j))
+        k = np.clip((n + 230 - np.arange(len(j))) / 220, 0, 1).astype('f4')[:, None, None]; k = k * k * (3 - 2 * k); out[:len(j)] = np.clip(q * k + out[:len(j)].astype('f4') * (1 - k) + _grain(len(j)) * k, 0, 255).astype('u1')
     return out
 
 
-def dolly(img, dep, z, pan, zoom, px, py):
+def dolly(img, dep, z, pan, zoom, px, py, sway=None):
     """Moves the camera into a photo: near parts grow faster than far ones. z = strength, pan = (x, y) in output pixels for the nearest part"""
     h, w = img.shape[:2]; s = max(W / w, H / h) * zoom; x0, y0 = (w - W / s) * px, (h - H / s) * py
     gx, gy = np.meshgrid(np.arange(W, dtype='f4') / s + x0, np.arange(H, dtype='f4') / s + y0); d = cv2.remap(dep, gx, gy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
-    k = 1 + z * (.22 + .78 * d); cx, cy = x0 + W / s / 2, y0 + H / s * .52
-    return cv2.remap(img, (cx + (gx - cx) / k - pan[0] * (d - .35) / s).astype('f4'), (cy + (gy - cy) / k - pan[1] * (d - .35) / s).astype('f4'), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
+    k = 1 + z * (.22 + .78 * d); cx, cy = x0 + W / s / 2, y0 + H / s * .52; ox, oy = sway if sway else (0, 0)
+    return cv2.remap(img, (cx + (gx - cx) / k - (pan[0] * (d - .35) + ox) / s).astype('f4'), (cy + (gy - cy) / k - (pan[1] * (d - .35) + oy) / s).astype('f4'), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
 
 
 _spk = {}
@@ -278,6 +310,28 @@ def hud(img, t, items):
     return img
 
 
+_wm = {}
+
+
+def wmask(sh, src, i, t):
+    """wind: 4  or  {"k": 4, "area": [[x0,y0,x1,y1], ...], "root": y}: only inside the areas (0..1 of the frame), weaker towards the root (the place that holds still)"""
+    w = sh.get('wind')
+    if not w:
+        return None
+    w = w if isinstance(w, dict) else dict(k=w); ox, oy = wind(W, H, t, w['k'])
+    if i not in _wm:
+        m = np.ones((H, W), 'f4')
+        if 'area' in w:
+            m[:] = 0
+            for x0, y0, x1, y1 in w['area'] if isinstance(w['area'][0], list) else [w['area']]:
+                m[int(y0 * H):int(y1 * H), int(x0 * W):int(x1 * W)] = 1
+            m = cv2.blur(cv2.blur(m, (101, 101), borderType=cv2.BORDER_REPLICATE), (101, 101), borderType=cv2.BORDER_REPLICATE)
+        if 'root' in w:
+            m = m * np.clip(abs(np.arange(H, dtype='f4') / H - w['root']) / .45, 0, 1)[:, None]
+        _wm.clear(); _wm[i] = m
+    return ox * _wm[i], oy * _wm[i]
+
+
 def shot_key(P, E, i, caps):
     sh = E['shots'][i]; a, b = sh['from'], sh['to']; near = lambda x, y: x < b and y > a; f = os.path.join(P, sh['src'])
     return hashlib.sha1(json.dumps([sh, [h for h in E.get('hud', []) if near(h['from'], h['to'])], [c for c in caps if near(c[0], c[1])], E.get('caption_y', CAP_Y),
@@ -298,8 +352,11 @@ def render_shot(job):
             continue
         u = (t - a) / max(.001, b - a); off = (t - a) * sp; ts = sh['in'] + (L - off - 1 / FPS if sh.get('reverse') else off)
         im = src.at(max(0, ts), sh.get('smooth', sp < .97)); e = ease(u) * .4 + u * .6
-        if src.img and src.dep is not None and 'dolly' in sh:
-            pan = sh.get('pan', [[0, 0], [0, 0]]); im = dolly(im, src.dep, lerp(sh['dolly'], e, 0), [pan[0][c] + (pan[1][c] - pan[0][c]) * e for c in (0, 1)], lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5))
+        if src.img and 'dolly' in sh and src.dep is None:
+            raise SystemExit(f"{sh['src']} has no depth map: run tools/depth.py {sh['src']} first")
+        if src.img and 'dolly' in sh:
+            pan = sh.get('pan', [[0, 0], [0, 0]]); sway = (7 * np.sin(t * 1.9 + i), 6 * np.sin(t * 2.6 + 2 * i))      # a hand-held camera is never quite still
+            im = dolly(im, src.dep, lerp(sh['dolly'], e, 0), [pan[0][c] + (pan[1][c] - pan[0][c]) * e + sway[c] for c in (0, 1)], lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5), wmask(sh, src, i, t))
         else:
             im = fit(im, lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5), sh.get('flip'), lerp(sh.get('shift'), e, 0))
         im = cv2.addWeighted(im, 1.45, cv2.GaussianBlur(im, (0, 0), 1.6), -.45, 0).astype('f4')      # gives back crispness lost in upscaling

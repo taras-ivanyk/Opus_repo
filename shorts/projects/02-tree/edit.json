@@ -26,7 +26,7 @@
   {
    "src": "A.mp4",
    "in": 0.0,
-   "from": 0.0,
+   "from": 0,
    "to": 2.75,
    "sound_db": -20
   },
@@ -36,8 +36,8 @@
    "from": 2.75,
    "to": 6.125,
    "shift": [
-    230,
-    200
+    340,
+    330
    ],
    "sound_db": -22
   },
@@ -59,156 +59,208 @@
    "src": "B.mp4",
    "in": 0.0,
    "from": 14.0,
-   "to": 17.333,
+   "to": 15.4167,
+   "speed": 0.3,
+   "sound_db": null
+  },
+  {
+   "src": "B.mp4",
+   "in": 0.42,
+   "from": 15.4167,
+   "to": 17.3333,
+   "speed": 1.45,
    "sound_db": -22
   },
   {
    "src": "B.mp4",
    "in": 3.42,
-   "from": 17.333,
-   "to": 20.458,
+   "from": 17.3333,
+   "to": 19.0833,
+   "speed": 0.5,
+   "zoom": 1.35,
+   "px": 0.75,
+   "py": 0.0,
+   "sound_db": null
+  },
+  {
+   "src": "B.mp4",
+   "in": 4.295,
+   "from": 19.0833,
+   "to": 20.4583,
+   "speed": 1.0,
+   "zoom": 1.35,
+   "px": 0.75,
+   "py": 0.0,
    "sound_db": -14
   },
   {
    "src": "B.mp4",
    "in": 6.62,
-   "from": 20.458,
+   "from": 20.4583,
    "to": 24.0,
    "speed": 0.82,
    "sound_db": -20
   },
   {
-   "src": "B.mp4",
-   "in": 9.62,
+   "src": "twigs2_21.png",
+   "in": 0,
    "from": 24.0,
-   "to": 26.667,
-   "speed": 0.95,
-   "sound_db": null,
-   "shift": [
-    330,
-    300
-   ]
+   "to": 26.6667,
+   "dolly": [
+    0.02,
+    0.16
+   ],
+   "pan": [
+    [
+     -26,
+     10
+    ],
+    [
+     26,
+     -10
+    ]
+   ],
+   "sound_db": null
   },
   {
-   "src": "A.mp4",
-   "in": 9.6,
-   "from": 26.667,
-   "to": 29.75,
-   "speed": 1.5,
-   "reverse": true,
-   "grade": [
-    {
-     "name": "cold",
-     "k": [
-      0.0,
-      0.8
-     ]
-    }
-   ]
+   "src": "straw.mp4",
+   "in": 0,
+   "from": 26.6667,
+   "to": 31.5417,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "py": 0.45,
+   "sound_db": null
   },
   {
-   "src": "B.mp4",
-   "in": 1.4,
-   "from": 29.75,
-   "to": 31.542,
-   "grade": [
+   "src": "tall.png",
+   "in": 0,
+   "from": 31.5417,
+   "to": 35.1667,
+   "dolly": [
+    0.13,
+    0.02
+   ],
+   "pan": [
+    [
+     -16,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "py": 0.0,
+   "wind": {
+    "k": 5,
+    "area": [
+     0,
+     0.36,
+     1,
+     1
+    ]
+   },
+   "fx": [
     {
-     "name": "dead",
-     "k": [
-      0.2,
-      1.0
-     ],
-     "from": 29.75,
-     "to": 30.3
+     "name": "fog",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.8
     }
    ],
    "sound_db": null
   },
   {
-   "src": "B.mp4",
-   "in": 6.62,
-   "from": 31.542,
-   "to": 35.167,
-   "speed": 0.75,
-   "flip": true,
-   "zoom": [
-    1.0,
-    1.05
+   "src": "storm2_42.png",
+   "in": 0,
+   "from": 35.1667,
+   "to": 38.0,
+   "dolly": [
+    0,
+    0.15
    ],
-   "shift": [
-    420,
-    420
+   "pan": [
+    [
+     -22,
+     0
+    ],
+    [
+     22,
+     0
+    ]
    ],
-   "grade": [
-    {
-     "name": "warm",
-     "k": 0.5
-    }
-   ],
-   "sound_db": -22
-  },
-  {
-   "src": "A.mp4",
-   "in": 0.1,
-   "from": 35.167,
-   "to": 37.958,
-   "speed": 0.9,
-   "flip": true,
-   "grade": [
-    {
-     "name": "storm",
-     "k": 0.85
-    }
-   ],
-   "sound_db": null
-  },
-  {
-   "src": "A.mp4",
-   "in": 2.85,
-   "from": 37.958,
-   "to": 41.667,
-   "speed": 0.88,
-   "flip": true,
-   "zoom": [
-    1.0,
-    1.14
-   ],
-   "py": 0.25,
-   "shift": [
-    230,
-    160
-   ],
-   "grade": [
-    {
-     "name": "storm",
-     "k": [
-      0.0,
-      0.75
+   "wind": {
+    "k": 15,
+    "area": [
+     [
+      0,
+      0,
+      0.35,
+      1
      ],
-     "from": 38.9,
-     "to": 39.7
-    },
-    {
-     "name": "brown",
-     "k": [
-      0.0,
-      1.0
-     ],
-     "from": 38.0,
-     "to": 39.0,
-     "box": [
-      0.24,
-      0.12,
+     [
       0.76,
-      0.7
+      0.1,
+      1,
+      1
      ]
-    }
-   ],
+    ],
+    "root": 1.0
+   },
    "fx": [
     {
      "name": "rain",
-     "from": 39.3,
-     "fade": 0.5
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.62
+    },
+    {
+     "name": "fog",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.8
+    }
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "dead2.png",
+   "in": 0,
+   "from": 38.0,
+   "to": 41.75,
+   "dolly": [
+    0.02,
+    0.14
+   ],
+   "pan": [
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     -8
+    ]
+   ],
+   "wind": {
+    "k": 8,
+    "root": 1.0
+   },
+   "fx": [
+    {
+     "name": "rain",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.6
+    },
+    {
+     "name": "fog",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.9
     }
    ],
    "sound_db": null
@@ -249,87 +301,81 @@
   },
   {
    "type": "stat",
-   "from": 15.5,
+   "from": 16.1,
    "to": 17.3,
    "l1": "A DRINKING STRAW",
    "l2": "100 m LONG",
    "color": "yellow"
   },
   {
-   "type": "stat",
-   "from": 24.3,
-   "to": 26.65,
-   "l1": "LEAVES ON THE SAME TREE",
-   "l2": "SHRINK",
-   "color": "yellow",
-   "s2": 170
-  },
-  {
    "type": "tag",
-   "from": 24.7,
+   "from": 24.1,
    "to": 26.65,
    "l1": "LOW BRANCH",
-   "x": 300,
-   "at": 1468,
-   "color": "green"
+   "x": 330,
+   "at": 285,
+   "color": "green",
+   "s1": 80
   },
   {
    "type": "tag",
-   "from": 25.1,
+   "from": 25.3,
    "to": 26.65,
    "l1": "TREETOP",
-   "x": 745,
-   "at": 1468,
-   "color": "orange"
+   "x": 775,
+   "at": 285,
+   "color": "orange",
+   "s1": 80
   },
   {
    "type": "stat",
-   "from": 27.9,
-   "to": 29.73,
+   "from": 28.45,
+   "to": 31.5,
    "l1": "WATER THREAD",
    "l2": "SNAPS",
    "color": "red"
   },
   {
    "type": "stat",
-   "from": 31.7,
+   "from": 33.25,
    "to": 35.15,
    "l1": "THE HEIGHT LIMIT",
    "l2": "~130 m",
-   "color": "red"
+   "color": "red",
+   "scrim": 0.26
   },
   {
    "type": "line",
-   "from": 32.4,
+   "from": 32.9,
    "to": 35.15,
-   "at": 690,
+   "at": 540,
    "color": "red"
   }
  ],
  "sfx": [
   {
    "name": "snap",
-   "at": 27.95,
+   "at": 28.45,
    "len": 0.4,
    "db": -6
   },
   {
    "name": "whoosh",
-   "at": 28.0,
+   "at": 28.5,
    "len": 1.4,
    "db": -16
   },
   {
    "name": "boom",
-   "at": 29.75,
+   "at": 28.45,
    "len": 1.2,
-   "db": -8
+   "db": -10
   },
   {
    "name": "rain",
-   "at": 39.2,
-   "len": 2.46,
-   "db": -15
+   "at": 35.2,
+   "len": 6.5,
+   "db": -17
   }
  ]
 }
