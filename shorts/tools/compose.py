@@ -279,8 +279,9 @@ def moves(mx, my, w, h, M, u, t):
                 a = -np.deg2rad(lerp(m['deg'], T, 0)); g = d < 1; c, n = np.cos(a), np.sin(a)
                 mx = np.where(g, cx + (dx * c - dy * n) * r, mx).astype('f4'); my = np.where(g, cy + (dx * n + dy * c) * r * m.get('ratio', 1), my).astype('f4')
             else:
-                k = lerp(m['k'], T, 0); far = m.get('far', 2.6); e = np.clip((far - d) / (far - 1), 0, 1); e = e * e * (3 - 2 * e); r1 = max(.02, 1 - k)            # rock at distance r1 comes from distance 1
-                f = np.where(d < r1, 1 / r1, 1 + (1 / np.maximum(d, 1e-3)) * (1 - r1) * e); mx = (cx + (mx - cx) * f).astype('f4'); my = (cy + (my - cy) * f).astype('f4')
+                k = lerp(m['k'], T, 0); far = m.get('far', 2.6); r1 = max(.02, 1 - k); L = far - r1; j = np.clip((d - r1) / L, 0, 1)            # what was at distance 1 is now at r1, nothing moves beyond far
+                avg = (far - 1) / L; b0 = min(1, avg * .8); src = 1 + L * (b0 * j + (3 * avg - 2 * b0 - 1) * j ** 2 + (b0 + 1 - 2 * avg) * j ** 3)                       # a smooth curve, it never runs backwards
+                f = np.where(d < r1, 1 / r1, np.where(d < far, src / np.maximum(d, 1e-3), 1)); mx = (cx + (mx - cx) * f).astype('f4'); my = (cy + (my - cy) * f).astype('f4')
         elif q == 'squash':
             k = lerp(m['k'], T, 0); p, b, cx = m['peak'] * h, m['base'] * h, m['x'] * w; y = (b - my) / (b - p); g = np.clip(y, 0, None); up = np.clip(1.6 - g * .6, 0, 1)
             s1 = np.where(g <= 1 - k, g / (1 - k), 1 + (g - (1 - k)) * 1.0); wide = 1 + m.get('wide', .4) * k / .4 * np.clip(1 - g / (1 - k), 0, 1) ** 1.5 * (y > -.6) * np.clip(1 + y / .6, 0, 1)
@@ -399,7 +400,7 @@ def wmask(sh, src, i, t):
     return ox * _wm[i], oy * _wm[i]
 
 
-PIC = 11                                                    # raise this number when the drawing code changes: finished shots are then made again
+PIC = 12                                                    # raise this number when the drawing code changes: finished shots are then made again
 
 
 def shot_key(P, E, i, caps):

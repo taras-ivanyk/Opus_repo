@@ -1,0 +1,42 @@
+{
+ "title": "You Can't Dig Through the Earth",
+ "description": "Why can't you dig a hole through the Earth? Because deep down, the rock closes it again.\n\nThe deepest hole ever drilled is the Kola Superdeep Borehole in Russia: 12,262 metres after about twenty years of work. That is a tenth of one percent of the way through. The team expected about 100 °C at that depth and found 180 °C. The rock went soft and kept closing the hole. At the centre it is about as hot as the surface of the Sun, under roughly 3.6 million atmospheres.\n\nIf a hole could exist, falling through it would take about 38 minutes (A. Klotz, The gravity tunnel in a non-uniform Earth, 2015).\n\nThe pictures are AI-generated photos, edited and animated. The Earth and the Sun are real NASA footage, lava and molten steel are real footage from Pexels.\n\nMusic: \"Bass Walker\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #earth #geology",
+ "tags": [
+  "science",
+  "science explained",
+  "Earth",
+  "deepest hole",
+  "Kola borehole",
+  "geology",
+  "physics",
+  "drilling"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "The fall takes about forty minutes",
+   "source": "Klotz, arXiv 1308.1342: 38 min with the real density of the Earth, 42 min for uniform density"
+  },
+  {
+   "claim": "The Kola borehole is 12,262 m deep and took about twenty years",
+   "source": "en.wikipedia.org/wiki/Kola_Superdeep_Borehole: drilling 1970-1989"
+  },
+  {
+   "claim": "The Earth is almost 13,000 km across; 12 km is a tenth of one percent",
+   "source": "mean diameter 12,742 km; 12.262 / 12,742 = 0.096 %"
+  },
+  {
+   "claim": "They expected 100 degrees and got 180",
+   "source": "same source: 180 C instead of 100 C"
+  },
+  {
+   "claim": "The rock went soft and closed the hole",
+   "source": "same source: rock became plastic at that temperature, further drilling was unfeasible"
+  },
+  {
+   "claim": "The centre is as hot as the surface of the Sun, over 3.5 million atmospheres",
+   "source": "inner core about 5,200-5,700 C, 364 GPa = 3.6 million atm; Sun about 5,500 C"
+  }
+ ]
+}

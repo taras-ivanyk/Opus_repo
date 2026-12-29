@@ -1,0 +1,555 @@
+{
+ "title": "You Can't Dig Through the Earth",
+ "highlight": [
+  "hole",
+  "forty",
+  "deepest",
+  "twelve",
+  "twenty",
+  "thirteen",
+  "tenth",
+  "hundred",
+  "eighty",
+  "soft",
+  "closing",
+  "worse",
+  "Sun",
+  "million",
+  "closed"
+ ],
+ "music": {
+  "file": "../../.cache/music/04.mp3",
+  "start": 0,
+  "db": -13
+ },
+ "shots": [
+  {
+   "src": "d1.png",
+   "in": 0,
+   "from": 0.0,
+   "to": 1.9583,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.09
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "zoom": 1.13,
+   "py": 0.0,
+   "wind": {
+    "k": 5,
+    "area": [
+     [
+      0,
+      0.55,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "src": "d2b.png",
+   "in": 0,
+   "from": 1.9583,
+   "to": 5.6667,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.42
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ],
+   "move": [
+    {
+     "type": "spin",
+     "c": [
+      0.5,
+      0.5
+     ],
+     "r": 1.4,
+     "deg": [
+      0,
+      16
+     ],
+     "ease": "line"
+    }
+   ]
+  },
+  {
+   "src": "rig.png",
+   "in": 0,
+   "from": 5.6667,
+   "to": 8.5833,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.13
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "fx": [
+    {
+     "name": "snow",
+     "from": -1,
+     "fade": 0.01,
+     "k": 1
+    }
+   ]
+  },
+  {
+   "src": "d3.png",
+   "in": 0,
+   "from": 8.5833,
+   "to": 11.5833,
+   "sound_db": null,
+   "dolly": [
+    0.13,
+    0.02
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ],
+   "fx": [
+    {
+     "name": "snow",
+     "from": -1,
+     "fade": 0.01,
+     "k": 1
+    }
+   ]
+  },
+  {
+   "src": "globe.mp4",
+   "in": 0,
+   "from": 11.5833,
+   "to": 15.0833,
+   "sound_db": null
+  },
+  {
+   "src": "d4.png",
+   "in": 0,
+   "from": 15.0833,
+   "to": 17.0417,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.2
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "gauge.mp4",
+   "in": 0,
+   "from": 17.0417,
+   "to": 20.4583,
+   "sound_db": null,
+   "fx": [
+    {
+     "name": "fog",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.6
+    }
+   ],
+   "zoom": [
+    1.0,
+    1.09
+   ],
+   "px": 0.5,
+   "py": 0.42
+  },
+  {
+   "src": "d5.png",
+   "in": 0,
+   "from": 20.4583,
+   "to": 22.4167,
+   "sound_db": null,
+   "dolly": [
+    0.13,
+    0.02
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ],
+   "fx": [
+    {
+     "name": "embers",
+     "from": -1,
+     "fade": 0.01,
+     "k": 1
+    }
+   ]
+  },
+  {
+   "src": "d12.png",
+   "in": 0,
+   "from": 22.4167,
+   "to": 25.0833,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.06
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "fx": [
+    {
+     "name": "dust",
+     "from": -1,
+     "fade": 0.01,
+     "k": 0.8
+    }
+   ],
+   "move": [
+    {
+     "type": "close",
+     "c": [
+      0.5,
+      0.5
+     ],
+     "r": 0.25,
+     "k": [
+      0,
+      0.66
+     ]
+    }
+   ]
+  },
+  {
+   "src": "d8.png",
+   "in": 0,
+   "from": 25.0833,
+   "to": 26.5,
+   "sound_db": null,
+   "dolly": [
+    0.13,
+    0.02
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ],
+   "fx": [
+    {
+     "name": "embers",
+     "from": -1,
+     "fade": 0.01,
+     "k": 1
+    }
+   ]
+  },
+  {
+   "src": "steel.mp4",
+   "in": 0.2,
+   "from": 26.5,
+   "to": 27.8333,
+   "sound_db": null,
+   "px": [
+    0.676,
+    0.676
+   ]
+  },
+  {
+   "src": "d9b.png",
+   "in": 0,
+   "from": 27.8333,
+   "to": 29.7083,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.25
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "fx": [
+    {
+     "name": "embers",
+     "from": -1,
+     "fade": 0.01,
+     "k": 1
+    }
+   ]
+  },
+  {
+   "src": "sun.mp4",
+   "in": 0,
+   "from": 29.7083,
+   "to": 31.5,
+   "sound_db": null,
+   "px": 0.529
+  },
+  {
+   "src": "lava.mp4",
+   "in": 0.2,
+   "from": 31.5,
+   "to": 33.6667,
+   "sound_db": null,
+   "px": [
+    0.324,
+    0.441
+   ]
+  },
+  {
+   "src": "d11.png",
+   "in": 0,
+   "from": 33.6667,
+   "to": 35.5833,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.16
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ],
+   "fx": [
+    {
+     "name": "embers",
+     "from": -1,
+     "fade": 0.01,
+     "k": 1
+    }
+   ],
+   "move": [
+    {
+     "type": "close",
+     "c": [
+      0.53,
+      0.475
+     ],
+     "r": 0.115,
+     "k": [
+      0,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "src": "closing.mp4",
+   "in": 0,
+   "from": 35.5833,
+   "to": 39.0,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "px": 0.52,
+   "py": 0.5
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 1.92,
+   "l1": "YOU CAN'T DIG",
+   "l2": "THROUGH THE EARTH",
+   "color": "yellow",
+   "s2": 135
+  },
+  {
+   "type": "stat",
+   "from": 4.74,
+   "to": 5.62,
+   "l1": "FALL TIME",
+   "l2": "40 MIN",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 8.7,
+   "to": 11.55,
+   "l1": "DEEPEST HOLE EVER",
+   "l2": "12 km",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 13.2,
+   "to": 15.05,
+   "l1": "EARTH, SIDE TO SIDE",
+   "l2": "12,742 km",
+   "color": "blue",
+   "s2": 165
+  },
+  {
+   "type": "line",
+   "from": 12.3,
+   "to": 15.05,
+   "l1": "",
+   "l2": "",
+   "color": "blue",
+   "at": 950
+  },
+  {
+   "type": "stat",
+   "from": 15.7,
+   "to": 17.0,
+   "l1": "THAT IS ONLY",
+   "l2": "0.1%",
+   "color": "red"
+  },
+  {
+   "type": "stat",
+   "from": 19.05,
+   "to": 20.35,
+   "l1": "THEY EXPECTED",
+   "l2": "100 \u00b0C",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 21.1,
+   "to": 22.35,
+   "l1": "THEY GOT",
+   "l2": "180 \u00b0C",
+   "color": "red"
+  },
+  {
+   "type": "stat",
+   "from": 29.9,
+   "to": 31.45,
+   "l1": "CENTRE OF THE EARTH",
+   "l2": "5,500 \u00b0C",
+   "color": "red",
+   "s2": 170
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whoosh",
+   "at": 2.0,
+   "len": 3.4,
+   "db": -14
+  },
+  {
+   "name": "wind",
+   "at": 5.67,
+   "len": 5.93,
+   "db": -14
+  },
+  {
+   "name": "boom",
+   "at": 22.6,
+   "len": 2.2,
+   "db": -10
+  },
+  {
+   "name": "rocks",
+   "at": 22.45,
+   "len": 2.6,
+   "db": -11
+  },
+  {
+   "name": "boom",
+   "at": 33.7,
+   "len": 1.2,
+   "db": -10
+  },
+  {
+   "name": "rocks",
+   "at": 35.9,
+   "len": 2.6,
+   "db": -11
+  },
+  {
+   "name": "boom",
+   "at": 36.2,
+   "len": 2.2,
+   "db": -12
+  }
+ ],
+ "shake": [
+  {
+   "at": 22.6,
+   "k": 7,
+   "len": 2.0
+  },
+  {
+   "at": 36.0,
+   "k": 5,
+   "len": 2.2
+  }
+ ],
+ "cap_at": {}
+}
