@@ -6,7 +6,7 @@
    "title": "You Can't Build a Giant Ant",
    "status": "making",
    "note": "Ant scaled to an elephant; every fix turns it into an elephant. Needs AI shots.",
-   "since": "2026-12-29T05:50Z"
+   "since": "2026-12-29T11:25Z"
   },
   {
    "id": "02",
@@ -19,7 +19,7 @@
    "title": "You Can't Build a Balloon Full of Nothing",
    "status": "making",
    "note": "Vacuum airship; the shell always buckles. NASA vacuum chamber, balloon launches, crushed can.",
-   "since": "2026-12-29T05:50Z"
+   "since": "2026-12-29T11:25Z"
   },
   {
    "id": "04",
@@ -30,30 +30,28 @@
   {
    "id": "05",
    "title": "You Can't Hang a Rope From Space",
-   "status": "making",
-   "note": "Space elevator; steel cable wider than the solar system. ISS and rocket footage.",
-   "since": "2026-12-29T05:50Z"
+   "status": "scheduled",
+   "note": "2027-01-02 09:20"
   },
   {
    "id": "06",
    "title": "You Can't Flap Your Way Off the Ground",
    "status": "making",
    "note": "Daedalus 88: you become the engine. NASA Dryden photos, early flyers.",
-   "since": "2026-12-29T05:50Z"
+   "since": "2026-12-29T11:25Z"
   },
   {
    "id": "07",
    "title": "You Can't Build a Wheel That Spins Forever",
    "status": "making",
    "note": "Overbalanced wheel. Needs a photoreal wheel.",
-   "since": "2026-12-29T05:50Z"
+   "since": "2026-12-29T11:25Z"
   },
   {
    "id": "08",
    "title": "You Can't Light a Fire With Moonlight",
-   "status": "making",
-   "note": "A lens cannot outshine its source. NASA Moon footage, magnifying glass.",
-   "since": "2026-12-29T05:50Z"
+   "status": "scheduled",
+   "note": "2027-01-03 09:20"
   },
   {
    "id": "09",

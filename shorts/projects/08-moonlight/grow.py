@@ -22,7 +22,7 @@ nz=np.random.default_rng(9).normal(0,1.7,(H,W,1));SKY=row+gls+nz
 for _ in range(230):
     a_,b_=rn.uniform(.03,.97),rn.uniform(.02,.66);SKY=SKY+np.exp(-((xx-a_*W)**2+(yy-b_*H)**2)/2.2)[...,None]*rn.random()**3*170
 k_=np.clip((.70*H-yy)/60,0,1)*np.clip((dm-MR-3)/10,0,1);P=P*(1-k_[...,None])+SKY*k_[...,None]
-df=abs(cv2.GaussianBlur(f,(0,0),.7)-cv2.GaussianBlur(P,(0,0),2)).max(2);al=np.clip((df-13)/22,0,1);inside=np.hypot(xx-CX,yy-CY)<R*1.0;al=np.where(inside,1,al)*cv2.GaussianBlur(reg.astype('f4'),(0,0),2);al*=np.clip((GY-Y)/.004,0,1)
+df=abs(cv2.GaussianBlur(f,(0,0),.7)-cv2.GaussianBlur(P,(0,0),2)).max(2);al=np.clip((df-13)/22,0,1);inside=np.hypot(xx-CX,yy-CY)<R*.95;al=np.where(inside,1,al)*cv2.GaussianBlur(reg.astype('f4'),(0,0),2);al*=np.clip((GY-Y)/.004,0,1)
 tr=np.zeros((H,W),'u1');cv2.fillPoly(tr,[np.int32([(x*W,y*H) for x,y in((.10,.770),(.16,.7535),(.205,.7505),(.279,.7505),(.285,.7665),(.306,.769),(.345,.785),(.352,.774),(.40,.775),(.418,.79),(.465,.79),(.465,.832),(.10,.832))])],1);cv2.fillPoly(tr,[np.int32([(x*W,y*H) for x,y in((.60,.795),(.642,.768),(.690,.7665),(.693,.7485),(.76,.7465),(.88,.7545),(.888,.80),(.905,.80),(.905,.832),(.60,.832))])],1);T_=cv2.GaussianBlur(cv2.erode(tr,np.ones((3,3),'u1')).astype('f4'),(0,0),1.2)*np.clip((df-9)/14+(Y>.80),0,1);T_=cv2.morphologyEx(T_,cv2.MORPH_CLOSE,np.ones((9,9)))[...,None]
 lay=np.dstack([f*al[...,None],al]).astype('f4');ax,ay=CX,GY*H
 ez=lambda u:(lambda v:v*v*(3-2*v))(np.clip(u,0,1))
