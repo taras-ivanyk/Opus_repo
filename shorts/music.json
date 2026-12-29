@@ -1,0 +1,95 @@
+{
+ "about": "Jazz by Kevin MacLeod (incompetech.com), CC BY 4.0. Free for monetised videos, but the credit text MUST be in the video description: the tracks are registered in Content ID. More jazz: https://incompetech.com/music/royalty-free/pieces.json (genre 11).",
+ "tracks": {
+  "01": {
+   "title": "Local Forecast - Elevator",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast%20-%20Elevator.mp3",
+   "start": 0,
+   "mood": "dry, comic elevator bossa; absurd experiments",
+   "licence": "CC BY 4.0",
+   "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "02": {
+   "title": "Cool Vibes",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cool%20Vibes.mp3",
+   "start": 0,
+   "mood": "calm vibraphone; nature, slow wonder",
+   "licence": "CC BY 4.0",
+   "credit": "\"Cool Vibes\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "03": {
+   "title": "Airport Lounge",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Airport%20Lounge.mp3",
+   "start": 0,
+   "mood": "light lounge; everyday objects going wrong",
+   "licence": "CC BY 4.0",
+   "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "04": {
+   "title": "Bass Walker",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bass%20Walker.mp3",
+   "start": 0,
+   "mood": "walking bass, sneaky; digging, descending",
+   "licence": "CC BY 4.0",
+   "credit": "\"Bass Walker\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "05": {
+   "title": "Walking Along",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Walking%20Along.mp3",
+   "start": 0,
+   "mood": "easy stroll; space with a smile",
+   "licence": "CC BY 4.0",
+   "credit": "\"Walking Along\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "06": {
+   "title": "Sidewalk Shade",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sidewalk%20Shade.mp3",
+   "start": 0,
+   "mood": "warm swing; human effort",
+   "licence": "CC BY 4.0",
+   "credit": "\"Sidewalk Shade\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "07": {
+   "title": "George Street Shuffle",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/George%20Street%20Shuffle.mp3",
+   "start": 0,
+   "mood": "quick shuffle; machines, inventions",
+   "licence": "CC BY 4.0",
+   "credit": "\"George Street Shuffle\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "08": {
+   "title": "Night on the Docks - Sax",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20on%20the%20Docks%20-%20Sax.mp3",
+   "start": 12.8,
+   "mood": "slow night sax; Moon, dark scenes",
+   "licence": "CC BY 4.0",
+   "credit": "\"Night on the Docks - Sax\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "09": {
+   "title": "Hard Boiled",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hard%20Boiled.mp3",
+   "start": 0,
+   "mood": "noir, heavy; mountains, crushing forces",
+   "licence": "CC BY 4.0",
+   "credit": "\"Hard Boiled\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "10": {
+   "title": "Off to Osaka",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Off%20to%20Osaka.mp3",
+   "start": 0,
+   "mood": "bright, curious; flight, travel",
+   "licence": "CC BY 4.0",
+   "credit": "\"Off to Osaka\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  }
+ }
+}

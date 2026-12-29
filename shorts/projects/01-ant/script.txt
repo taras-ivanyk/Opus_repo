@@ -1,0 +1,17 @@
+You can't build an ant the size of an elephant.|0.2
+Make an ant a thousand times longer,
+and its legs get a million times stronger.
+But its body gets a billion times heavier.|0.12
+Every leg now carries a thousand times more stress.
+They snap.|0.35
+Fix one. Thicker legs.|0.15
+Now it stands. But it's suffocating.
+Ants have no lungs. Air just seeps in through tiny holes in their sides.
+At this size, that's hopelessly slow.|0.3
+Fix two. Lungs, and blood that carries oxygen.|0.15
+Now it breathes. But it's cooking itself.
+A big body makes far more heat than its skin can lose.|0.3
+Fix three. Huge, thin ears, that work like radiators.|0.3
+So: thick legs. Lungs. Giant ears.|0.4
+You didn't build a giant ant.|0.3
+You built an elephant.|0.9

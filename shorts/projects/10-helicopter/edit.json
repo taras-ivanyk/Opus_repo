@@ -1,0 +1,395 @@
+{
+ "title": "You Can't Fly a Helicopter to Space",
+ "highlight": [
+  "space",
+  "closer",
+  "climbed",
+  "twelve",
+  "thousand",
+  "airliners",
+  "minus",
+  "sixty",
+  "engine",
+  "died",
+  "down",
+  "quarter",
+  "heavy",
+  "sound",
+  "two",
+  "million",
+  "thinner",
+  "rocket",
+  "Mars",
+  "no",
+  "landed"
+ ],
+ "music": {
+  "file": "../../.cache/music/10.mp3",
+  "start": 0,
+  "db": -13
+ },
+ "shots": [
+  {
+   "src": "sky.mp4",
+   "in": 0.22,
+   "from": 0,
+   "to": 2.375,
+   "speed": 0.98,
+   "px": [
+    0.493,
+    0.5
+   ],
+   "sound_db": -16
+  },
+  {
+   "src": "cliff.mp4",
+   "in": 0.2,
+   "from": 2.375,
+   "to": 4.875,
+   "speed": 1.0,
+   "px": [
+    0.486,
+    0.456
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "climb.mp4",
+   "in": 0.1,
+   "from": 4.875,
+   "to": 6.625,
+   "speed": 1.0,
+   "px": [
+    0.427,
+    0.5
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "blade.mp4",
+   "in": 0.1,
+   "from": 6.625,
+   "to": 8.9167,
+   "speed": 1.0,
+   "px": [
+    0.486,
+    0.486
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "mist.mp4",
+   "in": 1.08,
+   "from": 8.9167,
+   "to": 10.4167,
+   "speed": 1.0,
+   "px": [
+    0.464,
+    0.405
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "cloud.mp4",
+   "in": 0.02,
+   "from": 10.4167,
+   "to": 14.0,
+   "speed": 0.52,
+   "px": [
+    0.676,
+    0.573
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "snow.mp4",
+   "in": 0.0,
+   "from": 14.0,
+   "to": 17.4583,
+   "speed": 0.98,
+   "px": [
+    0.383,
+    0.398
+   ],
+   "sound_db": null,
+   "grade": [
+    {
+     "name": "cold",
+     "k": [
+      0.4,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "src": "down.mp4",
+   "in": 0.2,
+   "from": 17.4583,
+   "to": 19.4167,
+   "speed": 1.0,
+   "px": [
+    0.5,
+    0.478
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "land.mp4",
+   "in": 0.9,
+   "from": 19.4167,
+   "to": 20.875,
+   "speed": 1.0,
+   "px": [
+    0.566,
+    0.573
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "pines.mp4",
+   "in": 0.7,
+   "from": 20.875,
+   "to": 22.375,
+   "speed": 1.0,
+   "px": [
+    0.252,
+    0.222
+   ],
+   "sound_db": null,
+   "zoom": 1.35,
+   "py": 1.0
+  },
+  {
+   "src": "storm.mp4",
+   "in": 0.02,
+   "from": 22.375,
+   "to": 25.0833,
+   "speed": 0.76,
+   "px": [
+    0.354,
+    0.354
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "vista.mp4",
+   "in": 0.02,
+   "from": 25.0833,
+   "to": 28.4167,
+   "speed": 0.52,
+   "px": [
+    0.383,
+    0.573
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "blade.mp4",
+   "in": 2.45,
+   "from": 28.4167,
+   "to": 30.3333,
+   "speed": 1.0,
+   "px": [
+    0.486,
+    0.478
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "lift.mp4",
+   "in": 0.1,
+   "from": 30.3333,
+   "to": 33.0,
+   "speed": 1.0,
+   "px": [
+    0.625,
+    0.646
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "limb.mp4",
+   "in": 0.1,
+   "from": 33.0,
+   "to": 36.9583,
+   "speed": 1.0,
+   "px": [
+    0.5,
+    0.5
+   ],
+   "shift": [
+    300,
+    240
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "iss.mp4",
+   "in": 0.1,
+   "from": 36.9583,
+   "to": 39.875,
+   "speed": 1.0,
+   "px": [
+    0.529,
+    0.529
+   ],
+   "sound_db": null,
+   "zoom": 1.09
+  },
+  {
+   "src": "fire.mp4",
+   "in": 1.62,
+   "from": 39.875,
+   "to": 41.9583,
+   "speed": 1.0,
+   "px": [
+    0.456,
+    0.456
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "rocket.mp4",
+   "in": 1.62,
+   "from": 41.9583,
+   "to": 43.375,
+   "speed": 1.0,
+   "px": [
+    0.412,
+    0.412
+   ],
+   "sound_db": null
+  },
+  {
+   "src": "ing.mp4",
+   "in": 0.15,
+   "from": 43.375,
+   "to": 46.0,
+   "speed": 1.05,
+   "px": [
+    0.478,
+    0.478
+   ],
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.34,
+   "l1": "YOU CAN'T FLY THIS",
+   "l2": "TO SPACE",
+   "color": "yellow",
+   "s1": 150,
+   "s2": 230,
+   "y": 300
+  },
+  {
+   "type": "stat",
+   "from": 3.3,
+   "to": 6.55,
+   "l1": "THE RECORD: SET IN",
+   "l2": "1972",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 10.9,
+   "to": 13.9,
+   "l1": "HIGHEST HELICOPTER FLIGHT",
+   "l2": "12,442 m",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 14.5,
+   "to": 16.0,
+   "l1": "OUTSIDE",
+   "l2": "-63 \u00b0C",
+   "color": "blue"
+  },
+  {
+   "type": "stat",
+   "from": 16.2,
+   "to": 17.42,
+   "l1": "ENGINE",
+   "l2": "DEAD",
+   "color": "red"
+  },
+  {
+   "type": "stat",
+   "from": 26.2,
+   "to": 28.35,
+   "l1": "AIR LEFT UP THERE",
+   "l2": "1/4",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 29.3,
+   "to": 30.28,
+   "l1": "BIGGER BLADES",
+   "l2": "TOO HEAVY",
+   "color": "red",
+   "s2": 170
+  },
+  {
+   "type": "stat",
+   "from": 31.4,
+   "to": 32.94,
+   "l1": "FASTER BLADES",
+   "l2": "SOUND BARRIER",
+   "color": "red",
+   "s2": 150
+  },
+  {
+   "type": "stat",
+   "from": 34.4,
+   "to": 36.92,
+   "l1": "AIR AT THE EDGE OF SPACE",
+   "l2": "2,000,000x THINNER",
+   "color": "blue",
+   "s2": 130
+  },
+  {
+   "type": "stat",
+   "from": 43.7,
+   "to": 45.9,
+   "l1": "REAL VIDEO FROM",
+   "l2": "MARS",
+   "color": "orange"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "boom",
+   "at": 16.2,
+   "len": 1.2,
+   "db": -9
+  },
+  {
+   "name": "whoosh",
+   "at": 17.5,
+   "len": 1.5,
+   "db": -18
+  },
+  {
+   "name": "boom",
+   "at": 39.95,
+   "len": 1.6,
+   "db": -7
+  },
+  {
+   "name": "whoosh",
+   "at": 40.0,
+   "len": 3.2,
+   "db": -13
+  }
+ ]
+}

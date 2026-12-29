@@ -1,0 +1,37 @@
+# Shorts
+
+Makes vertical science videos "You can't build X" and checks them before publishing. Claude runs it with the skill `daily-short`; `short-reviewer` judges every video, `short-improver` repairs it.
+
+```
+setup.sh            tools, voice model, fonts, jazz (30 s)
+tools/tts.py        script.txt  -> voice.wav, seg.json
+tools/nasa.py       real 4K footage, public domain
+tools/photo.py      photorealistic pictures on the CPU (tools/photo_setup.sh first)
+tools/compose.py    edit.json   -> final.mp4, or previews with --stills
+tools/qa.py         technical check and frames for the reviewer
+topics.json  music.json  lessons.md
+projects/           script, edit and sources of every video    work/  files, not in git
+```
+
+## Project files
+
+`script.txt`: one phrase per line, `text|pause`. `meta.json`: `title`, `description`, `tags`, `category`, `ai`, `facts[{claim, source}]`. `sources.json`: `{"file.mp4": {"licence": "public domain (NASA)", "from": "...", "url": "...", "credit": "only for CC BY"}}`; allowed licences: public domain, CC0, CC BY, Pexels, Pixabay, `AI: model name`, own.
+
+`edit.json`, times in seconds, 24 frames per second:
+
+```json
+{"highlight": ["words shown in yellow"],
+ "music": {"file": "../../.cache/music/10.mp3", "start": 0, "db": -13},
+ "shots": [{"src": "a.mp4", "in": 0.2, "from": 0, "to": 2.33, "speed": 1.0, "px": [0.5, 0.45], "py": 0.5, "zoom": 1.0,
+            "shift": 0, "flip": false, "reverse": false, "sound_db": null,
+            "grade": [{"name": "cold", "k": [0, 1]}], "fx": [{"name": "rain", "from": 39.3}]}],
+ "hud": [{"type": "hook", "from": 0, "to": 2.3, "l1": "YOU CAN'T FLY THIS", "l2": "TO SPACE", "color": "yellow", "s1": 150, "s2": 230, "y": 300}],
+ "sfx": [{"name": "boom", "at": 16.2, "len": 1.2, "db": -9}]}
+```
+
+- Shots follow each other without gaps. `[a, b]` means a slow change from a to b during the shot.
+- A 16:9 source is cut to its middle third. `px` = (centre of the object, 0-1, minus 0.158) / 0.684.
+- `shift` moves the picture down by that many pixels and stretches the sky above it, to make room for text.
+- `speed` below 0.97 adds in-between frames. Below 0.5 it shows.
+- Texts: `hook`, `stat` (small line, big line), `tag` (label at `x`, `at`), `line` (dashed line at `at`). Free zone: 140-1520 px from the top, captions sit at 1330.
+- Grades: cold, warm, storm, dead, brown. Sounds: whoosh, boom, snap, rain.

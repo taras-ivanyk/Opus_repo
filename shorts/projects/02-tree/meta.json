@@ -1,0 +1,38 @@
+{
+ "title": "You Can't Grow a 200-Metre Tree",
+ "description": "Why can't a tree grow 200 metres tall? The trunk could hold itself up. The water can't get there.\n\nA tree has no pump. Its leaves pull water up in thin, unbroken threads, and the higher it goes, the harder gravity pulls back. Past a certain height the threads snap. Researchers put the limit at roughly 122-130 m (Koch et al., The limits to tree height, Nature, 2004). The tallest living tree, Hyperion, is about 116 m.\n\nThe visuals are AI-generated and edited.\n\nMusic: \"Cool Vibes\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #trees",
+ "tags": [
+  "science",
+  "trees",
+  "tallest tree",
+  "redwood",
+  "biology",
+  "physics",
+  "how trees drink",
+  "science explained"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "The tallest living tree is about 116 m",
+   "source": "Hyperion, coast redwood, 115.9-116.1 m (measured 2006-2019)"
+  },
+  {
+   "claim": "The limit is around 130 m",
+   "source": "Koch, Sillett, Jennings, Davis: The limits to tree height, Nature 428, 851-854 (2004): 122-130 m"
+  },
+  {
+   "claim": "Leaves pull water up in unbroken threads, no pump",
+   "source": "cohesion-tension theory, same paper"
+  },
+  {
+   "claim": "Leaves at the top shrink to scales",
+   "source": "same paper: leaf shape changes with height because of water stress"
+  },
+  {
+   "claim": "The trunk is not the limit",
+   "source": "self-buckling height (Greenhill) for a trunk 5 m thick of green wood is over 200 m"
+  }
+ ]
+}

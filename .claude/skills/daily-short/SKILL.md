@@ -1,0 +1,69 @@
+---
+name: daily-short
+description: Make, review and schedule one YouTube Short "You can't build X" from start to finish without questions. Use for the daily scheduled run or when the owner asks for the next video.
+---
+
+# One Short per day
+
+Result of a run: one video passed the review and is scheduled for the next free slot. Or nothing is published, and the report says why. Never publish to fill a slot.
+
+The scheduled prompt gives you the publishing data (accounts, slot, time zone, permission). Without that data make the video, but do not publish. Work from the repo root, on the branch named in the prompt. Be economical: few large images, short outputs, no work that the result does not need.
+
+## 0. Is there anything to do?
+
+1. Look at the scheduled posts of the next 36 hours (Metricool `getScheduledPosts`, Buffer `list_posts`). If the next slot already has a video, stop: one line of report.
+2. Look at the last published post. If it failed, schedule the same file for the next slot and stop.
+3. `shorts/topics.json`: if a topic is `ready` or half done, continue with it.
+
+## 1. Prepare
+
+`shorts/setup.sh`, then read `shorts/lessons.md` and `shorts/README.md`. Commands run from `shorts/` with `.cache/venv/bin/python`. Project folder: `shorts/work/NN-name`.
+
+## 2. Topic and script
+
+Take the first `todo` topic whose pictures you can really get. When fewer than 3 `todo` topics are left, turn two ideas into topics: check the facts first.
+
+Script in `script.txt`, 75-105 words, 30-46 seconds, English:
+- line 1 says what is impossible;
+- every fix creates the next problem;
+- one number per sentence, written as words;
+- the last line turns the idea around in at most eight words. Nothing after it.
+- No "did you know", no questions to the viewer, no request to subscribe, no religion.
+
+Every number gets a source in `meta.json` → `facts` (search the web, two sources for the risky ones). `tools/tts.py PROJECT` makes the voice and prints the seconds.
+
+## 3. Pictures
+
+Write a shot list before looking for anything: for every 2-4 seconds, what a stranger must see. Then go down this list, for each shot separately:
+
+1. **Real footage.** `tools/nasa.py` (space, Earth, aircraft, rockets, Moon, Mars, labs). Search, `sheet`, `cut`.
+2. **AI video**, if a connector for it is available in this session (Canva `create-video`, Hugging Face Spaces, Kaggle). Free quotas are small: keep them for the shots nothing else can give. Never buy anything.
+3. **Photo.** `tools/photo.py`: any realistic picture, no quota, slow start (5 minutes of set-up). Give it slow movement (`zoom`, `px`) and at most 3 seconds.
+
+No 3D models and no drawings. No faces, logos, children. Note the origin of every file in `sources.json`.
+
+## 4. Edit and check
+
+1. `edit.json` (format in the README), music from `music.json` that fits the mood and was not used in the last three videos.
+2. `compose.py PROJECT --stills ...` at one moment per shot; look at the pictures, correct.
+3. `compose.py PROJECT` in the background, then `qa.py PROJECT`. Errors are fixed before the review.
+4. Agent `short-reviewer` with the project folder only, no opinion of yours. If that agent type is missing, give a general-purpose agent the text of `.claude/agents/short-reviewer.md`.
+5. Verdict `fix`: agent `short-improver` with the reviewer's JSON, then a new review by a fresh reviewer. Three rounds at most.
+6. Verdict `reject`, or blockers after round three: publish nothing, put the reason into `topics.json`.
+
+## 5. Publish
+
+Only after `publish` from the reviewer. The permission in the prompt covers exactly this: scheduling this one video on this one channel.
+
+1. Public link to the file: Canva `create-upload-url` → POST the file → `read-design` with `open_transaction` → new page 1080x1920 → `add_video` full frame → commit → `export-design` mp4 `vertical_1080p`, only that page. Check the export with `ffprobe`: 1080x1920, sound, same length.
+2. Metricool `createScheduledPost`: `autoPublish` true, type `short`, `privacy` public, `madeForKids` false, `isAiGeneratedContent` = `ai` from `meta.json`, text = the whole description with the music credit. If Metricool refuses (20 posts a month on the free plan), use Buffer: `upload_asset` with the static Metricool or Canva link, `create_post` with `customScheduled`, `isAiGenerated`, `categoryId` "27".
+3. Read the post back and compare title, time, privacy and music credit.
+4. Never delete or change posts that you did not create in this run.
+
+## 6. Finish
+
+1. `topics.json`: status `scheduled` with date and time; copy `script.txt`, `edit.json`, `meta.json`, `sources.json` to `shorts/projects/NN-name/`. No videos in git, nothing about the owner, no account ids.
+2. Commit and push to the same branch.
+3. Report to the owner in Ukrainian, at most five lines: what is scheduled and when, how yesterday's video did (views from Metricool analytics, only if there are numbers), what did not work. No praise.
+
+Once a week (Monday): compare views of all published videos, write one lesson about what the best one did differently.

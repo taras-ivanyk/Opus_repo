@@ -1,0 +1,369 @@
+#!/usr/bin/env python3
+"""Assemble a vertical Short from footage, narration, licensed music and captions.
+
+  compose.py PROJECT                 -> PROJECT/final.mp4 + PROJECT/sheet.jpg
+  compose.py PROJECT --stills 1,5.5  -> PROJECT/still_01.0.jpg ... (fast preview)
+  compose.py PROJECT --stills 1,5.5 --clean -> PROJECT/clean_01.0.jpg ... (no words, for the cold look)
+
+PROJECT/edit.json    shots, on-screen text, music (format: shorts/README.md)
+PROJECT/voice.wav    narration, PROJECT/seg.json its timed sentences (made by tts.py)
+"""
+import sys, os, json, subprocess, math, multiprocessing as mp
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+W, H, FPS = 1080, 1920, 24
+HERE = os.path.dirname(os.path.abspath(__file__))
+FONTS = os.environ.get('SHORTS_FONTS', os.path.join(HERE, '..', '.cache', 'fonts'))
+ACC = {'yellow': (255, 214, 64), 'red': (255, 86, 64), 'blue': (110, 205, 255), 'green': (140, 230, 130),
+       'orange': (255, 160, 70), 'white': (255, 255, 255)}
+CAP_Y, CAP_W, HUD_Y = 1330, 820, 330          # inside the area the YouTube buttons never cover
+
+
+def font(weight, size):
+    return ImageFont.truetype(os.path.join(FONTS, f'BarlowCondensed-{weight}.ttf'), int(size))
+
+
+def ease(x):
+    x = min(1, max(0, x)); return x * x * (3 - 2 * x)
+
+
+def back(x):
+    x = min(1, max(0, x)); return 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2
+
+
+# ---------- text ----------
+_cache = {}
+
+
+def text_layer(parts, size, weight=800, maxw=960, stroke=0, shadow=16):
+    """parts: [(text, rgb), ...] on one line -> RGBA array (premultiplied float) and its size"""
+    key = (tuple(parts), size, weight, maxw, stroke, shadow)
+    if key in _cache:
+        return _cache[key]
+    f = font(weight, size); total = sum(f.getlength(t) for t, _ in parts)
+    if total > maxw:
+        size = size * maxw / total; f = font(weight, size); total = sum(f.getlength(t) for t, _ in parts)
+    pad = 60; w, h = int(total) + 2 * pad, int(size * 1.25) + 2 * pad
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    if shadow:
+        s = Image.new('L', (w, h), 0); ImageDraw.Draw(s).text((pad, pad), ''.join(t for t, _ in parts), 235, font=f, stroke_width=6, stroke_fill=235)
+        s = s.filter(ImageFilter.GaussianBlur(shadow)); im.paste((0, 0, 0, 255), (0, 6), s)
+    d = ImageDraw.Draw(im); x = pad
+    if stroke:
+        d.text((pad, pad), ''.join(t for t, _ in parts), (12, 14, 18, 255), font=f, stroke_width=stroke, stroke_fill=(12, 14, 18, 255))
+    for t, c in parts:
+        d.text((x, pad), t, c + (255,), font=f); x += f.getlength(t)
+    a = np.asarray(im).astype('f4') / 255; a[..., :3] *= a[..., 3:]
+    _cache[key] = a[..., [2, 1, 0, 3]]
+    return _cache[key]
+
+
+def paste(img, layer, cx, cy, scale=1.0, alpha=1.0):
+    if alpha <= 0:
+        return
+    if abs(scale - 1) > 1e-3:
+        layer = cv2.resize(layer, None, fx=scale, fy=scale, interpolation=cv2.INTER_LINEAR)
+    h, w = layer.shape[:2]; x, y = int(round(cx - w / 2)), int(round(cy - h / 2))
+    x0, y0, x1, y1 = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
+    if x1 <= x0 or y1 <= y0:
+        return
+    l = layer[y0 - y:y1 - y, x0 - x:x1 - x]; r = img[y0:y1, x0:x1]
+    r *= 1 - l[..., 3:] * alpha; r += l[..., :3] * 255 * alpha
+
+
+def captions(seg, hl):
+    """Split narration into short groups with approximate timing inside every sentence."""
+    out = []; hl = {w.lower() for w in hl}
+    for s in seg:
+        groups, cur = [], []
+        for w in s['text'].split():
+            if cur and len(' '.join(cur + [w])) > 21:
+                groups.append(cur); cur = []
+            cur.append(w)
+            if w[-1] in '.,:?!':
+                groups.append(cur); cur = []
+        if cur:
+            groups.append(cur)
+        # no orphan words: join a very short last group back when it fits
+        i = 1
+        while i < len(groups):
+            a, b = groups[i - 1], groups[i]
+            if len(b) == 1 and len(' '.join(a + b)) <= 24 and a[-1][-1] not in '.?!':
+                groups[i - 1] = a + b; del groups[i]
+            else:
+                i += 1
+        n = sum(len(' '.join(g)) + 2 for g in groups); t = s['start']
+        for g in groups:
+            d = (s['end'] - s['start']) * (len(' '.join(g)) + 2) / n
+            parts = [(w + (' ' if k < len(g) - 1 else ''), ACC['yellow'] if w.strip('.,:?!').lower() in hl else ACC['white']) for k, w in enumerate(g)]
+            out.append([t, t + d, tuple(parts)]); t += d
+    for a, b in zip(out, out[1:]):
+        a[1] = b[0] if b[0] - a[1] < .6 else a[1] + .25
+    out[-1][1] += .45
+    return out
+
+
+# ---------- picture ----------
+def color(img, m):
+    return np.clip(img @ np.asarray(m, 'f4').T, 0, 255)
+
+
+def grade(img, name, k, box=None):
+    """img float BGR 0..255, k strength 0..1, box = [x0,y0,x1,y1] in 0..1 limits the effect"""
+    if name == 'none' or k <= 0:
+        return img
+    g = img @ np.array([.114, .587, .299], 'f4')
+    if name == 'dead':
+        o = g[..., None] * np.array([.92, .90, .88], 'f4') * .82
+    elif name == 'storm':
+        o = (img * .45 + g[..., None] * .55) * np.array([.86, .74, .66], 'f4'); o = 255 * (o / 255) ** 1.12
+    elif name == 'cold':
+        o = img * np.array([1.08, .96, .86], 'f4')
+    elif name == 'warm':
+        o = img * np.array([.88, .99, 1.08], 'f4')
+    elif name == 'brown':                                   # living green turns into dry rust
+        green = np.clip((img[..., 1] - np.maximum(img[..., 0], img[..., 2])) / 14, 0, 1); dark = np.clip((96 - g) / 34, 0, 1)
+        m = cv2.GaussianBlur(np.clip(green + dark, 0, 1), (0, 0), 2.5)[..., None]
+        rust = np.stack([g * .55, g * 1.05, g * 1.95], -1) + np.array([10, 26, 58], 'f4'); o = img * (1 - m) + rust * m
+    else:
+        raise SystemExit(f'unknown grade {name}')
+    if box:
+        q = np.zeros((H, W), 'f4'); q[int(box[1] * H):int(box[3] * H), int(box[0] * W):int(box[2] * W)] = 1
+        k = k * cv2.blur(cv2.blur(q, (121, 121)), (121, 121))[..., None]
+    return img * (1 - k) + np.clip(o, 0, 255) * k
+
+
+_rain = None
+
+
+def rain(img, t, k):
+    global _rain
+    if _rain is None:
+        rng = np.random.default_rng(7); _rain = []
+        for n, ln, th, v in ((520, 46, 1, 1900), (260, 90, 2, 2700), (70, 170, 3, 3600)):
+            L = np.zeros((H, W + 200), 'f4')
+            for _ in range(n):
+                x, y = int(rng.integers(0, W + 200)), int(rng.integers(0, H)); q = float(rng.uniform(.35, 1))
+                for off in (0, -H):
+                    cv2.line(L, (x, y + off), (x - int(ln * .10), y + off + ln), q, th, cv2.LINE_AA)
+            _rain.append((cv2.GaussianBlur(L, (0, 0), .8 + th * .35), v))
+    s = np.zeros((H, W), 'f4')
+    for i, (L, v) in enumerate(_rain):
+        s += np.roll(L, int(t * v) % H, 0)[:, 40 * i:40 * i + W] * (.20, .30, .26)[i]
+    haze = np.linspace(.26, .10, H, dtype='f4')[:, None, None] * k
+    img = img * (1 - haze) + np.array([150, 142, 134], 'f4') * haze
+    return img + s[..., None] * np.array([235, 228, 220], 'f4') * k
+
+
+def flowmix(a, b, f):
+    """Optical-flow in-between frame, used only for slow motion."""
+    if f < .02:
+        return a
+    if f > .98:
+        return b
+    d = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST); ga, gb = (cv2.cvtColor(x, cv2.COLOR_BGR2GRAY) for x in (a, b))
+    fa, fb = d.calc(ga, gb, None), d.calc(gb, ga, None); h, w = ga.shape; gx, gy = np.meshgrid(np.arange(w, dtype='f4'), np.arange(h, dtype='f4'))
+    wa = cv2.remap(a, gx - fa[..., 0] * f, gy - fa[..., 1] * f, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    wb = cv2.remap(b, gx - fb[..., 0] * (1 - f), gy - fb[..., 1] * (1 - f), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    return cv2.addWeighted(wa, 1 - f, wb, f, 0)
+
+
+class Source:
+    def __init__(s, path, a, b):
+        s.img = path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp'))
+        if s.img:
+            s.f = [cv2.imread(path)]; s.fps = 1; s.i0 = 0; return
+        c = cv2.VideoCapture(path); s.fps = c.get(cv2.CAP_PROP_FPS) or 24; n = int(c.get(cv2.CAP_PROP_FRAME_COUNT)); s.i0 = max(0, int(a * s.fps) - 1); i1 = min(n - 1, int(b * s.fps) + 2); s.f = []; i = 0
+        while i <= i1:
+            ok = c.grab()
+            if not ok:
+                break
+            if i >= s.i0:
+                s.f.append(c.retrieve()[1])
+            i += 1
+        if not s.f:
+            raise SystemExit(f'no frames in {path} between {a} and {b}')
+
+    def at(s, t, smooth):
+        if s.img:
+            return s.f[0]
+        x = t * s.fps - s.i0 + 1e-4; i = min(len(s.f) - 1, max(0, int(x))); j = min(len(s.f) - 1, i + 1)
+        return flowmix(s.f[i], s.f[j], x - i) if smooth and j > i else s.f[i]
+
+
+def fit(img, z, px, py, flip, shift):
+    """cover the frame, zoom z around (px,py); shift>0 moves the picture down and extends the sky"""
+    if flip:
+        img = img[:, ::-1]
+    h, w = img.shape[:2]; s = max(W / w, H / h) * z; cw, ch = W / s, H / s
+    x = (w - cw) * px; y = (h - ch) * py
+    M = np.array([[s, 0, -x * s], [0, s, -y * s + shift]], 'f4')
+    out = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
+    if shift > 0:
+        n = int(shift) + 40; band = cv2.GaussianBlur(out[:n + 60], (0, 0), 24); m = np.clip((n - np.arange(n + 60)) / 60, 0, 1)[:, None, None]; out[:n + 60] = (band * m + out[:n + 60] * (1 - m)).astype('u1')
+    return out
+
+
+def lerp(v, k, d):
+    v = v if v is not None else d
+    return v[0] + (v[1] - v[0]) * k if isinstance(v, list) else v
+
+
+def hud(img, t, items):
+    top = 0
+    for h in items:
+        a, b = h['from'], h['to']
+        if a - .001 <= t < b:
+            top = max(top, min(1, (t - a) / .25, (b - t) / .18) * h.get('scrim', 0 if h['type'] in ('tag', 'line') else .42))
+    if top > 0:
+        n = 760; k = (1 - top * (1 - np.linspace(0, 1, n, dtype='f4')) ** .8)[:, None, None]; img[:n] *= k
+    for h in items:
+        a, b = h['from'], h['to']
+        if not a <= t < b:
+            continue
+        p = min(1, (t - a) / .24); s = .82 + .18 * back(p); al = min(1, (t - a) / .1, (b - t) / .14) if a > 0 else min(1, (b - t) / .14)
+        if a <= 0:
+            s = 1
+        c = ACC[h.get('color', 'yellow')]; y = h.get('y', HUD_Y)
+        if h['type'] == 'hook':
+            paste(img, text_layer(((h['l1'], ACC['white']),), h.get('s1', 178), 800, 940), W / 2, y - 78, s, al)
+            paste(img, text_layer(((h['l2'], c),), h.get('s2', 178), 800, 940), W / 2, y + 92, s, al)
+        elif h['type'] == 'stat':
+            paste(img, text_layer(((h['l1'], ACC['white']),), 74, 600, 900), W / 2, y - 62, s, al)
+            paste(img, text_layer(((h['l2'], c),), h.get('s2', 190), 800, 940), W / 2, y + 70, s, al)
+        elif h['type'] == 'tag':                             # small label at a given place in the picture
+            paste(img, text_layer(((h['l1'], c),), h.get('s1', 72), 800, 460), h['x'], h['at'], s, al)
+        elif h['type'] == 'line':
+            q = ease((t - a) / .5); yy = int(h['at']); x1 = int(90 + (W - 180) * q); n = 0
+            for x in range(90, x1, 46):
+                cv2.line(img, (x, yy), (min(x + 26, x1), yy), tuple(float(v) for v in c[::-1]), 7, cv2.LINE_AA); n += 1
+            if h.get('l1'):
+                paste(img, text_layer(((h['l1'], c),), 92, 800, 500), W - 190, yy - 60, 1, al * q)
+    return img
+
+
+def render_shot(job):
+    P, E, i, caps, stills, clean = job
+    cv2.setNumThreads(1); sh = E['shots'][i]; a, b = sh['from'], sh['to']; sp = sh.get('speed', 1); L = (b - a) * sp; src = Source(os.path.join(P, sh['src']), sh['in'], sh['in'] + L)
+    f0, f1 = round(a * FPS), round(b * FPS); ff = None; out = os.path.join(P, f'.shot{i:02d}.mp4')
+    if stills is None:
+        ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-threads', '2', out], stdin=subprocess.PIPE)
+    for n in range(f0, f1):
+        t = n / FPS
+        if stills is not None and not any(abs(t - s) < .5 / FPS for s in stills):
+            continue
+        u = (t - a) / max(.001, b - a); off = (t - a) * sp; ts = sh['in'] + (L - off - 1 / FPS if sh.get('reverse') else off)
+        im = src.at(max(0, ts), sp < .97 or sh.get('smooth')); e = ease(u) * .4 + u * .6
+        im = fit(im, lerp(sh.get('zoom'), e, 1.0), lerp(sh.get('px'), e, .5), lerp(sh.get('py'), e, .5), sh.get('flip'), lerp(sh.get('shift'), e, 0))
+        im = cv2.addWeighted(im, 1.45, cv2.GaussianBlur(im, (0, 0), 1.6), -.45, 0).astype('f4')      # gives back crispness lost in upscaling
+        for g in sh.get('grade', []):
+            im = grade(im, g['name'], lerp(g.get('k'), min(1, max(0, (t - g.get('from', a)) / max(.01, g.get('to', b) - g.get('from', a)))), 1.0), g.get('box'))
+        for fx in sh.get('fx', []):
+            k = min(1, max(0, (t - fx.get('from', a)) / fx.get('fade', .5)))
+            if fx['name'] == 'rain':
+                im = rain(im, t, k)
+        if not clean:
+            im = hud(im, t, E.get('hud', []))
+        for x, y, parts in caps:
+            if x <= t < y and not clean:
+                paste(im, text_layer(parts, 98, 800, CAP_W, stroke=9, shadow=10), W / 2, E.get('caption_y', CAP_Y), .9 + .1 * back((t - x) / .12), 1)
+        im = np.clip(im, 0, 255).astype('u1')
+        if ff:
+            ff.stdin.write(im.tobytes())
+        else:
+            cv2.imwrite(os.path.join(P, f"{'clean' if clean else 'still'}_{t:04.1f}.jpg"), im, [cv2.IMWRITE_JPEG_QUALITY, 92])
+    if ff:
+        ff.stdin.close(); ff.wait()
+    return out
+
+
+# ---------- sound ----------
+SR = 48000
+
+
+def dec(f, extra=()):
+    r = subprocess.run(['ffmpeg', '-v', 'error', *extra, '-i', f, '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True).stdout
+    return np.frombuffer(r, 'f4').reshape(-1, 2).copy()
+
+
+def rms(x):
+    return float(np.sqrt((x ** 2).mean() + 1e-12))
+
+
+def smooth(x, sec):
+    n = int(sec * SR); return np.convolve(x, np.ones(n) / n, 'same')
+
+
+def sound(P, E, dur):
+    n = int(dur * SR); v = np.zeros((n, 2), 'f4'); raw = dec(os.path.join(P, 'voice.wav'))[:n]; v[:len(raw)] = raw
+    env = smooth(np.abs(v).max(1), .18); talk = v[np.abs(v).max(1) > .02]; ref = rms(talk); duck = 1 - .45 * np.clip(env / .05, 0, 1); y = v.copy()
+    m = E.get('music')
+    if m:
+        x = dec(os.path.join(P, m['file']), ['-ss', str(m.get('start', 0)), '-t', str(dur + 1)])[:n]
+        if len(x) < n:
+            x = np.vstack([x, np.zeros((n - len(x), 2), 'f4')])
+        x *= ref / rms(x) * 10 ** (m.get('db', -14) / 20); x *= duck[:, None]
+        k = int(.03 * SR); x[:k] *= np.linspace(0, 1, k)[:, None]; k = int(.9 * SR); x[-k:] *= np.linspace(1, 0, k)[:, None]; y += x
+    for s in E['shots']:                                    # natural sound of the footage, very quiet
+        db = s.get('sound_db', -24)
+        if db is None or s.get('reverse') or s['src'].lower().endswith(('.jpg', '.png', '.jpeg', '.webp')):
+            continue
+        L = s['to'] - s['from']; x = dec(os.path.join(P, s['src']), ['-ss', str(s['in']), '-t', str(L)])
+        if len(x) < 2400 or rms(x) < 1e-5:
+            continue
+        a = int(s['from'] * SR); x = x[:max(0, n - a)]; k = min(2400, len(x) // 2); x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]
+        y[a:a + len(x)] += x * min(6, ref / rms(x)) * 10 ** (db / 20) * duck[a:a + len(x), None] ** .5
+    rng = np.random.default_rng(3)
+    for f in E.get('sfx', []):
+        a = int(f['at'] * SR); L = int(f.get('len', 1.0) * SR); L = min(L, n - a); T = np.arange(L) / SR
+        if L <= 0:
+            continue
+        if f['name'] == 'rain':
+            z = rng.standard_normal((L, 2)); lo = np.stack([smooth(z[:, c], .00025) for c in (0, 1)], 1); x = lo * .9 + z * .10; dr = (rng.random((L, 2)) > .9994) * rng.random((L, 2)); x += np.stack([np.convolve(dr[:, c], np.exp(-np.arange(400) / 60), 'same') for c in (0, 1)], 1) * 1.6; x = x / rms(x) * np.minimum(1, T / .5)[:, None]
+        elif f['name'] == 'whoosh':
+            z = rng.standard_normal(L); x = smooth(z, .0009) * np.sin(np.pi * T / T[-1]) ** 2; x = np.stack([x, x], 1); x /= rms(x)
+        elif f['name'] == 'snap':
+            z = rng.standard_normal(L) * np.exp(-T / .012) + np.sin(2 * np.pi * 150 * T) * np.exp(-T / .05) * .8; x = np.stack([z, z], 1); x /= np.abs(x).max() * .33
+        elif f['name'] == 'boom':
+            z = np.sin(2 * np.pi * (46 * T + 1.6 * (1 - np.exp(-T * 16)))) * np.exp(-T / .35); x = np.stack([z, z], 1); x /= np.abs(x).max() * .33
+        else:
+            raise SystemExit('unknown sfx ' + f['name'])
+        k = min(int(.25 * SR), L // 3); x[-k:] *= np.linspace(1, 0, k)[:, None]; y[a:a + L] += x.astype('f4') * ref * 10 ** (f.get('db', -14) / 20)
+    y = y / np.abs(y).max() * .9; f = os.path.join(P, '.mix.wav')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-i', '-', f], input=y.astype('f4').tobytes(), check=True)
+    return f
+
+
+def main():
+    P = sys.argv[1].rstrip('/'); E = json.load(open(os.path.join(P, 'edit.json'))); seg = json.load(open(os.path.join(P, 'seg.json')))
+    shots = E['shots']; dur = shots[-1]['to']; stills = None
+    for a, b in zip(shots, shots[1:]):
+        if abs(a['to'] - b['from']) > 1e-6:
+            raise SystemExit(f"gap or overlap between shots at {a['to']} / {b['from']}")
+    if dur < seg[-1]['end'] + .3:
+        raise SystemExit(f"picture ends at {dur}, narration at {seg[-1]['end']}")
+    if '--stills' in sys.argv:
+        stills = [round(float(x) * FPS) / FPS for x in sys.argv[sys.argv.index('--stills') + 1].split(',')]
+    caps = captions(seg, E.get('highlight', []))
+    clean = '--clean' in sys.argv
+    if clean and stills is None:
+        raise SystemExit('--clean is a preview option, use it with --stills')
+    jobs = [(P, E, i, caps, stills, clean) for i, s in enumerate(shots) if stills is None or any(s['from'] <= x < s['to'] for x in stills)]
+    with mp.Pool(int(os.environ.get('JOBS', os.cpu_count() or 4))) as pool:
+        parts = pool.map(render_shot, jobs, 1)
+    if stills is not None:
+        return
+    lst = os.path.join(P, '.parts.txt'); open(lst, 'w').write(''.join(f"file '{os.path.abspath(p)}'\n" for p in parts)); mix = sound(P, E, dur); out = os.path.join(P, 'final.mp4')
+    ln = 'loudnorm=I=-14:TP=-1.5:LRA=9'
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', mix, '-af', ln + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
+    ln += f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mix, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1,scale=216:-2,tile=10x6', '-frames:v', '1', '-q:v', '3', os.path.join(P, 'sheet.jpg')], check=True)
+    for p in parts + [lst, mix]:
+        os.remove(p)
+    print('done', out, round(dur, 2), 's', round(os.path.getsize(out) / 1e6, 1), 'MB')
+
+
+if __name__ == '__main__':
+    main()
