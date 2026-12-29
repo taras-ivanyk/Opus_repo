@@ -1,0 +1,34 @@
+{
+ "title": "You Can't Light a Fire With Moonlight",
+ "description": "Sunlight through a magnifying glass burns paper. So why not moonlight, with a much bigger lens?\n\nBecause a lens can't make a surface look brighter than it is. It only makes it look bigger. The biggest it can get is your whole sky, and then the lens is finished. The best you can do is the same as lying on the Moon at noon: about 120 °C. Paper needs more than 200.\n\nSources: Ask the Van, University of Illinois Physics (lenses); Discover Magazine, \"The Sun is 400,000 times brighter than the full Moon\"; NASA, Weather on the Moon.\n\nThe pictures are AI-generated photos, edited and animated. Real footage: the full Moon, its craters and the flame (Pexels). The flight over the Moon is made by NASA from photos and heights of the Lunar Reconnaissance Orbiter.\n\nMusic: \"Night on the Docks - Sax\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #moon #physics",
+ "tags": [
+  "science",
+  "science explained",
+  "Moon",
+  "moonlight",
+  "magnifying glass",
+  "lens",
+  "optics",
+  "physics"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "The full Moon is about 400,000 times dimmer than the Sun",
+   "source": "discovermagazine.com/the-sciences/bafact-math-the-sun-is-400-000-times-brighter-than-the-full-moon: magnitudes -26.7 and -12.7, 14 steps, 400,000 times"
+  },
+  {
+   "claim": "A lens cannot make the surface brighter, only bigger",
+   "source": "van.physics.illinois.edu/ask/listing/18061: conservation of radiance; the same argument in what-if.xkcd.com/145"
+  },
+  {
+   "claim": "The Moon at noon is around 120 C",
+   "source": "science.nasa.gov/moon/weather-on-the-moon: near the equator over 250 F (121 C)"
+  },
+  {
+   "claim": "Paper needs more than 200 C",
+   "source": "en.wikipedia.org/wiki/Autoignition_temperature and engineeringtoolbox.com/fuels-ignition-temperatures-d_171.html: paper 218-246 C"
+  }
+ ]
+}

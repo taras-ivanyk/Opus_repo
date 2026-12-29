@@ -1,0 +1,386 @@
+{
+ "title": "You Can't Light a Fire With Moonlight",
+ "highlight": [
+  "fire",
+  "moonlight",
+  "city",
+  "burns",
+  "thousand",
+  "dimmer",
+  "bigger",
+  "Wrong",
+  "brighter",
+  "sky",
+  "finished",
+  "hundred",
+  "twenty",
+  "kettle",
+  "expensive"
+ ],
+ "music": {
+  "file": "../../.cache/music/08.mp3",
+  "start": 12.8,
+  "db": -13
+ },
+ "shots": [
+  {
+   "src": "b1.png",
+   "in": 0,
+   "from": 0.0,
+   "to": 2.5,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.2
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "b2.png",
+   "in": 0,
+   "from": 2.5,
+   "to": 4.7917,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.2
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ]
+  },
+  {
+   "src": "burn.mp4",
+   "in": 0,
+   "from": 4.7917,
+   "to": 6.9167,
+   "sound_db": null,
+   "zoom": [
+    1.2,
+    1.32
+   ],
+   "px": 0.56,
+   "py": 1.0
+  },
+  {
+   "src": "flame.mp4",
+   "in": 0,
+   "from": 6.9167,
+   "to": 8.5,
+   "sound_db": null,
+   "px": 0.441
+  },
+  {
+   "src": "dim.mp4",
+   "in": 0,
+   "from": 8.5,
+   "to": 12.0,
+   "sound_db": null
+  },
+  {
+   "src": "grow.mp4",
+   "in": 0,
+   "from": 12.0,
+   "to": 14.2917,
+   "sound_db": null
+  },
+  {
+   "src": "moon2.mp4",
+   "in": 0.2,
+   "from": 14.2917,
+   "to": 16.0,
+   "sound_db": null,
+   "px": 0.43
+  },
+  {
+   "src": "glass.mp4",
+   "in": 0,
+   "from": 16.0,
+   "to": 19.0,
+   "sound_db": null
+  },
+  {
+   "src": "crat.mp4",
+   "in": 0,
+   "from": 19.0,
+   "to": 21.5417,
+   "sound_db": null,
+   "px": [
+    0.874,
+    0.759
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "sky.mp4",
+   "in": 0,
+   "from": 21.5417,
+   "to": 24.6667,
+   "sound_db": null
+  },
+  {
+   "src": "dome.mp4",
+   "in": 0,
+   "from": 24.6667,
+   "to": 29.25,
+   "sound_db": null
+  },
+  {
+   "src": "b9b.png",
+   "in": 0,
+   "from": 29.25,
+   "to": 32.1667,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.2
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ]
+  },
+  {
+   "src": "lee.mp4",
+   "in": 0,
+   "from": 32.1667,
+   "to": 34.9167,
+   "sound_db": null,
+   "px": 0.5
+  },
+  {
+   "src": "b10.png",
+   "in": 0,
+   "from": 34.9167,
+   "to": 37.1667,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.12
+   ],
+   "pan": [
+    [
+     14,
+     6
+    ],
+    [
+     -14,
+     -6
+    ]
+   ],
+   "zoom": 1.22,
+   "py": 1.0
+  },
+  {
+   "src": "b14.png",
+   "in": 0,
+   "from": 37.1667,
+   "to": 38.75,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.2
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "fx": [
+    {
+     "name": "fog",
+     "from": -1,
+     "fade": 0.01,
+     "k": 1
+    }
+   ]
+  },
+  {
+   "src": "kettle.mp4",
+   "in": 0,
+   "from": 38.75,
+   "to": 41.5833,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "px": 0.5,
+   "py": 0.4
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.45,
+   "l1": "YOU CAN'T LIGHT A FIRE",
+   "l2": "WITH MOONLIGHT",
+   "color": "yellow",
+   "s1": 130,
+   "s2": 150
+  },
+  {
+   "type": "stat",
+   "from": 10.45,
+   "to": 11.95,
+   "l1": "THE MOON IS DIMMER",
+   "l2": "400,000 x",
+   "color": "blue",
+   "s2": 165
+  },
+  {
+   "type": "stat",
+   "from": 16.12,
+   "to": 17.2,
+   "l1": "BIGGER LENS?",
+   "l2": "WRONG",
+   "color": "red"
+  },
+  {
+   "type": "stat",
+   "from": 33.45,
+   "to": 34.85,
+   "l1": "MOON AT NOON",
+   "l2": "120 \u00b0C",
+   "color": "orange"
+  },
+  {
+   "type": "stat",
+   "from": 36.0,
+   "to": 37.1,
+   "l1": "PAPER BURNS AT",
+   "l2": "200 \u00b0C +",
+   "color": "red"
+  },
+  {
+   "type": "tag",
+   "from": 8.55,
+   "l1": "THE SUN",
+   "x": 540,
+   "at": 300,
+   "s1": 96,
+   "color": "white",
+   "to": 9.3
+  },
+  {
+   "type": "tag",
+   "from": 13.1,
+   "l1": "400,000 x BIGGER",
+   "x": 540,
+   "at": 300,
+   "s1": 84,
+   "color": "yellow",
+   "to": 14.25
+  },
+  {
+   "type": "tag",
+   "from": 19.1,
+   "l1": "BIGGER, NOT BRIGHTER",
+   "x": 540,
+   "at": 430,
+   "s1": 80,
+   "color": "yellow",
+   "to": 21.4
+  }
+ ],
+ "sfx": [
+  {
+   "name": "wind",
+   "at": 0,
+   "len": 4.7,
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": 8.5,
+   "len": 1.6,
+   "db": -15
+  },
+  {
+   "name": "whoosh",
+   "at": 12.2,
+   "len": 1.9,
+   "db": -15
+  },
+  {
+   "name": "boom",
+   "at": 13.75,
+   "len": 1.0,
+   "db": -12
+  },
+  {
+   "name": "boom",
+   "at": 16.1,
+   "len": 1.2,
+   "db": -8
+  },
+  {
+   "name": "whoosh",
+   "at": 21.6,
+   "len": 2.4,
+   "db": -14
+  },
+  {
+   "name": "boom",
+   "at": 23.7,
+   "len": 1.4,
+   "db": -11
+  },
+  {
+   "name": "wind",
+   "at": 24.65,
+   "len": 4.55,
+   "db": -15
+  },
+  {
+   "name": "wind",
+   "at": 37.15,
+   "len": 4.4,
+   "db": -16
+  }
+ ],
+ "shake": [
+  {
+   "at": 13.8,
+   "k": 7,
+   "len": 0.5
+  },
+  {
+   "at": 16.1,
+   "k": 8,
+   "len": 0.6
+  }
+ ],
+ "cap_at": {}
+}

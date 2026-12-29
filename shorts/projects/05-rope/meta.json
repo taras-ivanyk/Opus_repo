@@ -1,6 +1,6 @@
 {
  "title": "You Can't Hang a Rope From Space",
- "description": "Why don't we just hang a cable from a satellite and take the lift to space? The cable can't even hold up itself.\n\nA satellite that stays above one spot flies almost 36,000 km up. A steel cable that long snaps under its own weight, so it has to get thicker towards the top. The numbers explode: start with a pencil lead at the bottom, and the top is wider than the solar system. Carbon nanotubes would be strong enough. The longest one ever made is about 65 cm long.\n\nSources: N. Pugno, The role of defects in the design of space elevator cables, 2007; Tsinghua University, Nature Communications, 2019.\n\nThe pictures are AI-generated photos, edited and animated. Real pictures: the Earth from orbit and from 36,000 km (NASA/NOAA), the crane hook and the steel cables (Pexels).\n\nMusic: \"Walking Along\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #space #engineering",
+ "description": "Why don't we just hang a cable from a satellite and take the lift to space? The cable can't even hold up itself.\n\nA satellite that stays above one spot flies almost 36,000 km up. A steel cable that long snaps under its own weight, so it has to get thicker towards the top. The numbers explode: start with a pencil lead at the bottom, and the top is wider than the solar system. Carbon nanotubes would be strong enough, if they were flawless: then the top would only be about 1.4 times as wide as the bottom. But the longest ones ever grown are only a little over half a metre long (550 mm in 2013, up to 650 mm reported in 2019).\n\nSources: N. Pugno, The role of defects in the design of space elevator cables, 2007; Tsinghua University, ACS Nano, 2013, and Nature Communications, 2019.\n\nReal footage: the crane hook (Pexels). Satellite image of the Earth: NASA/NOAA GOES-13. The nanotube is drawn from its calculated lattice. All other pictures are AI-generated, edited and animated.\n\nMusic: \"Walking Along\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #science #space #engineering",
  "tags": [
   "science",
   "science explained",
@@ -16,23 +16,31 @@
  "facts": [
   {
    "claim": "A satellite that stays above one spot is about 36,000 km up",
-   "source": "geostationary altitude 35,786 km"
+   "source": "en.wikipedia.org/wiki/Geostationary_orbit: 35,786 km above the equator"
   },
   {
    "claim": "Steel snaps under its own weight",
-   "source": "breaking length of strong steel is about 25-65 km"
+   "source": "en.wikipedia.org/wiki/Specific_strength: breaking length; strong steel, 2-5 GPa and 7,850 kg/m3, breaks at 26-65 km"
   },
   {
    "claim": "With steel the top is wider than the solar system",
-   "source": "taper formula with 5 GPa steel: area ratio about 10^33, so 1 mm grows to more than 10^13 m; Neptune's orbit is 9 x 10^12 m across; see Pugno 2007"
+   "source": "taper formula with 5 GPa steel: area ratio about 10^33, so 1 mm grows to more than 10^13 m; the orbit of Neptune is 9 x 10^12 m across; N. Pugno, Acta Materialia 2007 and J. Phys.: Condens. Matter 2006: 10^33 for steel"
   },
   {
-   "claim": "With nanotubes the top is only a few times thicker",
-   "source": "same paper: taper about 1.9 at 100 GPa"
+   "claim": "With flawless nanotubes the top is not even twice as thick",
+   "source": "same papers: ratio of the areas 1.9 at 100 GPa, so about 1.4 in width"
   },
   {
-   "claim": "The longest nanotube is about as long as an arm",
-   "source": "Nature Communications 2019, doi 10.1038/s41467-019-12519-5, and tsinghua.edu.cn/en/info/1245/5206.htm: up to 650 mm"
+   "claim": "A nanotube is about 50,000 times thinner than a hair",
+   "source": "the tube in the picture (armchair 9,9) is 1.2 nm wide, a hair about 0.07 mm; en.wikipedia.org/wiki/Carbon_nanotube"
+  },
+  {
+   "claim": "The longest nanotube is a little over half a metre, about as long as an arm",
+   "source": "chemistryworld.com/news/nanotubes-grow-to-record-lengths/6365.article: over half a metre, 2013; tsinghua.edu.cn/en/info/1245/5206.htm: 550 mm, up to 650 mm, 2019"
+  },
+  {
+   "claim": "The satellite image",
+   "source": "images.nasa.gov/details/GSFC_20171208_Archive_e002012: GOES-13 full disk, 28 May 2010"
   }
  ]
 }

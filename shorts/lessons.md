@@ -24,6 +24,11 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - When something in a photo sinks, grows or breaks, only that thing may move: cut it out with `tools/layers.py`. Horizon, houses, fields and surf stay where they are. Squeezing the whole photo is noticed at once.
 - A size nobody can imagine (under a millimetre, as wide as a city) needs a known object next to it, true to scale, with a small label and an arrow (`"type": "tag"` with `"point"`): a mountain next to grains of salt.
 - Look at every generated vehicle, device and sign at four times its size: badges, number plates and nonsense letters are painted out.
+- A person cut out of a photo is checked at four times the size: head, both hands, both legs. A rule by colour once left a man without a head.
+- A hole needs light on one wall and shadow on the other, and its end off the middle. Even rings around a light in the centre read as a slice of a tree trunk.
+- A comparison of length shows both ends of the thing inside the frame.
+- Steam, smoke, water and flames in a photo never stand still while something else moves: let two copies drift, half a period apart, and cross-fade them.
+- One strip of texture tiled side by side shows its seams. Draw strands, bricks or scales from a formula, or blend the tiles.
 
 **Text**
 - One idea on screen at a time. If the voice says it, the title may go; labels stay.
@@ -37,8 +42,10 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Separate dates that belong to different steps (launch and first flight).
 - Say 'official record' when a higher unofficial one is reported.
 - Every number in the voice needs a source that says this very number, with the address in `meta.json`. A press release that only talks around it is not enough.
-- Records get old: search once for a newer one before the video goes out (the longest nanotube grew from 55 to 65 cm).
+- Records get old: search once for a newer one before the video goes out (the longest nanotube: 55 cm in 2013, up to 65 cm reported in 2019).
 - If a number comes from computer models, the description says so.
+- A label is a claim too. 'THE ONLY HOPE' or 'REAL PHOTO' need a source like any number in the voice. Full-disc satellite pictures are often composites: write 'satellite view'.
+- After shots were swapped, read the description again: it names as real footage only what is still in the film.
 
 **Sound and rights**
 - The mix is measured, not believed: `qa.py` checks that the pauses are not silent. A whole render once went out without its music because of a wrong path.

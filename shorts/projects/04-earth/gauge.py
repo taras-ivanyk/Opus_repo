@@ -27,12 +27,20 @@ m=cv2.GaussianBlur(cv2.dilate(nd,np.ones((3,3),'u1')).astype('f4')/255,(0,0),1.5
 A=cv2.GaussianBlur(np.maximum(poly([(716,420),(788,415),(799,438),(794,470),(738,494),(702,520),(642,592),(612,578),(692,480)]),poly([(507,690),(562,656),(592,682),(532,708),(510,706)])).astype('f4')/255,(0,0),.9)
 hub=cv2.GaussianBlur((rr<58/2.4).astype('f4'),(0,0),.8)[...,None];lay=np.dstack([im.astype('f4')*A[...,None],A])
 S=1080/w*1.02;W,H=1080,1920;T=np.float32([[S,0,(W-w*S)/2],[0,S,(H-h*S)/2]])
+# the steam rises all the time: two copies drift upwards, half a period apart, one fades in while the other fades out
+hs=cv2.cvtColor(np.clip(P,0,255).astype('u1'),cv2.COLOR_BGR2HSV);sm=((hs[...,2]>118)&(hs[...,1]>62)&(hs[...,0]>5)&(hs[...,0]<27)&(rr>305/1.0*.0+ (np.hypot(xx-389,yy-659)*0))).astype('f4');sm*=(np.hypot(xx-389,yy-656)>238)&(yy>150)&(yy<900);sm=cv2.morphologyEx(sm.astype('u1'),cv2.MORPH_OPEN,np.ones((9,9),'u1'));sm=cv2.GaussianBlur(cv2.dilate(sm,np.ones((41,41),'u1')).astype('f4'),(0,0),17);sm*=np.clip((np.hypot(xx-389,yy-656)-232)/14,0,1)*np.clip((yy-120)/90,0,1);sm=np.clip(sm*1.15,0,1)[...,None]
+Pw=P.astype('f4');ring_=np.hypot(xx-389,yy-656)<240;Pin=cv2.inpaint(np.clip(cv2.resize(Pw,None,fx=.25,fy=.25),0,255).astype('u1'),(cv2.resize(ring_.astype('u1'),None,fx=.25,fy=.25,interpolation=cv2.INTER_NEAREST)*255),5,cv2.INPAINT_TELEA);Pin=cv2.resize(Pin,(w,h),interpolation=cv2.INTER_CUBIC).astype('f4');Pb=np.where(ring_[...,None],Pin,Pw)
+def steam(t):
+    o=0
+    for j in (0,1):
+        ph=(t/1.7+j*.5)%1;wg=1-abs(2*ph-1);dy=(ph-.5)*92;dx=9*np.sin(yy/47+t*1.3+j*2)+5*np.sin(yy/21-t*2.1+xx/60);o=o+wg*cv2.remap(Pb,(xx+dx*(.4+ph)).astype('f4'),(yy+dy).astype('f4'),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
+    return Pw*(1-sm)+o*sm
 ez=lambda u:(lambda v:v*v*(3-2*v))(np.clip(u,0,1))
 def frame(t):                                               # rests at the start of the red on '100', then jumps to the stop on '180'
     a=-152+38*ez((t-.35)/1.55)+(1.6*np.exp(-(t-1.9)/.3)*np.sin((t-1.9)*17) if t>1.9 else 0);J=4.05
     if t>J:q=t-J;a=-114+(132*min(1,(q/.42)**1.6) if q<.42 else 132-9*np.exp(-(q-.42)/.22)*abs(np.sin((q-.42)*21)))
     a+=.5*np.sin(t*23)+.35*np.sin(t*37+1)+(.9*np.sin(t*61) if t>J+.5 else 0)
-    M=cv2.getRotationMatrix2D((px,py),-a,1);l=cv2.warpAffine(lay,M,(w,h),flags=cv2.INTER_CUBIC);sh=cv2.GaussianBlur(np.roll(l[...,3],(5,4),(0,1)),(0,0),5)[...,None]*.45;o=P*(1-sh*.8);o=o*(1-l[...,3:])+l[...,:3];o=o*(1-hub)+im*hub
+    M=cv2.getRotationMatrix2D((px,py),-a,1);l=cv2.warpAffine(lay,M,(w,h),flags=cv2.INTER_CUBIC);sh=cv2.GaussianBlur(np.roll(l[...,3],(5,4),(0,1)),(0,0),5)[...,None]*.45;o=steam(t)*(1-sh*.8);o=o*(1-l[...,3:])+l[...,:3];o=o*(1-hub)+im*hub
     return np.clip(cv2.warpAffine(o,T,(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE),0,255).astype('u1')
 if len(sys.argv)>1:cv2.imwrite('t1.jpg',np.hstack([cv2.resize(frame(float(t))[560:1300,150:930],None,fx=.6,fy=.6,interpolation=cv2.INTER_AREA) for t in sys.argv[1:]]))
 else:

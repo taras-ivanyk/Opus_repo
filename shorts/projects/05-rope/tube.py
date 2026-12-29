@@ -20,7 +20,7 @@ def frame(t):
     lay=[];z=V[:,2]
     for i,j in B:lay.append((min(z[i],z[j])*.5+max(z[i],z[j])*.5,0,i,j))
     for i in range(len(V)):lay.append((z[i]+.02,1,i,i))
-    for q in range(len(dust)):lay.append((S[q,2],2,q,q))
+    for q in []:lay.append((S[q,2],2,q,q))
     lay.sort(key=lambda r:r[0]);groups=[[],[],[],[],[]];zs=np.array([l[0] for l in lay]);foc=4.
     ed=np.quantile(zs,[.2,.42,.62,.86]);ps,ks=pr(S)
     for gi in range(5):

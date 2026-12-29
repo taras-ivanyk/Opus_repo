@@ -7,13 +7,19 @@ m=(abs(xx-c)<hw+7)&(yy>yt-40)&(yy<yb+16);P=f.copy()
 for y in range(int(yt)-40,int(yb)+16):
     a,b=int(c-hw-7),int(c+hw+7);l=f[y,a-16:a-1].mean(0);r=f[y,b+1:b+16].mean(0);k=np.linspace(0,1,b-a+1)[:,None];P[y,a:b+1]=l*(1-k)+r*k
 hf=f-cv2.GaussianBlur(f,(0,0),3);q=cv2.GaussianBlur(m.astype('f4'),(0,0),2)[...,None];P+=np.roll(hf,70,1)*q
-strip=f[:,int(a0):int(a1)+1].copy();ns=strip.shape[1];g=strip.mean(2);det=strip/np.maximum(cv2.GaussianBlur(g,(0,0),sigmaX=9,sigmaY=60),6)[...,None];tone=np.median(strip[int(.3*H):int(.6*H)].reshape(-1,3),0).mean()*np.array([1.0,.97,.95],'f4');det=det.mean(2,keepdims=True).repeat(3,2)
 fade=np.clip((yy-(yt-30))/(.085*H),0,1);fade=fade*fade*(3-2*fade)
+# the thin line to the boat in the photo goes, the cable itself now ends there
+yz=.9075*H;xz=.4915*W;Pq=P.copy();mm=np.zeros((H,W),'u1');cv2.line(mm,(int(c),int(yb-6)),(int(xz),int(yz)),1,13);pt=np.roll(P,17,1);q=cv2.GaussianBlur(mm.astype('f4'),(0,0),1.6)[...,None];P=P*(1-q)+pt*q
+rg=np.random.default_rng(5);nw=cv2.GaussianBlur(rg.normal(0,1,(H,W+800)).astype('f4'),(0,0),sigmaX=.9,sigmaY=5);nw/=nw.std();nb=cv2.resize(rg.normal(0,1,(60,40)).astype('f4'),(W+800,H),interpolation=cv2.INTER_CUBIC)
+wrap=cv2.GaussianBlur(P,(0,0),26)
 def frame(t):
-    e=lambda u:(lambda v:v*v*(3-2*v))(np.clip(u,0,1));A=5.2*e((t-.35)/1.35)+12.5*e((t-2.75)/2.6);h=np.clip((yb-yy)/(yb-yt),0,1.3);W2=hw*(1+A*h**1.75);dx=xx-c;ins=W2-abs(dx)
-    n=W2/hw;u=(dx/W2*.5+.5)*n+.5*(1-n%2)*0;fr=np.abs((u%2)-1);uu=np.arcsin(np.clip(dx/W2,-1,1))/np.pi*n*1.0;fr=(uu+.5)%1.;tw=cv2.remap(det.astype('f4'),(fr*(ns-1)).astype('f4'),np.clip(yy+18*np.floor(uu+.5)%37,0,H-1).astype('f4'),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
-    sh=np.sqrt(np.clip(1-(dx/W2)**2,0,1));lit=(.50+.55*sh)*(1+.30*np.clip(dx/W2,-1,1)*(sh+.2));o=tw*tone*1.45*lit[...,None]*(1+np.array([-.10,.02,.16],'f4')*np.clip(dx/W2,0,1)[...,None]);sky=P*.9;hz=np.clip(.10+.10*A/17*h,0,.35)[...,None];o=o*(1-hz)+sky*hz
-    a=(np.clip(ins/1.6+.5,0,1)*fade*np.clip((yb-yy)/2+.5,0,1))[...,None];return np.clip(P*(1-a)+o*a,0,255).astype('u1')
+    e=lambda u:(lambda v:v*v*(3-2*v))(np.clip(u,0,1));A=4.6*e((t-.35)/1.35)+12.6*e((t-2.75)/2.6);h=np.clip((yz-yy)/(yz-yt),0,1.25);cx=c+(xz-c)*np.clip((yy-yb)/(yz-yb),0,1);w0=3.4+4.9*np.clip(h/.45,0,1);W2=w0*(1+A*h**2.1);dx=xx-cx;n=np.clip(dx/W2,-1,1);th=np.arcsin(n);ln=np.sqrt(1-n*n)
+    st=np.clip(7.+W2*.17,7.,36.);s_=th*W2;p=(s_+yy*.62)/st;k=p-np.floor(p);cy=1-(2*k-1)**2;fine=np.sin((s_*1.0-yy*1.35)/st*2*np.pi*1.55)*.5                                   # strands, and the thin wires inside each strand
+    body=30+88*(.35+.65*ln)*(.42+.58*np.sqrt(np.clip(cy,0,1)));body*=1+.10*fine*np.clip(st/9,0,1);side=np.exp(-((n-.80)/.26)**2)*(.55+.45*cy);refl=np.exp(-((n+.55)/.30)**2)*.30*(.5+.5*cy)
+    ny=cv2.remap(nw,(s_+W/2+200).astype('f4'),yy,cv2.INTER_LINEAR);body*=1+.055*ny+.05*nb[:H,:W]
+    o=body[...,None]*np.array([1.03,.97,.92],'f4')+side[...,None]*np.array([72,140,196],'f4')*.95+refl[...,None]*np.array([120,104,90],'f4')
+    ed=np.exp(-np.clip((W2-abs(dx)),0,None)/(2.+W2*.045))[...,None];o=o*(1-.55*ed)+wrap*.55*ed;hz=np.clip(.06+.16*h,0,.3)[...,None];o=o*(1-hz)+wrap*hz
+    a=(np.clip((W2-abs(dx))/1.7+.5,0,1)*fade*np.clip((yz-yy)/2+.5,0,1))[...,None];g_=cv2.GaussianBlur(np.clip(a,0,1),(0,0),22)[...,None]*.10;return np.clip(P*(1-g_)*(1-a)+o*a,0,255).astype('u1')
 A_=sys.argv[1:]
 if A_:cv2.imwrite('t1.jpg',np.hstack([cv2.resize(frame(float(t)),(400,711),interpolation=cv2.INTER_AREA) for t in A_]),[1,90])
 else:

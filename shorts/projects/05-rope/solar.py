@@ -10,10 +10,11 @@ P=[(.17,1.9,2.4,(150,170,190)),(.24,1.5,3.0,(150,205,235)),(.32,1.2,3.1,(225,170
 def frame(t):
     L=np.zeros((H,W,3),'f4');Q=4;c0,s0=np.cos(rot),np.sin(rot);x0,y0=int(cx-R-20),int(cy-R-20);n=int(2*R+40);O=np.zeros((n*Q//2,n*Q//2,3),'f4');k=Q/2
     pt=lambda a,r:(((cx-x0)+(np.cos(a)*r*c0-np.sin(a)*r*tilt*s0))*k,((cy-y0)+(np.cos(a)*r*s0+np.sin(a)*r*tilt*c0))*k)
-    for r,_,_,_ in P:cv2.polylines(O,[np.array([pt(a,r*R) for a in np.linspace(0,2*np.pi,160)],'f4').round().astype('i4')],True,(46.,42.,38.),1,cv2.LINE_AA)
+    for r,_,_,_ in P:cv2.polylines(O,[np.array([pt(a,r*R) for a in np.linspace(0,2*np.pi,160)],'f4').round().astype('i4')],True,(196.,172.,150.),3,cv2.LINE_AA)
     for i,(r,v,q,col) in enumerate(P):
-        a=1.3+i*2.1+v*t*.55;x,y=pt(a,r*R);lit=.62+.38*np.sin(a);cv2.circle(O,(int(x*16),int(y*16)),int(q*k*16*.8),tuple(float(z)*lit for z in col),-1,cv2.LINE_AA,4)
-        if i==5:cv2.ellipse(O,(int(x),int(y)),(int(q*k*1.9),int(q*k*.55)),-14,0,360,(150.,190.,210.),2,cv2.LINE_AA)
+        q=q if q<5 else q*.82;col=tuple(min(255.,c*1.12) for c in col)
+        a=1.3+i*2.1+v*t*.55;x,y=pt(a,r*R);lit=.62+.38*np.sin(a);cv2.circle(O,(int(x*16),int(y*16)),int(q*k*16*1.95),tuple(float(z)*lit for z in col),-1,cv2.LINE_AA,4)
+        if i==5:cv2.ellipse(O,(int(x),int(y)),(int(q*k*3.9),int(q*k*1.15)),-14,0,360,(170.,214.,236.),4,cv2.LINE_AA)
     L[y0:y0+n,x0:x0+n]=cv2.resize(O,(n,n),interpolation=cv2.INTER_AREA)
     f=1+.05*np.sin(t*7)+.03*np.sin(t*17);g=np.exp(-(rr/(R*.055))**2)*330+np.exp(-rr/(R*.11))*150*f+np.exp(-rr/(R*.36))*34*f;sun=np.dstack([g*.62,g*.86,g])
     return np.clip(big*(1-m)+(st[...,None]+L+sun)*m+sun*(1-m)*.35,0,255).astype('u1')
