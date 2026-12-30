@@ -20,7 +20,7 @@ The scheduled prompt gives you the publishing data (accounts, slot, time zone, p
 
 A separate evening task collects the numbers and writes its advice into `topics.json` → `advice`: which hook, which length, which topics. Read it and follow it when you choose. The numbers themselves are private and never go into this repo.
 
-The evening task works like this: get views, likes, comments, shares and average view duration of every published video (Metricool `getAnalyticsDataByMetrics`, connector `all videos`), write them to `rows.json` as described in `tools/stats.py`, run `python3 tools/stats.py stats.json rows.json`. Compare only videos of the same age and change one thing at a time. One video proves nothing: no rule from fewer than two videos of a kind. Every Monday one lesson from the numbers goes into `lessons.md`: what the best video did differently, without view counts.
+The evening task works like this: get views, engaged views, likes, comments, shares and average view duration of every published video (Windsor.ai `get_data`, connector `youtube`; reserve: Metricool `getAnalyticsDataByMetrics`, connector `all videos`). The share of people who stayed instead of swiping away is the real grade of a hook; only YouTube Studio shows it, so it comes from the owner's screenshots. Write everything to `rows.json` as described in `tools/stats.py`, run `python3 tools/stats.py stats.json rows.json`. Compare only videos of the same age and change one thing at a time. One video proves nothing: no rule from fewer than two videos of a kind. Every Monday one lesson from the numbers goes into `lessons.md`: what the best video did differently, without view counts.
 
 ## 1. Prepare
 
