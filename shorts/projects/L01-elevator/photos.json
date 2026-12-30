@@ -1,0 +1,142 @@
+[
+ {
+  "name": "tower",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A colossal riveted iron lattice tower in the style of 1890s engineering rising through a layer of clouds and vanishing into the high dark blue sky, seen from the air at sunrise",
+  "seed": 11,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "desk1895",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A wooden desk of an 1890s Russian schoolteacher by an oil lamp at night, handwritten sheets with sketches of a very tall tower, brass ear trumpet, window with snow, nobody in the room",
+  "seed": 12,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "hang",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A single thin silver cable coming straight down from a clear blue sky into the open tropical ocean, held at a small floating steel platform, seen from a boat, calm sea",
+  "seed": 13,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "cableup",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Looking straight up along a thin silver cable that vanishes into deep blue sky, a few small clouds, view from the deck of a ship",
+  "seed": 14,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "ribbon",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Extreme close-up of a flat black woven ribbon of carbon fibre, one metre wide and thinner than paper, stretched tight vertically, bright sky behind it, fine weave visible",
+  "seed": 15,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "climber",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A round white elevator cabin the size of a small house gripping a flat black vertical ribbon high above the clouds, curved horizon of the Earth, dark blue sky, large windows",
+  "seed": 16,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "cabin",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Inside a round modern elevator cabin with wide curved windows and empty seats, outside the curved blue edge of the Earth and black sky, warm interior light, nobody inside",
+  "seed": 17,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "cabinfloor",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A coffee cup standing still on a small table inside a cabin with a big window, outside the curved blue Earth far below and black space, nothing floats",
+  "seed": 18,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "sugar",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A plain white paper bag of sugar, one kilogram, hanging on a thin steel wire from above in a dark workshop, dramatic side light",
+  "seed": 19,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "kevlar",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A big roll of golden yellow woven aramid fabric in a factory, close view of the yellow fibres, side light",
+  "seed": 20,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "zylon",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A spool of shiny golden high performance fibre in a laboratory, single thread leaving the spool, macro photograph",
+  "seed": 21,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "snapwire",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A thick steel cable snapping in mid-air, single wires flying apart, frozen by a fast shutter, dark background, side light",
+  "seed": 22,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "platform",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A large floating ocean platform in the tropical Pacific at dawn, a thin black ribbon rises from its centre straight up into the clouds, small ship beside it, aerial view",
+  "seed": 23,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "lab",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A clean dark laboratory with a long glass tube furnace glowing orange, a fine black thread being drawn out of it, macro photograph",
+  "seed": 24,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "holes",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Macro photograph of a tightly stretched black carbon ribbon with a few tiny round holes punched through it, light shining through the holes",
+  "seed": 25,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "fallsea",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A long thin black ribbon falling loosely out of the sky onto a calm ocean, curling on the surface of the water, evening light",
+  "seed": 26,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "burn",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Many thin glowing orange streaks high in the dark evening sky over the ocean, like a long thread burning up in the atmosphere",
+  "seed": 27,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "moonbase",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A thin silver cable anchored to a metal plate in grey lunar soil, rising straight up into the black sky towards the small blue Earth, hard sunlight, sharp shadows, no people",
+  "seed": 28,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "door",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. An open metal hatch in the wall of a cabin high above the Earth, seen from inside, outside the curved blue horizon and black sky, nobody",
+  "seed": 29,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "worldmodel",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. An old engineer's drawing table with a globe, a taut thread leads from the equator of the globe to a small weight hanging in the air, lamp light, nobody",
+  "seed": 30,
+  "w": 1344,
+  "h": 768
+ }
+]

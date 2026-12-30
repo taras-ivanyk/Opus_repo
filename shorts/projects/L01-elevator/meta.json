@@ -1,0 +1,91 @@
+{
+ "title": "Why We Still Can't Build a Space Elevator",
+ "own": "How heavy a cable must be to hold one kilogram, calculated for steel, Kevlar, Zylon and nanotubes, and from which height letting go means staying in orbit",
+ "description": "",
+ "tags": [
+  "space elevator",
+  "space",
+  "engineering",
+  "carbon nanotubes",
+  "physics",
+  "science explained",
+  "satellite",
+  "NASA"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "STS-75: tether 19.7 km out of 20.7 km, broke 25 Feb 1996, about 2.5 mm thick",
+   "source": "nssdc.gsfc.nasa.gov/space/text/tss-1r_report.txt; thelivingmoon.com Tether Report 96-112 (NASA/ASI board); americaspace.com 2014/02/23"
+  },
+  {
+   "claim": "Tsiolkovsky 1895, Eiffel Tower, compression tower",
+   "source": "journals.sagepub.com/doi/full/10.1089/space.2015.0024 (Raitt 2015); en.wikipedia.org/wiki/Space_elevator"
+  },
+  {
+   "claim": "Artsutanov, 31 July 1960, cable lowered from orbit with a counterweight, tapered",
+   "source": "en.wikipedia.org/wiki/Yuri_Artsutanov; Raitt 2015"
+  },
+  {
+   "claim": "Geostationary height 35,786 km; hanging cable, both halves balance",
+   "source": "en.wikipedia.org/wiki/Space_elevator"
+  },
+  {
+   "claim": "Steel wire snaps at about 60 km under its own weight",
+   "source": "own calculation: 5 GPa / (7900 kg/m3 x 9.81) = 65 km; 5 GPa is the top of steel wire"
+  },
+  {
+   "claim": "Cable mass for 1 kg at the bottom: steel 10^35.3 kg (about 100,000 Suns), Kevlar 13 million t, Zylon 18,000 t, ideal nanotubes 8 kg",
+   "source": "own calculation: exponential taper, potential difference 4.84e7 J/kg, no safety margin, only down from geostationary orbit without the counterweight; steel 5 GPa/7900, Kevlar 3.6/1440, Zylon 5.8/1560, nanotube 100/1300"
+  },
+  {
+   "claim": "Edwards: NIAC study from 2000, 100,000 km ribbon, about a metre wide, thinner than paper, no reason why it cannot be built",
+   "source": "niac.usra.edu/files/studies/final_report/472Edwards.pdf and 521Edwards.pdf; spectrum.ieee.org/a-hoist-to-the-heavens"
+  },
+  {
+   "claim": "Ribbon 7.5-8 kg per km",
+   "source": "spectrum.ieee.org/a-hoist-to-the-heavens"
+  },
+  {
+   "claim": "Strong Tether Challenge: five years, no winner, cancelled",
+   "source": "nasa.gov ... centennial_challenges/tether; arxiv.org/pdf/1810.03426"
+  },
+  {
+   "claim": "One misplaced atom halves the strength (simulation, Feng Ding, Hong Kong 2016)",
+   "source": "smithsonianmag.com/smart-news/researchers-may-have-found-fatal-flaw-dream-building-space-elevator-180959417"
+  },
+  {
+   "claim": "Longest nanotubes: 550 mm (2013), up to 650 mm (2019)",
+   "source": "chemistryworld.com/news/nanotubes-grow-to-record-lengths/6365.article; tsinghua.edu.cn/en/info/1245/5206.htm"
+  },
+  {
+   "claim": "LaserMotive, 6 November 2009, 900 m, best time 3 min 48 s, 900,000 dollars, laser power",
+   "source": "en.wikipedia.org/wiki/Elevator:2010; phys.org/news/2009-11-seattle-team-space-elevator-games.html"
+  },
+  {
+   "claim": "Obayashi: 30 passengers, 200 km/h, 7.5 days; start in 2025 did not happen, goal 2050",
+   "source": "space.com/14656-japanese-space-elevator-2050-proposal.html; herox.com/blog/137; aitimeline.in/space-elevator-history-11904"
+  },
+  {
+   "claim": "Weight at 400 km on a standing cable: 88 %; letting go stays in orbit only above about 23,500 km",
+   "source": "own calculation (Earth radius 6378 km, rotation 7.292e-5 rad/s, perigee above 120 km)"
+  },
+  {
+   "claim": "Moving anchor, tracked objects, ribbon survives small holes",
+   "source": "space-elevator.squarespace.com/s/2010StudyReport_SpaceElevatorSpaceDebris.pdf; iadc-home.org/documents_public/file_down/id/4124"
+  },
+  {
+   "claim": "After a break the lower part falls into the sea or burns, the upper part flies away",
+   "source": "li.mit.edu/S/td/Paper/Edwards00AA.pdf; gassend.net/spaceelevator/SEC2005/BrokenElevator.ppt"
+  },
+  {
+   "claim": "Lunar cable with existing fibres, Penoyre and Sandford 2019",
+   "source": "arxiv.org/pdf/1908.09339; technologyreview.com/2019/09/12/102622"
+  },
+  {
+   "claim": "Clarke: Probably about 50 years after everybody quits laughing",
+   "source": "quoteinvestigator.com/2017/06/09/elevator"
+  }
+ ]
+}
