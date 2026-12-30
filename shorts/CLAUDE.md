@@ -9,6 +9,8 @@ Standing wish of the owner (30 December 2026): the token limits are used every d
 - See the state first: `list_events` of this session, kinds `["rate_limit_event"]`, newest entry, `unifiedWindows`: `five_hour` and `seven_day`, each with `utilization` and `resetsAt`. The numbers cover the whole account, also the owner's own chats and other scheduled tasks.
 - Pace: `seven_day` should be near the share of the week that has passed since the last reset. Behind it: after the duty work take the next point of the list below. Ahead of it: duty work only.
 - Reserve for the owner: from 6:30 to 23:00 Warsaw start nothing heavy above 75 % of the five hours, at night above 90 %. Weekly stop at 92 %; on the day of the reset, after 9:00, at 97 %.
+- Measured on 30 December: four helpers at the highest effort together with this conversation took 38 % of the five hours in 18 minutes; a full five-hour window is about 13 % of the week. So: read the limits BEFORE starting helpers, never in the same step; at most two at the highest effort at a time, started soon after a window reset and at night; the third and fourth only when the first ones are done.
+- When a window is nearly used: stop the helpers (TaskStop, their work is kept), note their ids and the order in `long.json` or in a reminder, continue them with SendMessage after the reset.
 - Never pay for extra usage. Never make a video, a check or a rewrite only to use tokens.
 
 ## Order of work
