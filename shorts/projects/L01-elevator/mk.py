@@ -8,7 +8,7 @@ drop=set("17 18 19 19+3.3 20 20+5.9 28 37 40+3.2 43 44 50 54 58 69 69+3.2 70 72 
 S=[s for s in S if s['at'] not in drop]
 Z=lambda n,at,a=1.0,b=1.1,**k:dict(at=at,src=f'ph/{n}.png',zoom=[a,b],**k); D=lambda n,at,i=0:dict(at=at,src=f'd_{n}.mp4',**{'in':i})
 S+=[D('reach','17'),D('both','19'),dict(at='20',src='a21.mp4',**{'in':0.2}),D('both','20+2.6',8.5),dict(at='21',src='a19.mp4',**{'in':0}),
-    dict(at='5',src='a20.jpg',zoom=[1.0,1.08]),
+    dict(at='5',src='a20.jpg',zoom=[1.95,2.1],py=.62),
     Z('cableup','28'),Z('sugar','37',1.35,1.5),Z('ribbon','43'),Z('worldmodel','44'),Z('drift','50'),Z('nightcable','54'),Z('farclimber','58'),D('mark','69'),
     Z('lookdown','70'),D('layer','71'),Z('nightcable','72',1.25,1.12),Z('storm','74'),Z('platform','74+2.6',1.2,1.05),Z('drift','77',1.3,1.15),D('cut','79'),Z('counterweight','81'),Z('lab','83',1.2,1.05),Z('cableup','83+3',1.25,1.4),
     Z('paper','80+5.5'),Z('desk1895','91',1.3,1.2)]
