@@ -13,12 +13,13 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-W, H, FPS = 1080, 1920, 24
+WIDE = os.environ.get('WIDE') == '1'                       # set by long.py: a horizontal video of several minutes
+W, H, FPS = (1920, 1080, 24) if WIDE else (1080, 1920, 24)
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get('SHORTS_FONTS', os.path.join(HERE, '..', '.cache', 'fonts'))
 ACC = {'yellow': (255, 214, 64), 'red': (255, 86, 64), 'blue': (110, 205, 255), 'green': (140, 230, 130),
        'orange': (255, 160, 70), 'white': (255, 255, 255)}
-CAP_Y, CAP_W, HUD_Y = 1330, 820, 330          # inside the area the YouTube buttons never cover
+CAP_Y, CAP_W, HUD_Y = (960, 1300, 240) if WIDE else (1330, 820, 330)          # inside the area the YouTube buttons never cover
 
 
 def font(weight, size):
@@ -406,7 +407,7 @@ PIC = 13                                                    # raise this number 
 def shot_key(P, E, i, caps):
     sh = E['shots'][i]; a, b = sh['from'], sh['to']; near = lambda x, y: x < b and y > a; f = os.path.join(P, sh['src'])
     return hashlib.sha1(json.dumps([sh, [h for h in E.get('hud', []) if near(h['from'], h['to'])], [c for c in caps if near(c[0], c[1])], E.get('caption_y', CAP_Y), E.get('cap_y'), E.get('cap_off'), [q for q in E.get('shake', []) if near(q['at'], q['at'] + q.get('len', .8))],
-                                    os.path.getsize(f), int(os.path.getmtime(f)), PIC], sort_keys=True).encode()).hexdigest()[:16]
+                                    os.path.getsize(f), int(os.path.getmtime(f)), PIC] + (['wide'] if WIDE else []), sort_keys=True).encode()).hexdigest()[:16]
 
 
 def render_shot(job):
@@ -476,24 +477,30 @@ def rms(x):
 
 
 def smooth(x, sec):
-    n = int(sec * SR); return np.convolve(x, np.ones(n) / n, 'same')
+    n = int(sec * SR)
+    if len(x) > 120 * SR and n > 200:                       # a video of several minutes: running sum, a hundred times faster
+        c = np.cumsum(np.concatenate([np.zeros(n // 2 + 1), x, np.zeros(n - n // 2)]), dtype='f8'); return ((c[n:] - c[:-n]) / n)[:len(x)]
+    return np.convolve(x, np.ones(n) / n, 'same')
 
 
 def sound(P, E, dur):
     n = int(dur * SR); v = np.zeros((n, 2), 'f4'); raw = dec(os.path.join(P, 'voice.wav'))[:n]; v[:len(raw)] = raw
     env = smooth(np.abs(v).max(1), .18); talk = v[np.abs(v).max(1) > .02]; ref = rms(talk); duck = 1 - .45 * np.clip(env / .05, 0, 1); y = v.copy()
-    m = E.get('music')
-    if m:
+    M = E.get('music'); M = M if isinstance(M, list) else [M] if M else []
+    for mi, m in enumerate(M):                              # one track, or a list: every track has "at" and plays until the next one starts
+        A = int(m.get('at', 0) * SR); n1 = int(M[mi + 1]['at'] * SR) if mi + 1 < len(M) else n; full, n, D = n, n1 - A, duck[A:n1]; dur_ = n / SR
         f = os.path.normpath(os.path.join(os.path.abspath(P), m['file']))                     # normpath, because work/NAME may be a link to another disk
         if not os.path.exists(f):
             raise SystemExit(f'music file {f} is missing: run setup.sh')
-        x = dec(f, ['-ss', str(m.get('start', 0)), '-t', str(dur + 1)])[:n]
+        x = dec(f, ['-ss', str(m.get('start', 0)), '-t', str(dur_ + 1)])[:n]
+        if len(M) > 1 and len(x) < n:
+            raise SystemExit(f'{f} is too short for {dur_:.0f} s')
         if len(x) < 5 * SR:
             raise SystemExit(f'{f} gives no sound')
         if len(x) < n:
             x = np.vstack([x, np.zeros((n - len(x), 2), 'f4')])
-        x *= ref / rms(x) * 10 ** (m.get('db', -14) / 20); x *= duck[:, None]
-        k = int(.03 * SR); x[:k] *= np.linspace(0, 1, k)[:, None]; k = int(.9 * SR); x[-k:] *= np.linspace(1, 0, k)[:, None]; y += x
+        x *= ref / rms(x) * 10 ** (m.get('db', -14) / 20); x *= D[:, None]
+        k = int(.03 * SR); x[:k] *= np.linspace(0, 1, k)[:, None]; k = int(.9 * SR); x[-k:] *= np.linspace(1, 0, k)[:, None]; y[A:A + n] += x; n = full
     for s in E['shots']:                                    # natural sound of the footage, very quiet
         db = s.get('sound_db', -24)
         if db is None or s.get('reverse') or s['src'].lower().endswith(('.jpg', '.png', '.jpeg', '.webp')):
@@ -566,7 +573,7 @@ def main():
     r = subprocess.run(['ffmpeg', '-hide_banner', '-i', mix, '-af', ln + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
     ln += f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mix, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1,scale=216:-2,tile=10x6', '-frames:v', '1', '-q:v', '3', os.path.join(P, 'sheet.jpg')], check=True)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1/6,scale=320:-2,tile=8x13' if WIDE else 'fps=1,scale=216:-2,tile=10x6', '-frames:v', '1', '-q:v', '3', os.path.join(P, 'sheet.jpg')], check=True)
     for p in [lst, mix] + [os.path.join(P, '.shots', f) for f in os.listdir(os.path.join(P, '.shots')) if os.path.join(P, '.shots', f) not in parts]:
         os.remove(p)
     print('done', out, round(dur, 2), 's', round(os.path.getsize(out) / 1e6, 1), 'MB')

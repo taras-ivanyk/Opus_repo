@@ -70,7 +70,7 @@ No 3D models and no drawings. No faces, logos, children. Note the origin of ever
 Only after `publish` from the reviewer. The permission in the prompt covers exactly this: scheduling this one video on this one channel.
 
 1. Public link to the file: Canva `create-upload-url` → POST the file → `read-design` with `open_transaction` → new page 1080x1920 → `add_video` full frame → commit → `export-design` mp4 `vertical_1080p`, only that page. Check the export with `ffprobe`: 1080x1920, sound, same length.
-2. Metricool `createScheduledPost`: `autoPublish` true, type `short`, `privacy` public, `madeForKids` false, `isAiGeneratedContent` = `ai` from `meta.json`, text = the whole description with the music credit. If Metricool refuses (20 posts a month on the free plan), use Buffer: `upload_asset` with the static Metricool or Canva link, `create_post` with `customScheduled`, `isAiGenerated`, `categoryId` "27".
+2. Metricool `createScheduledPost`: `autoPublish` true, type `short`, `privacy` public, `madeForKids` false, `isAiGeneratedContent` = `ai` from `meta.json`, text = the whole description with the music credit, and before the hashtags the line `What should we try to build next? The best idea becomes a video.` If Metricool refuses (20 posts a month on the free plan), use Buffer: `upload_asset` with the static Metricool or Canva link, `create_post` with `customScheduled`, `isAiGenerated`, `categoryId` "27".
 3. Read the post back and compare title, time, privacy and music credit.
 4. Never delete or change posts that you did not create in this run.
 

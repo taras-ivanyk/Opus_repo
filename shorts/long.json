@@ -1,0 +1,8 @@
+{
+ "about": "status: idea, making, scheduled, published, rejected",
+ "videos": [
+  {"id": "L01", "title": "Why We Still Can't Build a Space Elevator", "status": "idea", "from_short": "05"},
+  {"id": "L02", "title": "What Happens If You Keep Digging Down", "status": "idea", "from_short": "04"},
+  {"id": "L03", "title": "How Tall Can Anything Get?", "status": "idea", "from_short": "09"}
+ ]
+}

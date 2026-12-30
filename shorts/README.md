@@ -16,7 +16,9 @@ tools/compose.py    edit.json   -> final.mp4, or previews with --stills
 tools/qa.py         technical check and frames for the reviewer
 tools/listen.py     speech recognition listens to the finished video: is every word understood over the music?
 tools/stats.py      compares the published videos at the same age and says which hook works
-topics.json  music.json  lessons.md
+tools/long.py       horizontal video of 8-10 minutes from plan.json (skill weekly-long)
+tools/comments.py   prints the public comments under a video (skill channel-comments)
+topics.json  long.json  music.json  lessons.md
 projects/           script, edit and sources of every video    work/  files, not in git
 ```
 

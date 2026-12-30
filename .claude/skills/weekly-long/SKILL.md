@@ -1,0 +1,61 @@
+---
+name: weekly-long
+description: Make, review and schedule the weekly horizontal video of 8-10 minutes for the channel. Use for the scheduled long-video run or when the owner asks for a long video.
+---
+
+# One long video per week
+
+A long video is a story, not a Short that was stretched. It takes several nights. Work in stages, commit the text files after every stage, so that the next wake-up continues where this one stopped. No video is better than a bad one.
+
+The scheduled prompt gives the accounts, the slot and the permission. Without them make the video, but do not publish. Never write account ids or anything about the owner into the repository.
+
+## State
+
+`shorts/long.json`: `{"videos": [{"id": "L01", "title", "status", "stage", "since", "date", "from_short"}]}`. Status: `idea`, `making`, `scheduled`, `published`, `rejected`. One video is `making` at a time. Set `since` (UTC) on every wake-up; a `since` less than 90 minutes old from another session means: stop.
+Text files live in git in `shorts/projects/L01-name/`; copy them to `shorts/work/L01-name/`, where the footage lies. If the container is new, cut the footage again with the commands in `sources.json` (every entry has `cmd`: the exact command, or the prompt and seed of a photo).
+
+## Stage 1: subject and facts
+
+- Take the subject of the Short that did best (`topics.json` → `advice`), as long as the numbers exist; otherwise the subject named in `long.json`.
+- Research on the web. At least 25 facts with address in `meta.json` → `facts`, two sources for every risky one. Prefer papers, agencies, museums, universities.
+- Look for people, dates, failures and money: what was tried, who tried it, what broke. A video that only explains physics will not hold anybody for eight minutes.
+- Do not make something for which any other channel's video would do. Write one sentence into `meta.json` → `own`: the calculation, comparison or finding that viewers get only here. Calculate it yourself and show the numbers.
+
+## Stage 2: script
+
+1050-1350 words, one sentence per line, `text|pause`, numbers as words, for the ear.
+- 0:00-0:20 the most surprising moment of the story, then the question of the video. No greeting, no "in this video".
+- Five to seven chapters. Every chapter solves one problem and ends by opening the next one.
+- Something new every 20-30 seconds: a number, a failure, a person, a reversal. One comparison with an everyday thing per chapter.
+- About the middle: the strongest objection of a clever viewer, answered honestly.
+- The end answers the question of the first 20 seconds, then one last twist. At the very end one sentence may name the next impossible thing. No begging for subscriptions.
+- Structure and chapter names must differ from the last three long videos. The same skeleton every week is what YouTube calls repetitive content, and it is not paid.
+- No religion, no politics, no medical, legal or financial advice.
+
+Read it once as a stranger: strike every sentence that could be missing. `tools/tts.py PROJECT am_michael 1.0`, 8-10 minutes.
+
+## Stage 3: pictures
+
+80-120 shots, 3-7 seconds each, horizontal. Shot list first: for every line, what a stranger must see.
+1. Real footage, at least 60 % of the time: `tools/pexels.py` (web search `pexels video SUBJECT`, `allowed_domains` pexels.com), `tools/nasa.py`. Look at the `sheet` before cutting. Never the same clip twice, at most three pieces of one source.
+2. Historic pictures from Wikimedia Commons: only public domain, CC0 or CC BY, with the credit in the description.
+3. `tools/photo.py` with `"w": 1344, "h": 768`, then `tools/upscale.py`; `tools/depth.py` and `dolly`. At most 30 photos.
+4. Numbers and comparisons as `stat` and `tag`; own simulations as in `projects/*/`.
+No recognisable faces of living people, logos, children, 3D models or cartoons. Every file gets its line in `sources.json`.
+
+## Stage 4: edit
+
+`plan.json`, format in `tools/long.py`. Music: three to five tracks from `music.json`, a new one at a chapter, `db` -18 to -20. `long.py PROJECT build --stills`, look at `stills_*.jpg`, correct, then `long.py PROJECT build` in the background, then `long.py PROJECT check` and `listen.py`.
+Description: two sentences that make sense alone, the chapters (`chapters.txt`), sources, what is real and what is AI, music credits, and the line `What should we try to build next? The best idea becomes a video.`
+Thumbnail: 1280x720 jpg, one object, one emotion or contradiction, at most four words, readable at 160 pixels. Look at it at that size.
+
+## Stage 5: review
+
+A fresh general-purpose agent gets only the project folder and this order: read `qa/report.json` and the sheets `qa/full_*.jpg`, first look without the narration, then compare every picture with its sentence; check the five riskiest facts on the web; name the three moments where a viewer would leave; compare with the last three long videos for sameness; judge title, thumbnail and first 20 seconds together. Verdict `publish`, `fix` or `reject` with times and concrete repairs. Give it no opinion of yours. Three rounds at most, a fresh reviewer each time. After round three with blockers: `rejected`, with the reason.
+
+## Stage 6: publish, only after `publish`
+
+1. Public link as in `daily-short` step 5, but a 1920x1080 design and `horizontal_1080p`. If the export fails, is shortened or loses its sound, report it; do not put the file on a public site of your own choice.
+2. Metricool `createScheduledPost`: type `video`, privacy public, `madeForKids` false, `isAiGeneratedContent` from `meta.json`, category, tags, `videoThumbnailUrl`. Read it back and compare.
+3. `long.json`: `scheduled` with date. Commit, push.
+4. The next three Shorts on a related subject name the long video by its title in the last line of their description.
