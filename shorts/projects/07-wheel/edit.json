@@ -205,6 +205,24 @@
   },
   {
    "type": "stat",
+   "from": 11.5,
+   "to": 12.62,
+   "l1": "FARTHER OUT",
+   "l2": "MORE TORQUE",
+   "color": "yellow",
+   "s2": 150
+  },
+  {
+   "type": "stat",
+   "from": 14.1,
+   "to": 14.96,
+   "l1": "CLOSER IN",
+   "l2": "LESS TORQUE",
+   "color": "blue",
+   "s2": 150
+  },
+  {
+   "type": "stat",
    "from": 36.65,
    "to": 38.6,
    "l1": "PUSH vs PUSH BACK",

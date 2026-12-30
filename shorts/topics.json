@@ -1,9 +1,10 @@
 {
  "about": "status: todo, ready (final.mp4 passed the review), scheduled, published, idea (facts not checked yet)",
  "advice": {
-  "hook": "no numbers yet: use the kind that was used least",
+  "hook": "after the first evening 'disaster' is ahead of 'repeat', one video each: a sign, no proof. Keep the even test: use the kind that was used least",
   "length": "35-45 s until the numbers say otherwise",
-  "updated": "2026-12-29"
+  "words": "show the exact term next to the plain word (BREATHING HOLES / SPIRACLES): the first viewers corrected an everyday word",
+  "updated": "2026-12-30"
  },
  "topics": [
   {
@@ -81,7 +82,7 @@
   {
    "id": "10",
    "title": "You Can't Fly a Helicopter to Space",
-   "status": "scheduled",
+   "status": "published",
    "date": "2026-12-30 09:20",
    "length": 46.0,
    "hook": "disaster"

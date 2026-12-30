@@ -254,6 +254,16 @@
   },
   {
    "type": "stat",
+   "from": 19.8,
+   "to": 21.9,
+   "l1": "BREATHING HOLES",
+   "l2": "SPIRACLES",
+   "color": "yellow",
+   "s2": 170,
+   "scrim": 0.3
+  },
+  {
+   "type": "stat",
    "from": 24.9,
    "to": 25.6,
    "l1": "FIX 2",
