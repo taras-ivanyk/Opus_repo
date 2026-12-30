@@ -2,6 +2,10 @@
 
 Get companies that registered in the last days in **Colorado, Connecticut and Texas**, straight from the states' official open data. Pick the trades you sell to, and skip the shell companies that registered at a mail drop.
 
+## Watch the 60-second demo
+
+https://www.youtube.com/watch?v=VYSnBNex8hg
+
 ## Why use it
 
 - **Filter by trade.** Construction, cleaning, landscaping, trucking, restaurants, beauty and more. Every lead says how the trade was found and how far to trust it.
