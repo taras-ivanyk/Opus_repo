@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>New Business Leads demo</title><style>
+*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;background:#e7e4df;color:#141210;font:26px/1.35 "Inter Display",Inter,sans-serif}
+section{position:absolute;inset:0;padding:64px 80px 96px;opacity:0;background:#e7e4df}
+h1{font-size:62px;line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800;max-width:26ch;text-wrap:balance}
+.hot{background:#c8371e;color:#fff}.num{font-size:216px;line-height:.9;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.small{font-size:20px;color:#5c564f}.hot .small{color:#ffe1da}
+.foot{position:absolute;left:80px;bottom:44px}
+.bar{display:grid;grid-template-columns:230px 1fr 110px;gap:20px;align-items:center;height:54px;font-weight:600}.bar i{display:block;height:34px;background:#141210;transform-origin:left}.bar.on i{background:#c8371e}.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.form{background:#fff;padding:36px 40px;margin-top:32px;display:grid;gap:22px}.f{display:grid;grid-template-columns:240px 1fr;align-items:center}.f span{color:#5c564f}
+.chip{display:inline-block;background:#141210;color:#fff;padding:8px 20px;margin-right:12px;font-weight:600}
+.btn{display:inline-block;background:#c8371e;color:#fff;font-weight:700;padding:14px 44px;justify-self:start}
+table{width:100%;border-collapse:collapse;background:#fff;margin-top:28px;font-size:22px}th{text-align:left;background:#141210;color:#fff;font-weight:600;padding:12px 18px}td{padding:13px 18px;border-bottom:1px solid #cbc5bc}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px;align-items:end;height:310px}.days div{display:flex;flex-direction:column;justify-content:end;height:100%;font-weight:600}.days i{display:block;background:#c8371e;transform-origin:bottom}.days b{font-size:40px}
+#bar{position:absolute;left:0;bottom:0;height:10px;background:#141210;z-index:9}
+</style></head><body>
+<section class="hot" data-a="0" data-b="8"><h1 data-t=".3">In 30 days, this many new companies registered in Texas, Colorado and Connecticut</h1><div class="num" id="n" style="margin-top:40px" data-t="1">0</div><p class="small foot" data-t="3.5">State open data, 30 Nov to 30 Dec 2026. Addresses shared by ten or more new companies are left out.</p></section>
+<section data-a="8" data-b="18"><h1 data-t="8.3">Pick only the trade you sell to</h1><div id="bars" style="margin-top:44px"></div><p class="small foot" data-t="12">New companies in the same 30 days, by trade. Names that say nothing about the trade are not counted.</p></section>
+<section data-a="18" data-b="30"><h1 data-t="18.3">Choose states, trades and dates</h1><div class="form"><div class="f" data-t="19.3"><span>States</span><div><b class="chip">Texas</b><b class="chip">Colorado</b><b class="chip">Connecticut</b></div></div><div class="f" data-t="21"><span>Trades</span><div><b class="chip">Construction</b><b class="chip">Cleaning</b></div></div><div class="f" data-t="22.7"><span>Registered within</span><div><b class="chip">30 days</b></div></div><div class="f" data-t="24.4"><span>Only new leads</span><div><b class="chip">On</b></div></div><b class="btn" id="go" data-t="26">Start</b></div><p class="small foot" data-t="19.3">Simplified picture of the input form.</p></section>
+<section data-a="30" data-b="43"><h1 data-t="30.3">Get a list you can work with today</h1><table><thead><tr><th>Company</th><th>Trade</th><th>Registered</th><th>City</th><th>Email</th></tr></thead><tbody id="rows"></tbody></table><p class="small foot" data-t="36">Example rows, not real companies. 99% of leads have a street address, and all have a link to the state record.<br>Only Connecticut publishes emails. No state publishes phone numbers here.</p></section>
+<section data-a="43" data-b="52"><h1 data-t="43.3">Run it on a schedule and pay for each company once</h1><div class="days" id="days"></div><p class="small foot" data-t="46">Illustration. With “Only new leads” on, companies you already received are skipped and free.</p></section>
+<section class="hot" data-a="52" data-b="61"><h1 data-t="52.3">New Business Leads by Trade</h1><div class="num" style="font-size:170px;margin-top:48px" data-t="53">$3</div><p style="font-size:36px;margin:12px 0 0;font-weight:600" data-t="53.6">per 1,000 companies. No subscription to this tool.</p><p class="foot" style="font-size:32px;font-weight:700;margin:0" data-t="55">apify.com/tarasdata/new-business-leads</p></section>
+<div id="bar"></div>
+<script>{
+const $=i=>document.getElementById(i),cl=x=>Math.min(1,Math.max(0,x)),ease=x=>1-(1-cl(x))**3;
+const B=[['Construction',1582,1],['Trucking',1213],['Food service',453],['Cleaning',450,1],['Beauty',389],['Landscaping',151]];
+$('bars').innerHTML=B.map(([n,v,o],i)=>`<div class="bar ${o?'on':''}"><span>${n}</span><i data-g="${9+i*.35}" style="width:${v/1582*100}%"></i><b data-t="${9.5+i*.35}">${v.toLocaleString('en')}</b></div>`).join('');
+const R=[['Sample Electric LLC','Construction','2026-12-28','Hartford','owner@example.com'],['Demo Home Cleaning LLC','Cleaning','2026-12-28','Denver','–'],['Placeholder Builders Inc','Construction','2026-12-27','Stamford','office@example.com'],['Example Roofing LLC','Construction','2026-12-17','Austin','–'],['Testcase Janitorial LLC','Cleaning','2026-12-16','Houston','–']];
+$('rows').innerHTML=R.map((r,i)=>`<tr data-t="${31.2+i*.7}">${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+$('days').innerHTML=[['Mon',100],['Tue',14],['Wed',11],['Thu',16]].map(([d,v],i)=>`<div><b data-t="${44.6+i*.6}">${v} new</b><i data-gy="${44.4+i*.6}" style="height:${v*2}px"></i><span>${d}</span></div>`).join('');
+window.seek=t=>{
+ for(const s of document.querySelectorAll('section')){const a=+s.dataset.a,b=+s.dataset.b;s.style.opacity=t>=a&&t<b?1:0}
+ for(const e of document.querySelectorAll('[data-t]')){const k=ease((t-e.dataset.t)/.5);e.style.opacity=k;e.style.transform=`translateY(${(1-k)*22}px)`}
+ for(const e of document.querySelectorAll('[data-g]'))e.style.transform=`scaleX(${ease((t-e.dataset.g)/.8)})`;
+ for(const e of document.querySelectorAll('[data-gy]'))e.style.transform=`scaleY(${ease((t-e.dataset.gy)/.7)})`;
+ $('n').textContent=Math.round(35423*ease((t-1)/2.4)).toLocaleString('en');
+ $('go').style.background=t>27.6&&t<28?'#8e2412':'#c8371e';$('bar').style.width=t/60*100+'%'};
+seek(0)}</script></body></html>
