@@ -12,6 +12,7 @@ The scheduled prompt gives the accounts and says who may post. Comments are writ
 3. Sort them:
    - **correction**: check the fact on the web. If the viewer is right, say so plainly in the reply, and put the lesson into `lessons.md`;
    - **question** or doubt: answer with one fact;
+   - **objection to our wording**: agree in one short sentence and thank. Never explain or defend why a word was chosen (rule of the owner). If the viewer is wrong about a fact, do not agree with the wrong fact: leave it without a reply or ask the owner;
    - **idea for a video**: thank, add it to `topics.json` as `idea` without the name of the viewer;
    - **praise, emoji, one word**: no reply needed;
    - **insult, politics, religion, bait**: no reply;
