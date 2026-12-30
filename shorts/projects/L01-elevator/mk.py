@@ -14,7 +14,7 @@ S+=[D('reach','17'),D('both','19'),dict(at='20',src='a21.mp4',**{'in':0.2}),D('b
     Z('paper','80+5.5'),Z('desk1895','91',1.3,1.2)]
 dropsrc={'b01.mp4','b02.mp4','b10.mp4','b13.mp4','b16.mp4','b22.mp4','b29.mp4','c12.mp4','c15.mp4'}
 S=[s for s in S if s['src'] not in dropsrc and not(s['at'] in('78+3.4','81'))]
-S+=[D('reach','27',5.5),Z('taper','28+3.6'),Z('pianowire','40'),Z('counterweight','43+3.5'),Z('teststand','46+3'),D('both','52',4.4),Z('shaft','60'),dict(at='78',src='c16.mp4',**{'in':0}),Z('worldmodel','82+2.6',1.25,1.15),Z('hangdusk','81')]
+S+=[D('reach','27',5.5),Z('taper','28+3.6'),Z('pianowire','40'),Z('counterweight','43+3.5'),Z('teststand','46+3'),D('both','52',4.4),Z('shaft','60'),dict(at='78',src='c16.mp4',speed=.72,**{'in':0}),Z('worldmodel','82+2.6',1.25,1.15),Z('hangdusk','81')]
 for s in S:
     if s['src'] in ('a14.mp4','a15.mp4','a19.mp4','c03.mp4','c04.mp4','c05.mp4','c14.mp4','c16.mp4','c18.mp4','b06.mp4'):s['zoom']=[1.12,1.18]
 S=[s for s in S if not(s['at']=='80+5.5' and s['src']=='c13.mp4')]

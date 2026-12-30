@@ -6,8 +6,8 @@
    "title": "Why We Still Can't Build a Space Elevator",
    "status": "making",
    "from_short": "05",
-   "stage": "3 pictures",
-   "since": "2026-12-30T19:47Z",
+   "stage": "3 pictures: photos.json, photos2.json, photos3.json are being generated (33 in all), then mk.py, plan.py, long.py build --stills",
+   "since": "2026-12-30T20:36Z",
    "folder": "L01-elevator"
   },
   {
