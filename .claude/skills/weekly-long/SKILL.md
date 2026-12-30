@@ -14,9 +14,11 @@ The scheduled prompt gives the accounts, the slot and the permission. Without th
 `shorts/long.json`: `{"videos": [{"id": "L01", "title", "status", "stage", "since", "date", "from_short"}]}`. Status: `idea`, `making`, `scheduled`, `published`, `rejected`. One video is `making` at a time. Set `since` (UTC) on every wake-up; a `since` less than 90 minutes old from another session means: stop.
 Text files live in git in `shorts/projects/L01-name/`; copy them to `shorts/work/L01-name/`, where the footage lies. If the container is new, cut the footage again with the commands in `sources.json` (every entry has `cmd`: the exact command, or the prompt and seed of a photo).
 
-## Spend few tokens
+## Budget
 
-- Pictures cost the most. Looking for footage goes to helper agents (Agent, general-purpose, model `sonnet`), one per two chapters, at most three at a time. Each gets the lines of the script, the shot list, the rules of stage 3 and the project folder; it searches, looks at the sheets, cuts, and returns only the lines for `sources.json` and `plan.json`. The sheets never come into the main conversation.
+Limits, order of work and who does what: `shorts/CLAUDE.md`.
+
+- Pictures cost the most. Looking for footage goes to helper agents (Agent, general-purpose, a cheaper model), one per two chapters, at most three at a time. Each gets the lines of the script, the shot list, the rules of stage 3 and the project folder; it searches, looks at the sheets, cuts, and returns only the lines for `sources.json` and `plan.json`. The sheets never come into the main conversation.
 - The main conversation writes the script, decides, and looks at the finished `stills_*.jpg` once per round. Do not re-read files that did not change; short outputs (`| tail`).
 - vidIQ has 150 free credits a month, most calls cost 5. Per video at most 30: one `vidiq_outliers` for the subject, one or two for the wording of the title (`vidiq_score_title`). A score is a hint, not proof. Never buy credits, never use its paid generators.
 
@@ -25,6 +27,7 @@ Text files live in git in `shorts/projects/L01-name/`; copy them to `shorts/work
 - Take the subject of the Short that did best (`topics.json` → `advice`), as long as the numbers exist; otherwise the subject named in `long.json`.
 - Research on the web. At least 25 facts with address in `meta.json` → `facts`, two sources for every risky one. Prefer papers, agencies, museums, universities.
 - Look for people, dates, failures and money: what was tried, who tried it, what broke. A video that only explains physics will not hold anybody for eight minutes.
+- What would a specialist object to? Write down the three strongest objections and make the script survive them.
 - Do not make something for which any other channel's video would do. Write one sentence into `meta.json` → `own`: the calculation, comparison or finding that viewers get only here. Calculate it yourself and show the numbers.
 
 ## Stage 2: script

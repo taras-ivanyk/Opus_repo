@@ -7,7 +7,7 @@ description: Make, review and schedule one YouTube Short "You can't build X" fro
 
 Result of a run: one video passed the review and is scheduled for the next free slot. Or nothing is published, and the report says why. Never publish to fill a slot.
 
-The scheduled prompt gives you the publishing data (accounts, slot, time zone, permission). Without that data make the video, but do not publish. Work from the repo root, on the branch named in the prompt. Be economical: few large images, short outputs, no work that the result does not need.
+The scheduled prompt gives you the publishing data (accounts, slot, time zone, permission). Without that data make the video, but do not publish. Work from the repo root, on the branch named in the prompt. Limits, order of work and who does what: `shorts/CLAUDE.md`, read it first.
 
 ## 0. Is there anything to do?
 
@@ -49,7 +49,7 @@ Script in `script.txt`, 75-105 words, 30-46 seconds, English:
 
 Write three versions of the text hook, one of each kind: `disaster` (THEN THE ENGINE DIED), `contradiction` (MOONLIGHT IS SUNLIGHT. SO WHY NO FIRE?), `number` (20 YEARS OF DRILLING. 0.1 % OF THE WAY). Take the kind that `stats.py` recommends, otherwise the one that was used least. Write the kind into `topics.json` as `hook`. A text hook is a claim: it needs a source like any number.
 
-Every number gets a source in `meta.json` → `facts` (search the web, two sources for the risky ones). `tools/tts.py PROJECT` makes the voice and prints the seconds.
+Before the script is final write down the three strongest objections of a specialist (`objections.md`) and make the script survive them; use the word of the trade. Every number gets a source in `meta.json` → `facts` (search the web, two sources for the risky ones). `tools/tts.py PROJECT` makes the voice and prints the seconds.
 
 ## 3. Pictures
 

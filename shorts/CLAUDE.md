@@ -1,0 +1,34 @@
+# Working rules for the channel (read before any work in shorts/)
+
+If you are a helper agent, do only the task you were given; this page is for the main conversation.
+
+## Budget: use the limits, do not burn them
+
+Standing wish of the owner (30 December 2026): the token limits are used every day, nothing is lost at a reset. The highest effort is allowed where it makes the video better.
+
+- See the state first: `list_events` of this session, kinds `["rate_limit_event"]`, newest entry, `unifiedWindows`: `five_hour` and `seven_day`, each with `utilization` and `resetsAt`. The numbers cover the whole account, also the owner's own chats and other scheduled tasks.
+- Pace: `seven_day` should be near the share of the week that has passed since the last reset. Behind it: after the duty work take the next point of the list below. Ahead of it: duty work only.
+- Reserve for the owner: from 6:30 to 23:00 Warsaw start nothing heavy above 75 % of the five hours, at night above 90 %. Weekly stop at 92 %; on the day of the reset, after 9:00, at 97 %.
+- Never pay for extra usage. Never make a video, a check or a rewrite only to use tokens.
+
+## Order of work
+
+1. Empty main slots of the next three days.
+2. The long video for the next Sunday.
+3. Second slots, then main slots up to seven days ahead. Not further: the numbers of the published videos must still be able to change the next ones.
+4. Checked facts, scripts and shot lists for the next ten topics (`status: todo`, `folder` in `topics.json`).
+5. The long video after the next one.
+6. One repair of a weak place that reviewers or viewers named twice (tool, skill, lesson).
+
+Nothing useful left: stop. A weak or repeated video costs the channel more than unused tokens.
+
+## Who does what
+
+- The main conversation is long, and every step in it reads all of it again. It decides, starts helpers, looks once at the result and publishes.
+- Long work goes to helper agents. They start empty and use the same disk: facts and script (highest effort), review (highest effort, a fresh one every round, no opinion of ours), editing (normal effort), footage search and mechanical work (a cheaper model).
+- The processor is the bottleneck, not the tokens: one job with photos or rendering at a time. While it runs, helpers do work that only needs the web.
+
+## With the owner
+
+- Changes of the rules for the videos are proposed first, with a recommendation, then written into the skill.
+- Messages only for a decision, a problem, or a comment that deserves a reply. Short, in Ukrainian.

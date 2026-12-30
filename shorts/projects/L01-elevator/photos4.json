@@ -1,0 +1,23 @@
+[
+ {
+  "name": "snapwire2",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A single shiny steel wire under huge tension snapping in the middle, both bright ends whipping apart with motion blur, metal glints, black background, hard side light, macro photograph",
+  "seed": 91,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "thumb1",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A torn black cable in space high above the curved blue Earth, the two frayed ends drifting apart with a wide gap between them, sunlight on the fibres, deep black sky, strong contrast",
+  "seed": 92,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "thumb2",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A round white elevator cabin hanging on a frayed, almost torn black cable high above the Earth, curved blue horizon below, dramatic low sunlight",
+  "seed": 93,
+  "w": 1344,
+  "h": 768
+ }
+]
