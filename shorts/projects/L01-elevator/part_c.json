@@ -1,0 +1,462 @@
+{
+ "shots": [
+  {
+   "at": "61",
+   "src": "c01.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "61+3.4",
+   "src": "ph/cabin.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "62",
+   "src": "c02.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "63",
+   "src": "c03.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "64",
+   "src": "p_iss.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "65",
+   "src": "p_floating.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "66",
+   "src": "ph/cabinfloor.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "67",
+   "src": "c04.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "67+3.8",
+   "src": "c05.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "68",
+   "src": "ph/door.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "68+2.4",
+   "src": "c06.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "69",
+   "src": "ph/climber.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "69+3.2",
+   "src": "p_globe.jpg",
+   "in": 0,
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "at": "70",
+   "src": "ph/cableup.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "71",
+   "src": "c08.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "72",
+   "src": "ph/hang.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "73",
+   "src": "c09.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "73+3",
+   "src": "c10.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "74",
+   "src": "ph/platform.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "75",
+   "src": "c11.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "76",
+   "src": "ph/holes.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "77",
+   "src": "ph/snapwire.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "78",
+   "src": "c12.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "78+3.4",
+   "src": "c16.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "79",
+   "src": "p_earthfar.jpg",
+   "in": 0,
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "at": "80",
+   "src": "ph/fallsea.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "80+2.8",
+   "src": "ph/burn.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "80+5.5",
+   "src": "c13.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "81",
+   "src": "ph/worldmodel.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "82",
+   "src": "c14.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "82+2.6",
+   "src": "c15.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "83",
+   "src": "ph/lab.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "83+3.2",
+   "src": "ph/ribbon.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "84",
+   "src": "c17.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "85",
+   "src": "c18.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "87",
+   "src": "c07.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "88",
+   "src": "ph/moonbase.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "89",
+   "src": "p_moonjump.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "90",
+   "src": "c19.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "91",
+   "src": "c20.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "92",
+   "src": "c21.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "93",
+   "src": "p_earthmoon.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ],
+ "sources": {
+  "c01.mp4": {
+   "licence": "Pexels",
+   "from": "4511374: Tokyo skyline with Skytree, drone",
+   "url": "https://www.pexels.com/video/4511374/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 4511374 0 4.9 work/L01-elevator/c01.mp4"
+  },
+  "c02.mp4": {
+   "licence": "Pexels",
+   "from": "7701962: finger presses lift floor buttons",
+   "url": "https://www.pexels.com/video/7701962/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 7701962 0 6.75 work/L01-elevator/c02.mp4"
+  },
+  "c03.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition: Earth through a station window",
+   "url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition 244 3.9 work/L01-elevator/c03.mp4"
+  },
+  "c04.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2022m000172_Earth_in_4K_Expedition_65_Edition: Earth and aurora passing under the station",
+   "url": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2022m000172_Earth_in_4K_Expedition_65_Edition 121.5 5.3 work/L01-elevator/c04.mp4"
+  },
+  "c05.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition: Earth sweeping past solar panels",
+   "url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition 30 5.2 work/L01-elevator/c05.mp4"
+  },
+  "c06.mp4": {
+   "licence": "Pexels",
+   "from": "4174020: rock splashes into water",
+   "url": "https://www.pexels.com/video/4174020/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 4174020 5.0 4.5 work/L01-elevator/c06.mp4"
+  },
+  "c07.mp4": {
+   "licence": "Pexels",
+   "from": "5509496: full Moon",
+   "url": "https://www.pexels.com/video/5509496/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 5509496 10 6.7 work/L01-elevator/c07.mp4"
+  },
+  "c08.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "KSC-20261202-MH-NAS01-0001-CSLI_Deployment_Imagery-M28865: CubeSats deployed from the ISS over Earth",
+   "url": "https://images.nasa.gov/details/KSC-20261202-MH-NAS01-0001-CSLI_Deployment_Imagery-M28865",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut KSC-20261202-MH-NAS01-0001-CSLI_Deployment_Imagery-M28865 11.0 6.6 work/L01-elevator/c08.mp4"
+  },
+  "c09.mp4": {
+   "licence": "Pexels",
+   "from": "2954002: large radio dish",
+   "url": "https://www.pexels.com/video/2954002/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 2954002 2 4.5 work/L01-elevator/c09.mp4"
+  },
+  "c10.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2021m000811_WSTF-Hypervelocity_Impact_Testing: high-speed particle impact spraying debris",
+   "url": "https://images.nasa.gov/details/jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2021m000811_WSTF-Hypervelocity_Impact_Testing 76.3 4.1 work/L01-elevator/c10.mp4"
+  },
+  "c11.mp4": {
+   "licence": "Pexels",
+   "from": "2096548: ship turning, seen from above",
+   "url": "https://www.pexels.com/video/2096548/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 2096548 2 6.75 work/L01-elevator/c11.mp4"
+  },
+  "c12.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition: calm Earth horizon from orbit",
+   "url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition 188 4.9 work/L01-elevator/c12.mp4"
+  },
+  "c13.mp4": {
+   "licence": "Pexels",
+   "from": "6177794: hand leafs through blank paper pages",
+   "url": "https://www.pexels.com/video/6177794/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 6177794 0 4.2 work/L01-elevator/c13.mp4"
+  },
+  "c14.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition: ISS orbit, solar panels and aurora",
+   "url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition 7 4.5 work/L01-elevator/c14.mp4"
+  },
+  "c15.mp4": {
+   "licence": "Pexels",
+   "from": "6219854: hand writes equations on a blackboard",
+   "url": "https://www.pexels.com/video/6219854/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 6219854 3 5.0 work/L01-elevator/c15.mp4"
+  },
+  "c16.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition: clouds on Earth at night from orbit",
+   "url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition 126 4.8 work/L01-elevator/c16.mp4"
+  },
+  "c17.mp4": {
+   "licence": "Pexels",
+   "from": "4711694: Tokyo Tower at night",
+   "url": "https://www.pexels.com/video/4711694/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 4711694 0 6.6 work/L01-elevator/c17.mp4"
+  },
+  "c18.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2022m000172_Earth_in_4K_Expedition_65_Edition: Earth horizon from the station",
+   "url": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2022m000172_Earth_in_4K_Expedition_65_Edition 60 7.5 work/L01-elevator/c18.mp4"
+  },
+  "c19.mp4": {
+   "licence": "Pexels",
+   "from": "9092375: machine winding black yarn on spools",
+   "url": "https://www.pexels.com/video/9092375/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 9092375 24 4.3 work/L01-elevator/c19.mp4"
+  },
+  "c20.mp4": {
+   "licence": "Pexels",
+   "from": "6980931: typewriter typing",
+   "url": "https://www.pexels.com/video/6980931/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 6980931 4 6.0 work/L01-elevator/c20.mp4"
+  },
+  "c21.mp4": {
+   "licence": "Pexels",
+   "from": "1188938: hourglass running",
+   "url": "https://www.pexels.com/video/1188938/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 1188938 2 6.35 work/L01-elevator/c21.mp4"
+  },
+  "p_iss.jpg": {
+   "licence": "public domain (NASA)",
+   "from": "iss066e081311: International Space Station seen from Crew Dragon",
+   "url": "https://images.nasa.gov/details/iss066e081311",
+   "cmd": ".cache/venv/bin/python tools/nasa.py get iss066e081311 FOLDER  (saved as p_iss.jpg)"
+  },
+  "p_floating.jpg": {
+   "licence": "public domain (NASA)",
+   "from": "S84-27018: astronaut McCandless floating free above Earth, face hidden",
+   "url": "https://images.nasa.gov/details/S84-27018",
+   "cmd": ".cache/venv/bin/python tools/nasa.py get S84-27018 FOLDER  (saved as p_floating.jpg)"
+  },
+  "p_globe.jpg": {
+   "licence": "public domain (NASA)",
+   "from": "GSFC_20171208_Archive_e002130: whole Earth (Blue Marble 2007 East)",
+   "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002130",
+   "cmd": ".cache/venv/bin/python tools/nasa.py get GSFC_20171208_Archive_e002130 FOLDER  (saved as p_globe.jpg)"
+  },
+  "p_earthfar.jpg": {
+   "licence": "public domain (NASA)",
+   "from": "art002e000192: Earth seen from Artemis II, leaving",
+   "url": "https://images.nasa.gov/details/art002e000192",
+   "cmd": ".cache/venv/bin/python tools/nasa.py get art002e000192 FOLDER  (saved as p_earthfar.jpg)"
+  },
+  "p_moonjump.jpg": {
+   "licence": "public domain (NASA)",
+   "from": "as16-113-18339: Apollo 16 astronaut jumping on the Moon, visor down",
+   "url": "https://images.nasa.gov/details/as16-113-18339",
+   "cmd": ".cache/venv/bin/python tools/nasa.py get as16-113-18339 FOLDER  (saved as p_moonjump.jpg)"
+  },
+  "p_earthmoon.jpg": {
+   "licence": "public domain (NASA)",
+   "from": "art002e021278: Earth setting behind the Moon, Artemis II",
+   "url": "https://images.nasa.gov/details/art002e021278",
+   "cmd": ".cache/venv/bin/python tools/nasa.py get art002e021278 FOLDER  (saved as p_earthmoon.jpg)"
+  }
+ }
+}

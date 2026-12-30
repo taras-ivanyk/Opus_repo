@@ -1,0 +1,37 @@
+[
+ {
+  "name": "taper",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A hanging steel cable in a tall dark hall that is thin as a finger at the bottom and gets steadily thicker upwards until it is as thick as a tree trunk under the roof, single light from the side",
+  "seed": 71,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "pianowire",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Macro photograph of a coil of shiny thin steel piano wire on a dark workbench, sharp reflections",
+  "seed": 72,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "hangdusk",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A single thin cable coming straight down out of an orange evening sky into the calm sea, far away, very wide view, tiny platform at its foot",
+  "seed": 73,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "teststand",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A thin black cord stretched between two steel clamps of a testing machine in a laboratory, close view, nobody",
+  "seed": 74,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "shaft",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Looking up inside a very tall dark elevator shaft with steel rails and cables that vanish into a small bright point",
+  "seed": 75,
+  "w": 1344,
+  "h": 768
+ }
+]

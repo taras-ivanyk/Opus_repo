@@ -1,0 +1,442 @@
+{
+ "shots": [
+  {
+   "at": "27",
+   "src": "b01.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "28",
+   "src": "ph/cableup.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "28+3.6",
+   "src": "b02.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "29",
+   "src": "b03.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "30",
+   "src": "ph/sugar.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "30+3.8",
+   "src": "b04.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "31",
+   "src": "b05.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "32",
+   "src": "b06.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "33",
+   "src": "ph/kevlar.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "34",
+   "src": "b07.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "35",
+   "src": "ph/zylon.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "36",
+   "src": "b08.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "37",
+   "src": "ph/sugar.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "38",
+   "src": "b09.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "39",
+   "src": "ph/lab.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "40",
+   "src": "b10.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "40+3.2",
+   "src": "ph/ribbon.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "41",
+   "src": "b11.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "42",
+   "src": "b12.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "43",
+   "src": "ph/ribbon.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "43+3.5",
+   "src": "b13.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "44",
+   "src": "ph/worldmodel.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "45",
+   "src": "b14.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "46",
+   "src": "b15.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "46+3",
+   "src": "b16.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "47",
+   "src": "b17.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "48",
+   "src": "b18.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "49",
+   "src": "b19.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "49+3.7",
+   "src": "b20.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "50",
+   "src": "ph/snapwire.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "51",
+   "src": "b21.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "52",
+   "src": "b22.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "53",
+   "src": "ph/platform.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "54",
+   "src": "ph/climber.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "at": "55",
+   "src": "b23.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "56",
+   "src": "b24.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "56+5",
+   "src": "b25.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "57",
+   "src": "b26.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "58",
+   "src": "ph/climber.png",
+   "in": 0,
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "at": "58+3",
+   "src": "b27.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "59",
+   "src": "b28.mp4",
+   "in": 0.2
+  },
+  {
+   "at": "60",
+   "src": "b29.mp4",
+   "in": 0.2
+  }
+ ],
+ "sources": {
+  "b01.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4: ISS view of the Earth horizon",
+   "url": "https://images.nasa.gov/details/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut \"jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4\" 40 3.64 work/L01-elevator/b01.mp4"
+  },
+  "b02.mp4": {
+   "licence": "Pexels",
+   "from": "6160043: crane hook hanging on a steel wire",
+   "url": "https://www.pexels.com/video/6160043/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 6160043 2 5.17 work/L01-elevator/b02.mp4"
+  },
+  "b03.mp4": {
+   "licence": "Pexels",
+   "from": "6219854: hand writing equations on a board",
+   "url": "https://www.pexels.com/video/6219854/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 6219854 8 4.58 work/L01-elevator/b03.mp4"
+  },
+  "b04.mp4": {
+   "licence": "Pexels",
+   "from": "6475920: tower crane with hanging cable",
+   "url": "https://www.pexels.com/video/6475920/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 6475920 3 4.84 work/L01-elevator/b04.mp4"
+  },
+  "b05.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "GSFC_20160212_SDO_m12144_Year6: SDO close view of the Sun",
+   "url": "https://images.nasa.gov/details/GSFC_20160212_SDO_m12144_Year6",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut GSFC_20160212_SDO_m12144_Year6 204 4.36 work/L01-elevator/b05.mp4"
+  },
+  "b06.mp4": {
+   "licence": "Pexels",
+   "from": "5338469: Milky Way, very many stars",
+   "url": "https://www.pexels.com/video/5338469/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 5338469 1 6.5 work/L01-elevator/b06.mp4"
+  },
+  "b07.mp4": {
+   "licence": "Pexels",
+   "from": "2943126: loaded container ship from the air",
+   "url": "https://www.pexels.com/video/2943126/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 2943126 6 6.3 work/L01-elevator/b07.mp4"
+  },
+  "b08.mp4": {
+   "licence": "Pexels",
+   "from": "856056: Eiffel Tower by day, distant tiny visitors",
+   "url": "https://www.pexels.com/video/856056/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 856056 2 6.39 work/L01-elevator/b08.mp4"
+  },
+  "b09.mp4": {
+   "licence": "Pexels",
+   "from": "9430414: microscope close-up",
+   "url": "https://www.pexels.com/video/9430414/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 9430414 2 7.15 work/L01-elevator/b09.mp4"
+  },
+  "b10.mp4": {
+   "licence": "Pexels",
+   "from": "11887096: steel wire rope slings",
+   "url": "https://www.pexels.com/video/11887096/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 11887096 2 4.7 work/L01-elevator/b10.mp4"
+  },
+  "b11.mp4": {
+   "licence": "Pexels",
+   "from": "8852659: gloved hands setting a slide under a microscope",
+   "url": "https://www.pexels.com/video/8852659/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 8852659 1 7.12 work/L01-elevator/b11.mp4"
+  },
+  "b12.mp4": {
+   "licence": "Pexels",
+   "from": "852063: hand drawing an engineering diagram",
+   "url": "https://www.pexels.com/video/852063/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 852063 24 7.53 work/L01-elevator/b12.mp4"
+  },
+  "b13.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4: ISS view of the Earth and its limb",
+   "url": "https://images.nasa.gov/details/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut \"jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4\" 100 4.92 work/L01-elevator/b13.mp4"
+  },
+  "b14.mp4": {
+   "licence": "Pexels",
+   "from": "10628544: industrial weaving loom",
+   "url": "https://www.pexels.com/video/10628544/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 10628544 1 3.59 work/L01-elevator/b14.mp4"
+  },
+  "b15.mp4": {
+   "licence": "Pexels",
+   "from": "6146720: hands stacking banknotes, no face",
+   "url": "https://www.pexels.com/video/6146720/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 6146720 2 4.5 work/L01-elevator/b15.mp4"
+  },
+  "b16.mp4": {
+   "licence": "Pexels",
+   "from": "5291373: thick frayed rope close-up",
+   "url": "https://www.pexels.com/video/5291373/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 5291373 2 4.29 work/L01-elevator/b16.mp4"
+  },
+  "b17.mp4": {
+   "licence": "Pexels",
+   "from": "19217898: dark empty hall",
+   "url": "https://www.pexels.com/video/19217898/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 19217898 1 5.96 work/L01-elevator/b17.mp4"
+  },
+  "b18.mp4": {
+   "licence": "Pexels",
+   "from": "5396826: Hong Kong at night from above",
+   "url": "https://www.pexels.com/video/5396826/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 5396826 0 3.75 work/L01-elevator/b18.mp4"
+  },
+  "b19.mp4": {
+   "licence": "Pexels",
+   "from": "2856781: Hong Kong skyline across the harbour",
+   "url": "https://www.pexels.com/video/2856781/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 2856781 3 5.2 work/L01-elevator/b19.mp4"
+  },
+  "b20.mp4": {
+   "licence": "Pexels",
+   "from": "13522087: hands typing code on a laptop",
+   "url": "https://www.pexels.com/video/13522087/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 13522087 2 5.21 work/L01-elevator/b20.mp4"
+  },
+  "b21.mp4": {
+   "licence": "Pexels",
+   "from": "8488354: arm and measuring tape",
+   "url": "https://www.pexels.com/video/8488354/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 8488354 0 6.14 work/L01-elevator/b21.mp4"
+  },
+  "b22.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4: ISS view across the Earth to the horizon",
+   "url": "https://images.nasa.gov/details/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut \"jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4\" 268 6.15 work/L01-elevator/b22.mp4"
+  },
+  "b23.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595: Artemis I liftoff, rocket burning its fuel",
+   "url": "https://images.nasa.gov/details/KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595 249.5 7.43 work/L01-elevator/b23.mp4"
+  },
+  "b24.mp4": {
+   "licence": "Pexels",
+   "from": "7425571: helicopter in a blue sky",
+   "url": "https://www.pexels.com/video/7425571/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 7425571 0 6.5 work/L01-elevator/b24.mp4"
+  },
+  "b25.mp4": {
+   "licence": "Pexels",
+   "from": "7624425: desert from a drone",
+   "url": "https://www.pexels.com/video/7624425/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 7624425 1 6.44 work/L01-elevator/b25.mp4"
+  },
+  "b26.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "GSFC_20120705_Space_Geodesy_m11031_Jan_McGarry: Goddard laser ranging station, green laser into the night sky",
+   "url": "https://images.nasa.gov/details/GSFC_20120705_Space_Geodesy_m11031_Jan_McGarry",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut GSFC_20120705_Space_Geodesy_m11031_Jan_McGarry 81 5.12 work/L01-elevator/b26.mp4"
+  },
+  "b27.mp4": {
+   "licence": "Pexels",
+   "from": "4275306: hands fanning 100-dollar bills",
+   "url": "https://www.pexels.com/video/4275306/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 4275306 3 4.43 work/L01-elevator/b27.mp4"
+  },
+  "b28.mp4": {
+   "licence": "Pexels",
+   "from": "8449167: desert landscape from a drone",
+   "url": "https://www.pexels.com/video/8449167/",
+   "cmd": ".cache/venv/bin/python tools/pexels.py cut 8449167 3 5.35 work/L01-elevator/b28.mp4"
+  },
+  "b29.mp4": {
+   "licence": "public domain (NASA)",
+   "from": "jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4: ISS view of the blue Earth limb",
+   "url": "https://images.nasa.gov/details/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4",
+   "cmd": ".cache/venv/bin/python tools/nasa.py cut \"jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4\" 552 3.84 work/L01-elevator/b29.mp4"
+  }
+ }
+}

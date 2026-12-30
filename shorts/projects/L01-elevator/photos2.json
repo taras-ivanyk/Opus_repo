@@ -1,0 +1,58 @@
+[
+ {
+  "name": "lookdown",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Looking straight down along a thin black ribbon from very high above the Earth, the ribbon shrinks to a hair above blue ocean and tiny white clouds far below",
+  "seed": 41,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "nightcable",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A thin silver cable rising from the dark sea into a sky full of stars, moonlight on the water, long exposure, nobody",
+  "seed": 42,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "counterweight",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A small grey rocky weight at the end of a long thin cable in black space, the Earth the size of a marble far away, hard sunlight",
+  "seed": 43,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "farclimber",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A tiny white round cabin on a thin black vertical line in front of the huge bright blue Earth, seen from far away in space",
+  "seed": 44,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "drift",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. The torn end of a black ribbon drifting in black space, frayed fibres lit by the sun, blurred blue Earth behind",
+  "seed": 45,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "paper",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Two sheets of white paper lying on a small digital kitchen scale on a wooden table, soft window light, blank display",
+  "seed": 46,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "storm",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A large steel ocean platform in a rough grey sea with a thin black line rising from it into dark storm clouds, waves breaking, aerial view",
+  "seed": 47,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "dropped",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A white coffee mug falling through the air high above a layer of clouds, dark blue sky, frozen motion",
+  "seed": 48,
+  "w": 1344,
+  "h": 768
+ }
+]
