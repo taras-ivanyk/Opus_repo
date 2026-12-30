@@ -54,8 +54,9 @@ if gaps and np.median(gaps) < -48: err(f'the pauses between sentences are silent
 r = run('ffmpeg', '-hide_banner', '-i', video, '-vf', 'blackdetect=d=0.12:pix_th=0.08,freezedetect=n=-55dB:d=0.9', '-an', '-f', 'null', '-')
 for s, e in re.findall(r'black_start:([\d.]+) black_end:([\d.]+)', r): err(f'black picture {s}-{e} s')
 for s in re.findall(r'freeze_start: ([\d.]+)', r): err(f'frozen picture from {float(s):.1f} s')
-long = [(s['from'], s['to']) for s in shots if s['to'] - s['from'] > 5.3]; short = [s['from'] for s in shots if s['to'] - s['from'] < .7]
-if long: warn('shots longer than 5.3 s: ' + ', '.join(f'{x:.1f}-{y:.1f}' for x, y in long))
+long = [(s['from'], s['to']) for s in shots if s['to'] - s['from'] > 3.6]; short = [s['from'] for s in shots if s['to'] - s['from'] < .7]
+if dur / len(shots) > 2.6: warn(f'{dur / len(shots):.1f} s per shot on average, the rule is 2-2.5')
+if long: warn('shots longer than 3.5 s: ' + ', '.join(f'{x:.1f}-{y:.1f}' for x, y in long))
 if short: warn('shots shorter than 0.7 s at ' + ', '.join(f'{x:.1f}' for x in short))
 if shots[0]['to'] > 3.6: warn('the first shot is longer than 3.6 s')
 used, again = [], 0.

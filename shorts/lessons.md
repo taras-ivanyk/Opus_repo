@@ -53,6 +53,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - One strip of texture tiled side by side shows its seams. Draw strands, bricks or scales from a formula, or blend the tiles.
 
 **Hook**
+- First comparison of two published videos (a hint, not proof): the one with 2.2 s per shot, a disaster in the first second and a second one at 12 s kept clearly more viewers than the one with 3 s per shot, two shots of 5 s and a title that repeated the voice. It ends on a hard line without a question and is watched again.
 - The first nine videos opened with a title that repeated the voice, four of them over a still picture. All were cut again: picture, text and voice each bring something of their own (`daily-short`, step 2).
 - Show the failure first: the balloon is crushed at 1.1 s, the legs of the giant ant snap at 0.95 s, the mountain sinks from 0.45 s. The explanation comes afterwards.
 - A text hook over modern footage must not claim that this machine did it. "RECORD: 12.4 km UP / THEN THE ENGINE DIED" is safe, "HIS ENGINE DIED" is not.

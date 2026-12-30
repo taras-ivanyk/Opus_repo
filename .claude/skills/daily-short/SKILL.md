@@ -33,6 +33,7 @@ Take the first `todo` topic whose pictures you can really get. When fewer than 3
 Script in `script.txt`, 75-105 words, 30-46 seconds, English:
 - line 1 says what is impossible;
 - every fix creates the next problem;
+- **a second hook at 12-15 seconds**, where viewers start to leave: a new disaster or reversal that belongs to the story ("Then, at minus sixty three degrees, the engine died"). No stock phrase such as "but the real problem is";
 - one number per sentence, written as words;
 - the last line turns the idea around in at most eight words. Nothing after it.
 - No "did you know", no questions to the viewer, no request to subscribe, no religion.
@@ -48,7 +49,7 @@ Every number gets a source in `meta.json` → `facts` (search the web, two sourc
 
 ## 3. Pictures
 
-Write a shot list before looking for anything: for every 2-4 seconds, what a stranger must see. Then go down this list, for each shot separately:
+Write a shot list before looking for anything: for every 2-3 seconds, what a stranger must see. Average 2-2.5 seconds per shot, none longer than 3.5. Then go down this list, for each shot separately:
 
 1. **Real footage.** `tools/nasa.py` (space, Earth, aircraft, rockets, Moon, Mars, labs). Search, `sheet`, `cut`. `tools/pexels.py` (animals, nature, sea, fire, industry, cities, sport): web search `pexels video SUBJECT` with `allowed_domains` pexels.com, take the ids from the addresses, `sheet`, `cut`. Most shots of a video should come from here.
 2. **AI video**, if a connector for it is available in this session (Canva `create-video`, Hugging Face Spaces, Kaggle). Free quotas are small: keep them for the shots nothing else can give. Never buy anything.
@@ -70,7 +71,7 @@ No 3D models and no drawings. No faces, logos, children. Note the origin of ever
 Only after `publish` from the reviewer. The permission in the prompt covers exactly this: scheduling this one video on this one channel.
 
 1. Public link to the file: Canva `create-upload-url` → POST the file → `read-design` with `open_transaction` → new page 1080x1920 → `add_video` full frame → commit → `export-design` mp4 `vertical_1080p`, only that page. Check the export with `ffprobe`: 1080x1920, sound, same length.
-2. Metricool `createScheduledPost`: `autoPublish` true, type `short`, `privacy` public, `madeForKids` false, `isAiGeneratedContent` = `ai` from `meta.json`, text = the whole description with the music credit, and before the hashtags the line `What should we try to build next? The best idea becomes a video.` If Metricool refuses (20 posts a month on the free plan), use Buffer: `upload_asset` with the static Metricool or Canva link, `create_post` with `customScheduled`, `isAiGenerated`, `categoryId` "27".
+2. Metricool `createScheduledPost`: `autoPublish` true, type `short`, `privacy` public, `madeForKids` false, `isAiGeneratedContent` = `ai` from `meta.json`, text = the whole description with the music credit, and before the hashtags one line with a choice of two spectacular next topics from `topics.json`, for example `What next: a 5 km skyscraper or a bridge across the Atlantic?` (no yes-or-no question, and never a question or a call to subscribe in the video itself: the hard ending makes people watch again) If Metricool refuses (20 posts a month on the free plan), use Buffer: `upload_asset` with the static Metricool or Canva link, `create_post` with `customScheduled`, `isAiGenerated`, `categoryId` "27".
 3. Read the post back and compare title, time, privacy and music credit.
 4. Never delete or change posts that you did not create in this run.
 

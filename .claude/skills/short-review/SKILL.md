@@ -39,7 +39,7 @@ Zoom in when in doubt: `ffmpeg -ss 12.5 -i PROJECT/final.mp4 -frames:v 1 /tmp/x.
 | Text | unreadable, covers the main object, sits under the YouTube buttons (right edge below the middle, bottom fifth, top strip) | typo, label points at the wrong thing, two texts compete |
 | Facts | a number or claim without a source in `meta.json` → `facts`, or that you know to be false | rounded in a misleading way |
 | Hook | the first second does not say what is impossible | the hook is there, but the picture is calm or generic |
-| Pacing | more than 5 s without anything new | two shots in a row that show the same thing |
+| Pacing | more than 5 s without anything new | two shots in a row that show the same thing; a shot longer than 3.5 s without its own action; no new disaster or reversal between 12 and 15 s |
 | Ending | no payoff | the last line is explained instead of landed |
 | Rights | a source without a licence, missing music credit, logo or brand in the frame, face of a real person, a child, AI footage without `"ai": true` | |
 | Sameness | looks like the previous video with other words (compare with `shorts/projects/*/edit.json` and `shorts/lessons.md`) | same order of shots as the last two videos |
