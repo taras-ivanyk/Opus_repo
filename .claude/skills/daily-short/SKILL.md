@@ -43,6 +43,10 @@ Script in `script.txt`, 75-105 words, 30-46 seconds, English:
 2. Text: at most six words that open a question. Not the sentence of the voice; the captions already show that one.
 3. Voice: the claim, from the first tenth of a second.
 
+**The series.** People subscribe when they see that more of the same will come. Two small labels, never spoken:
+- `IMPOSSIBLE #N` under the text hook from the first frame for two seconds: `{"type": "tag", "from": 0, "to": 2, "l1": "IMPOSSIBLE #11", "x": 540, "at": 575, "s1": 50, "color": "white"}`. N = the highest `number` in `topics.json` plus one; write it there as `number`.
+- In every second video (even N) `A NEW IMPOSSIBLE THING EVERY DAY` for 1.5 seconds at about 70 % of the length, at a moment without any other label: `tag`, x 540, at 230, s1 56, yellow. Write `"tagline": true` or `false` into `topics.json`: the statistics compare subscribers per 1000 views and the seen percentage of both groups after at least three videos each. If the label costs viewers, it goes.
+
 Write three versions of the text hook, one of each kind: `disaster` (THEN THE ENGINE DIED), `contradiction` (MOONLIGHT IS SUNLIGHT. SO WHY NO FIRE?), `number` (20 YEARS OF DRILLING. 0.1 % OF THE WAY). Take the kind that `stats.py` recommends, otherwise the one that was used least. Write the kind into `topics.json` as `hook`. A text hook is a claim: it needs a source like any number.
 
 Every number gets a source in `meta.json` → `facts` (search the web, two sources for the risky ones). `tools/tts.py PROJECT` makes the voice and prints the seconds.
@@ -71,7 +75,7 @@ No 3D models and no drawings. No faces, logos, children. Note the origin of ever
 Only after `publish` from the reviewer. The permission in the prompt covers exactly this: scheduling this one video on this one channel.
 
 1. Public link to the file: Canva `create-upload-url` → POST the file → `read-design` with `open_transaction` → new page 1080x1920 → `add_video` full frame → commit → `export-design` mp4 `vertical_1080p`, only that page. Check the export with `ffprobe`: 1080x1920, sound, same length.
-2. Metricool `createScheduledPost`: `autoPublish` true, type `short`, `privacy` public, `madeForKids` false, `isAiGeneratedContent` = `ai` from `meta.json`, text = the whole description with the music credit, and before the hashtags one line with a choice of two spectacular next topics from `topics.json`, for example `What next: a 5 km skyscraper or a bridge across the Atlantic?` (no yes-or-no question, and never a question or a call to subscribe in the video itself: the hard ending makes people watch again) If Metricool refuses (20 posts a month on the free plan), use Buffer: `upload_asset` with the static Metricool or Canva link, `create_post` with `customScheduled`, `isAiGenerated`, `categoryId` "27".
+2. Metricool `createScheduledPost`: `autoPublish` true, type `short`, `privacy` public, `madeForKids` false, `isAiGeneratedContent` = `ai` from `meta.json`, text = the whole description with the music credit, and before the hashtags one line with a choice of two spectacular next topics from `topics.json`, for example `What next: a 5 km skyscraper or a bridge across the Atlantic?` ; the same line goes into `firstCommentText`, Metricool posts it as the first comment of the channel (no yes-or-no question, and never a question or a call to subscribe in the video itself: the hard ending makes people watch again) If Metricool refuses (20 posts a month on the free plan), use Buffer: `upload_asset` with the static Metricool or Canva link, `create_post` with `customScheduled`, `isAiGenerated`, `categoryId` "27".
 3. Read the post back and compare title, time, privacy and music credit.
 4. Never delete or change posts that you did not create in this run.
 

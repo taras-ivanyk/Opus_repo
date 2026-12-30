@@ -62,6 +62,6 @@ A fresh general-purpose agent gets only the project folder and this order: read 
 ## Stage 6: publish, only after `publish`
 
 1. Public link as in `daily-short` step 5, but a 1920x1080 design and `horizontal_1080p`. If the export fails, is shortened or loses its sound, report it; do not put the file on a public site of your own choice.
-2. Metricool `createScheduledPost`: type `video`, privacy public, `madeForKids` false, `isAiGeneratedContent` from `meta.json`, category, tags, `videoThumbnailUrl`. Read it back and compare.
+2. Metricool `createScheduledPost`: type `video`, privacy public, `madeForKids` false, `isAiGeneratedContent` from `meta.json`, category, tags, `videoThumbnailUrl`, `firstCommentText` = one question with a choice of two next subjects. Read it back and compare.
 3. `long.json`: `scheduled` with date. Commit, push.
 4. The next three Shorts on a related subject name the long video by its title in the last line of their description.
