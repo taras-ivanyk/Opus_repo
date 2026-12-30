@@ -23,6 +23,12 @@ for v in sys.argv[1:]:
     if not tok: print('no comment section token'); continue
     c=nxt({'continuation':tok},ver)
     n=0
-    for p in walk(c,'commentEntityPayload'):
-        n+=1; print('-',p['author']['displayName'],'|',p['properties'].get('publishedTime'),'|',p['properties']['content']['content'],'| likes',p['toolbar'].get('likeCountNotliked'),'replies',p['toolbar'].get('replyCount'))
+    def show(d,mark):
+        for p in walk(d,'commentEntityPayload'):
+            print(mark,p['author']['displayName'],'(CHANNEL)' if p['author'].get('isCreator') else '','|',p['properties'].get('publishedTime'),'|',p['properties']['content']['content'],'| likes',p['toolbar'].get('likeCountNotliked') or 0,'replies',p['toolbar'].get('replyCount') or 0)
+    for p in walk(c,'commentEntityPayload'): n+=1
+    show(c,'-')
+    for th in walk(c,'commentRepliesRenderer'):
+        t2=next(walk(th,'token'),None)
+        if t2: show(nxt({'continuation':t2},ver),'   reply:')
     print(n,'comments')

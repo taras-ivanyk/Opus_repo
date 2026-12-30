@@ -68,6 +68,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 
 **Facts**
 - Separate dates that belong to different steps (launch and first flight).
+- Use the word of the trade where viewers know the trade. 'He glided down' in a helicopter brought corrections within hours: it is autorotation. Name it once, then explain it in plain words.
 - An example must really prove the sentence. A mill driven by a river says nothing about a machine that drives itself; the same goes for a car tyre that stands for a magnet.
 - Say 'official record' when a higher unofficial one is reported.
 - Every number in the voice needs a source that says this very number, with the address in `meta.json`. A press release that only talks around it is not enough.
