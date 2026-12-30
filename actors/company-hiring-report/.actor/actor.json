@@ -1,8 +1,8 @@
 {
     "actorSpecification": 1,
     "name": "company-hiring-report",
-    "title": "Company Hiring Report: Who Is Growing and What They Use",
-    "description": "One row per company: open jobs, growth by department, tools named in job posts with quotes, and what changed since the last run.",
+    "title": "Hiring Signals by Company: Greenhouse, Lever, Ashby Jobs",
+    "description": "Hiring signals for your list of companies, one row each: open jobs, growth by department, tools named in job posts with quotes, and jobs opened or closed since the last run. Reads Greenhouse, Lever, Ashby and SmartRecruiters.",
     "version": "0.1",
     "buildTag": "latest",
     "inputSchema": "./input_schema.json",

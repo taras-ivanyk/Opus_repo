@@ -1,8 +1,8 @@
 {
     "actorSpecification": 1,
     "name": "new-business-leads",
-    "title": "New US Business Leads by Trade",
-    "description": "Newly registered companies in Colorado, Connecticut and Texas from official state data, sorted by trade, without mass-registration addresses.",
+    "title": "New Business Leads by Trade: New LLCs in Texas, CO & CT",
+    "description": "Newly registered businesses from official state data in Texas, Colorado and Connecticut. Filter new LLC and company leads by trade: construction, cleaning, trucking and 18 more. Skips mass-registration addresses. $3 per 1,000.",
     "version": "0.1",
     "buildTag": "latest",
     "dockerfile": "./Dockerfile",
