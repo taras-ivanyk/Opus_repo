@@ -14,6 +14,12 @@ The scheduled prompt gives the accounts, the slot and the permission. Without th
 `shorts/long.json`: `{"videos": [{"id": "L01", "title", "status", "stage", "since", "date", "from_short"}]}`. Status: `idea`, `making`, `scheduled`, `published`, `rejected`. One video is `making` at a time. Set `since` (UTC) on every wake-up; a `since` less than 90 minutes old from another session means: stop.
 Text files live in git in `shorts/projects/L01-name/`; copy them to `shorts/work/L01-name/`, where the footage lies. If the container is new, cut the footage again with the commands in `sources.json` (every entry has `cmd`: the exact command, or the prompt and seed of a photo).
 
+## Spend few tokens
+
+- Pictures cost the most. Looking for footage goes to helper agents (Agent, general-purpose, model `sonnet`), one per two chapters, at most three at a time. Each gets the lines of the script, the shot list, the rules of stage 3 and the project folder; it searches, looks at the sheets, cuts, and returns only the lines for `sources.json` and `plan.json`. The sheets never come into the main conversation.
+- The main conversation writes the script, decides, and looks at the finished `stills_*.jpg` once per round. Do not re-read files that did not change; short outputs (`| tail`).
+- vidIQ has 150 free credits a month, most calls cost 5. Per video at most 30: one `vidiq_outliers` for the subject, one or two for the wording of the title (`vidiq_score_title`). A score is a hint, not proof. Never buy credits, never use its paid generators.
+
 ## Stage 1: subject and facts
 
 - Take the subject of the Short that did best (`topics.json` → `advice`), as long as the numbers exist; otherwise the subject named in `long.json`.
