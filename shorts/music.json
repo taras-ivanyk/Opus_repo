@@ -1,5 +1,5 @@
 {
- "about": "By Kevin MacLeod (incompetech.com), CC BY 4.0. Free for monetised videos, but the credit text MUST be in the video description: the tracks are registered in Content ID. 01-10 are jazz, the owner does not want them any more. 11-20 have no jazz; how to lay them stands in sound.md. In 11-20: end = second of the last note, out = second at which it has died away by 20 dB, bed = the stretch that works under a voice, start = for a film whose last word ends at 40 s, db = the level for edit.json with our narrator (12 to 16 LU below the voice in the finished film), bpm = null where there is no clear pulse. More: https://incompetech.com/music/royalty-free/pieces.json.",
+ "about": "By Kevin MacLeod (incompetech.com), CC BY 4.0. Free for monetised videos, but the credit text MUST be in the video description: the tracks are registered in Content ID. 01-10 are jazz, only for light or comic subjects. 11-20 have no jazz; how to lay them stands in sound.md. In 11-20: end = second of the last note, out = second at which it has died away by 20 dB, bed = the stretch that works under a voice, start = for a film whose last word ends at 40 s, db = the level for edit.json with our narrator (12 to 16 LU below the voice in the finished film), bpm = null where there is no clear pulse. More: https://incompetech.com/music/royalty-free/pieces.json.",
  "tracks": {
   "01": {
    "title": "Local Forecast - Elevator",
@@ -180,7 +180,7 @@
    "title": "Light Thought var 1",
    "artist": "Kevin MacLeod",
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Light%20Thought%20var%201.mp3",
-   "start": 114.2,
+   "start": 111.5,
    "mood": "everyday physics and inventions, friendly and curious; electric piano alone, written for voice-overs",
    "end": 151.7,
    "out": 155.7,

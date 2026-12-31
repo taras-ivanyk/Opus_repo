@@ -73,15 +73,15 @@ No 3D models and no drawings. No faces, logos, children. Note the origin of ever
 
 ## 4. Edit and check
 
-**Sound and ending.** The owner about the mountain video (31 December 2026): the noises at the cuts are awful, the jazz does not fit, the ending is bad. So:
+**Sound and ending.** Read `shorts/sound.md` first (rules with their evidence, how to lay a track). The owner about the mountain video (31 December 2026): the noises at the cuts are awful, the jazz does not fit, the ending is bad. So:
 - **No effects from our own synthesiser** (`boom`, `whoosh`, `rocks`, `surf`, `wind` in `sfx`). An effect is a real recording, has a visible cause in the picture, and there are at most three in a Short. No sound just because there is a cut.
 - **The music fits the subject** and carries the story: tension before the turn, space for the voice, a change at the turn. Jazz only where the subject is light or comic.
-- **The music ends, it is not cut off:** lay the track so that its own last note comes with the last word, or on a clean loop point. Then 0.5 to 1 second of calm.
+- **The music ends, it is not cut off:** lay the track so that its own last note comes with the last word, or on a clean loop point. Then 1 to 1.5 seconds of calm on the strongest picture.
 - **The last sentence closes the question of the title** and is understood without knowing any physics. A joke that needs an explanation is not an ending.
 
 1. `edit.json` (format in the README), music from `music.json` that fits the mood and was not used in the last three videos.
 2. `compose.py PROJECT --stills ...` at one moment per shot; look at the pictures, correct.
-3. `compose.py PROJECT` in the background, then `qa.py PROJECT` and `.cache/ai/bin/python tools/listen.py PROJECT` (nobody else hears the voice). Errors and words that were heard wrongly are fixed before the review: say the line in other words, or turn the music down.
+3. `compose.py PROJECT` in the background, then `qa.py PROJECT` and `.cache/ai/bin/python tools/listen.py PROJECT` (nobody else hears the voice) and `.cache/ai/bin/python tools/hear.py PROJECT` (finds effects, holes and a bad end in the sound). Errors and words that were heard wrongly are fixed before the review: say the line in other words, or turn the music down.
 4. Agent `short-reviewer` with the project folder only, no opinion of yours. If that agent type is missing, give a general-purpose agent the text of `.claude/agents/short-reviewer.md`.
 5. Verdict `fix`: agent `short-improver` with the reviewer's JSON, then a new review by a fresh reviewer. Three rounds at most.
 6. Verdict `reject`, or blockers after round three: publish nothing, put the reason into `topics.json`.

@@ -35,7 +35,7 @@ projects/           script, edit and sources of every video    work/  files, not
             "shift": 0, "flip": false, "reverse": false, "sound_db": null,
             "grade": [{"name": "cold", "k": [0, 1]}], "fx": [{"name": "rain", "from": 39.3}]}],
  "hud": [{"type": "hook", "from": 0, "to": 2.3, "l1": "YOU CAN'T FLY THIS", "l2": "TO SPACE", "color": "yellow", "s1": 150, "s2": 230, "y": 300}],
- "sfx": [{"name": "boom", "at": 16.2, "len": 1.2, "db": -9}]}
+ "sfx": []}
 ```
 
 - Shots follow each other without gaps. `[a, b]` means a slow change from a to b during the shot.
@@ -46,4 +46,4 @@ projects/           script, edit and sources of every video    work/  files, not
 - `"shake": [{"at": 5.9, "k": 16, "len": 1.0}]` (top level) shakes the camera at an impact. `"cap_at": {"water snap.": 28.1}` (top level) starts one caption at the exact moment of its word. `"hold": true` keeps a label to the last frame without fading.
 - `speed` below 0.97 adds in-between frames. Below 0.5 it shows.
 - Texts: `hook`, `stat` (small line, big line), `tag` (label at `x`, `at`), `line` (dashed line at `at`). Free zone: 140-1520 px from the top, captions sit at 1330.
-- Grades: cold, warm, storm, dead, brown. Sounds: whoosh, boom, snap, rain.
+- Grades: cold, warm, storm, dead, brown. Sounds: only real recordings with a visible cause (`"name": "file"`, see `sound.md`); the synthetic ones (whoosh, boom, snap, rain, surf, wind, rocks) are not used any more. `tools/hear.py` names every effect it finds in a finished film.

@@ -1,5 +1,5 @@
 """Checks the sound of a finished video before it is published. Nobody here can hear, and models that watch videos invent sounds from the picture, so this one never sees the picture.
-.cache/ai/bin/python tools/hear.py PROJECT [FILE.mp4]        PROJECT has edit.json, seg.json, voice.wav; FILE is final.mp4 if not given. Half a minute.
+.cache/ai/bin/python tools/hear.py PROJECT [FILE.mp4]        PROJECT has edit.json, seg.json, voice.wav; FILE is final.mp4 if not given. Half a minute. Needs .cache/ai (tools/photo_setup.sh) and, once, 350 MB from Hugging Face.
 1 Voice and music are known files: they are taken out of the film, what remains are the effects, with second and level, and whether a cut lies there. 2 A network that only gets sound (AST, trained on AudioSet) says what each of them
 sounds like, and what kind of music it hears. 3 Holes in the music, its distance to the voice (all, and through a phone), and how the film ends."""
 import sys, os, json, subprocess, re, warnings
