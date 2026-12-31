@@ -1,0 +1,194 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 6,
+  "clarity": 8,
+  "beauty": 7,
+  "realism": 6,
+  "pacing": 7,
+  "payoff": 8,
+  "originality": 8
+ },
+ "problems": [
+  {
+   "level": "major",
+   "time": "0:50.9-0:54.5",
+   "what": "The desk photo for the Russian teacher Tsiolkovsky shows a letter in Arabic script, large and sharp. The label KONSTANTIN TSIOLKOVSKY, 1895 lies directly on that writing (0:51.1, 0:52.6). This is false, and it is easy to see.",
+   "fix": "edit.json shot 12 / mk.py, px30082138.jpg: py from [0.88,0.27] to [0.27,0.18]. Then only the candle is in the frame and no writing (tested on stills). Move the label to the empty wall on the left (x 620, at 420). Alternative already in the folder: ph/desk1895.png (oil lamp, drawing, snowy window)."
+  },
+  {
+   "level": "major",
+   "time": "0:20.5-0:25.6",
+   "what": "The first picture of the space elevator has an obvious AI error: a blue and white ship stands on the deck of the platform, a second dark one lies on its left edge. The still is on screen for 5 s.",
+   "fix": "Paint both ships out of ph/platform.png (2688x1536): blue ship x 1718-1922, y 950-1092; dark ship x 1020-1162, y 940-1002. Copy sea from the strip above and deck from the strip beside it, soft edge, match the brightness (a rough test already removes both), or edit it with tools/photo.py and ref. If it is generated again, leave out 'small ship beside it'."
+  },
+  {
+   "level": "major",
+   "time": "4:45.1-4:48.6",
+   "what": "The sentence before says the power came from a laser on the ground. The generated robot carries a solar panel that faces sideways and up, so the picture says solar power. The real machine had downward-facing cells (CBS News). Nothing on screen says this is not the real robot, although the helicopter shot is marked STOCK FOOTAGE.",
+   "fix": "climbrobot.py: turn the cut-out over with c=a[y0:y1,x0:x1][::-1] and al=al[::-1], so the cells face the ground. Draw a thin beam from the lower edge of the frame to the cells. Add the tag OUR PICTURE OF THE ROBOT for about 2.5 s. Tested on three stills, it explains itself. The real beam was infrared, so say in the description that the beam is drawn."
+  },
+  {
+   "level": "major",
+   "time": "5:30.5-5:36.3",
+   "what": "The passenger suddenly sits in a wooden hut: log wall, wooden window frames, a mug on a stool. At 5:02.7 the same cabin was steel with oval windows. The voice says you are standing on the floor, but no floor is visible. The generator took 'cabin' for a log cabin.",
+   "fix": "Replace ph/cabinfloor.png with the lower part of ph/cabin.png: zoom [1.25,1.35], px 0.45, py 1.0. It shows floor, benches and the Earth in the windows (similar crops tested on stills). Keep the label YOUR WEIGHT AT 400 km, 88 %."
+  },
+  {
+   "level": "major",
+   "time": "5:43.7-5:49.0",
+   "what": "In the drawing 'you: straight down' the Earth is grey, blocky and has hard flat patches. It looks like the Moon or concrete, in the one picture that explains why you fall.",
+   "fix": "draw.py, s_drop: earth(f,X,Y,2*R,1.) becomes earth(f,X,Y,2*R,1.,ROT), as in s_result. Lower the darkening from .38 to about .2 and render drop again. Tested with ROT: clouds and ocean are clear and the blocks are gone. The lighter value is not tested."
+  },
+  {
+   "level": "minor",
+   "time": "2:43.7-2:48.5",
+   "what": "The label says ABOUT 130 AIRCRAFT CARRIERS, the picture is a container ship. The MSC logo on a container is readable the whole time, although the description says one logo was blurred.",
+   "fix": "Use a picture of a real carrier, for example the public domain US Navy photo of USS Carl Vinson at sea on Wikimedia Commons (951205-N-3149J, 2362x1546; seen in the search list, not opened). Or delete the third line of the label and blur the MSC logo. Then correct the sentence in the description."
+  },
+  {
+   "level": "minor",
+   "time": "3:47.0-3:53.4",
+   "what": "Two worn ship's ropes stand for the NASA contest for 6.4 s. They illustrate only the word cable, and the label makes them look like the contest entries.",
+   "fix": "NASA's image library has no picture of the contest (searched). Hold d_bars.mp4 until 3:49, then a table like d_list: YEARS 2005 TO 2011, TEAMS MORE THAN 10, WINNERS 0 (source: arxiv.org/pdf/1810.03426)."
+  },
+  {
+   "level": "minor",
+   "time": "0:00-0:25.6",
+   "what": "Six still pictures in a row; the first moving footage comes at 0:25.6. The space elevator is first named at 0:20.6, and 'heavier than the Sun' from the thumbnail comes at 0:41.6.",
+   "fix": "Cheap: a tag with the film title on the second shot (0:02.7-0:05.8). Better: put the recorded sentence from 0:41.6-0:46.1 (steel cable heavier than the Sun) with e05b.mp4 in front as the opening. Let the satellite in a02/a03 drift away from the boom with tools/matte.py and layers.py; NASA's library has no film of STS-75."
+  },
+  {
+   "level": "minor",
+   "time": "1:07.7-1:13.5",
+   "what": "The key idea of the film, 'lower it from space', is spoken over a plain view of a coast. Nothing is lowered; the drawing comes only at 1:32.",
+   "fix": "Draw a thin white line over a14c.mp4 that grows from the upper edge to the ground in 3 s, with the label LOWER IT FROM SPACE."
+  },
+  {
+   "level": "minor",
+   "time": "2:12.7-2:23.3",
+   "what": "The label says THICKER TOWARDS THE SATELLITE, but the satellite is a white dot on a white cable and cannot be seen. Then a formula with an exponent stands for only 1.7 s, too short to read.",
+   "fix": "scale_wide.py taper: satellite as an orange dot with the word SATELLITE. draw.py formula: drop the formula line and keep the three input values."
+  },
+  {
+   "level": "minor",
+   "time": "2:23.3-2:27.2",
+   "what": "Sugar runs into a drinking glass on a pink background. For the first second it looks like milk, and one kilogram does not fit into that glass. The voice says a bag.",
+   "fix": "Use ph/sugarcable2.png from the folder: a paper bag hanging on a steel rope, exactly the sentence. Keep the label SUGAR, 1 kg."
+  },
+  {
+   "level": "minor",
+   "time": "4:41.5-4:45.1",
+   "what": "The green laser is NASA's satellite ranging station at Goddard, not the laser of 2009. It has no label, unlike the helicopter.",
+   "fix": "Tag: NASA LASER STATION (NOT THE ONE OF 2009)."
+  },
+  {
+   "level": "minor",
+   "time": "6:13.7-6:17.0",
+   "what": "The label THE CABLE IS TIED TO A SHIP stands on a small excursion boat without any cable.",
+   "fix": "Leave the clip out and render d_ship.mp4 about 3.3 s longer so it starts at 6:13.7. Or change the label to A SHIP WOULD HOLD THE LOWER END."
+  },
+  {
+   "level": "minor",
+   "time": "6:28.0-6:29.6",
+   "what": "The generated broken cable looks like two twigs with threads. It is understood only because of the voice.",
+   "fix": "Use the real torn end of 1996 again: a04.jpg, zoom [1.6,1.7], px 0.75, py 0.85 (tested). It also closes the circle to the opening."
+  },
+  {
+   "level": "minor",
+   "time": "6:44.1-6:48.0",
+   "what": "The voice says two sheets of paper. The hand holds several sheets and more lie on the table.",
+   "fix": "Use ph/twosheets1.png from the folder: exactly two sheets. Put the label above or below them."
+  },
+  {
+   "level": "minor",
+   "time": "6:50-6:51",
+   "what": "'Maybe. But not here.' is followed directly by 'But the problem was never the elevator.' Two sentences with But sound like a slip.",
+   "fix": "Cut the word But at the start of the sentence at 6:51.0 from voice.wav, or record 'The problem was never the elevator' again."
+  },
+  {
+   "level": "minor",
+   "time": "1:52.4-1:53.0 and 4:19.2-4:19.6",
+   "what": "Between two pieces of music the sound drops to complete digital silence for about 0.6 s and 0.4 s. On headphones this can sound like a dropout.",
+   "fix": "music.py: let piece 2 begin at 112.45 instead of 112.95 and piece 3 at 259.25 instead of 259.54."
+  }
+ ],
+ "leave_moments": [
+  "0:06-0:20: nearly still NASA photos one after another. The viewer came for a space elevator and a cable heavier than the Sun and has heard neither word yet.",
+  "4:19-4:31: 'mistakes are certain' already answers the title. The music stops, and the next chapter starts with 'let's say somebody solves it' without a new question that makes one stay.",
+  "6:48-6:58: 'So, can it be built? Maybe. But not here.' and the pause after 'It is simply too heavy' sound like the end, just before the best payoff (Moon, 8 tonnes)."
+ ],
+ "thumbnail": {
+  "better": "final2",
+  "why": "The arrow points at a visible steel rope, and the text is about exactly that cable. It is the same cabin as in the film at 0:30 and 5:07, and the darker sky gives the text more contrast. In final the cable is a black column that disappears in the dark sky where the arrow points and looks like a mast under a booth. Weakness of final2: at phone size the rope almost vanishes, so make it about twice as thick and brighter."
+ },
+ "title_and_opening": "The title is clear, honest and answered: no material can carry its own weight that far, because the Earth is too heavy. Thumbnail and title fit together. The first 20 seconds do not keep the promise yet: they tell the true story of the snapped cable of 1996, which is strong and related, but the elevator is named only at 0:20.6 and the Sun at 0:41.6. A title tag or the Sun sentence at the start would solve it.",
+ "sound": "Measured on the current final.mp4, in four parts. Music below the voice: 13.4, 12.2, 12.3 and 13.9 LU (wanted 12 to 16). Through a phone 14.8, 15.7, 16.0 and 14.3 (wanted 15 to 19), so the first and last parts are slightly loud there. -14.2 LUFS, true peak -0.9 dB. No stray noises: the only events near the voice level are the last bars of the lift tune (5:11-5:13), which fits the joke. No holes inside the pieces, only the two silent changes listed above. Proper ending: the last chord follows the last word, rings and dies away before the film stops at 7:44.",
+ "facts_checked": [
+  {
+   "claim": "Cable for 1 kg: steel about 100,000 Suns, Kevlar 13 million t, Zylon 18,000 t, nanotubes 8 kg; steel wire snaps at 65 km; 88 % weight at 400 km; 23,500 km; Moon 8 t and 48 kg",
+   "result": "Correct. My own integration gives 94,800 Suns, 13.2 million t, 18,200 t, 7.7 kg, 64.5 to 65.3 km, 88.5 %, 23,410 to 23,530 km, 8.3 t and 48.4 kg. With 5.5 GPa steel it would be only 86 Suns: 'heavier than the Sun' is safe, 'a hundred thousand' holds only for 5 GPa, which the description states.",
+   "source": "own calculation; 5 GPa wire: phase-trans.msm.cam.ac.uk/abstracts/scifer.html"
+  },
+  {
+   "claim": "One wrong atom costs a nanotube more than half of its strength (Hong Kong 2016, simulation)",
+   "result": "correct, 100 to 40 GPa; about 50 GPa needed",
+   "source": "techradar.com 1323426; smithsonianmag.com 180959417"
+  },
+  {
+   "claim": "Seattle team 2009: 900 m cable under a helicopter, laser from the ground, about four minutes, 900,000 dollars",
+   "result": "Text correct (best time 3 min 48 s). The picture of the robot is wrong: the real cells faced down.",
+   "source": "nbcnews.com wbna33737313; space.com 7501; cbsnews.com team-wins-900k-in-space-elevator-games"
+  },
+  {
+   "claim": "NASA cable contest 2005 to 2011, no winner, closed",
+   "result": "correct",
+   "source": "nasa.gov centennial-challenges/winners; arxiv.org/pdf/1810.03426"
+  },
+  {
+   "claim": "Cut low down most of the cable flies away; it wraps around the Earth only if cut far out",
+   "result": "correct according to simulations",
+   "source": "gassend.net/elevator/breaks; Wikipedia, Space elevator safety"
+  },
+  {
+   "claim": "Clarke: probably about fifty years after everybody quits laughing",
+   "result": "Correct, said in 1979. He later named shorter periods.",
+   "source": "quoteinvestigator.com/2017/06/09/elevator; Scientific American"
+  },
+  {
+   "claim": "Tether of 1996: 19.7 km out, an electric arc burned it, photos real",
+   "result": "Correct. NASA's captions confirm the lift-off, the frayed end and the loose tether.",
+   "source": "nssdc.gsfc.nasa.gov tss-1r_report.txt; NASA lesson LLIS-0566; images.nasa.gov 9605284, sts075-325-014, sts075-360-021"
+  },
+  {
+   "claim": "Longest nanotubes up to 65 cm",
+   "result": "correct for 2019; no newer record found",
+   "source": "doi.org/10.1038/s41467-019-12519-5; tsinghua.edu.cn/en/info/1245/5206.htm"
+  },
+  {
+   "claim": "Obayashi: 30 people, 200 km/h, 7.5 days, start planned for 2025",
+   "result": "30 people and the 2025 start confirmed. 200 km/h was not found in the search, but it fits 36,000 km in 7.5 days.",
+   "source": "technology.inquirer.net/?p=134966; obayashi.co.jp/en/thinking/detail/space_elevator.html"
+  },
+  {
+   "claim": "Cable from the Moon that a rocket can reach (2019)",
+   "result": "correct",
+   "source": "arxiv.org/pdf/1908.09339; technologyreview.com 2019/09/12"
+  },
+  {
+   "claim": "All numbers on the screen against the script",
+   "result": "No contradiction. More exact on screen than spoken: 35,786 km, 19.7 km, 65 cm, 88 %, 48 kg. The 130 aircraft carriers appear only on screen; the arithmetic is right (128 at 101,600 t).",
+   "source": "script.txt, edit.json, seg.json"
+  }
+ ],
+ "keep": [
+  "the real photos of 1996 with THE BURNED END and 19.7 km OF CABLE, LOST",
+  "the wire that snaps at 65 km beside Mount Everest at true height",
+  "the four results in one table, and the bars with NEEDED: AT LEAST 50 and 60 % WEAKER",
+  "the climbing cabin at 0:30 and 5:07, and the lift button with the lift tune",
+  "the real nanotube thread under the microscope and the NASA balloon with Zylon cords",
+  "the drawings EVERY CROSSING IS A RISK, the dodging ship, the cable from the Moon at true scale, and the same bag on Earth and Moon",
+  "the Apollo jump for one sixth, and the setting Earth with the last sentence and last chord"
+ ],
+ "limits": "I judged the sound by measurement, not by ear. Web sources were read only as search results: quoteinvestigator.com and en.wikipedia.org could not be opened because they are outside this session's allowed network domains and would have to be allowed in its network settings. Wikimedia Commons limited my requests, so I did not open replacement pictures there. Tests were stills in the scratchpad; nothing in the project folder was changed."
+}
