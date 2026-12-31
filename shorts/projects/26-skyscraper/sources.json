@@ -6,12 +6,12 @@
  },
  "rise.mp4": {
   "licence": "Pexels",
-  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, signs on two buildings painted out; clouds from the photo itself and from Pexels 9011099, nearer houses from the clip Pexels 20242130 (rise.py)",
+  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, signs on two buildings painted out; clouds from the photo itself and from Pexels 9011099, nearer houses from the clip Pexels 20242130, in drawn evening haze (rise.py)",
   "url": "https://www.pexels.com/photo/17865557/"
  },
  "nine.mp4": {
   "licence": "Pexels",
-  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, signs on two buildings painted out; clouds from the photo itself and from Pexels 9011099, nearer houses from the clip Pexels 20242130 (rise.py)",
+  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, signs on two buildings painted out; clouds from the photo itself and from Pexels 9011099, nearer houses from the clip Pexels 20242130, in drawn evening haze (rise.py)",
   "url": "https://www.pexels.com/photo/17865557/"
  },
  "src/p20591230c.jpg": {
@@ -94,10 +94,15 @@
   "from": "climbers on snow, from behind, 5-8 s",
   "url": "https://www.pexels.com/video/20271232/"
  },
- "src/p9409990c.jpg": {
+ "src/p9409990o.jpg": {
   "licence": "Pexels",
-  "from": "mountaineer with an oxygen bottle, near La Paz, Bolivia; maker's marks painted out, face in the shadow (clean.py)",
+  "from": "gloves, oxygen bottle and tube of a mountaineer near La Paz, Bolivia; detail without the face, enlarged with Real-ESRGAN (oxy.py)",
   "url": "https://www.pexels.com/photo/9409990/"
+ },
+ "inlift.mp4": {
+  "licence": "Pexels",
+  "from": "a hand on the rail of an elevator, 10-12.5 s; the frame leaves the face out",
+  "url": "https://www.pexels.com/video/8453071/"
  },
  "floors.mp4": {
   "licence": "Pexels",

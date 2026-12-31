@@ -52,6 +52,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Real test footage that nobody can name is worse than a plain photo of the thing the voice talks about.
 - A person who pushes or pulls rocks with the whole body: hands and feet stay fixed, back and hips move a few pixels (`projects/03-balloon/push.py`).
 - One strip of texture tiled side by side shows its seams. Draw strands, bricks or scales from a formula, or blend the tiles.
+- Never black out or smear a face: it looks censored or like a picture error. Crop so that the face is outside the frame, enlarge the rest with `tools/upscale.py` (not for photos shown as evidence) and put the label on the part that stays free.
 
 **Hook**
 - First comparison of two published videos (a hint, not proof): the one with 2.2 s per shot, a disaster in the first second and a second one at 12 s kept clearly more viewers than the one with 3 s per shot, two shots of 5 s and a title that repeated the voice. It ends on a hard line without a question and is watched again.
@@ -67,6 +68,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 
 - When an object moves through the picture, keep it beside the captions, not behind them (`px` decides).
 - A modern stand-in for a historic machine gets a small label on screen, every time it plays the old one, and dates on it are hidden.
+- A caption must not tear a name or a number from its unit ("in New / York."). `compose.py` only counts letters, but words of two entries in `seg.json` never share a caption: split the sentence there (`CUT` in `projects/26-skyscraper/mk.py`).
 
 **Facts**
 - Separate dates that belong to different steps (launch and first flight).
@@ -78,6 +80,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - If a number comes from computer models, the description says so.
 - A label is a claim too. 'THE ONLY HOPE' or 'REAL PHOTO' need a source like any number in the voice. Full-disc satellite pictures are often composites: write 'satellite view'.
 - After shots were swapped, read the description again: it names as real footage only what is still in the film.
+- Two sources that agree can both be old: before a record goes on the screen, search for "beats the record" with the current year. And the drawing beside a calculated number shows exactly the case that was calculated.
 
 **Sound and rights**
 - The owner about our synthesised booms and whooshes at the cuts: awful. Real recordings with a visible cause, or silence. The music is not cut off at the end.

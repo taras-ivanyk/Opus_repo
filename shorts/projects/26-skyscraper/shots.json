@@ -17,14 +17,14 @@
  },
  {
   "from": 3.12,
-  "to": 4.75,
+  "to": 4.54,
   "words": "Not because it would fall,",
   "see": "whole 5 km tower beside the 828 m one",
   "src": "rise.mp4",
   "origin": "https://www.pexels.com/photo/17865557/"
  },
  {
-  "from": 4.75,
+  "from": 4.54,
   "to": 5.54,
   "words": "new concrete",
   "see": "workers spread concrete on a roof",
@@ -113,27 +113,27 @@
  },
  {
   "from": 15.75,
-  "to": 17.21,
+  "to": 17.5,
   "words": "Then the wind picks up,",
   "see": "skyscraper tip in dark clouds",
   "src": "wind.mp4",
   "origin": "https://www.pexels.com/video/4161394/"
  },
  {
-  "from": 17.21,
-  "to": 19.58,
+  "from": 17.5,
+  "to": 20.08,
   "words": "the ropes start to swing and the elevator stops.",
   "see": "drawing: tower leans, ropes beat the wall, elevator stops, red lamp",
   "src": "sway.mp4",
   "origin": "own drawing"
  },
  {
-  "from": 19.58,
+  "from": 20.08,
   "to": 21.25,
   "words": "with you in it.",
-  "see": "drawing: man alone in the stopped elevator",
-  "src": "sway.mp4",
-  "origin": "own drawing"
+  "see": "a hand grips the rail in a steel elevator",
+  "src": "inlift.mp4",
+  "origin": "https://www.pexels.com/video/8453071/"
  },
  {
   "from": 21.25,
@@ -171,8 +171,8 @@
   "from": 27.0,
   "to": 29.12,
   "words": "breath has about half the oxygen.",
-  "see": "climber with an oxygen bottle",
-  "src": "src/p9409990c.jpg",
+  "see": "gloves, oxygen bottle and tube, close up",
+  "src": "src/p9409990o.jpg",
   "origin": "https://www.pexels.com/photo/9409990/"
  },
  {
@@ -185,17 +185,17 @@
  },
  {
   "from": 30.83,
-  "to": 32.54,
-  "words": "the more elevators you need.",
+  "to": 33.0,
+  "words": "the more elevators you need. In the",
   "see": "two glass elevators in a hall",
   "src": "src/p18533100.jpg",
   "origin": "https://www.pexels.com/photo/18533100/"
  },
  {
-  "from": 32.54,
+  "from": 33.0,
   "to": 35.88,
-  "words": "In the end, the ground floor is nothing but elevators.",
-  "see": "drawing: elevators fill the floor while the tower grows",
+  "words": "end, the ground floor is nothing but elevators.",
+  "see": "drawing: elevators fill the floor while a straight tower grows",
   "src": "plan1.mp4",
   "origin": "https://www.pexels.com/photo/20416555/"
  },

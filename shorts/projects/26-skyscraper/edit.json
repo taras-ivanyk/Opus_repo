@@ -32,13 +32,13 @@
    "src": "opener.mp4",
    "in": 0,
    "from": 0.0,
-   "to": 0.9167,
+   "to": 0.9166,
    "sound_db": null
   },
   {
    "src": "rise.mp4",
    "in": 0,
-   "from": 0.9167,
+   "from": 0.9166,
    "to": 3.125,
    "sound_db": null
   },
@@ -46,14 +46,14 @@
    "src": "rise.mp4",
    "in": 2.2083,
    "from": 3.125,
-   "to": 4.75,
+   "to": 4.5416,
    "sound_db": null
   },
   {
    "src": "src/p20591230c.jpg",
    "in": 0,
-   "from": 4.75,
-   "to": 5.5417,
+   "from": 4.5416,
+   "to": 5.5416,
    "sound_db": null,
    "dolly": [
     0,
@@ -75,7 +75,7 @@
   {
    "src": "nine.mp4",
    "in": 0,
-   "from": 5.5417,
+   "from": 5.5416,
    "to": 6.7083,
    "sound_db": null
   },
@@ -134,7 +134,7 @@
    "src": "src/p41115659.jpg",
    "in": 0,
    "from": 10.5833,
-   "to": 11.6667,
+   "to": 11.6666,
    "sound_db": null,
    "zoom": [
     1.0,
@@ -152,8 +152,8 @@
   {
    "src": "src/p40624647.jpg",
    "in": 0,
-   "from": 11.6667,
-   "to": 12.6667,
+   "from": 11.6666,
+   "to": 12.6666,
    "sound_db": null,
    "zoom": [
     1.0,
@@ -182,7 +182,7 @@
   {
    "src": "src/p28951257.jpg",
    "in": 0,
-   "from": 12.6667,
+   "from": 12.6666,
    "to": 13.5833,
    "sound_db": null,
    "zoom": [
@@ -216,7 +216,7 @@
    "src": "button.mp4",
    "in": 0.38,
    "from": 14.3333,
-   "to": 15.0417,
+   "to": 15.0416,
    "sound_db": null,
    "px": [
     0.45,
@@ -226,7 +226,7 @@
   {
    "src": "gold2.mp4",
    "in": 0,
-   "from": 15.0417,
+   "from": 15.0416,
    "to": 15.75,
    "sound_db": null,
    "px": 0.5
@@ -235,7 +235,7 @@
    "src": "wind.mp4",
    "in": 0.2,
    "from": 15.75,
-   "to": 17.2083,
+   "to": 17.5,
    "sound_db": null,
    "px": 0.5,
    "zoom": [
@@ -245,17 +245,20 @@
   },
   {
    "src": "sway.mp4",
-   "in": 0,
-   "from": 17.2083,
-   "to": 19.5833,
+   "in": 0.2917,
+   "from": 17.5,
+   "to": 20.0833,
    "sound_db": null
   },
   {
-   "src": "sway.mp4",
-   "in": 2.375,
-   "from": 19.5833,
+   "src": "inlift.mp4",
+   "in": 1.3,
+   "from": 20.0833,
    "to": 21.25,
-   "sound_db": null
+   "sound_db": null,
+   "zoom": 1.613,
+   "px": 0.0,
+   "py": 1.0
   },
   {
    "src": "ny2.mp4",
@@ -300,14 +303,14 @@
    ]
   },
   {
-   "src": "src/p9409990c.jpg",
+   "src": "src/p9409990o.jpg",
    "in": 0,
    "from": 27.0,
    "to": 29.125,
    "sound_db": null,
    "dolly": [
-    0,
-    0.12
+    0.06,
+    0
    ],
    "pan": [
     [
@@ -319,9 +322,9 @@
      0
     ]
    ],
-   "zoom": 1.2,
-   "px": 0.25,
-   "py": 0.55
+   "zoom": 1.1,
+   "px": 0.5,
+   "py": 0.02
   },
   {
    "src": "floors.mp4",
@@ -336,7 +339,7 @@
    "src": "src/p18533100.jpg",
    "in": 0,
    "from": 30.8333,
-   "to": 32.5417,
+   "to": 33.0,
    "sound_db": null,
    "zoom": [
     1.0,
@@ -355,7 +358,7 @@
   {
    "src": "plan1.mp4",
    "in": 0,
-   "from": 32.5417,
+   "from": 33.0,
    "to": 35.875,
    "sound_db": null
   },
@@ -363,7 +366,7 @@
    "src": "plan2.mp4",
    "in": 0,
    "from": 35.875,
-   "to": 39.0417,
+   "to": 39.0416,
    "sound_db": null
   }
  ],
@@ -393,10 +396,9 @@
    "type": "stat",
    "from": 9.1,
    "to": 10.55,
-   "l1": "ONE RIDE IN A TOWER",
-   "l2": "500 TO 600 m",
-   "color": "yellow",
-   "s2": 160
+   "l1": "LONGEST ELEVATOR RIDE IN A BUILDING",
+   "l2": "597 m",
+   "color": "yellow"
   },
   {
    "type": "stat",
@@ -426,18 +428,40 @@
    "color": "yellow"
   },
   {
-   "type": "stat",
+   "type": "tag",
+   "from": 25.95,
+   "to": 27.0,
+   "l1": "5 km UP",
+   "x": 540,
+   "at": 230,
+   "s1": 110,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
    "from": 27.6,
    "to": 29.08,
    "l1": "OXYGEN IN EVERY BREATH",
-   "l2": "ABOUT HALF",
-   "color": "blue",
-   "s2": 170
+   "x": 540,
+   "at": 192,
+   "s1": 62,
+   "color": "white",
+   "scrim": 0.42
+  },
+  {
+   "type": "tag",
+   "from": 27.6,
+   "to": 29.08,
+   "l1": "ABOUT HALF",
+   "x": 540,
+   "at": 282,
+   "s1": 142,
+   "color": "blue"
   },
   {
    "type": "tag",
    "from": 36.1,
-   "to": 39.0417,
+   "to": 39.0416,
    "l1": "LEFT FOR THE BUILDING: 1 %",
    "x": 540,
    "at": 420,
@@ -452,10 +476,9 @@
  ],
  "sfx": [],
  "cap_at": {
-  "skyscraper five": 0.95,
+  "skyscraper": 0.95,
   "fall.": 4.1,
-  "metres,": 9.74,
-  "a steel rope mostly": 10.66,
+  "a steel rope mostly": 10.5833,
   "And again.": 14.98,
   "The ropes start to": 17.34,
   "Twenty-eight thousand": 24.29,

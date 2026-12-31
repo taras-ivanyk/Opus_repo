@@ -1,0 +1,140 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 8,
+  "clarity": 8,
+  "beauty": 7,
+  "realism": 7,
+  "pacing": 8,
+  "payoff": 8,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1: Burj Khalifa standing out of the fog under a deep blue sky. Real photo, very good",
+  "shot 2: a giant grey tower in haze, the camera flies up along it, a yellow ruler ends at 5 km. Composite, not real, but understood at once",
+  "shot 3: the same tower over the whole Dubai skyline, 5 km next to 828 m. Composite; the lower third is a muddy brown field of houses",
+  "shot 4: men in orange vests spread wet concrete on a roof. Real",
+  "shot 5: the ruler runs on past the 5 km tower to 9 km. Drawing on a sky",
+  "shot 6: a finger with red nail polish presses elevator button 4. Real",
+  "shot 7: two glass elevators on a yellow wall, one goes up. Looks real",
+  "shot 8: a very tall skyscraper from below in hazy sun. Real, a bit grey",
+  "shot 9: thick steel ropes, close up. Real",
+  "shot 10: an old winch drum with steel rope. Real; a machine from a ship or crane, not from an elevator",
+  "shot 11: out of a dark elevator, straight ahead the copper doors of the next one. Real, beautiful",
+  "shot 12: closed elevator doors in a red wall. Real",
+  "shot 13: a knuckle presses a round metal button, it lights up green. Real",
+  "shot 14: golden glass elevators in a hotel hall. Real, beautiful",
+  "shot 15: a dark skyscraper under fast storm clouds. Real",
+  "shot 16: cartoon of a tower cut open, wind, the elevator ropes swing and hit the walls. Drawing, clear",
+  "shot 17: the cartoon elevator has stopped, red lamp, a man alone inside reaches for the button. Drawing, clear",
+  "shot 18: Manhattan from above under low cloud. Real",
+  "shot 19: legs in running shoes on stone steps. Real",
+  "shot 20: a man looks down a square stairwell that never ends. Real, strong",
+  "shot 21: climbers in dark clothes on a snowy slope, half of the frame is black. Real; no idea yet why the film is on a mountain",
+  "shot 22: a climber in a white helmet with a green oxygen bottle, a black smear where the eyes should be. Real photo, visibly tampered with",
+  "shot 23: raw concrete shell of a high-rise. Real",
+  "shot 24: two glass elevators in a round hall, from below. Real",
+  "shot 25: floor plan of an office that fills up with elevator signs, the counter climbs to 99 %. Drawing, clear",
+  "shot 26: one man at a desk in a dark grid of elevator signs. Drawing, clear"
+ ],
+ "problems": [
+  {
+   "level": "major",
+   "time": "9.1-10.6",
+   "shot": 8,
+   "what": "The label 'ONE RIDE IN A TOWER / 500 TO 600 m' is not understood. The word elevator is missing, and nothing says that this is a maximum. It also shows a different number from the one the voice says at that moment ('Past five hundred metres'), during the only sentence of physics in the film.",
+   "fix": "Change the label to 'LONGEST ELEVATOR RIDE IN A BUILDING' / '578 m', same time and place. Open the ENR article already listed in meta.json (Shanghai Tower, 578.5 m) before using the number: my search confirmed the record, not the metres. Do not go back to a limit for one steel rope, mines go deeper."
+  },
+  {
+   "level": "major",
+   "time": "19.6-21.3 and whole film",
+   "shot": 17,
+   "what": "Own drawings fill 15.5 of 39.0 s (39.8 %), more than a third. After 32.5 s no real picture comes any more. 'With you in it.' is the most personal line of the film and shows a cartoon man.",
+   "fix": "Keep the drawing until the red lamp and the word 'stops', then cut at 20.1 to the real clip /home/user/Opus_repo/shorts/work/26-skyscraper/inlift.mp4 until 21.25. Use the left 62 % of its width, lower part: a hand grips the rail in a steel elevator, no face. Preview, pictures 2 to 4: /tmp/claude-0/s/550954152888/scratchpad/rev/w1.jpg. Also let wind.mp4 run to 17.5, start the concrete at 4.55 and the floor plan at 33.0. That leaves about 13.4 s of drawing (34 %)."
+  },
+  {
+   "level": "major",
+   "time": "27.0-29.1",
+   "shot": 22,
+   "what": "A black smear covers the climber's eyes, directly under the label the viewer is reading. It looks like a censored face or a picture error and stays for two seconds. The label also touches the helmet.",
+   "fix": "Crop the same photo to the gloves, the green bottle and the tube, so that the face is outside the frame: zoom about 2.2 instead of 1.2, window lower and to the right. Preview, picture 1: /tmp/claude-0/s/550954152888/scratchpad/rev/w1.jpg. The window is only about 800 px wide in the photo, so run tools/upscale.py first."
+  },
+  {
+   "level": "major",
+   "time": "32.5-35.9",
+   "shot": 25,
+   "what": "The number and the picture do not belong together. The 99 % is calculated for a straight tower, which only the description says. The tower drawn beside the counter tapers to a needle: its floors are on average 56 % as large as its ground floor, so the film's own formula gives about 55 %. An engineer in the comments can take the punchline apart.",
+   "fix": "In side() in /home/user/Opus_repo/shorts/work/26-skyscraper/plan.py draw the small tower as a straight slab with the same width from 0 to 5 km, and change the top line to 'STRAIGHT OFFICE TOWER, GROUND FLOOR'. Keep 99 % and 'OUR ESTIMATE'."
+  },
+  {
+   "level": "minor",
+   "time": "3.3-4.75",
+   "shot": 3,
+   "what": "The lower third is a second photo under the skyline: a hard horizontal line at about y 1375, below it larger, softer, brown houses. It makes the most important comparison picture look dull and glued together.",
+   "fix": "Fade the lower houses into the lilac haze of the sky over about 100 px around y 1375 and take the brown out of them. Do not move the ground line down: the caption would then cover the 828 m tower."
+  },
+  {
+   "level": "minor",
+   "time": "6.05-6.7",
+   "shot": 5,
+   "what": "'NEW CONCRETE: MAYBE / 9 km' is on screen for only 0.6 s. The word 'maybe', which makes the number honest, cannot be read.",
+   "fix": "Show the line 'NEW CONCRETE: MAYBE' from 5.6 and let only '9 km' land on the spoken word 'nine'."
+  },
+  {
+   "level": "minor",
+   "time": "25.8-27.0",
+   "shot": 21,
+   "what": "Nothing on screen says that the top of the tower is as high as this slope. For 1.2 s the film seems to have changed its subject.",
+   "fix": "Add a small label '5 km UP' from 25.95 to 27.0."
+  },
+  {
+   "level": "minor",
+   "time": "21.4-22.7",
+   "shot": 18,
+   "what": "The caption tears the name apart: 'It happened in New' and then only 'York.'. The same happens with 'skyscraper five / kilometres tall.' and 'Past five hundred / metres,'.",
+   "fix": "Group the captions as 'It happened / in New York.', 'skyscraper / five kilometres tall.' and 'Past five hundred metres,'."
+  }
+ ],
+ "keep": [
+  "Opening: the fog photo with 'BUILD HIGHER. GET LESS ROOM.', then the flight up the tower with the ruler landing on 5 km",
+  "12.7-15.7: copper doors, red wall, the button turning green, golden elevators on 'Again. And again.'",
+  "17.2-20.0: the drawing of the swinging ropes up to the red lamp",
+  "Labels 'STUCK FOR 85 MIN' and 'STEPS TO THE TOP 28,000' with the endless stairwell",
+  "Ending: the floor plan fills up, the last line answers the hook, then 1.2 s of calm",
+  "Sound: no effects planned and none heard. No holes in the music, which sits 13.6 LU below the voice. Its last chord comes at about 38.0 s, just after the last word (37.8 s), and dies away. Track 16 is not used in any other project in shorts/projects",
+  "Voice: speech recognition on the finished film heard all 106 words correctly",
+  "Both qa.py warnings (wind.mp4 and button.mp4 enlarged 1.8 times) checked: slightly soft, acceptable for 1.5 s and 0.7 s"
+ ],
+ "facts_checked": [
+  {
+   "claim": "New concrete might reach nine kilometres",
+   "result": "true",
+   "source": "som.com, 'In the Press': Bill Baker says a 3 km tower was studied and ultra-high-performance concrete might make 9 km possible (read as a search summary, page not opened)"
+  },
+  {
+   "claim": "New York tower, 2019, stuck for 85 minutes because of wind",
+   "result": "true",
+   "source": "Search summaries of reports quoting The New York Times: management e-mail, 'high-wind condition', 31 October 2019, 1 hour 25 minutes; https://www.dezeen.com/2021/02/05/floods-and-high-winds-plague-residents-of-rafael-vinolys-432-park-avenue/ says almost an hour and a half"
+  },
+  {
+   "claim": "Past five hundred metres a steel rope mostly lifts itself",
+   "result": "true",
+   "source": "Figures of the manufacturer KONE: rope up to 65-70 % of the moving mass, payload under 10 % (https://www.enr.com/articles/512-ultrarope-lightweight-elevator-system-can-double-the-maximum-run-to-1-kilometer-says-kone); more than 500 m not feasible with steel (https://compositesworld.com/articles/in-super-tall-buildings-carbon-fiber-elevator-rope-rides-to-the-rescue)"
+  },
+  {
+   "claim": "Elevators take 99 % of the ground floor",
+   "result": "not confirmed",
+   "source": "Own recalculation from the assumptions in meta.json: 94-104 % for a straight office tower with a round trip of 180-200 s, so the estimate is fair there; about 55 % for the tapering tower the film draws beside it"
+  },
+  {
+   "claim": "28,000 steps",
+   "result": "true",
+   "source": "Arithmetic: 5,000 m / 0.178 m (highest step allowed, from meta.json) = 28,090"
+  },
+  {
+   "claim": "Longest elevator ride in a building is 578 m (label I suggest)",
+   "result": "not confirmed",
+   "source": "Search confirms the Guinness record for the tallest elevator in a building, Shanghai Tower, but not the metres; the 578.5 m stand only in the ENR article cited in meta.json"
+  }
+ ]
+}

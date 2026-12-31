@@ -10,6 +10,7 @@ ph=cv2.resize(cv2.imread('src/p17865557c.jpg'),None,fx=.5,fy=.5,interpolation=cv
 ph=np.concatenate([ph[:,:LX][:,::-1],ph,ph[:,-RX:][:,::-1]],1);W=ph.shape[1]
 AX=LX+1500;BX=LX+1289                          # axis of the drawn tower, axis of the Burj Khalifa
 mix=lambda a,b,k:a*(1-k)+b*k
+HAZE,THIN=.94,400                              # brightness of the haze, how far it reaches
 def world():
     ab=UP-G;alt=(UP-np.arange(ab))/K/1000      # km of every added row
     km=[1.5,2.6,4.0,5.5,8,12.5];col=np.array([[0,0,0],[196,172,160],[172,142,128],[150,116,100],[116,84,70],[78,54,44]],'f4')          # BGR, dusk: lighter below, deeper above
@@ -40,10 +41,14 @@ def tower(S):
     L=cv2.GaussianBlur(bg@np.array([.114,.587,.299],'f4'),(0,0),.8);front=np.clip((150-L)/12,0,1)*(alt<620)[:,None]          # houses of the photo that stand in front of its foot
     a=(a*(1-front))[...,None];S[y0:RG,AX-140:AX+141]=bg*(1-a)+c*a
 tower(S0)
-fr=frames('burjsky.mp4')[4].astype('f4')[1338:1920];fr=cv2.resize(fr,(W,DN+170),interpolation=cv2.INTER_CUBIC)                       # nearer houses from the clip of the same quarter (Pexels 20242130), in the light of the photo
-g=fr@np.array([.114,.587,.299],'f4');g=(g-g.mean())/g.std();own=(fr-fr.mean(2,keepdims=True))*.45;k=np.linspace(0,1,DN+170)[:,None,None]
-near=(np.array([100,90,98],'f4')+g[...,None]*np.array([27,27,30],'f4')+own*.8)*(1-.62*k**.8)*(.72+.28*np.clip(k*9,0,1))
+fr=frames('burjsky.mp4')[4].astype('f4')[1338+92:1920];fr=cv2.resize(fr,(W,2080),interpolation=cv2.INTER_CUBIC);fr=np.concatenate([fr,fr[::-1][:DN+170-2080]],0)                       # nearer houses from the clip of the same quarter (Pexels 20242130), in the light of the photo
+g=fr@np.array([.114,.587,.299],'f4');g=(g-g.mean())/g.std();k=np.linspace(0,1,DN+170)[:,None,None]
+near=(np.array([122,95,88],'f4')+g[...,None]*np.array([40,35,34],'f4'))*(1-.70*k**.8)                          # only light and shade of the clip, in the lilac of the evening: its own brown stays out
 S0=np.concatenate([S0,np.zeros((DN,W,3),'f4')],0);b=len(S0)-DN-170;k=np.clip(np.arange(DN+170)/165,0,1)[:,None,None];k=k*k*(3-2*k);S0[b:]=S0[b:]*(1-k)+near*k
+q=np.r_[S0[RG-420:RG-300,LX:AX-160].reshape(-1,3),S0[RG-420:RG-300,AX+160:W-RX].reshape(-1,3)].mean(0)*HAZE*np.array([1.01,.975,.965]);r=np.arange(len(S0)-RG,dtype='f4')          # evening haze in the colour of the sky above the skyline lies over the seam of the two pictures and thins out towards the viewer
+A=np.clip((r+20)/250,0,1);A=A*A*(3-2*A)*np.where(r>430,np.exp(-np.clip(r-430,0,None)/THIN),1)*.97
+n=cv2.imread('src/sky.png').astype('f4').mean(2)[900:1800];n=cv2.GaussianBlur(cv2.resize(n,(W,len(r)),interpolation=cv2.INTER_CUBIC),(0,0),14);n=(n-n.mean())/n.std();A=np.clip(A[:,None]*(1+.20*n*np.clip((r-430)/300,0,1)[:,None]),0,.97)[...,None]
+S0[RG:]=S0[RG:]*(1-A)+(q+5*n[...,None])*A
 sk=cv2.imread('src/sky.png').astype('f4');sl=sk.mean(2);sl=(sl-60)/150
 def bank(y0,y1,rows,al,seed):                   # a flat layer of real clouds: alpha and light
     t=cv2.resize(sl[y0:y1],(W+900,rows),interpolation=cv2.INTER_CUBIC);t=np.roll(t,seed,1);e=np.sin(np.pi*np.linspace(0,1,rows))[:,None]**.8;a=np.clip((t-.20)*1.9,0,1)*e*al;return cv2.GaussianBlur(a,(0,0),4),t
@@ -110,8 +115,9 @@ def nine(t):
     u=min(1,max(0,(t-.04)/.47));p=1-(1-u)**2.2;s=mix(.33,.1625,p);five=mix(760,1212,p)+10*max(0,t-.5);yf=five+5000*s;top=5000+4000*p;xa=mix(455,440,p)
     im,xl,yt=frame(s,xa,yf,top,t+4,0.,abs(4000*(p-(1-(1-min(1,u+1/24/.47))**2.2)))*s*.35 if u<1 else 0)
     y5=yf-5000*s;txt(im,'5 km',xl+126,y5,84,WH);
+    if t>=.05:txt(im,'NEW CONCRETE: MAYBE',540,244+10*max(0,t-.5),78,WH,min(1,(t-.02)/.12),1,600)                  # first the "maybe", where the line will end
     if t>=.50:
-        g=min(1,(t-.46)/.16);sc=.8+.2*C.back(g);txt(im,'NEW CONCRETE: MAYBE',540,yt-318,78,WH,g,1,600);txt(im,'9 km',540,yt-170,290,Y3,g,sc)
+        g=min(1,(t-.46)/.16);sc=.8+.2*C.back(g);txt(im,'9 km',540,yt-170,290,Y3,g,sc)                                 # the number on its word
     return im
 if __name__=='__main__':
     if len(sys.argv)>1:
