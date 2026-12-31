@@ -16,6 +16,9 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - No slow motion on clips with a turning rotor, wheel or propeller: in-between frames tear it apart. Play them at speed 1.0 or use a 60 fps source.
 - Look for cuts inside a clip (`nasa.py scenes`) before choosing `in`: a stray cut flashes like a glitch.
 - Check rockets, planes and clothes for brand names; crop them out.
+- Fog, water or smoke set in motion inside a photo: everything solid stays on its pixel, also the feet of houses inside the fog, and frame 0 is the photo itself. Subtract the photo from frame 0 to check it (`projects/26-skyscraper/opener.py`).
+- A drawing that follows a real shot takes over its sky, its light (one lit, one shaded side) and its haze, otherwise the film seems to get worse at the first cut.
+- The ids next to a good Pexels clip or photo (up to 15 on both sides) are the same series: the same place from other angles, often one without a face or with the missing action.
 - A photo is never shown standing still: `tools/depth.py`, then `dolly` + `pan`, plus `wind`, `fx` (rain, dust, fog) where the scene has them. Anything that flies in the photo itself (leaves, birds, raindrops) gives it away: ask for a photo without them.
 - A thing that breaks, fills or falls must be seen doing it. Take one photo, animate the part that changes from the photo's own pixels (see `projects/02-tree/straw.py`), and keep the look of the object the viewer already knows.
 - Do not play a shot backwards or mirrored to stretch a story: viewers recognise it.

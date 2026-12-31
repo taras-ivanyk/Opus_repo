@@ -1,4 +1,4 @@
-"""Ending, own drawing on a real photo of city blocks from straight above (Pexels 20416555): the ground floor cut open, 100 fields; field after field becomes an elevator, one is left. Counter = number of fields. The tower at the side is straight, because the 99 % are calculated for a straight one; in our estimate the share grows in step with the height (5 km = 99 %)."""
+"""Ending, own drawing on a real photo of city blocks from straight above (Pexels 20416555): the ground floor cut open, 100 fields; field after field becomes an elevator, one is left. Counter = number of fields. The tower at the side is straight, because the 99 % are calculated for a straight one whose floors are all full of offices (the space of the shafts not subtracted); in our estimate the share grows in step with the height (5 km = 99 %)."""
 import sys,math;sys.path.insert(0,'.');sys.path.insert(0,'../../tools')
 from vid import *
 import compose as C
@@ -89,12 +89,12 @@ def cam(im,zoom,fx,fy,sx=540,sy=960):                              # screen poin
     return cv2.warpAffine(a,A,(1080,1920),flags=cv2.INTER_AREA if k<1 else cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)
 def txt(img,s,x,y,size,col,w=800):C.paste(img,C.text_layer(((s,col),),size,w,950),x,y)
 def side(im,km):                                                    # the tower of the estimate: straight, as wide at 5 km as on the ground; a dark floor every 500 m where people change elevators
-    B,PX,X0,w=1262,150,82,26;H=km*PX;box=lambda x0,y0,x1,y1,c:cv2.fillPoly(im,[np.round(np.array([[x0,y0],[x1,y0],[x1,y1],[x0,y1]])*16).astype('i4')],c,cv2.LINE_AA,4)
+    B,PX,X0,w=1262,150,108,26;H=km*PX;box=lambda x0,y0,x1,y1,c:cv2.fillPoly(im,[np.round(np.array([[x0,y0],[x1,y0],[x1,y1],[x0,y1]])*16).astype('i4')],c,cv2.LINE_AA,4)
     box(X0-w+4,B-H+5,X0+w+5,B,(10,9,8));box(X0-w,B-H,X0+w,B,(208,198,190));box(X0+w-15,B-H,X0+w,B,(170,160,152))
     for i in range(1,int(H/PX*2+.001)+1):
         if i*PX/2<H-3:box(X0-w,B-i*PX/2-3,X0+w,B-i*PX/2+3,(112,103,97))
     cv2.line(im,(X0-52,B),(X0+52,B),(208,198,190),5,cv2.LINE_AA)
-    txt(im,f'{max(1,int(km+.02))} km' if km>=1 else f'{int(round(km*10))*100} m',X0+4,B-H-46,66,YEL)
+    txt(im,f'{max(1,int(km+.02))} km' if km>=1 else f'{int(round(km*10))*100} m',X0+2,B-H-42,58,YEL)
 def shade(im):n=430;im[:n]*=(.35+.65*np.linspace(0,1,n,dtype='f4')**1.2)[:,None,None];return im
 YEL=(255,214,64);WH=(255,255,255)
 if __name__=='__main__':
@@ -106,8 +106,8 @@ if __name__=='__main__':
         t=n/24
         if only and not any(abs(t-o)<.02 for o in only):continue
         q=max(0,min(1,(t-.40)/(T1-.40-.42)));cnt=4+95*(q**1.25)
-        im=shade(cam(field(cnt+(3 if q>=1 else 0),0),.955+.045*t/T1,540,840,572,862))
-        txt(im,'STRAIGHT OFFICE TOWER, GROUND FLOOR',540,186,78,WH,600);txt(im,f'ELEVATORS: {min(99,int(cnt))} %',540,302,150,YEL);txt(im,'OUR ESTIMATE',540,398,50,(206,212,220),600)
+        im=shade(cam(field(cnt+(3 if q>=1 else 0),0),.955+.045*t/T1,540,840,580,862))
+        txt(im,'5 km OF FULL OFFICE FLOORS',540,186,78,WH,600);txt(im,f'ELEVATORS: {min(99,int(cnt))} %',540,302,150,YEL);txt(im,'OUR ESTIMATE',540,398,50,(206,212,220),600)
         side(im,5*min(99,cnt)/99)
         if only:cv2.imwrite(f'plan_{t:.2f}.jpg',im)
         else:v.add(im)

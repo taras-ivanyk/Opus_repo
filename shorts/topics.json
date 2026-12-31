@@ -201,11 +201,14 @@
   {
    "id": "26",
    "title": "You Can't Build a 5 km Skyscraper",
-   "status": "making",
+   "status": "ready",
    "folder": "26-skyscraper",
-   "note": "facts, script and shot list are ready in the folder; producer: keep the corrected sentences (office on the ground floor; by NASA's numbers)",
+   "note": "passed the final check on 31 December; upload on 1 January at 09:01, when the daily upload of the publishing service is free again",
    "number": 12,
-   "since": "2026-12-31T17:07Z"
+   "date": "2027-01-01 09:20",
+   "length": 39.0,
+   "hook": "contradiction",
+   "tagline": true
   },
   {
    "id": "27",

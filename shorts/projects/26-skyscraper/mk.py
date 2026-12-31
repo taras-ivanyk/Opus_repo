@@ -2,19 +2,19 @@ import json
 S=[]
 def s(src,to,**k):                                                # to = last frame, 24 a second
     a=S[-1]['to'] if S else 0.0;S.append(dict(src=src,**{'in':k.pop('i',0)},**{'from':a,'to':int(to/24*1e4+1e-6)/1e4},sound_db=None,**k))         # rounded down: a caption that ends with the cut must not stand on the next picture for one frame
-s('opener.mp4',22)
+s('opener.mp4',32)                                              # the real photo stays until 'skyscraper' is half spoken
 s('rise.mp4',75)                                                   # one movement of the camera, two entries: up along the tower, then the whole of it
-s('rise.mp4',109,i=round(53/24,4))
-s('src/p20591230c.jpg',133,dolly=[0,.12],pan=[[-10,0],[10,0]],px=.56,zoom=1.08)
+s('rise.mp4',109,i=round(43/24,4))
+s('src/p20591231.jpg',133,dolly=[0,.12],pan=[[-10,0],[10,0]],px=.80,zoom=1.03)          # men at the end of a concrete pipe, all from behind
 s('nine.mp4',161)
 s('press.mp4',185,i=.45,px=[.42,.47],zoom=[1.0,1.05])
 s('lift2.mp4',209)
 s('burj2.mp4',254,i=.3,zoom=[1.38,1.03],px=[.24,.35],py=[.80,.15],grade=[{'name':'deep','k':.30},{'name':'cold','k':.7}])
 s('src/p41115659.jpg',280,zoom=[1.0,1.10],px=[.4,.55],dolly=[0,.1])
 s('src/p40624647.jpg',304,zoom=[1.0,1.06],px=.1,py=[.55,.35],dolly=[0,.10],pan=[[-8,0],[8,0]])
-s('src/p28951257.jpg',326,zoom=[1.0,1.16],px=.47,py=.4,dolly=[0,.34])
-s('src/p31161354.jpg',344,px=.25,zoom=[1.02,1.10],dolly=[0,.08])
-s('button.mp4',361,i=.38,px=[.45,.45])
+s('src/p28951257.jpg',322,zoom=[1.0,1.16],px=.47,py=.4,dolly=[0,.34])
+s('open.mp4',344,i=.80,speed=1.36,zoom=1.49,px=.41,py=1.)          # doors slide open; the frame begins below the faces
+s('call2.mp4',361)                                                 # call button, arrow up (button.py)
 s('gold2.mp4',378,i=0,px=.5)
 s('wind.mp4',420,i=.2,px=.5,zoom=[1.0,1.06])
 s('sway.mp4',482,i=round(7/24,4))                                 # the drawing starts 7 frames later than it did, its ropes, the stop and the red lamp stay on their words
@@ -31,10 +31,8 @@ s('plan2.mp4',937)
 END=S[-1]['to']
 T=lambda a,b,l,x=540,at=230,s=72,c='white',**k:{'type':'tag','from':a,'to':b,'l1':l,'x':x,'at':at,'s1':s,'color':c,**k}
 H=lambda a,b,l1,l2,c='yellow',**k:{'type':'stat','from':a,'to':b,'l1':l1,'l2':l2,'color':c,**k}
-RIDE='597 m'                                                      # Guinness, November 2026: Tianjin 117 (Otis), 597.2 m. Before that: Shanghai Tower, 578.5 m
 hud=[{'type':'hook','from':0,'to':2.1,'l1':'BUILD HIGHER.','l2':'GET LESS ROOM.','color':'yellow','s1':168,'s2':168,'y':326},
  T(0,2.0,'IMPOSSIBLE #12',at=558,s=50),
- H(9.1,10.55,'LONGEST ELEVATOR RIDE IN A BUILDING',RIDE),
  H(21.35,22.92,'A NEW YORK TOWER, 2019','STUCK FOR 85 MIN',s2=130),
  T(23.0,24.22,'A NEW IMPOSSIBLE THING EVERY DAY',s=56,c='yellow',at=230),
  H(24.35,25.72,'STEPS TO THE TOP','28,000'),

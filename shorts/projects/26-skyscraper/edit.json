@@ -32,25 +32,25 @@
    "src": "opener.mp4",
    "in": 0,
    "from": 0.0,
-   "to": 0.9166,
+   "to": 1.3333,
    "sound_db": null
   },
   {
    "src": "rise.mp4",
    "in": 0,
-   "from": 0.9166,
+   "from": 1.3333,
    "to": 3.125,
    "sound_db": null
   },
   {
    "src": "rise.mp4",
-   "in": 2.2083,
+   "in": 1.7917,
    "from": 3.125,
    "to": 4.5416,
    "sound_db": null
   },
   {
-   "src": "src/p20591230c.jpg",
+   "src": "src/p20591231.jpg",
    "in": 0,
    "from": 4.5416,
    "to": 5.5416,
@@ -69,8 +69,8 @@
      0
     ]
    ],
-   "px": 0.56,
-   "zoom": 1.08
+   "px": 0.8,
+   "zoom": 1.03
   },
   {
    "src": "nine.mp4",
@@ -183,7 +183,7 @@
    "src": "src/p28951257.jpg",
    "in": 0,
    "from": 12.6666,
-   "to": 13.5833,
+   "to": 13.4166,
    "sound_db": null,
    "zoom": [
     1.0,
@@ -197,31 +197,22 @@
    ]
   },
   {
-   "src": "src/p31161354.jpg",
-   "in": 0,
-   "from": 13.5833,
+   "src": "open.mp4",
+   "in": 0.8,
+   "from": 13.4166,
    "to": 14.3333,
    "sound_db": null,
-   "px": 0.25,
-   "zoom": [
-    1.02,
-    1.1
-   ],
-   "dolly": [
-    0,
-    0.08
-   ]
+   "speed": 1.36,
+   "zoom": 1.49,
+   "px": 0.41,
+   "py": 1.0
   },
   {
-   "src": "button.mp4",
-   "in": 0.38,
+   "src": "call2.mp4",
+   "in": 0,
    "from": 14.3333,
    "to": 15.0416,
-   "sound_db": null,
-   "px": [
-    0.45,
-    0.45
-   ]
+   "sound_db": null
   },
   {
    "src": "gold2.mp4",
@@ -391,14 +382,6 @@
    "at": 558,
    "s1": 50,
    "color": "white"
-  },
-  {
-   "type": "stat",
-   "from": 9.1,
-   "to": 10.55,
-   "l1": "LONGEST ELEVATOR RIDE IN A BUILDING",
-   "l2": "597 m",
-   "color": "yellow"
   },
   {
    "type": "stat",

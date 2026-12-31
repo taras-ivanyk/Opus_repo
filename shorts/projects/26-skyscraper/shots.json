@@ -1,16 +1,16 @@
 [
  {
   "from": 0.0,
-  "to": 0.92,
-  "words": "You can't build a",
+  "to": 1.33,
+  "words": "You can't build a skyscraper",
   "see": "tallest tower above the fog, camera rises",
   "src": "opener.mp4",
   "origin": "https://www.pexels.com/photo/6868159/"
  },
  {
-  "from": 0.92,
+  "from": 1.33,
   "to": 3.12,
-  "words": "skyscraper five kilometers tall.",
+  "words": "five kilometers tall.",
   "see": "drawn 5 km tower over Dubai, line lands on 5 km",
   "src": "rise.mp4",
   "origin": "https://www.pexels.com/photo/17865557/"
@@ -27,9 +27,9 @@
   "from": 4.54,
   "to": 5.54,
   "words": "new concrete",
-  "see": "workers spread concrete on a roof",
-  "src": "src/p20591230c.jpg",
-  "origin": "https://www.pexels.com/photo/20591230/"
+  "see": "men at the end of a concrete pipe, high above the city",
+  "src": "src/p20591231.jpg",
+  "origin": "https://www.pexels.com/photo/20591231/"
  },
  {
   "from": 5.54,
@@ -81,27 +81,27 @@
  },
  {
   "from": 12.67,
-  "to": 13.58,
-  "words": "So you change elevators,",
+  "to": 13.42,
+  "words": "So you change",
   "see": "out of one elevator, next one ahead",
   "src": "src/p28951257.jpg",
   "origin": "https://www.pexels.com/photo/28951257/"
  },
  {
-  "from": 13.58,
+  "from": 13.42,
   "to": 14.33,
-  "words": "",
-  "see": "closed elevator in a red wall",
-  "src": "src/p31161354.jpg",
-  "origin": "https://www.pexels.com/photo/31161354/"
+  "words": "elevators,",
+  "see": "elevator doors slide open",
+  "src": "open.mp4",
+  "origin": "https://www.pexels.com/video/8453060/"
  },
  {
   "from": 14.33,
   "to": 15.04,
   "words": "again and",
-  "see": "hand presses a round button",
-  "src": "button.mp4",
-  "origin": "https://www.pexels.com/video/4354915/"
+  "see": "hand presses the call button with the arrow up",
+  "src": "call2.mp4",
+  "origin": "https://www.pexels.com/video/8453075/"
  },
  {
   "from": 15.04,

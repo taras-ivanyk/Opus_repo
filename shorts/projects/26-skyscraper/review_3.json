@@ -1,0 +1,156 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 8,
+  "clarity": 7,
+  "beauty": 7,
+  "realism": 6,
+  "pacing": 8,
+  "payoff": 8,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1: a very tall silver skyscraper rises out of a sea of fog under a deep blue sky, lower towers around it; looks like a real photo, would stop a thumb",
+  "shot 2: the view climbs along an endless dark grey tower with red lamps and thin clouds, beside a yellow ruler that ends at 5 km; a computer drawing, flat and grey",
+  "shot 3: the whole giant tower over a city skyline, today's tallest building is a small needle at its foot (828 m); clear comparison, but a collage, and the misty houses at the bottom look strange",
+  "shot 4: workers in orange vests shovel wet concrete on a building site; real photo",
+  "shot 5: the ruler goes on above the 5 km tower up to '9 km'; drawing",
+  "shot 6: a finger with a red nail goes for a floor button in an elevator; real footage",
+  "shot 7: two glass elevators in a yellow shaft, seen from below; real photo",
+  "shot 8: the Burj Khalifa from below in haze; real, a little dull",
+  "shot 9: close-up of wound steel cables; real, almost abstract",
+  "shot 10: an old winch with thick steel ropes; real photo",
+  "shot 11: a closed elevator door in a dark lobby with a dial above it; real, a bit odd",
+  "shot 12: a closed elevator door in a red wall; real photo",
+  "shot 13: a knuckle presses a round steel button with some symbol on it, perhaps the alarm; real, soft",
+  "shot 14: golden hotel elevators with stained glass; real footage",
+  "shot 15: a dark skyscraper with storm clouds racing over it; real footage",
+  "shot 16: cartoon of a building cut open, it sways, the elevator ropes hit the shaft wall, the cabin stops with a red lamp; drawing, understood at once",
+  "shot 17: a hand holds the rail inside an elevator; real footage",
+  "shot 18: New York under low cloud; real, the reason for it is not clear without words",
+  "shot 19: legs run up stone stairs, strong motion blur; real footage",
+  "shot 20: a man looks down a very deep stairwell; real photo, strong",
+  "shot 21: climbers in black jackets on a snowy mountain, from behind; real, dark",
+  "shot 22: gloved hands handle an oxygen bottle; real photo",
+  "shot 23: bare concrete skeleton of a high building; real footage",
+  "shot 24: two glass elevators in a round tower, from below; real photo",
+  "shot 25: a floor plan from above fills up with elevators from 4 to 99 percent; drawing, clear but a lot of text",
+  "shot 26: a grid of elevators in the dark, one lit square with a man at a desk; drawing, understood at once"
+ ],
+ "problems": [
+  {
+   "level": "major",
+   "time": "0.9-4.5 and 5.5-6.7",
+   "shot": 2,
+   "what": "After 0.9 s the best picture of the film (blue sky, silver tower) is replaced by the dullest: a flat grey-violet drawn slab without a light side. In shot 3 the houses in the lower half look like a posterised negative. This happens in the seconds in which most people swipe. Together with shots 16, 25 and 26 the film is drawn for 13.4 of 39.0 s (34 %), just over the limit of a third.",
+   "fix": "Hold the real shot 1 until about 1.3 s, on the word 'skyscraper', and make the climb faster so that '5 km' still lands on 'five kilometres'. Regrade rise.mp4 and nine.mp4 to the blue sky of shot 1, with one lit and one shaded side on the tower, and cover the houses at the bottom of shot 3 with fog."
+  },
+  {
+   "level": "major",
+   "time": "0.0-0.5",
+   "shot": 1,
+   "what": "In the very first frame the feet of the towers flare out like melted skirts, most visibly on the two left towers and the foot of the Burj Khalifa. In the source photo these facades are straight. I missed it in the cold look and saw it when enlarging, so it is not a blocker, but it is the frame that sells the film as real.",
+   "fix": "In /home/user/Opus_repo/shorts/work/26-skyscraper/opener.py the two drifting fog copies drag the lower facades sideways. Move only the fog and keep every building pixel fixed, then compare frame 0 with the photo at the left towers and at the foot of the Burj."
+  },
+  {
+   "level": "major",
+   "time": "12.7-15.0",
+   "shot": 12,
+   "what": "For 'So you change elevators. Again.' the viewer sees two closed doors where nobody gets in or out, then a knuckle that switches on the FAN: the button carries a ventilator symbol. Shot 13 is also a 1080p clip enlarged 1.8 times and soft. This is the 12 to 15 s window where a new setback should land, but the wind only comes at 15.8 s.",
+   "fix": "Shot 12: elevator doors that open, or a person from behind walking out of one elevator into the next. Shot 13: a call button with an arrow or a floor number instead of clip 4354915."
+  },
+  {
+   "level": "major",
+   "time": "9.1-10.6",
+   "shot": 8,
+   "what": "'LONGEST ELEVATOR RIDE IN A BUILDING 597 m' stands on the Burj Khalifa, so everyone will believe that building has it. Its longest ride is 504 m. The 597 m belong to Tianjin 117 in China, which is not finished yet. The label also competes with the voice, which says 'five hundred' at that moment, and the real argument, the weight of the rope, is never shown.",
+   "fix": "Remove this label from shot 8. Put the number that proves the sentence on the rope instead: 'ROPE ALONE: 14 TONNES' over shots 9-10, 10.7-12.6 s, after opening the CIBSE page once to confirm it. If 597 m must stay, name the place: 'TIANJIN, CHINA'."
+  },
+  {
+   "level": "major",
+   "time": "33.0-35.9",
+   "shot": 25,
+   "what": "The key number of the ending counts the same space twice. The estimate fills all 1,190 floors completely with office workers, including the space it gives to the shafts. If people are counted only where no shaft stands, the same formula gives about 63 to 77 %, not 99 %. 'STRAIGHT OFFICE TOWER' does not tell a stranger this, and commenters will recalculate it.",
+   "fix": "Name the case that was really calculated: replace the top line with '5 km OF FULL OFFICE FLOORS' and keep 'OUR ESTIMATE'. Add one sentence to the description: the shafts also take space from the offices, counted that way it is roughly two thirds to three quarters, plus the concrete."
+  },
+  {
+   "level": "major",
+   "time": "4.5-5.5",
+   "shot": 4,
+   "what": "The man standing in the middle has a smooth black smear where his face should be. lessons.md forbids exactly this ('Never black out or smear a face'). Men spreading concrete with hand shovels are also the opposite of 'new concrete'.",
+   "fix": "Swap in a shot without faces of concrete being pumped or poured high on a tower. If this photo stays, crop below the heads: hands, shovels, wet concrete."
+  },
+  {
+   "level": "minor",
+   "time": "33.0-35.9",
+   "shot": 25,
+   "what": "Five texts at once: the case, the percentage, 'our estimate', the height of the side tower and the caption. The height label ('200 m', '700 m') starts about 10 px from the left edge.",
+   "fix": "Drop 'GROUND FLOOR' from the top line, because the voice says it, and move the side tower with its label about 40 px to the right."
+  },
+  {
+   "level": "minor",
+   "time": "2.1-3.1",
+   "shot": 2,
+   "what": "At the top of the ruler the pointer and the top tick lie on each other with a black outline between them. Next to the big '5 km' it looks like a drawing mistake.",
+   "fix": "Draw pointer and top tick as one bar."
+  }
+ ],
+ "keep": [
+  "the first composition: tower above the fog with 'BUILD HIGHER. GET LESS ROOM.', voice from 0.1 s",
+  "3.6-4.5 s: 828 m beside 5 km in one view, true to scale",
+  "7.7-8.7 s: the glass elevator that rises, clean cut-out with correct perspective",
+  "17.5-20.1 s: the cut-open tower with the ropes hitting the wall and the red lamp on 'stops', understood without sound",
+  "21.2-23.0 s: New York with 'STUCK FOR 85 MIN', building not named",
+  "24.2-25.8 s: the stairwell with 28,000",
+  "33.0-39.0 s: the floor filling up with elevators until one desk is left, and the last sentence",
+  "sound: no effects planned and none heard, no holes, music 13.6 LU below the voice (15.6 on a phone), last chord dies away in the 1.2 s after the last word, music credit matches the publisher's list",
+  "26 shots in 39 s, none without its own idea for more than 3.2 s; does not look like the mountain or helicopter Short"
+ ],
+ "facts_checked": [
+  {
+   "claim": "Longest elevator ride in a building: 597 m (Tianjin 117)",
+   "result": "true",
+   "source": "Guinness World Records entry 106868: 597.20 m, verified 6 November 2026, tower due at the end of 2027; read as a search result, page not reachable from here: https://www.guinnessworldrecords.com/world-records/106868-tallest-elevator-in-a-building"
+  },
+  {
+   "claim": "The building shown under the 597 m label (Burj Khalifa) has that ride",
+   "result": "false",
+   "source": "Guinness World Records: its main lifts climb 504 m, read as a search result: https://www.guinnessworldrecords.com/news/2014/9/8-burj-khalifa-records-for-skyscraper-day-59996"
+  },
+  {
+   "claim": "Past five hundred metres a steel rope mostly lifts itself",
+   "result": "true",
+   "source": "KONE, a rope maker: more than 500 m not feasible in steel, https://compositesworld.com/articles/in-super-tall-buildings-carbon-fiber-elevator-rope-rides-to-the-rescue ; ropes up to 65-70 % of the moving mass, https://www.enr.com/articles/512-ultrarope-lightweight-elevator-system-can-double-the-maximum-run-to-1-kilometer-says-kone ; both read as search results"
+  },
+  {
+   "claim": "At 600 m a steel rope alone weighs about 14 tonnes (description)",
+   "result": "not confirmed",
+   "source": "the CIBSE Journal page named in meta.json is not reachable from here and did not appear in the search"
+  },
+  {
+   "claim": "New concrete might reach nine kilometres",
+   "result": "true",
+   "source": "Bill Baker, quoted on a press page of SOM: 'it might be possible to reach up to 9 kilometers'; som.com, read as a search result"
+  },
+  {
+   "claim": "A resident was stuck in the elevator of a New York tower in high wind in 2019",
+   "result": "true",
+   "source": "Dezeen: 31 October 2019, 'almost an hour and a half', read as a search result: https://www.dezeen.com/2021/02/05/floods-and-high-winds-plague-residents-of-rafael-vinolys-432-park-avenue/amp/"
+  },
+  {
+   "claim": "Exactly 85 minutes",
+   "result": "not confirmed",
+   "source": "it fits 'almost an hour and a half', but the copy of the New York Times text named in meta.json is not reachable from here"
+  },
+  {
+   "claim": "Elevators need 99 % of the ground floor (own estimate)",
+   "result": "not confirmed",
+   "source": "recalculated from the assumptions in meta.json: 87 to 102 % depending on the loading time if every floor is completely full of offices, about 63 to 77 % if the space of the shafts is not counted as office"
+  },
+  {
+   "claim": "28,000 steps, and about half the oxygen at 5,000 m",
+   "result": "true",
+   "source": "own arithmetic: 5,000 m / 0.178 m per step = 28,090; standard atmosphere about 54 kPa at 5,000 m = 53 % of sea level"
+  }
+ ]
+}

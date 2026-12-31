@@ -1,23 +1,18 @@
 {
  "opener.mp4": {
   "licence": "Pexels",
-  "from": "photo of the Burj Khalifa above the fog; fog drifts, the camera rises, sky continued upwards, two signs painted out (clean.py, opener.py)",
+  "from": "photo of the Burj Khalifa above the fog; only the fog drifts, the camera rises, sky continued upwards, two signs painted out (clean.py, opener.py)",
   "url": "https://www.pexels.com/photo/6868159/"
  },
  "rise.mp4": {
   "licence": "Pexels",
-  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, signs on two buildings painted out; clouds from the photo itself and from Pexels 9011099, nearer houses from the clip Pexels 20242130, in drawn evening haze (rise.py)",
+  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, its evening sky replaced by a clear blue one, signs on two buildings painted out; fog from Pexels 97464, thin clouds from Pexels 9011099 (rise.py)",
   "url": "https://www.pexels.com/photo/17865557/"
  },
  "nine.mp4": {
   "licence": "Pexels",
-  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, signs on two buildings painted out; clouds from the photo itself and from Pexels 9011099, nearer houses from the clip Pexels 20242130, in drawn evening haze (rise.py)",
+  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, its evening sky replaced by a clear blue one, signs on two buildings painted out; fog from Pexels 97464, thin clouds from Pexels 9011099 (rise.py)",
   "url": "https://www.pexels.com/photo/17865557/"
- },
- "src/p20591230c.jpg": {
-  "licence": "Pexels",
-  "from": "concrete on the top floor of a high-rise, Mumbai; one face softened (clean.py)",
-  "url": "https://www.pexels.com/photo/20591230/"
  },
  "press.mp4": {
   "licence": "Pexels",
@@ -48,16 +43,6 @@
   "licence": "Pexels",
   "from": "out of one elevator, straight ahead the next one",
   "url": "https://www.pexels.com/photo/28951257/"
- },
- "src/p31161354.jpg": {
-  "licence": "Pexels",
-  "from": "closed elevator doors in a red wall",
-  "url": "https://www.pexels.com/photo/31161354/"
- },
- "button.mp4": {
-  "licence": "Pexels",
-  "from": "elevator button lights up, 0.2-2.2 s",
-  "url": "https://www.pexels.com/video/4354915/"
  },
  "gold2.mp4": {
   "licence": "Pexels",
@@ -123,5 +108,20 @@
   "licence": "own",
   "from": "own drawing (plan.py)",
   "url": ""
+ },
+ "src/p20591231.jpg": {
+  "licence": "Pexels",
+  "from": "men at the end of a concrete pipe on the top floor of a high-rise, Mumbai, all from behind",
+  "url": "https://www.pexels.com/photo/20591231/"
+ },
+ "open.mp4": {
+  "licence": "Pexels",
+  "from": "elevator doors slide open, 0.8-2.1 s; the frame leaves the faces out",
+  "url": "https://www.pexels.com/video/8453060/"
+ },
+ "call2.mp4": {
+  "licence": "Pexels",
+  "from": "a hand presses the call button with the arrow up, 1.3-2.1 s, enlarged with Real-ESRGAN (button.py)",
+  "url": "https://www.pexels.com/video/8453075/"
  }
 }
