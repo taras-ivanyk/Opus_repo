@@ -1,0 +1,37 @@
+[
+ {
+  "name": "roofdish",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A plain white satellite television dish on the tiled roof of a house, pointing up into a clear deep blue sky, seen from below, late afternoon sun",
+  "seed": 101,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "prize",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos, no engraving. A golden trophy cup on a dark wooden workbench beside a coil of thin black cable, empty workshop behind out of focus, one warm lamp",
+  "seed": 102,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "veranda",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos, no people. An old typewriter with a blank sheet of paper on a wooden desk on a tropical veranda, palm trees and the sea behind, an empty wicker chair, warm evening light, nineteen seventies",
+  "seed": 103,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "emptydrum",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos, no people. A huge empty wooden cable reel, two big round wooden flanges and a bare smooth pale wooden core, nothing wound on it, standing alone on a wide concrete pier by the sea, grey morning light, low camera",
+  "seed": 107,
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "name": "robotclimb",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos, no people. A small flat square robot made of aluminium tubes and dark solar cells climbing a single thin vertical steel cable high in the blue sky, brown desert and mountains far below, the cable runs through the middle of the robot",
+  "seed": 105,
+  "w": 1344,
+  "h": 768
+ }
+]

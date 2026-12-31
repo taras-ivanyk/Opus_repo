@@ -1,0 +1,1536 @@
+{
+ "how_to_read": "line = line number in script.txt with the chapter lines counted; sentence = number used in plan.py. No replacement changes the number of lines.",
+ "sentences": [
+  {
+   "line": 2,
+   "text": "In February nineteen ninety-six, a space shuttle let out a satellite on a very long leash.",
+   "verdict": "right",
+   "source": "NASA NSSDC, nssdc.gsfc.nasa.gov/space/text/tss-1r_report.txt (tether broke at 19,695 m, planned 20,700 m); STS-75 launched 22 February 1996, NASA image 9605284",
+   "replacement": "",
+   "sentence": 1,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 3,
+   "text": "The cable was thinner than a pencil, and almost twenty kilometres long.",
+   "verdict": "loose",
+   "source": "The whole tether was about 22 km (20.7 km planned); 19.7 km of it were out when it broke. Diameter 2.54 mm, so 'thinner than a pencil' is right. NASA NSSDC, nssdc.gsfc.nasa.gov/space/text/tss-1r_report.txt (tether broke at 19,695 m, planned 20,700 m); NASA science page, webarchive.library.unt.edu ... nasascience.nasa.gov/missions/tss",
+   "replacement": "The cable was thinner than a pencil, and almost twenty kilometres of it were out.",
+   "sentence": 2,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 4,
+   "text": "And then it broke.",
+   "verdict": "right",
+   "source": "NASA failure board: arcing burned most of the tether away, the rest tore; ntrs.nasa.gov/citations/19970021635; NASA lesson LLIS-0566",
+   "replacement": "",
+   "sentence": 3,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 5,
+   "text": "The satellite drifted away, trailing twenty kilometres of cable behind it.",
+   "verdict": "loose",
+   "source": "NASA: the satellite 'moved rapidly away from the Shuttle into its higher orbit', ntrs.nasa.gov/citations/20010022502; length 19.7 km, so 'almost' twenty",
+   "replacement": "The satellite shot away, trailing almost twenty kilometres of cable behind it.",
+   "sentence": 4,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 6,
+   "text": "Now here is the plan that engineers have been drawing for more than sixty years.",
+   "verdict": "right",
+   "source": "Artsutanov 31 July 1960, en.wikipedia.org/wiki/Yuri_Artsutanov; isec.org/history. 66 years. (A stronger version is under viewer.)",
+   "replacement": "",
+   "sentence": 5,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 7,
+   "text": "Take a cable like that. Make it five thousand times longer.",
+   "verdict": "right",
+   "source": "19.7 km x 5,000 = 98,500 km, own calculation (see calculations)",
+   "replacement": "",
+   "sentence": 6,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 8,
+   "text": "Hang it from the sky, and ride up it, all the way to space.",
+   "verdict": "right",
+   "source": "Principle: isec.org; en.wikipedia.org/wiki/Space_elevator",
+   "replacement": "",
+   "sentence": 7,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 9,
+   "text": "On paper, it works. No law of physics forbids it.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): with ideal nanotubes the cable only has to be 1.9 times as thick (in area) at the top",
+   "replacement": "",
+   "sentence": 8,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 10,
+   "text": "So why can't we build it?",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 9,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 12,
+   "text": "The first version was a tower.",
+   "verdict": "right",
+   "source": "en.wikipedia.org/wiki/Space_elevator; encyclopedia.com, Space Elevators",
+   "replacement": "",
+   "sentence": 10,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 13,
+   "text": "In eighteen ninety-five, a Russian schoolteacher called Konstantin Tsiolkovsky looked at the Eiffel Tower, and wondered what would happen if it never stopped.",
+   "verdict": "loose",
+   "source": "1895 and the Eiffel Tower as inspiration: Wikipedia, encyclopedia.com. That he looked at it is not supported: he taught in Kaluga (ESA biography); popular pages that send him to Paris contradict each other (one has the tower 'under construction' in 1895, it was finished in 1889)",
+   "replacement": "In eighteen ninety-five, a Russian schoolteacher called Konstantin Tsiolkovsky thought of the Eiffel Tower, and wondered what would happen if it never stopped.",
+   "sentence": 11,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 14,
+   "text": "But a tower that tall would crush itself. Stone and steel can only carry so much.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): even at 1 GPa a plain steel column fails under itself after about 13 km",
+   "replacement": "",
+   "sentence": 12,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 15,
+   "text": "Then, in nineteen sixty, an engineer from Leningrad turned the whole idea upside down.",
+   "verdict": "right",
+   "source": "Komsomolskaya Pravda, 31 July 1960; en.wikipedia.org/wiki/Yuri_Artsutanov; nbcnews.com '50 years of space elevator dreams'",
+   "replacement": "",
+   "sentence": 13,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 16,
+   "text": "Yuri Artsutanov wrote: don't build it up from the ground. Lower it from space.",
+   "verdict": "loose",
+   "source": "The content is right (cable let down from a stationary satellite, with a counterweight), but 'wrote:' makes it a quotation and I could not find these words in his article",
+   "replacement": "Yuri Artsutanov's idea: don't build it up from the ground. Lower it from space.",
+   "sentence": 14,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 17,
+   "text": "It sounds like a trick, but it is only an orbit.",
+   "verdict": "right",
+   "source": "Orbital mechanics",
+   "replacement": "",
+   "sentence": 15,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 18,
+   "text": "The higher a satellite flies, the longer one lap takes.",
+   "verdict": "right",
+   "source": "Kepler's third law, circular orbits",
+   "replacement": "",
+   "sentence": 16,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 19,
+   "text": "And at thirty-six thousand kilometres, one lap takes exactly as long as one turn of the Earth.",
+   "verdict": "loose",
+   "source": "own calculation (see calculations): 35,786 km. 'Exactly' next to a rounded number gets corrected",
+   "replacement": "And at almost thirty-six thousand kilometres, one lap takes exactly as long as one turn of the Earth.",
+   "sentence": 17,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 20,
+   "text": "Seen from the ground, that satellite stands still.",
+   "verdict": "loose",
+   "source": "True only above the equator; elsewhere the satellite draws a figure of eight every day. It also prepares line 78",
+   "replacement": "Above the equator, that satellite seems to stand still.",
+   "sentence": 18,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 21,
+   "text": "So let a cable down towards the ground, and at the same time let another one out, away from the Earth.",
+   "verdict": "right",
+   "source": "Artsutanov 1960; Edwards, NIAC phase 1 report 2000, nss.org",
+   "replacement": "",
+   "sentence": 19,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 22,
+   "text": "The lower half wants to fall. The upper half wants to fly off. Together, they stay where they are.",
+   "verdict": "loose",
+   "source": "Not halves: about 36,000 km hang down, about 64,000 km reach out (line 47: 100,000 km in all)",
+   "replacement": "The lower part wants to fall. The upper part wants to fly off. Together, they stay where they are.",
+   "sentence": 20,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 23,
+   "text": "The cable doesn't stand on the Earth at all. It hangs.",
+   "verdict": "right",
+   "source": "Statics of the cable, own calculation (see calculations)",
+   "replacement": "",
+   "sentence": 21,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 24,
+   "text": "All you have to do now is find a cable that can hang.",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 22,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 26,
+   "text": "And this is where it gets ugly.",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 23,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 27,
+   "text": "A hanging cable has to carry everything below it. Including itself.",
+   "verdict": "right",
+   "source": "Statics",
+   "replacement": "",
+   "sentence": 24,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 28,
+   "text": "Take the best steel wire we can make, and let it hang straight down.",
+   "verdict": "wrong",
+   "source": "The best steel wire anybody has made reaches 7 GPa (Li, Raabe et al., Phys. Rev. Lett. 113, 106104, 2014; pubmed 25238372). It would snap at 90 km, and the cable for one kilogram would weigh eight Earths, not 100,000 Suns. The script's 5 GPa is the strongest wire on the market ('Scifer', Bhadeshia and Harada, Cambridge, brearley.msm.cam.ac.uk/abstracts/scifer.html)",
+   "replacement": "Take one of the best steel wires you can buy, and let it hang straight down.",
+   "sentence": 25,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 29,
+   "text": "At about sixty kilometres, it snaps. Nothing is attached to it. Its own weight is enough.",
+   "verdict": "loose",
+   "source": "own calculation (see calculations): 5 GPa / 7,900 kg/m3 = 64.5 km, 65.5 km with fading gravity. The writer's own source line in meta.json also says 65",
+   "replacement": "At about sixty-five kilometres, it snaps. Nothing is attached to it. Its own weight is enough.",
+   "sentence": 26,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 30,
+   "text": "We need thirty-six thousand.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 35,786 km. Ready answer for the comments: gravity fades on the way up, so the cable pulls like 4,940 km at full weight, still 76 times more than this steel can hold",
+   "replacement": "",
+   "sentence": 27,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 31,
+   "text": "There is a way around that. Make the cable thicker towards the top, so that every piece only carries what it can.",
+   "verdict": "loose",
+   "source": "The cable is thickest at the stationary satellite and gets thinner again above it; the real top is at 100,000 km. own calculation (see calculations)",
+   "replacement": "There is a way around that. Make the cable thicker towards the satellite, so that every piece only carries what it can.",
+   "sentence": 28,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 32,
+   "text": "We did the calculation. The question was simple.",
+   "verdict": "right",
+   "source": "I repeated the calculation from scratch and got the same numbers",
+   "replacement": "",
+   "sentence": 29,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 33,
+   "text": "You want to hold one single kilogram at the bottom. A bag of sugar. How heavy does the cable have to be?",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 30,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 34,
+   "text": "With steel, the answer is heavier than the Sun.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 1.9e35 kg at 5 GPa. The sentence holds up to 5.87 GPa, above every steel wire I found for sale",
+   "replacement": "",
+   "sentence": 31,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 35,
+   "text": "Not a little heavier. About a hundred thousand Suns. For a bag of sugar.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 94,800 Suns",
+   "replacement": "",
+   "sentence": 32,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 36,
+   "text": "So forget steel. Try Kevlar, the fibre in bulletproof vests.",
+   "verdict": "right",
+   "source": "DuPont Kevlar guide, r-g.de/wiki/images/e/ec/Td_en_Kevlar_guide.pdf",
+   "replacement": "",
+   "sentence": 33,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 37,
+   "text": "Now the cable weighs thirteen million tonnes. For the same bag of sugar.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 13.2 million tonnes",
+   "replacement": "",
+   "sentence": 34,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 38,
+   "text": "Zylon is one of the strongest fibres you can actually buy.",
+   "verdict": "right",
+   "source": "5.8 GPa, en.wikipedia.org/wiki/Zylon citing Toyobo; Toyobo catalogue. 'One of' is needed: Toray T1200 carbon fibre has 8.0 GPa (toraytac.com, October 2023)",
+   "replacement": "",
+   "sentence": 35,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 39,
+   "text": "That brings it down to eighteen thousand tonnes. Nearly two Eiffel Towers.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 18,200 tonnes; Eiffel Tower 10,100 tonnes in all, toureiffel.paris/en/the-monument/key-figures. Factor 1.8 (2.5 against the bare iron, 7,300 tonnes)",
+   "replacement": "",
+   "sentence": 36,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 40,
+   "text": "Better. But still one kilogram.",
+   "verdict": "loose",
+   "source": "All masses are for a perfect cable at its breaking limit. Said once here, it takes the first objection of every engineer away",
+   "replacement": "Better. But still one kilogram, with no safety margin.",
+   "sentence": 37,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 41,
+   "text": "And then there is one more material. In theory, it needs only eight kilograms.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 7.7 kg at 100 GPa",
+   "replacement": "",
+   "sentence": 38,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 43,
+   "text": "Carbon nanotubes. Tiny pipes, made of a single layer of carbon atoms.",
+   "verdict": "loose",
+   "source": "True for single-walled tubes. But graphene is missing: the space elevator consortium now calls single crystal graphene the most promising material (isec.org/space-elevator-tether-materials), and in September 2026 the press reported a graphene sheet one kilometre long from South Korea (dailygalaxy.com/2026/09, newsbytesapp.com). This will be the most frequent comment; one word answers it",
+   "replacement": "Carbon nanotubes. A sheet of graphene, one atom thick, rolled into a tiny pipe.",
+   "sentence": 39,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 44,
+   "text": "On paper, they are about twenty times as strong as the best steel wire, and six times lighter.",
+   "verdict": "loose",
+   "source": "100 GPa against 5 GPa and 1,300 against 7,900 kg/m3 give 20 and 6.1. 'The best steel wire' see line 28; 'six times lighter' is a phrase people correct",
+   "replacement": "On paper, they are about twenty times as strong as that steel wire, at a sixth of the weight.",
+   "sentence": 40,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 45,
+   "text": "When they became famous in the nineteen nineties, the space elevator stopped being a joke.",
+   "verdict": "right",
+   "source": "Iijima 1991; NASA took it up at the end of the decade. 'Stopped being a joke' is opinion",
+   "replacement": "",
+   "sentence": 41,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 46,
+   "text": "In the year two thousand, NASA paid a physicist called Bradley Edwards to work it out properly.",
+   "verdict": "right",
+   "source": "NIAC phase 1 report, October 2000, nss.org/wp-content/uploads/2017/07/2000-Space-Elevator-NIAC-phase1.pdf; space.com 'Elevator Man'",
+   "replacement": "",
+   "sentence": 42,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 47,
+   "text": "His cable was a ribbon, about a metre wide, thinner than paper, and a hundred thousand kilometres long.",
+   "verdict": "right",
+   "source": "IEEE Spectrum: 'a paper-thin ribbon, a meter wide and 100,000 kilometers long'; Discover: 'thinner than the page you are reading'",
+   "replacement": "",
+   "sentence": 43,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 48,
+   "text": "He found no reason why it could not be built. Except one.",
+   "verdict": "right",
+   "source": "Edwards in 2004: he 'hasn't yet found a reason why a space elevator can't be built', nanotube fibres are 'the biggest technical issue' (search extracts, pages not opened)",
+   "replacement": "",
+   "sentence": 44,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 49,
+   "text": "Nobody could make the ribbon.",
+   "verdict": "right",
+   "source": "as line 48",
+   "replacement": "",
+   "sentence": 45,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 50,
+   "text": "So NASA offered prize money for a stronger cable. Teams came back year after year.",
+   "verdict": "right",
+   "source": "NASA Centennial Challenges, Strong Tether, 2005 to 2011",
+   "replacement": "",
+   "sentence": 46,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 51,
+   "text": "After five years, there was still no winner. The contest was closed.",
+   "verdict": "loose",
+   "source": "NASA lists 'Strong Tether (2005 - 2011)' among the prizes without a winner (nasa.gov ... centennial-challenges/winners); last contest 12 August 2011, Federal Register 2011-17665. That is six years, with about five contests",
+   "replacement": "By twenty eleven, there was still no winner. The contest was closed.",
+   "sentence": 47,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 52,
+   "text": "Part of the reason is almost cruel.",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 48,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 53,
+   "text": "In two thousand sixteen, researchers in Hong Kong simulated a nanotube with one atom in the wrong place.",
+   "verdict": "right",
+   "source": "Feng Ding, Hong Kong Polytechnic University; Zhu, Wang, Ding, ACS Nano 10, 6410 (2016); smithsonianmag.com 180959417; techradar.com",
+   "replacement": "",
+   "sentence": 49,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 54,
+   "text": "One atom. The tube lost about half of its strength.",
+   "verdict": "wrong",
+   "source": "Both reports of the study say: from 100 to 40 GPa. That is a loss of sixty percent, not 'about half' (smithsonianmag.com 180959417, techradar.com 1323426)",
+   "replacement": "One atom. The tube lost more than half of its strength.",
+   "sentence": 50,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 55,
+   "text": "And the longest nanotubes ever grown are a little over half a metre long.",
+   "verdict": "right",
+   "source": "55 cm shown in 2013 (chemistryworld.com 6365), 'up to 650 mm' in Nature Communications 10, 4467 (2019). No longer one found up to December 2026",
+   "replacement": "",
+   "sentence": 51,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 56,
+   "text": "You need a hundred thousand kilometres. Without a single mistake.",
+   "verdict": "wrong",
+   "source": "No design needs one flawless tube 100,000 km long; a cable is made of many short ones, and flaws lower its strength. What is certain is that flaws occur: Pugno 2006, arxiv.org/abs/cond-mat/0601668, at least 70 percent weaker than a perfect tube",
+   "replacement": "You need a hundred thousand kilometres. And over that length, mistakes are certain.",
+   "sentence": 52,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 58,
+   "text": "But let's say somebody solves it. Tomorrow morning, the cable is there.",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 53,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 59,
+   "text": "Now you have to climb it.",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 54,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 60,
+   "text": "You can't carry the fuel, it would be far too heavy. So the power has to come from outside.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): lifting costs 48 MJ per kilogram; the best chemical fuel holds 13. ISEC study 2026 (arxiv.org/pdf/2611.18584) compares lasers, microwaves, sunlight and a live cable: all from outside",
+   "replacement": "",
+   "sentence": 55,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 61,
+   "text": "In two thousand nine, a team from Seattle sent a robot up a cable, hanging from a helicopter, nine hundred metres above the Mojave Desert.",
+   "verdict": "right",
+   "source": "space.com 7501, nbcnews.com wbna33737313: 900 m cable below a helicopter, Edwards Air Force Base, team LaserMotive from Seattle",
+   "replacement": "",
+   "sentence": 56,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 62,
+   "text": "The power came from a laser, shining up from the ground.",
+   "verdict": "right",
+   "source": "space.com 7501; phys.org 2009-11",
+   "replacement": "",
+   "sentence": 57,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 63,
+   "text": "And it went up. Four minutes, all the way to the top. They won nine hundred thousand dollars.",
+   "verdict": "right",
+   "source": "Best run 3 min 48 s, 900,000 dollars: space.com 7501, nbcnews.com wbna33737313",
+   "replacement": "",
+   "sentence": 58,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 64,
+   "text": "So that part works. For the first nine hundred metres.",
+   "verdict": "right",
+   "source": "as line 63",
+   "replacement": "",
+   "sentence": 59,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 65,
+   "text": "The real ride would be a little longer.",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 60,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 66,
+   "text": "A Japanese construction company has planned a cabin for thirty people, at two hundred kilometres an hour.",
+   "verdict": "right",
+   "source": "Obayashi 2012: 30 people, 200 km/h; insights.dice.com 2012/02/29, yahoo.com (Yomiuri), theconversation.com 5743",
+   "replacement": "",
+   "sentence": 61,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 67,
+   "text": "To the station up there, that takes seven and a half days. One way. In an elevator.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 35,786 km / 200 km/h = 7.46 days; theconversation.com and dice.com say 7.5",
+   "replacement": "",
+   "sentence": 62,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 68,
+   "text": "And there is something strange about the view.",
+   "verdict": "loose",
+   "source": "What follows is about weight, not about the view. At 200 km/h the 400 km are reached after exactly two hours, and that is a better promise",
+   "replacement": "And after only two hours, something strange happens.",
+   "sentence": 63,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 69,
+   "text": "At four hundred kilometres, you pass the height of the International Space Station.",
+   "verdict": "right",
+   "source": "Station at 400 to 420 km, NASA",
+   "replacement": "",
+   "sentence": 64,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 70,
+   "text": "The astronauts there float. You don't.",
+   "verdict": "right",
+   "source": "Free fall",
+   "replacement": "",
+   "sentence": 65,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 71,
+   "text": "You are standing on the floor, and you still weigh almost ninety percent of what you weigh at home.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 88.5 percent of the weight at the equator",
+   "replacement": "",
+   "sentence": 66,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 72,
+   "text": "Because they are falling around the Earth, at twenty-eight thousand kilometres an hour. And you are just very high up.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 27,600 km/h",
+   "replacement": "",
+   "sentence": 67,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 73,
+   "text": "If you stepped out of the door, you would not float beside them. You would drop like a stone.",
+   "verdict": "right",
+   "source": "own calculation (see calculations): the cable moves at 1,780 km/h there, an orbit needs 27,600; first acceleration 8.6 m/s2",
+   "replacement": "",
+   "sentence": 68,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 74,
+   "text": "You have to ride past twenty-three thousand kilometres, before letting go means staying in orbit.",
+   "verdict": "loose",
+   "source": "own calculation (see calculations): let go at 23,000 km and you hit the ground. Only from about 23,530 km does the orbit stay above the air. The picture says 23,500, the voice must say the same",
+   "replacement": "Only above twenty-three and a half thousand kilometres does letting go mean staying in orbit.",
+   "sentence": 69,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 76,
+   "text": "All that time, the cable stands perfectly still. And nothing else does.",
+   "verdict": "wrong",
+   "source": "The cable sways: climbers and tides swing it (Cohen and Misra, IAC-07-D4.1, order of milliradians), and line 81 moves it on purpose. 'Nothing else' contradicts line 20: stationary satellites stand still too",
+   "replacement": "All that time, the cable stays over one spot. Almost nothing else does.",
+   "sentence": 70,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 77,
+   "text": "Every satellite in a low orbit crosses the equator, twice on every lap.",
+   "verdict": "right",
+   "source": "Geometry of orbits",
+   "replacement": "",
+   "sentence": 71,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 78,
+   "text": "And that is exactly where the cable is.",
+   "verdict": "right",
+   "source": "Anchor at the equator in Edwards' and Obayashi's plans",
+   "replacement": "",
+   "sentence": 72,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 79,
+   "text": "There are tens of thousands of pieces up there that we can track, and far more that we can't.",
+   "verdict": "right",
+   "source": "ESA Space Environment Report 2025: about 40,000 tracked; 2026 report: 68,450 larger than 10 cm estimated (cite-espace.com); 1.2 million between 1 and 10 cm (ESA statistics page)",
+   "replacement": "",
+   "sentence": 73,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 80,
+   "text": "The designers thought of that. The cable would be tied to a ship, or a floating platform.",
+   "verdict": "right",
+   "source": "Edwards: anchor on a mobile platform at sea, en.wikipedia.org/wiki/Space_elevator_safety; Obayashi: floating Earth Port, obayashi.co.jp",
+   "replacement": "",
+   "sentence": 74,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 81,
+   "text": "If something big comes, the ship moves, and the whole cable swings out of the way.",
+   "verdict": "loose",
+   "source": "The ship pulls the lower end aside; the far end follows much later (own calculation (see calculations): a wave needs under 5 minutes to 2,000 km, 1.4 hours to the satellite). 'The whole cable swings' is the very thing engineers want to avoid",
+   "replacement": "If something big comes, the ship moves, and pulls the cable out of the way.",
+   "sentence": 75,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 82,
+   "text": "Against the small pieces, you make the ribbon wide, and accept the holes.",
+   "verdict": "right",
+   "source": "Edwards: 20 cm wide survives about 3 years, 1 m wide about 200 years (slideshare.net, spaceelevatorjun02)",
+   "replacement": "",
+   "sentence": 76,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 83,
+   "text": "And if it does break?",
+   "verdict": "right",
+   "source": "no factual claim",
+   "replacement": "",
+   "sentence": 77,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 84,
+   "text": "In the films, it wraps around the planet like a whip. In the simulations, it is almost disappointing.",
+   "verdict": "wrong",
+   "source": "In simulations it does wrap around the Earth if the cut is near the far end: about two and a half times in Aslanov, Ledkov, Misra, Guerman, IAC-12-D4.3.9; also Gassend, gassend.net/elevator/breaks. And the famous scene is a series (Foundation), not a film",
+   "replacement": "On screen, it wraps around the planet like a whip. But that takes a cut far out in space.",
+   "sentence": 78,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 85,
+   "text": "If it is cut low down, most of it flies away from the Earth.",
+   "verdict": "right",
+   "source": "Aslanov et al. 2012: the upper part leaves on an open orbit wherever the cut is; own calculation (see calculations): cut at 300 or 1,500 km, over 99 percent of the ribbon leaves for good",
+   "replacement": "",
+   "sentence": 79,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 86,
+   "text": "The rest falls into the sea, or burns up on the way. One metre of that ribbon weighs less than two sheets of paper.",
+   "verdict": "right",
+   "source": "Ledkov: most pieces are broken up by the air and come down smoothly; own calculation (see calculations): 4 grams per metre at the bottom, 9 on average; two A4 sheets weigh 10 grams",
+   "replacement": "",
+   "sentence": 80,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 88,
+   "text": "So, can it be built? Here is the honest answer.",
+   "verdict": "right",
+   "source": "no factual claim. (A stronger version is under viewer.)",
+   "replacement": "",
+   "sentence": 81,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 89,
+   "text": "The orbit is real. The climbing works. The mathematics has been checked for sixty years.",
+   "verdict": "loose",
+   "source": "Climbing has been shown for 900 m at 14 km/h, not for 36,000 km at 200 km/h (space.com 7501)",
+   "replacement": "The orbit is real. The climbing works, for nine hundred metres. The mathematics has been checked for sixty years.",
+   "sentence": 82,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 90,
+   "text": "The only thing missing is the cable. And it has been the only thing missing since nineteen sixty.",
+   "verdict": "wrong",
+   "source": "The weakest sentence for a specialist. Also open: power over 36,000 km (ISEC study 2026 still compares four ways), radiation (days in the belts, up to about 200 rem without a shield, Jorgensen et al., Acta Astronautica 60, 2007), debris, vibration",
+   "replacement": "Everything else has to wait for the cable. And it has been waiting since nineteen sixty.",
+   "sentence": 83,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 91,
+   "text": "The Japanese company wanted to begin building in twenty twenty-five. It didn't.",
+   "verdict": "right",
+   "source": "Obayashi's Ishikawa in 2024: start in 2025 unlikely (newsbytesapp.com and others, quoting Business Insider). No report of a start found up to December 2026",
+   "replacement": "",
+   "sentence": 84,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 92,
+   "text": "But the problem was never the elevator. The problem is the Earth.",
+   "verdict": "right",
+   "source": "Opinion, supported by own calculation (see calculations)",
+   "replacement": "",
+   "sentence": 85,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 93,
+   "text": "It is simply too heavy.",
+   "verdict": "right",
+   "source": "And it turns slowly; mass and rotation together set the difficulty",
+   "replacement": "",
+   "sentence": 86,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 94,
+   "text": "In twenty nineteen, two astronomers did the same calculation for another place.",
+   "verdict": "right",
+   "source": "Zephyr Penoyre and Emily Sandford, arxiv.org/pdf/1908.09339. Not the first: Jerome Pearson 1979, and a NASA study in 2005. Worth one line in the description",
+   "replacement": "",
+   "sentence": 87,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 95,
+   "text": "A cable that is fixed to the Moon, and hangs down towards the Earth.",
+   "verdict": "loose",
+   "source": "The lower end hangs near the height of the stationary orbit (arXiv 1908.09339, technologyreview.com). Without the rocket every engineer will say: that does not bring anybody off the Earth",
+   "replacement": "A cable fixed to the Moon, hanging so far down towards the Earth that a rocket can reach it.",
+   "sentence": 88,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 96,
+   "text": "The Moon pulls six times weaker. And suddenly, you don't need a miracle.",
+   "verdict": "loose",
+   "source": "1.62 against 9.81 m/s2, factor 6.04. 'Six times weaker' is a phrase people correct",
+   "replacement": "The Moon pulls with a sixth of the force. And suddenly, you don't need a miracle.",
+   "sentence": 89,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": 97,
+   "text": "You can use fibres that are on sale today.",
+   "verdict": "right",
+   "source": "Zylon, Kevlar and others: arXiv 1908.09339; en.wikipedia.org/wiki/Lunar_space_elevator",
+   "replacement": "",
+   "sentence": 90,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 98,
+   "text": "Arthur C. Clarke was once asked when we would get the space elevator.",
+   "verdict": "right",
+   "source": "quoteinvestigator.com/2017/06/09/elevator",
+   "replacement": "",
+   "sentence": 91,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 99,
+   "text": "Probably about fifty years, he said, after everybody quits laughing.",
+   "verdict": "right",
+   "source": "quoteinvestigator.com/2017/06/09/elevator: 1979. Later he said fifteen, then ten years",
+   "replacement": "",
+   "sentence": 92,
+   "kind": "voice",
+   "must_change": false
+  },
+  {
+   "line": 100,
+   "text": "It seems he was right about everything, except the planet.",
+   "verdict": "loose",
+   "source": "'Right about everything' is not true, nothing has been built 47 years later, and the Moon is not a planet",
+   "replacement": "The laughing has stopped. We may just have picked the wrong world.",
+   "sentence": 93,
+   "kind": "voice",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 5",
+   "text": "SPACE SHUTTLE COLUMBIA, FEBRUARY 1996",
+   "verdict": "right",
+   "source": "STS-75, NASA image 9605284",
+   "replacement": "",
+   "sentence": "1+0.3",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 6",
+   "text": "LENGTH OF THE CABLE / 19.7 km",
+   "verdict": "loose",
+   "source": "19.7 km had been let out; the whole tether was about 22 km",
+   "replacement": "CABLE LET OUT / 19.7 km",
+   "sentence": "2+2.2",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 7",
+   "text": "A SPACE ELEVATOR NEEDS / 100,000 km",
+   "verdict": "loose",
+   "source": "Edwards 100,000, Obayashi 96,000; with a heavier end weight it can be shorter",
+   "replacement": "SPACE ELEVATOR CABLE / 100,000 km",
+   "sentence": "6+1.5",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 8",
+   "text": "KONSTANTIN TSIOLKOVSKY, 1895",
+   "verdict": "right",
+   "source": "as line 13; the desk is a generated picture, say so in the description",
+   "replacement": "",
+   "sentence": "11+0.2",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 9",
+   "text": "LENINGRAD, 1960",
+   "verdict": "loose",
+   "source": "stands over modern footage of St Petersburg (pexels 3753795)",
+   "replacement": "LENINGRAD, NOW ST PETERSBURG",
+   "sentence": "13+0.6",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 10",
+   "text": "36,000 km / TRUE SCALE",
+   "verdict": "right",
+   "source": "35,786 km; checked in scale_wide.py: Earth 12,742 km and distance use the same pixels per km (the width of the cable is not to scale)",
+   "replacement": "",
+   "sentence": "17+3.4",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 11",
+   "text": "ONE CABLE DOWN / ONE CABLE OUT",
+   "verdict": "right",
+   "source": "Better with numbers: the voice says 36,000 in line 30 and 100,000 in line 47 and never explains the difference",
+   "replacement": "DOWN: 36,000 km / OUT: 64,000 km",
+   "sentence": "19+2.4",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 12",
+   "text": "WANTS TO FALL / WANTS TO FLY OFF",
+   "verdict": "right",
+   "source": "statics",
+   "replacement": "",
+   "sentence": "20+3.2",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 13",
+   "text": "STEEL WIRE SNAPS AT / 60 km",
+   "verdict": "loose",
+   "source": "own calculation (see calculations): 65 km",
+   "replacement": "STEEL WIRE SNAPS AT / 65 km",
+   "sentence": "26+0.4",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 13",
+   "text": "WE NEED / 36,000 km",
+   "verdict": "right",
+   "source": "own calculation (see calculations)",
+   "replacement": "",
+   "sentence": "27+0.2",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 14",
+   "text": "TO HOLD THIS MUCH / 1 kg",
+   "verdict": "right",
+   "source": "Add one small line under it, it answers most of the experts: FROM THE ORBIT DOWN, NO SAFETY MARGIN",
+   "replacement": "",
+   "sentence": "30+1.2",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 15",
+   "text": "STEEL CABLE: HEAVIER THAN / THE SUN",
+   "verdict": "right",
+   "source": "own calculation (see calculations)",
+   "replacement": "",
+   "sentence": "31+0.9",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 15",
+   "text": "STEEL CABLE FOR 1 kg / 100,000 SUNS",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 94,800",
+   "replacement": "",
+   "sentence": "32+1.5",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 16",
+   "text": "KEVLAR CABLE FOR 1 kg / 13,000,000 tonnes",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 13.2 million",
+   "replacement": "",
+   "sentence": "34+0.9",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 16",
+   "text": "ZYLON CABLE FOR 1 kg / 18,000 tonnes",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 18,200",
+   "replacement": "",
+   "sentence": "36+0.9",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 17",
+   "text": "NANOTUBE CABLE FOR 1 kg / 8 kg / ONLY IN THEORY",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 7.7 kg",
+   "replacement": "",
+   "sentence": "38+2.6",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 18",
+   "text": "EDWARDS, 2000: A RIBBON / 100,000 km",
+   "verdict": "loose",
+   "source": "The year and the length probably do not belong together: Gassend (gassend.net) quotes 91,000 km as Edwards' standard value, the 100,000 km are given for the study finished in January 2003 (thespacereview.com/article/47). Without the year it is right",
+   "replacement": "EDWARDS' RIBBON / 100,000 km",
+   "sentence": "43+4.2",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 19",
+   "text": "NASA TETHER CONTEST / NO WINNER",
+   "verdict": "right",
+   "source": "nasa.gov, centennial-challenges/winners",
+   "replacement": "",
+   "sentence": "47+0.2",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 20",
+   "text": "ONE WRONG ATOM / HALF THE STRENGTH",
+   "verdict": "wrong",
+   "source": "100 to 40 GPa, see line 54",
+   "replacement": "ONE WRONG ATOM / 60 % WEAKER",
+   "sentence": "50+0.9",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 21",
+   "text": "LONGEST NANOTUBES / 65 cm",
+   "verdict": "loose",
+   "source": "The 2019 paper says the longest 'can be 650 mm'; 55 cm is the documented tube",
+   "replacement": "LONGEST NANOTUBES / UP TO 65 cm",
+   "sentence": "51+1.6",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 22",
+   "text": "2009",
+   "verdict": "loose",
+   "source": "stands over stock film of another helicopter; the label turns it into film of 2009",
+   "replacement": "NOVEMBER 2009 (STOCK FOOTAGE)",
+   "sentence": "56+0.4",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 22",
+   "text": "PRIZE / $900,000",
+   "verdict": "right",
+   "source": "space.com 7501",
+   "replacement": "",
+   "sentence": "58+2.8",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 23",
+   "text": "ONE WAY / 7.5 DAYS",
+   "verdict": "right",
+   "source": "own calculation (see calculations)",
+   "replacement": "",
+   "sentence": "62+1.6",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 24",
+   "text": "YOUR WEIGHT AT 400 km / 88 %",
+   "verdict": "right",
+   "source": "own calculation (see calculations): 88.5 against the equator, 88.1 against standard gravity",
+   "replacement": "",
+   "sentence": "66+2.6",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 25",
+   "text": "23,500 km / LET GO HERE AND YOU STAY IN ORBIT",
+   "verdict": "loose",
+   "source": "own calculation (see calculations): at exactly 23,500 km the orbit dips to 88 km, into the air; from 23,530 km it stays above 120 km",
+   "replacement": "23,500 km / LET GO ABOVE THIS AND YOU STAY IN ORBIT",
+   "sentence": "69+1.2",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 26",
+   "text": "400 km: THE SPACE STATION / TRUE SCALE",
+   "verdict": "right",
+   "source": "checked in scale_wide.py (height to scale, dots not)",
+   "replacement": "",
+   "sentence": "71+0.6",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 27",
+   "text": "FLIES AWAY",
+   "verdict": "right",
+   "source": "as line 85. Start it when the voice says it, about 1.5 s later",
+   "replacement": "",
+   "sentence": "79+0.9",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 28",
+   "text": "ONE METRE OF THE RIBBON / 8 grams",
+   "verdict": "loose",
+   "source": "I could not confirm 7.5 to 8 kg per km in a second source; from Edwards numbers I get 4 g at the bottom, 9 g on average. The voice only says: less than two sheets (9.98 g)",
+   "replacement": "ONE METRE OF THE RIBBON / UNDER 10 grams",
+   "sentence": "80+5.7",
+   "kind": "screen",
+   "must_change": true
+  },
+  {
+   "line": "plan.py 29",
+   "text": "START OF CONSTRUCTION / NOT YET",
+   "verdict": "right",
+   "source": "as line 91",
+   "replacement": "",
+   "sentence": "84+3.6",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 30",
+   "text": "GRAVITY ON THE MOON / 1/6",
+   "verdict": "right",
+   "source": "1.62 against 9.81 m/s2",
+   "replacement": "",
+   "sentence": "89+0.7",
+   "kind": "screen",
+   "must_change": false
+  },
+  {
+   "line": "plan.py 34",
+   "text": "The cable that snapped / An elevator with no building / What one kilogram costs / One atom / The climb / Everything in the way / Where it would work",
+   "verdict": "right",
+   "source": "no wrong claim",
+   "replacement": "",
+   "sentence": "chapters",
+   "kind": "screen",
+   "must_change": false
+  }
+ ],
+ "calculations": {
+  "method": "Python, written from scratch. Earth GM 3.986004e14, equatorial radius 6,378.137 km, rotation 7.2921e-5 rad/s. Cable with the same stress everywhere: area grows with exp(density/strength x potential difference), rotation included, bottom force = 1 kg x 9.764 m/s2 (weight at the equator).",
+  "stationary_orbit": {
+   "height_km": 35786,
+   "script": "36,000",
+   "ok": true
+  },
+  "steel_wire_own_weight": {
+   "5 GPa, 7900 kg/m3": "64.5 km with constant gravity, 65.5 km with fading gravity",
+   "script": "about 60",
+   "ok": false,
+   "use": "about 65"
+  },
+  "potential_difference": {
+   "with_rotation_J_per_kg": 48420000.0,
+   "without_rotation": 53040000.0,
+   "same_as_hanging_at_full_weight_km": 4938
+  },
+  "cable_for_1_kg_from_the_orbit_to_the_ground": {
+   "steel 5 GPa / 7900": {
+    "mass_kg": "1.885e35",
+    "taper_area": "1.7e33",
+    "suns": 94800,
+    "script": "100,000 Suns",
+    "ok": true
+   },
+   "Kevlar 3.6 / 1440": {
+    "mass_kg": "1.32e10",
+    "tonnes": "13.2 million",
+    "taper_area": "2.6e8",
+    "script": "13 million tonnes",
+    "ok": true
+   },
+   "Zylon 5.8 / 1560": {
+    "mass_kg": "1.82e7",
+    "tonnes": 18200,
+    "taper_area": "4.5e5",
+    "eiffel_towers": "1.8 (10,100 t in all) or 2.5 (7,300 t iron)",
+    "script": "18,000 tonnes, nearly two",
+    "ok": true
+   },
+   "ideal nanotubes 100 / 1300": {
+    "mass_kg": 7.7,
+    "taper_area": 1.88,
+    "script": "8 kg",
+    "ok": true
+   }
+  },
+  "cross_check": "The taper ratios agree with the table I remember from P. K. Aravind, The physics of the space elevator, Am. J. Phys. 75, 125 (2007): steel 1.6e33, Kevlar 2.5e8. The search found the paper but not the table.",
+  "without_rotation": {
+   "steel_kg": "9.7e37",
+   "Kevlar_t": "49 million",
+   "Zylon_t": 41600,
+   "nanotubes_kg": 7.9
+  },
+  "with_safety_factor_2": {
+   "steel_kg": "5e68",
+   "Kevlar_t": "5e15",
+   "Zylon_t": "12.5 billion",
+   "nanotubes_kg": 26
+  },
+  "with_the_outer_cable_to_100000_km": "2.2 to 2.8 times heavier, plus an end mass (nanotubes: 22 kg of cable and 27 kg at the end). The script's numbers are therefore lower limits.",
+  "how_sensitive_steel_is": {
+   "4 GPa": "52 km, 2e13 Suns",
+   "5 GPa": "65 km, 95,000 Suns",
+   "5.5 GPa": "71 km, 86 Suns",
+   "5.87 GPa": "exactly one Sun",
+   "6 GPa": "77 km, a quarter of the Sun",
+   "7 GPa (record in the laboratory, 2014)": "90 km, 8 Earths"
+  },
+  "other_fibres_same_calculation": {
+   "Toray T1200 carbon 8.0 GPa / 1820": "2,200 t",
+   "Toray T1100G 7.0 / 1790": "9,300 t",
+   "Dyneema SK99 4.1 / 970": "3,500 t",
+   "Zylon at 5.2 GPa": "88,000 t",
+   "Kevlar dry yarn 3.0 GPa": "709 million t",
+   "nanotube with one wrong atom, 40 GPa": "44 kg",
+   "best real nanotube fibre, 8.2 GPa static (Science, June 2024), density 1300 to 1700": "62 to 780 t"
+  },
+  "weight_at_400_km": {
+   "percent_of_weight_at_the_equator": 88.5,
+   "percent_of_standard_gravity": 88.1,
+   "speed_of_the_cable_there_km_h": 1780,
+   "speed_of_the_station_km_h": 27600,
+   "ok": true
+  },
+  "letting_go": {
+   "orbit_touches_the_ground_from_km": 23412,
+   "orbit_stays_above_120_km_from_km": 23530,
+   "let_go_at_23000_km": "lowest point 398 km below the ground",
+   "let_go_at_23500_km": "lowest point 88 km, burns up",
+   "leaves_the_Earth_from_km": 46745,
+   "script_voice": "23,000",
+   "script_picture": "23,500"
+  },
+  "ribbon": {
+   "two_A4_sheets_80_g_m2": "9.98 g",
+   "ribbon_from_Edwards_numbers (130 GPa, safety 2, 20 t climber)": "4.0 g per metre at the bottom, 9.1 on average, 10.5 at the orbit",
+   "7.5_to_8_kg_per_km": "1.5 to 1.6 sheets",
+   "script": "less than two sheets",
+   "ok": true
+  },
+  "ride": {
+   "35786 km at 200 km/h": "178.9 hours = 7.46 days",
+   "400 km": "2.0 hours",
+   "900 m in 3 min 48 s": "3.9 m/s = 14 km/h",
+   "ok": true
+  },
+  "cut_cable": "Own small simulation (160 pieces, springs, no air, Edwards' numbers, 3 days). Cut at 300 or 1,500 km: over 99 percent of the ribbon leaves the Earth for good. Cut at 36,000 km: about 25,000 km come down. Cut at the far end: about 45,600 km come down, draped 154 degrees around the equator, five more breaks. So the wrap in the films is real, but only for a cut far out.",
+  "are_the_materials_fair": {
+   "steel": "Fair as the best wire on the market (Scifer, 5 GPa, an extremely thin wire). Not fair as 'the best we can make'. Ordinary saw wire has about 4 GPa, bridge wire about 2.",
+   "Kevlar": "Generous: 3.6 GPa is DuPont's value for strands soaked in resin, 1,440 is the bare fibre. The dry yarn has 3.0 GPa.",
+   "Zylon": "Fair (Toyobo 5.8 GPa; density 1,540 or 1,560). It ages badly in light and moisture. T1200 carbon fibre would do better, 'one of' covers that.",
+   "nanotubes": "100 GPa is the value of a perfect tube, 'in theory' is therefore needed. Measured: 80 GPa in bundles of up to 15 tubes a few centimetres long, 43 GPa on the full cross-section (Nature Nanotechnology 2018); 8.2 GPa in a real fibre (Science 2024)."
+  },
+  "what_a_specialist_would_criticise": [
+   "no safety margin",
+   "only the part below the orbit, without outer cable and end mass",
+   "single filaments under laboratory conditions, no joints, no ageing",
+   "an exponential: ten percent more or less strength changes the steel result a thousandfold or more, so 'a hundred thousand Suns' belongs to exactly 5 GPa; put the assumptions into the description"
+  ]
+ },
+ "objections": [
+  {
+   "objection": "The cable is not the only thing missing. Nobody has shown how to feed a climber with power over 36,000 km, how it grips a ribbon thinner than paper at 200 km/h for a week, how people survive days in the radiation belts, or how the cable dodges 40,000 tracked objects without starting to swing.",
+   "evidence": "ISEC study 'Powering the Space Elevator', 2026 (isec.org/2026-study, arxiv.org/pdf/2611.18584) still compares four kinds of power. Radiation: Jorgensen, Patamia, Gassend, Acta Astronautica 60 (2007): up to about 200 rem in a few days without a shield, about four days in the belts at 200 km/h (blogs.egu.eu/geolog, 5 March 2012). Climbing record behind the video: 900 m at 14 km/h.",
+   "survives": "No. Lines 89 and 90 claim the opposite.",
+   "lines": [
+    89,
+    90
+   ],
+   "saving_sentences": [
+    "The orbit is real. The climbing works, for nine hundred metres. The mathematics has been checked for sixty years.",
+    "Everything else has to wait for the cable. And it has been waiting since nineteen sixty."
+   ],
+   "optional": "Line 65, because 'what about the radiation?' will be asked: The real ride would be longer. And it goes straight through the radiation belts."
+  },
+  {
+   "objection": "Nobody wants to grow one nanotube 100,000 km long. A cable is spun from many short pieces. What counts is the strength of the finished fibre, and the favourite today is graphene, not nanotubes. Even a tube with one wrong atom (40 GPa) would be good enough on paper: 44 kg of cable for the kilogram.",
+   "evidence": "Best real nanotube fibre: 8.2 GPa static, less than a tenth of the ideal (Science, June 2024, eurekalert.org/news-releases/1049853); my calculation gives 62 to 780 tonnes for one kilogram with it. Flaws in a cable of this size are unavoidable: Pugno 2006, arxiv.org/abs/cond-mat/0601668. Graphene: isec.org/space-elevator-tether-materials.",
+   "survives": "No. Lines 55 and 56 argue against something nobody proposed, and graphene is never mentioned.",
+   "lines": [
+    43,
+    56
+   ],
+   "saving_sentences": [
+    "Carbon nanotubes. A sheet of graphene, one atom thick, rolled into a tiny pipe.",
+    "You need a hundred thousand kilometres. And over that length, mistakes are certain."
+   ],
+   "optional": "Instead of line 56, if you want the harder number: Spin them into a real fibre, and less than a tenth of that strength is left."
+  },
+  {
+   "objection": "Your masses are classroom numbers: perfect taper, no safety margin, only the lower part of the cable, and a formula so steep that ten percent more strength changes the result a thousandfold. With the strongest steel ever made it is eight Earths, not a hundred thousand Suns.",
+   "evidence": "See calculations: 7 GPa steel, Phys. Rev. Lett. 113, 106104 (2014). Safety factor 2: Zylon rises from 18,000 tonnes to 12.5 billion.",
+   "survives": "Nearly. All simplifications favour the elevator, so the point stands. Only 'the best steel wire we can make' is refuted.",
+   "lines": [
+    28,
+    40
+   ],
+   "saving_sentences": [
+    "Take one of the best steel wires you can buy, and let it hang straight down.",
+    "Better. But still one kilogram, with no safety margin."
+   ],
+   "optional": "A small line on the picture of the sugar bag: FROM THE ORBIT DOWN, NO SAFETY MARGIN"
+  },
+  {
+   "objection": "Fourth, short: a cable from the Moon does not take anybody off the Earth. You still need the rocket for the hardest part.",
+   "evidence": "The lower end hangs near the height of the stationary orbit (arxiv.org/pdf/1908.09339).",
+   "survives": "No, the script is silent about it.",
+   "lines": [
+    95
+   ],
+   "saving_sentences": [
+    "A cable fixed to the Moon, hanging so far down towards the Earth that a rocket can reach it."
+   ]
+  }
+ ],
+ "viewer": [
+  {
+   "moment": "The first 20 seconds",
+   "time": "0:00-0:20",
+   "lines": [
+    2,
+    6
+   ],
+   "verdict": "Almost strong enough. True story, real photos, a clear question at 0:33. But the cable breaks only after 10.6 seconds, and the voice says 'space elevator' for the first time after three minutes (line 45, 3:03). Until then the words stand only in one label at 0:23.",
+   "repair": "At least line 6: Now here is the plan for a space elevator. It is more than sixty years old.",
+   "stronger": "Line 2: In February nineteen ninety-six, a cable snapped in space, and a satellite was gone. / Line 4: An electric arc had burned almost through it, at one single spot. (Then the snap sound moves from line 4 to the word 'snapped' in line 2. NASA board: arcing burned away most of the tether at one place, the rest tore.)"
+  },
+  {
+   "moment": "1. History instead of an answer",
+   "time": "0:35-1:04",
+   "lines": [
+    12,
+    16
+   ],
+   "why": "The question 'So why can't we build it?' is answered with two men and two dates.",
+   "repair": "Line 12: The obvious way up is a tower. It fails at once.",
+   "cut": "Line 14, second sentence: Stone and steel can only carry so much. (Saves 2.5 s; then drop the shot at 12+3 in the plan.)"
+  },
+  {
+   "moment": "2. Half a minute of orbit theory",
+   "time": "1:04-1:34",
+   "lines": [
+    17,
+    22
+   ],
+   "why": "Six sentences without one number people know from life.",
+   "repair": "Line 18: The space station needs ninety minutes for one lap. Higher up, it takes longer. (Checked: 92.8 minutes. The clip a16.mp4 allows 5.2 s, and it shows the station.)"
+  },
+  {
+   "moment": "3. It sounds like the end",
+   "time": "6:19-6:34",
+   "lines": [
+    88,
+    90
+   ],
+   "why": "'Here is the honest answer' tells people that the video is over, then two lines repeat what they know. The best idea, the Moon, comes only at 6:46.",
+   "repair": "Line 88: So, can it be built? Maybe. But not here."
+  },
+  {
+   "moment": "Also weak",
+   "time": "4:50 and 5:43",
+   "lines": [
+    68,
+    80
+   ],
+   "why": "Line 68 promises something about the view, but the story is about weight. Line 80 takes the danger away in the same second.",
+   "repair": "Line 68: And after only two hours, something strange happens. / Line 80: So the cable has to dodge. It would be tied to a ship, or a floating platform."
+  }
+ ],
+ "titles": [
+  {
+   "title": "The Space Elevator Works Until You Need a Cable",
+   "why": "contradiction, true, search words at the front",
+   "length": 47
+  },
+  {
+   "title": "A Steel Space Elevator Would Outweigh the Sun",
+   "why": "strongest number of the video; true for every steel wire I found on sale (the limit is 5.87 GPa)",
+   "length": 45
+  },
+  {
+   "title": "Space Elevators Could Work. Just Not on Earth.",
+   "why": "promises the last chapter and keeps people until the end",
+   "length": 46
+  },
+  {
+   "title": "What Really Stops Us Building a Space Elevator",
+   "why": "plain search title, equal to the present one",
+   "length": 46
+  },
+  {
+   "title": "How Heavy Is an Elevator to Space?",
+   "why": "short question, answered at 2:18",
+   "length": 34
+  },
+  {
+   "title": "The Elevator Ride to Space Takes 7.5 Days",
+   "why": "everyday word against a week; weaker link to the main point",
+   "length": 41
+  }
+ ],
+ "thumbnails": [
+  {
+   "object": "A one-kilogram paper bag of sugar on a thin steel wire that runs up out of the picture, black background, side light (ph/sugar.png is close to it)",
+   "contradiction": "a bag of sugar against the Sun",
+   "text": "HEAVIER THAN THE SUN"
+  },
+  {
+   "object": "The torn end of one cable, alone in black space, the Earth small below (ph/thumb1 fits)",
+   "contradiction": "it breaks although it carries nothing",
+   "text": "NOTHING HANGS ON IT"
+  },
+  {
+   "object": "An ordinary lift door, half open, behind it black space and the curved Earth",
+   "contradiction": "a lift ride that takes a week",
+   "text": "7.5 DAYS. ONE WAY."
+  }
+ ],
+ "notes_for_the_editor": [
+  "Fixed clips behind changed lines: a16.mp4 leaves 5.2 s for line 18; d_mark.mp4 is 6.75 s long (line 74, the replacement is not longer); c19.mp4 is only 4.3 s long, that is why the rocket stands in line 95 (a photo) and not in line 97.",
+  "Found on the way: d_reach.mp4 is 6.25 s long, but the shot at sentence 17 lasts 9.6 s until sentence 19.",
+  "meta.json facts to correct with the script: 'five years' (2005 to 2011), 'halves the strength' (100 to 40 GPa), 'about 60 km' (65 km).",
+  "Text for the description: Cable masses are our own calculation: ideal taper, no safety margin, Earth's rotation included, only the part from the stationary orbit (35,786 km) down to the ground. Steel 5 GPa and 7,900 kg/m3, Kevlar 3.6 and 1,440, Zylon 5.8 and 1,560, ideal carbon nanotubes 100 and 1,300. The results depend very strongly on the strength. The wrong atom and the broken cable come from computer simulations."
+ ],
+ "limits": [
+  "Web pages could not be opened from here (network rules). All web sources were read as search extracts only, so exact wording in the papers is not checked.",
+  "Not confirmed in a second source: ribbon 7.5 to 8 kg per km; whether the 65 cm nanotube was really grown (the abstract says 'can be 650 mm'); whether Tsiolkovsky's own text of 1895 names the Eiffel Tower; the words of Artsutanov's article.",
+  "The cut cable and all masses were calculated here; the simulation is small (160 pieces, no air)."
+ ]
+}

@@ -1,34 +1,34 @@
 # 1 The cable that snapped
-In February nineteen ninety-six, a space shuttle let out a satellite on a very long leash.|.25
-The cable was thinner than a pencil, and almost twenty kilometres long.|.3
-And then it broke.|.5
-The satellite drifted away, trailing twenty kilometres of cable behind it.|.35
-Now here is the plan that engineers have been drawing for more than sixty years.|.25
+In February nineteen ninety-six, a cable snapped in space, and a satellite was gone.|.25
+The cable was thinner than a pencil, and almost twenty kilometres of it were out.|.3
+An electric arc had burned almost through it, at one single spot.|.5
+The satellite shot away, trailing almost twenty kilometres of cable behind it.|.35
+Now here is the plan for a space elevator. It is more than sixty years old.|.25
 Take a cable like that. Make it five thousand times longer.|.25
 Hang it from the sky, and ride up it, all the way to space.|.4
 On paper, it works. No law of physics forbids it.|.3
 So why can't we build it?|.7
 # 2 An elevator with no building
-The first version was a tower.|.2
-In eighteen ninety-five, a Russian schoolteacher called Konstantin Tsiolkovsky looked at the Eiffel Tower, and wondered what would happen if it never stopped.|.3
-But a tower that tall would crush itself. Stone and steel can only carry so much.|.35
+The obvious way up is a tower.|.2
+In eighteen ninety-five, a Russian schoolteacher called Konstantin Tsiolkovsky thought of the Eiffel Tower, and wondered what would happen if it never stopped.|.3
+But a tower that tall would crush itself.|.35
 Then, in nineteen sixty, an engineer from Leningrad turned the whole idea upside down.|.3
-Yuri Artsutanov wrote: don't build it up from the ground. Lower it from space.|.4
+Yuri Artsutanov's idea: don't build it up from the ground. Lower it from space.|.4
 It sounds like a trick, but it is only an orbit.|.25
-The higher a satellite flies, the longer one lap takes.|.25
-And at thirty-six thousand kilometres, one lap takes exactly as long as one turn of the Earth.|.3
-Seen from the ground, that satellite stands still.|.3
+The space station needs ninety minutes for one lap. Higher up, it takes longer.|.25
+And at almost thirty-six thousand kilometres, one lap takes exactly as long as one turn of the Earth.|.3
+Above the equator, that satellite seems to stand still.|.3
 So let a cable down towards the ground, and at the same time let another one out, away from the Earth.|.25
-The lower half wants to fall. The upper half wants to fly off. Together, they stay where they are.|.35
+The lower part wants to fall. The upper part wants to fly off. Together, they stay where they are.|.35
 The cable doesn't stand on the Earth at all. It hangs.|.3
 All you have to do now is find a cable that can hang.|.7
 # 3 What one kilogram costs
 And this is where it gets ugly.|.3
 A hanging cable has to carry everything below it. Including itself.|.3
-Take the best steel wire we can make, and let it hang straight down.|.2
-At about sixty kilometres, it snaps. Nothing is attached to it. Its own weight is enough.|.4
+Take one of the best steel wires you can buy, and let it hang straight down.|.2
+At about sixty-five kilometres, it snaps. Nothing is attached to it. Its own weight is enough.|.4
 We need thirty-six thousand.|.4
-There is a way around that. Make the cable thicker towards the top, so that every piece only carries what it can.|.3
+There is a way around that. Make the cable thicker towards the satellite, so that every piece only carries what it can.|.3
 We did the calculation. The question was simple.|.2
 You want to hold one single kilogram at the bottom. A bag of sugar. How heavy does the cable have to be?|.5
 With steel, the answer is heavier than the Sun.|.4
@@ -37,23 +37,23 @@ So forget steel. Try Kevlar, the fibre in bulletproof vests.|.25
 Now the cable weighs thirteen million tonnes. For the same bag of sugar.|.35
 Zylon is one of the strongest fibres you can actually buy.|.2
 That brings it down to eighteen thousand tonnes. Nearly two Eiffel Towers.|.35
-Better. But still one kilogram.|.3
+Better. But still one kilogram, with no safety margin.|.3
 And then there is one more material. In theory, it needs only eight kilograms.|.7
 # 4 One atom
-Carbon nanotubes. Tiny pipes, made of a single layer of carbon atoms.|.3
-On paper, they are about twenty times as strong as the best steel wire, and six times lighter.|.3
+Carbon nanotubes. A sheet of graphene, one atom thick, rolled into a tiny pipe.|.3
+On paper, they are about twenty times as strong as that steel wire, at a sixth of the weight.|.3
 When they became famous in the nineteen nineties, the space elevator stopped being a joke.|.3
 In the year two thousand, NASA paid a physicist called Bradley Edwards to work it out properly.|.25
 His cable was a ribbon, about a metre wide, thinner than paper, and a hundred thousand kilometres long.|.3
 He found no reason why it could not be built. Except one.|.25
 Nobody could make the ribbon.|.5
 So NASA offered prize money for a stronger cable. Teams came back year after year.|.25
-After five years, there was still no winner. The contest was closed.|.4
+By twenty eleven, there was still no winner. The contest was closed.|.4
 Part of the reason is almost cruel.|.25
 In two thousand sixteen, researchers in Hong Kong simulated a nanotube with one atom in the wrong place.|.3
-One atom. The tube lost about half of its strength.|.4
+One atom. The tube lost more than half of its strength.|.4
 And the longest nanotubes ever grown are a little over half a metre long.|.3
-You need a hundred thousand kilometres. Without a single mistake.|.7
+You need a hundred thousand kilometres. And over that length, mistakes are certain.|.7
 # 5 The climb
 But let's say somebody solves it. Tomorrow morning, the cable is there.|.3
 Now you have to climb it.|.25
@@ -62,39 +62,39 @@ In two thousand nine, a team from Seattle sent a robot up a cable, hanging from 
 The power came from a laser, shining up from the ground.|.25
 And it went up. Four minutes, all the way to the top. They won nine hundred thousand dollars.|.35
 So that part works. For the first nine hundred metres.|.4
-The real ride would be a little longer.|.2
+The real ride would be a little longer, and it goes through the radiation belts.|.2
 A Japanese construction company has planned a cabin for thirty people, at two hundred kilometres an hour.|.25
 To the station up there, that takes seven and a half days. One way. In an elevator.|.4
-And there is something strange about the view.|.25
+And after only two hours, something strange happens.|.25
 At four hundred kilometres, you pass the height of the International Space Station.|.25
 The astronauts there float. You don't.|.3
 You are standing on the floor, and you still weigh almost ninety percent of what you weigh at home.|.35
 Because they are falling around the Earth, at twenty-eight thousand kilometres an hour. And you are just very high up.|.3
 If you stepped out of the door, you would not float beside them. You would drop like a stone.|.4
-You have to ride past twenty-three thousand kilometres, before letting go means staying in orbit.|.7
+Only above twenty-three and a half thousand kilometres does letting go mean staying in orbit.|.7
 # 6 Everything in the way
-All that time, the cable stands perfectly still. And nothing else does.|.3
+All that time, the cable stays over one spot. Almost nothing else does.|.3
 Every satellite in a low orbit crosses the equator, twice on every lap.|.3
 And that is exactly where the cable is.|.35
 There are tens of thousands of pieces up there that we can track, and far more that we can't.|.3
-The designers thought of that. The cable would be tied to a ship, or a floating platform.|.25
-If something big comes, the ship moves, and the whole cable swings out of the way.|.35
+So the cable has to dodge. It would be tied to a ship, or a floating platform.|.25
+If something big comes, the ship moves, and pulls the cable out of the way.|.35
 Against the small pieces, you make the ribbon wide, and accept the holes.|.35
 And if it does break?|.3
-In the films, it wraps around the planet like a whip. In the simulations, it is almost disappointing.|.3
+On screen, it wraps around the planet like a whip. But that takes a cut far out in space.|.3
 If it is cut low down, most of it flies away from the Earth.|.25
 The rest falls into the sea, or burns up on the way. One metre of that ribbon weighs less than two sheets of paper.|.7
 # 7 Where it would work
-So, can it be built? Here is the honest answer.|.25
-The orbit is real. The climbing works. The mathematics has been checked for sixty years.|.3
-The only thing missing is the cable. And it has been the only thing missing since nineteen sixty.|.4
+So, can it be built? Maybe. But not here.|.25
+The orbit is real. The climbing works, for nine hundred metres. The mathematics has been checked for sixty years.|.3
+Everything else has to wait for the cable. And it has been waiting since nineteen sixty.|.4
 The Japanese company wanted to begin building in twenty twenty-five. It didn't.|.35
 But the problem was never the elevator. The problem is the Earth.|.3
 It is simply too heavy.|.4
 In twenty nineteen, two astronomers did the same calculation for another place.|.25
-A cable that is fixed to the Moon, and hangs down towards the Earth.|.3
-The Moon pulls six times weaker. And suddenly, you don't need a miracle.|.3
+A cable fixed to the Moon, hanging so far down towards the Earth that a rocket can reach it.|.3
+The Moon pulls with a sixth of the force. And suddenly, you don't need a miracle.|.3
 You can use fibres that are on sale today.|.5
 Arthur C. Clarke was once asked when we would get the space elevator.|.25
 Probably about fifty years, he said, after everybody quits laughing.|.5
-It seems he was right about everything, except the planet.|1.2
+The laughing has stopped. Maybe we just picked the wrong world.|1.2

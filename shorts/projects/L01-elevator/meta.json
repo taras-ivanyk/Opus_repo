@@ -1,23 +1,25 @@
 {
  "title": "Why We Still Can't Build a Space Elevator",
  "own": "How heavy a cable must be to hold one kilogram, calculated for steel, Kevlar, Zylon and nanotubes, and from which height letting go means staying in orbit",
- "description": "",
+ "description": "A steel cable strong enough to hold one bag of sugar from space would have to weigh as much as a hundred thousand Suns. No law of physics forbids an elevator to space, so what is really in the way?\n\n0:00 The cable that snapped\n0:39 An elevator with no building\n1:45 What one kilogram costs\n2:58 One atom\n4:08 The climb\n5:36 Everything in the way\n6:29 Where it would work\n\nHOW THE ONE-KILOGRAM CALCULATION WAS MADE\nOur own calculation: a cable with ideal taper (every piece loaded to its limit), no safety margin, the rotation of the Earth included, and only the part from the stationary orbit (35,786 km) down to the ground. Steel 5 GPa and 7,900 kg/m3, Kevlar 3.6 GPa and 1,440, Zylon 5.8 GPa and 1,560, ideal carbon nanotubes 100 GPa and 1,300. The result depends extremely strongly on the strength: a real elevator would need much more. The 23,500 km and the 88 % are also our own calculation.\n\nWHAT IS REAL AND WHAT IS NOT\nReal: the NASA photos of the tethered satellite of 1996, the other NASA photos and films, and the Pexels stock footage. The stock footage shows similar places and things, not the events themselves. The painting of a space station on a cable is NASA concept art from 2000 (artist: Pat Rawlings).\nAI-generated (FLUX.2): the pictures of the elevator, its cable, cabin and platform, and some objects such as the climbing robot, the sugar bag and the desks.\nDrawn by us: the diagrams, to scale on a NASA/NOAA satellite image, and the carbon nanotube. The nanotube with one wrong atom and the broken cable come from computer simulations. The voice is synthetic.\n\nMAIN SOURCES\nTethered satellite: NASA NSSDC, TSS-1R report; NASA failure board, ntrs.nasa.gov/citations/19970021635\nHistory: Raitt 2015, doi.org/10.1089/space.2015.0024\nRibbon: B. Edwards, NIAC reports 472 and 521, niac.usra.edu\nOne wrong atom: F. Ding and colleagues 2016, smithsonianmag.com (180959417)\nLongest nanotubes: Tsinghua University 2013 and 2019\nClimbing with laser power: phys.org, November 2009\nLetting go, broken cable: B. Gassend, gassend.net\nJapanese plan: Obayashi, space.com/14656\nCable from the Moon: Penoyre and Sandford 2019, arxiv.org/abs/1908.09339\nClarke's sentence: quoteinvestigator.com/2017/06/09/elevator\n\nMUSIC\n\"George Street Shuffle\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n\"Bass Walker\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n\"Night on the Docks - Sax\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n\"Cool Vibes\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nWhat next: what happens if you keep digging down, or how tall can anything get?\n\n#space #engineering #spaceelevator",
  "tags": [
   "space elevator",
+  "why no space elevator",
   "space",
   "engineering",
   "carbon nanotubes",
+  "tethered satellite",
+  "NASA",
   "physics",
-  "science explained",
-  "satellite",
-  "NASA"
+  "orbit",
+  "lunar elevator"
  ],
  "category": "EDUCATION",
  "ai": true,
  "facts": [
   {
-   "claim": "STS-75: tether 19.7 km out of 20.7 km, broke 25 Feb 1996, about 2.5 mm thick",
-   "source": "nssdc.gsfc.nasa.gov/space/text/tss-1r_report.txt; thelivingmoon.com Tether Report 96-112 (NASA/ASI board); americaspace.com 2014/02/23"
+   "claim": "STS-75: 19.7 km of the 20.7 km planned tether were out when it broke on 25 Feb 1996, 2.54 mm thick; an electric arc had burned most of it away at one place, the rest tore",
+   "source": "nssdc.gsfc.nasa.gov/space/text/tss-1r_report.txt; ntrs.nasa.gov/citations/19970021635; NASA lesson LLIS-0566"
   },
   {
    "claim": "Tsiolkovsky 1895, Eiffel Tower, compression tower",
@@ -32,8 +34,8 @@
    "source": "en.wikipedia.org/wiki/Space_elevator"
   },
   {
-   "claim": "Steel wire snaps at about 60 km under its own weight",
-   "source": "own calculation: 5 GPa / (7900 kg/m3 x 9.81) = 65 km; 5 GPa is the top of steel wire"
+   "claim": "One of the best steel wires on the market snaps at about 65 km under its own weight",
+   "source": "own calculation: 5 GPa / (7900 kg/m3 x 9.81) = 64.5 km, 65.5 km with fading gravity; Scifer wire, 5 GPa, Bhadeshia and Harada; laboratory record 7 GPa: pubmed.ncbi.nlm.nih.gov/25238372"
   },
   {
    "claim": "Cable mass for 1 kg at the bottom: steel 10^35.3 kg (about 100,000 Suns), Kevlar 13 million t, Zylon 18,000 t, ideal nanotubes 8 kg",
@@ -44,16 +46,16 @@
    "source": "niac.usra.edu/files/studies/final_report/472Edwards.pdf and 521Edwards.pdf; spectrum.ieee.org/a-hoist-to-the-heavens"
   },
   {
-   "claim": "Ribbon 7.5-8 kg per km",
-   "source": "spectrum.ieee.org/a-hoist-to-the-heavens"
+   "claim": "One metre of the ribbon weighs less than two sheets of paper (9.98 g): about 4 g at the bottom, 9 g on average",
+   "source": "own calculation from the numbers of Edwards; spectrum.ieee.org/a-hoist-to-the-heavens (7.5 to 8 kg per km)"
   },
   {
-   "claim": "Strong Tether Challenge: five years, no winner, cancelled",
-   "source": "nasa.gov ... centennial_challenges/tether; arxiv.org/pdf/1810.03426"
+   "claim": "Strong Tether Challenge 2005 to 2011: no winner, closed",
+   "source": "nasa.gov centennial-challenges/winners; Federal Register 2011-17665; arxiv.org/pdf/1810.03426"
   },
   {
-   "claim": "One misplaced atom halves the strength (simulation, Feng Ding, Hong Kong 2016)",
-   "source": "smithsonianmag.com/smart-news/researchers-may-have-found-fatal-flaw-dream-building-space-elevator-180959417"
+   "claim": "One misplaced atom lowers the strength from 100 to 40 GPa, 60 percent (simulation, Feng Ding, Hong Kong 2016)",
+   "source": "smithsonianmag.com/smart-news/researchers-may-have-found-fatal-flaw-dream-building-space-elevator-180959417; techradar.com 1323426"
   },
   {
    "claim": "Longest nanotubes: 550 mm (2013), up to 650 mm (2019)",
@@ -68,7 +70,7 @@
    "source": "space.com/14656-japanese-space-elevator-2050-proposal.html; herox.com/blog/137; aitimeline.in/space-elevator-history-11904"
   },
   {
-   "claim": "Weight at 400 km on a standing cable: 88 %; letting go stays in orbit only above about 23,500 km",
+   "claim": "Weight at 400 km on a standing cable: 88 %; letting go stays in orbit only above about 23,530 km; 400 km at 200 km/h take two hours",
    "source": "own calculation (Earth radius 6378 km, rotation 7.292e-5 rad/s, perigee above 120 km)"
   },
   {
@@ -76,16 +78,32 @@
    "source": "space-elevator.squarespace.com/s/2010StudyReport_SpaceElevatorSpaceDebris.pdf; iadc-home.org/documents_public/file_down/id/4124"
   },
   {
-   "claim": "After a break the lower part falls into the sea or burns, the upper part flies away",
-   "source": "li.mit.edu/S/td/Paper/Edwards00AA.pdf; gassend.net/spaceelevator/SEC2005/BrokenElevator.ppt"
+   "claim": "Cut low down, almost all of the ribbon flies away; it wraps around the Earth only if it is cut far out",
+   "source": "gassend.net/elevator/breaks; Aslanov, Ledkov, Misra, Guerman, IAC-12-D4.3.9; own simulation; li.mit.edu/S/td/Paper/Edwards00AA.pdf"
   },
   {
-   "claim": "Lunar cable with existing fibres, Penoyre and Sandford 2019",
+   "claim": "Lunar cable with existing fibres, its lower end near the height of the stationary orbit, reached by rocket (Penoyre and Sandford 2019)",
    "source": "arxiv.org/pdf/1908.09339; technologyreview.com/2019/09/12/102622"
   },
   {
    "claim": "Clarke: Probably about 50 years after everybody quits laughing",
    "source": "quoteinvestigator.com/2017/06/09/elevator"
+  },
+  {
+   "claim": "Over the length of the cable flaws are certain",
+   "source": "Pugno 2006, arxiv.org/abs/cond-mat/0601668"
+  },
+  {
+   "claim": "At 200 km/h the ride takes days through the radiation belts",
+   "source": "Jorgensen, Patamia, Gassend, Acta Astronautica 60, 2007; blogs.egu.eu/geolog, 5 March 2012"
+  },
+  {
+   "claim": "Space station: one lap in about 93 minutes (voice: ninety)",
+   "source": "own calculation; nasa.gov"
+  },
+  {
+   "claim": "Obayashi cable 96,000 km, Edwards 100,000 km: about 36,000 km hang down, about 64,000 km reach out",
+   "source": "spectrum.ieee.org/a-hoist-to-the-heavens; space.com/14656"
   }
  ]
 }
