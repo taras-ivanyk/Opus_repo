@@ -14,16 +14,6 @@
   "from": "iss068e033632, 27 December 2022, Mauna Loa (bottom) and Mauna Kea (top); contrast raised",
   "url": "https://images.nasa.gov"
  },
- "earth.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "GSFC_20171208_Archive_e002012, GOES-13 full disk, 28 May 2010, NASA/NOAA, turned with tools/globe.py 3.2 385 925 -8 8",
-  "url": "https://images.nasa.gov"
- },
- "olympus2.jpg": {
-  "licence": "public domain (NASA)",
-  "from": "PIA01476, Olympus Mons, Mars Global Surveyor 1998, enlarged",
-  "url": "https://images.nasa.gov"
- },
  "olympus.jpg": {
   "licence": "public domain (NASA)",
   "from": "PIA00300, Viking mosaic of Olympus Mons, colours matched to PIA02982",
@@ -34,27 +24,10 @@
   "from": "GSFC_20181010_FERMI_m13058_Pulsar4K, animation, cut 5 5",
   "url": "https://images.nasa.gov"
  },
- "star2.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "GSFC_20181010_FERMI_m13058_Pulsar4K, animation, cut 12.5 5.5",
-  "url": "https://images.nasa.gov"
- },
  "hand.jpg": {
   "licence": "Pexels",
   "from": "photo 1362308, turned by 90 degrees",
   "url": "https://www.pexels.com/photo/brown-sand-on-palm-1362308/"
- },
- "whole.mp4": {
-  "licence": "own drawing; sea floor texture NASA PIA20171 (public domain)",
-  "url": "https://images.nasa.gov",
-  "cmd": "cutaway.py",
-  "from": "cross-section of Mauna Loa, heights to scale, width not"
- },
- "water.mp4": {
-  "licence": "own drawing; sea floor texture NASA PIA20171 (public domain)",
-  "url": "https://images.nasa.gov",
-  "cmd": "cutaway.py",
-  "from": "the part under water"
  },
  "sink.mp4": {
   "licence": "own drawing; sea floor texture NASA PIA20171 (public domain)",
@@ -64,7 +37,7 @@
  },
  "globes.mp4": {
   "licence": "public domain (NASA)",
-  "from": "GOES-13 full disk (GSFC_20171208_Archive_e002012) and PIA00407 (Viking), at their true relative size",
+  "from": "GOES-13 full disk (GSFC_20171208_Archive_e002012) and PIA00407 (Viking), Mars at its true size next to the Earth",
   "url": "https://images.nasa.gov",
   "cmd": "cutaway.py"
  },
@@ -78,5 +51,29 @@
   "licence": "Pexels",
   "from": "photo 27564078, basalt lava",
   "url": "https://www.pexels.com/photo/27564078/"
+ },
+ "vesta_whole.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "PIA15678, Full View of Vesta, mosaic of Dawn photos, NASA/JPL-Caltech/UCLA/MPS/DLR/IDA; turned by 180 degrees, stars around it drawn",
+  "url": "https://images.nasa.gov",
+  "cmd": "vesta.py"
+ },
+ "small.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "PIA15678 (Dawn, whole Vesta) and GOES-13 full disk (GSFC_20171208_Archive_e002012), at their true relative size",
+  "url": "https://images.nasa.gov",
+  "cmd": "cutaway.py small"
+ },
+ "top45.mp4": {
+  "licence": "own drawing; sea floor texture NASA PIA20171 (public domain)",
+  "url": "https://images.nasa.gov",
+  "cmd": "cutaway.py",
+  "from": "cross-section of Mauna Loa above and under water, heights to scale, width not"
+ },
+ "vesta_mountain2.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "PIA15322, Dawn, central complex of the Rheasilvia basin, NASA/JPL-Caltech/UCLA/MPS/DLR/IDA; 3D view calculated by NASA from photos and shape model, one colour channel of the anaglyph, sky extended with its own stars; sky replaced by new stars",
+  "url": "https://images.nasa.gov",
+  "cmd": "vesta.py"
  }
 }

@@ -1,5 +1,5 @@
 {
- "about": "Jazz by Kevin MacLeod (incompetech.com), CC BY 4.0. Free for monetised videos, but the credit text MUST be in the video description: the tracks are registered in Content ID. More jazz: https://incompetech.com/music/royalty-free/pieces.json (genre 11).",
+ "about": "By Kevin MacLeod (incompetech.com), CC BY 4.0. Free for monetised videos, but the credit text MUST be in the video description: the tracks are registered in Content ID. 01-10 are jazz, the owner does not want them any more. 11-20 have no jazz; how to lay them stands in sound.md. In 11-20: end = second of the last note, out = second at which it has died away by 20 dB, bed = the stretch that works under a voice, start = for a film whose last word ends at 40 s, db = the level for edit.json with our narrator (12 to 16 LU below the voice in the finished film), bpm = null where there is no clear pulse. More: https://incompetech.com/music/royalty-free/pieces.json.",
  "tracks": {
   "01": {
    "title": "Local Forecast - Elevator",
@@ -90,6 +90,176 @@
    "mood": "bright, curious; flight, travel",
    "licence": "CC BY 4.0",
    "credit": "\"Off to Osaka\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "11": {
+   "title": "Ossuary 7 - Resolve",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%207%20-%20Resolve.mp3",
+   "start": 209.2,
+   "mood": "tension that comes to rest; dark synth pads, soft pulse, no drums; heavy things, space, disaster",
+   "end": 249.4,
+   "out": 252.5,
+   "bed": [
+    90,
+    249.4
+   ],
+   "bpm": 90,
+   "db": -11.5,
+   "licence": "CC BY 4.0",
+   "credit": "\"Ossuary 7 - Resolve\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "12": {
+   "title": "Immersed",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Immersed.mp3",
+   "start": 204.1,
+   "mood": "quiet wonder, a little sad; piano and strings, very slow; night sky, deep sea, great size",
+   "end": 239.5,
+   "out": 245.6,
+   "bed": [
+    79.5,
+    239.5
+   ],
+   "bpm": null,
+   "db": -11.5,
+   "licence": "CC BY 4.0",
+   "credit": "\"Immersed\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "13": {
+   "title": "Darkness is Coming",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkness%20is%20Coming.mp3",
+   "start": 125.5,
+   "mood": "quiet and epic; choir, synths, slow beats that drop out twice; something huge gives way",
+   "end": 165.7,
+   "out": 169.5,
+   "bed": [
+    25.7,
+    165.7
+   ],
+   "bpm": 73,
+   "db": -14.0,
+   "licence": "CC BY 4.0",
+   "credit": "\"Darkness is Coming\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "14": {
+   "title": "Gothamlicious",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gothamlicious.mp3",
+   "start": 5.3,
+   "mood": "disaster and size; French horns and synths, grows from the first second; a finished piece of 48 s with a short, firm end",
+   "end": 45.5,
+   "out": 46.2,
+   "bed": [
+    0.5,
+    45.5
+   ],
+   "bpm": 83,
+   "db": -10.5,
+   "licence": "CC BY 4.0",
+   "credit": "\"Gothamlicious\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "15": {
+   "title": "Space 1990",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Space%201990.mp3",
+   "start": 218.7,
+   "mood": "space, dark and calm; synths and bells, slow pulse",
+   "end": 258.9,
+   "out": 260.5,
+   "bed": [
+    98.9,
+    258.9
+   ],
+   "bpm": 56,
+   "db": -10.0,
+   "licence": "CC BY 4.0",
+   "credit": "\"Space 1990\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "16": {
+   "title": "Light Thought var 1",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Light%20Thought%20var%201.mp3",
+   "start": 114.2,
+   "mood": "everyday physics and inventions, friendly and curious; electric piano alone, written for voice-overs",
+   "end": 151.7,
+   "out": 155.7,
+   "bed": [
+    1.7,
+    151.7
+   ],
+   "bpm": 133,
+   "db": -12.0,
+   "licence": "CC BY 4.0",
+   "credit": "\"Light Thought var 1\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "17": {
+   "title": "Floating Cities",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3",
+   "start": 139.8,
+   "mood": "engineering, machines, future; running synth pattern without drums, short end",
+   "end": 180.0,
+   "out": 181.0,
+   "bed": [
+    20.0,
+    180.0
+   ],
+   "bpm": 120,
+   "db": -10.5,
+   "licence": "CC BY 4.0",
+   "credit": "\"Floating Cities\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "18": {
+   "title": "Ascending the Vale",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
+   "start": 201.7,
+   "mood": "living things, landscapes; flute, harp, soft choir; ends on a full chord",
+   "end": 241.9,
+   "out": 242.9,
+   "bed": [
+    81.9,
+    241.9
+   ],
+   "bpm": 90,
+   "db": -11.0,
+   "licence": "CC BY 4.0",
+   "credit": "\"Ascending the Vale\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "19": {
+   "title": "Dreamy Flashback",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamy%20Flashback.mp3",
+   "start": 82.0,
+   "mood": "small living things, curiosity, a strange idea; harp and bells in a running pattern",
+   "end": 122.2,
+   "out": 123.8,
+   "bed": [
+    2.2,
+    122.2
+   ],
+   "bpm": 110,
+   "db": -11.0,
+   "licence": "CC BY 4.0",
+   "credit": "\"Dreamy Flashback\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "20": {
+   "title": "Eternal Hope",
+   "artist": "Kevin MacLeod",
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternal%20Hope.mp3",
+   "start": 239.2,
+   "mood": "it works after all: hope, a long way, people; piano, strings, horn; the last chord holds for 8 s",
+   "end": 272.2,
+   "out": 280.7,
+   "bed": [
+    112.2,
+    272.2
+   ],
+   "bpm": null,
+   "db": -12.5,
+   "licence": "CC BY 4.0",
+   "credit": "\"Eternal Hope\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
   }
  }
 }

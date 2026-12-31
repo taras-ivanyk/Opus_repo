@@ -1,6 +1,6 @@
 {
  "title": "Earth Can't Hold a 20 km Mountain",
- "description": "Mauna Loa in Hawaii is about 17 km of rock from base to top, and 8 of them have already sunk: the volcano is so heavy that the sea floor bends under it. On Mars, where gravity is about a third as strong, Olympus Mons stands about 22 km tall.\n\nWhy 17 km and not 9 or 10? From the sea floor around it Mauna Loa is about 9 km tall (its neighbour Mauna Kea about 10.2 km). But its weight has pressed the sea floor down by another 8 km, so the summit stands about 17 km above the real base (USGS).\n\nAbout 10 km is a rough limit for the height above the surroundings; Mauna Loa manages about 9.\n\n(The two heights are measured differently: Mauna Loa from its sunken base, Olympus Mons from the reference level of Mars.)\n\nOn a neutron star it goes the other way: according to computer models (Gittins and others, 2021) the tallest mountains there are only a fraction of a millimetre high.\n\nSources: A. Zlokapa (MIT), \"How tall is the tallest possible mountain, according to the Bohr model?\" (an estimate: about 10 km on Earth); USGS, Mauna Loa (4 km above sea level, 5 km under water, sea floor pushed down another 8 km); NASA/MOLA, Olympus Mons (21.9 km above the Martian reference level); NASA Goddard and Chandra, neutron stars; Royal Astronomical Society 2021, mountains on neutron stars.\n\nReal pictures: the eruption is Kilauea, the neighbour volcano in Hawaii, filmed by the USGS in 2018. Mauna Loa is photographed from the International Space Station (NASA). Mars and Olympus Mons: NASA Viking and Mars Global Surveyor. Earth: NASA/NOAA GOES-13 satellite image. The two globes are real satellite pictures, turned by computer. The Crab Nebula with its neutron star: NASA/ESA Hubble. The hand with sand and the basalt are stock pictures from Pexels. The turning neutron star is a NASA animation.\nIllustration: the cross-section of the volcano is our own drawing, the heights to scale, the width not. No AI pictures.\n\nMusic: \"Sidewalk Shade\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nWhat next: a 5 km skyscraper or a bridge across the Atlantic?\n\n#shorts #science #space #volcano",
+ "description": "Mauna Loa in Hawaii is about 17 km of rock from base to top, and 8 of them have already sunk: the volcano is so heavy that the sea floor bends under it. On Mars, where gravity is about a third as strong, Olympus Mons stands about 22 km tall.\n\nWhy 17 km and not 9 or 10? From the sea floor around it Mauna Loa is about 9 km tall (its neighbour Mauna Kea about 10.2 km). But its weight has pressed the sea floor down by another 8 km, so the summit stands about 17 km above the real base (USGS).\n\nAbout 10 km is a rough limit for the height above the surroundings; Mauna Loa manages about 9.\n\n(The two heights are measured differently: Mauna Loa from its sunken base, Olympus Mons from the reference level of Mars.)\n\nOn a neutron star it goes the other way: according to computer models (Gittins and others, 2021) the tallest mountains there are only a fraction of a millimetre high. (A calculation of 2022 with a different force allows centimetres.)\n\nThe last pictures show Vesta, a small world in the asteroid belt, only about 525 km wide. The mountain at its south pole rises about 22 km above the land around it (NASA/JPL, Dawn mission), about as high as Olympus Mons, on a body 24 times narrower than the Earth. Strictly speaking Vesta is an asteroid, a planet that never finished growing.\n\nSources: A. Zlokapa (MIT), \"How tall is the tallest possible mountain, according to the Bohr model?\" (an estimate: about 10 km on Earth); USGS, Mauna Loa (4 km above sea level, 5 km under water, sea floor pushed down another 8 km); NASA/MOLA, Olympus Mons (21.9 km above the Martian reference level); NASA Goddard and Chandra, neutron stars; Royal Astronomical Society 2021, mountains on neutron stars; NASA/JPL 2011, south pole mountain of Vesta (22 km); NASA Vesta Trek, Quick Facts (525 km).\n\nReal pictures: the eruption is Kilauea, the neighbour volcano in Hawaii, filmed by the USGS in 2018. Mauna Loa is photographed from the International Space Station (NASA). Mars and Olympus Mons: NASA Viking and Mars Global Surveyor. Earth: NASA/NOAA GOES-13 satellite image. The two globes are real satellite pictures, turned by computer. The Crab Nebula with its neutron star: NASA/ESA Hubble. The hand with sand and the basalt are stock pictures from Pexels. The turning neutron star is a NASA animation. Vesta: photos of the Dawn mission (NASA/JPL-Caltech/UCLA/MPS/DLR/IDA); the mountain is a 3D view that NASA calculated from these photos, the sky above it is extended; the whole asteroid is a photo mosaic, shown with the south pole up.\nIllustration: the cross-section of the volcano is our own drawing, the heights to scale, the width not. No AI pictures.\n\nMusic: \"Ossuary 7 - Resolve\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nWhat next: a 5 km skyscraper or a bridge across the Atlantic?\n\n#shorts #science #space #volcano",
  "tags": [
   "science",
   "science explained",
@@ -12,7 +12,9 @@
   "neutron star",
   "gravity",
   "mountain",
-  "geology"
+  "geology",
+  "Vesta",
+  "asteroid"
  ],
  "category": "EDUCATION",
  "ai": false,
@@ -48,6 +50,22 @@
   {
    "claim": "Real pictures shown: Mauna Loa is the left of the two snowy volcanoes in iss068e068973 and the lower one in iss068e033632",
    "source": "NASA captions of both photos"
+  },
+  {
+   "claim": "The mountain at the south pole of Vesta is about 22 km high",
+   "source": "JPL news, 10 Oct 2011, www.jpl.nasa.gov/news/new-view-of-vesta-mountain-from-nasas-dawn-mission: the peak rises about 13 miles (22 km) above the average height of the surrounding terrain; second: en.wikipedia.org/wiki/Rheasilvia: 19-22 km from its base, 22.5 km; JPL PIA15667: 20 to 25 km. Lower figures exist: PIA15322 about 20 km from its base, PIA14705 about 15 km above the crater floor (all read as search extracts)"
+  },
+  {
+   "claim": "Vesta is about 525 km wide (label)",
+   "source": "NASA Vesta Trek quick facts, trek.nasa.gov/vesta/jpl/assets/quickfacts/vesta/quick-facts.html: mean diameter 525 km; second: Wikipedia, 4 Vesta: 525.4 +- 0.2 km (search extracts)"
+  },
+  {
+   "claim": "Earth next to Vesta at true scale: 12,742 km against 525 km",
+   "source": "mean diameter of the Earth, NASA Earth fact sheet: volumetric mean radius 6371 km"
+  },
+  {
+   "claim": "\"A lighter world\": Vesta is an asteroid, the label says so",
+   "source": "NASA calls Vesta a protoplanet, a building block of a planet; the sentence of the voice is about weaker gravity in general"
   }
  ]
 }

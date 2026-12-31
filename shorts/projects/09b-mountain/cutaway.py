@@ -1,6 +1,6 @@
 """Cross-section of Mauna Loa (heights 4 + 5 + 8 km to scale, width not): one mountain body, the sea floor bends under it.
 whole.mp4: everything, a line grows from the base to the top. water.mp4: the part under water. sink.mp4: the straight sea floor gives way. globes.mp4: Earth and Mars at their true relative size."""
-import cv2, numpy as np, subprocess
+import cv2, numpy as np, subprocess, sys
 W, H, FPS = 1080, 1920, 24; SEA, FLOOR, BASE, TOP = 516, 798, 1250, 290; HW = 500
 X = np.arange(W)[None, :].astype(np.float32) - W / 2; Y = np.arange(H)[:, None].astype(np.float32); rng = np.random.default_rng(3)
 def detail(g, s, lo=.4, hi=2.1): return np.clip(g / np.maximum(cv2.GaussianBlur(g, (0, 0), s), 8), lo, hi)
@@ -10,7 +10,7 @@ def fbm(sx, sy):
     for k in (1, 2, 4, 8): n = cv2.GaussianBlur(rng.normal(0, 1, (H, W)).astype(np.float32), (0, 0), sigmaX=sx / k, sigmaY=sy / k); o = o + n / n.std() / k
     return o / o.std()
 N, M = fbm(26, 13), fbm(5, 4); n1 = cv2.GaussianBlur(rng.normal(0, 1, (1, W)).astype(np.float32), (0, 0), 16); n1 /= n1.std()
-u = np.clip(np.abs(X) / HW, 0, 1); top = FLOOR - (FLOOR - TOP) * (1 - u ** 2.05) ** 1.12 + n1 * 2.0 * (u < .97); top = np.where(np.abs(X) < 46, np.maximum(top, TOP + 9), top)
+u = np.clip(np.abs(X) / HW, 0, 1); top = FLOOR - (FLOOR - TOP) * (1 - u ** 2.05) ** 1.12 + n1 * 2.0 * (u < .97); top = top + 13 * np.exp(-(X / 40) ** 2)
 lay = np.sin((Y - top + N * 5) / 7.5); up = np.clip(Y - top + .5, 0, 1) * (Y < FLOOR) * (np.abs(X) < HW); side = 1.12 - .34 * (X / HW + 1) / 2 * 1.3
 D = 1 + .075 * lay + .07 * N + .05 * M
 f = np.clip(1 - (np.abs(X[0]) / HW) ** 2, 0, 1) ** 1.35
@@ -40,16 +40,23 @@ def write(name, n, fr):
     p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '14', '-preset', 'fast', '-pix_fmt', 'yuv420p', name], stdin=subprocess.PIPE)
     for i in range(n): p.stdin.write(np.clip(fr(i, i / FPS) + rng.normal(0, 2.2, (H, W, 1)), 0, 255).astype(np.uint8).tobytes())
     p.stdin.close(); p.wait()
-dark = scene(0.0)
-def whole(i, t):
-    im = dark.copy(); e = ease((t - .1) / 1.6)
-    if e > 0: dim(im, 96, BASE, BASE - (BASE - TOP) * e, (0, 214, 255))
-    return zoom(im, 1 + .035 * i / 81)
-def water(i, t):
-    im = dark.copy(); dim(im, 236, SEA, SEA + (FLOOR - SEA) * max(ease(t / .8), .02), (255, 190, 90)); return zoom(im, 1.5 + .1 * i / 41, 690)
+def ghost(im):
+    xs = np.arange(-HW, HW + 1, 4); p = np.stack([xs + 540, FLOOR + (BASE - FLOOR) * np.clip(1 - (np.abs(xs) / HW) ** 2, 0, 1) ** 1.35], 1).astype(np.int32)
+    o = im.copy(); cv2.fillPoly(o, [p], (92, 100, 116)); im = cv2.addWeighted(o, .22, im, .78, 0)
+    L = np.r_[0, np.cumsum(np.hypot(*np.diff(p, axis=0).T))]
+    for i in range(len(p) - 1):
+        if L[i] % 44 < 27: cv2.line(im, tuple(int(v) for v in p[i]), tuple(int(v) for v in p[i + 1]), (225, 232, 240), 5, cv2.LINE_AA)
+    return im
+plain = scene(0.0); sys.path.insert(0, '../../tools'); import compose as C
+def top45(i, t):
+    im = plain.copy(); e = ease((t - .1) / .8); k = ease((t - 1.95) / .7)
+    if e > .01: dim(im, 290, SEA, SEA - (SEA - TOP) * e, (0, 214, 255))
+    if k > .01: dim(im, 290, SEA, SEA + (FLOOR - SEA) * k, (255, 190, 90))
+    return zoom(im, 1.5 + .05 * t / 3.4, 430 + 260 * ease((t - 1.3) / .7))
 def sink(i, t):
-    s = ease((t - .2) / 1.35); im = scene(s)
+    s = ease((t - .1) / 2.95); im = scene(s); im = ghost(im) if s < .985 else im; n = int(round(8 * s))
     if s > .01: dim(im, 96, FLOOR, FLOOR + (BASE - FLOOR) * s, (60, 70, 245))
+    if n: im = im.astype('f4'); C.paste(im, C.text_layer([(f'DOWN {n} km', C.ACC['red'])], 140), 540, 640)
     return im
 def grab(f):
     c = cv2.VideoCapture(f); o = []
@@ -61,12 +68,28 @@ A, B = grab('earth.mp4'), grab('mars.mp4')
 stars = np.zeros((H, W, 3), np.float32)
 for _ in range(230): cv2.circle(stars, (int(rng.integers(0, W)), int(rng.integers(0, H))), int(rng.integers(1, 3)), (float(rng.uniform(60, 170)),) * 3, -1, cv2.LINE_AA)
 stars = cv2.GaussianBlur(stars, (0, 0), .8)
+def disc(src, dia):
+    a = cv2.resize(src, None, fx=dia / 768, fy=dia / 768, interpolation=cv2.INTER_AREA if dia < 768 else cv2.INTER_CUBIC).astype(np.float32); return a
+def put(im, a, cx, cy):
+    h, w = a.shape[:2]; y, x = int(round(cy - h / 2)), int(round(cx - w / 2)); y0, y1, x0, x1 = max(y, 0), min(y + h, H), max(x, 0), min(x + w, W)
+    if y1 > y0 and x1 > x0: im[y0:y1, x0:x1] = np.maximum(im[y0:y1, x0:x1], a[y0 - y:y1 - y, x0 - x:x1 - x])
 def globes(i, t):
-    im = stars.copy(); r = 384
-    for src, dia, cy in ((A, 540, 625), (B, 287, 1140)):
-        k = dia / (2 * r); a = cv2.resize(src[min(i, len(src) - 1)], None, fx=k, fy=k, interpolation=cv2.INTER_AREA).astype(np.float32); h = a.shape[0]
-        y0, x0 = cy - h // 2, 540 - h // 2; im[y0:y0 + h, x0:x0 + h] = np.maximum(im[y0:y0 + h, x0:x0 + h], a)
+    im = stars.copy(); e = ease((t - .95) / .85); put(im, disc(A[min(i, len(A) - 1)], 768 - 228 * e), 540, 920 - 295 * e)
+    if e > 0: put(im, disc(B[min(i, len(B) - 1)], 287), 1300 - 760 * e, 1140)
     return im
-write('whole.mp4', 81, whole); write('water.mp4', 42, water); write('sink.mp4', 84, sink); write('globes.mp4', 64, globes)
+V = cv2.imread('vesta_whole.jpg'); vm = cv2.morphologyEx((V.max(2) > 40).astype(np.uint8), cv2.MORPH_OPEN, np.ones((15, 15))); ys, xs = np.where(vm > 0); V = V[ys.min():ys.max(), xs.min():xs.max()].astype(np.float32); VW = V.shape[1]
+G = cv2.imread('nasa/GSFC_20171208_Archive_e002012_orig.jpg').astype(np.float32); q = G.shape[0] // 2; gm = np.where(cv2.blur(G[q - 40:q + 40].max(2).mean(0)[None], (9, 1))[0] > 22)[0]; gy = np.where(cv2.blur(G[:, q - 40:q + 40].max(2).mean(1)[None], (9, 1))[0] > 22)[0]; GD = gm.max() - gm.min(); GX, GY = (gm.max() + gm.min()) / 2, (gy.max() + gy.min()) / 2
+print('Vesta px', VW, 'Earth px', GD, G.shape)
+yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); KM = 9779
+def small(i, t):
+    e = ease((t - .4) / .95); z = 1.399 * (.1084 / 1.399) ** e; vy = 900 - 260 * e; im = stars.copy(); D = 12742 * z; ey = vy + KM * z
+    if ey - D / 2 < H:
+        k = GD / D; m = cv2.remap(G, ((xx - 540) * k + GX).astype(np.float32), ((yy - ey) * k + GY).astype(np.float32), cv2.INTER_AREA if k > 1 else cv2.INTER_LINEAR, borderValue=0)
+        al = np.clip(D / 2 - np.hypot(xx - 540, yy - ey), 0, 1.5)[..., None] / 1.5; im = im * (1 - al) + m * al
+        glow = np.exp(-np.clip(np.hypot(xx - 540, yy - ey) - D / 2, 0, None) / 14)[..., None] * (1 - al) * .5; im = im + np.array([210, 150, 80], np.float32) * glow
+    w = 572 * z; put(im, cv2.resize(V, None, fx=w / VW, fy=w / VW, interpolation=cv2.INTER_AREA), 540, vy); return im
+if len(sys.argv) > 1:
+    write('small.mp4', 86, small); sys.exit()
+write('top45.mp4', 83, top45); write('sink.mp4', 84, sink); write('globes.mp4', 90, globes); write('small.mp4', 86, small)
 c = cv2.imread('crab.jpg'); h, w = c.shape[:2]; q = (int(.5186 * w), int(.54 * h)); o = c.copy(); r = max(int(h * .011), 8)
 cv2.circle(o, q, r, (255, 255, 255), max(r // 7, 2), cv2.LINE_AA); cv2.circle(o, q, max(r // 4, 3), (255, 250, 240), -1, cv2.LINE_AA); cv2.imwrite('crab2.jpg', cv2.addWeighted(o, .85, c, .15, 0), [1, 95])

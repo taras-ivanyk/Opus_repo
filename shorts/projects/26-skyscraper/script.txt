@@ -1,12 +1,13 @@
 You can't build a skyscraper five kilometres tall.|.2
 Not because it would fall. New concrete might reach nine.|.25
-But past five hundred metres, a steel elevator rope mostly carries itself.|.2
+The problem is getting upstairs.|.25
+Past five hundred metres, a steel elevator rope mostly carries itself.|.2
 So you change elevators. Again. And again.|.25
 Then the wind picks up. The ropes start to swing, and the elevator stops.|.2
 With you in it.|.3
 It happened in New York.|.35
-Next time, you take the stairs. All twenty-eight thousand of them.|.25
+Take the stairs? Twenty-eight thousand of them.|.2
 And at the top, every breath has about half the oxygen.|.25
-So everyone wants the office on the ground floor.|.25
-But everyone above has to come through it.|.35
-It's all elevators.|.9
+And the more floors you add, the more elevators you need.|.25
+In the end, the ground floor is nothing but elevators.|.3
+There's no room left for a building.|1.2

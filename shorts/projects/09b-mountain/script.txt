@@ -9,5 +9,6 @@ On Mars, gravity is about a third as strong.|.15
 There, Olympus Mons stands twenty-two kilometres tall.|.3
 Now go the other way. A neutron star. Gravity, more than a hundred billion times stronger.|.25
 The tallest mountain there,|.3
-is less than a millimetre.|.4
-And you still couldn't climb it.|.9
+is less than a millimetre.|.5
+So if you want a taller mountain,|.15
+you need a lighter world.|1.2
