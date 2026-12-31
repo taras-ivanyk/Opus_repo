@@ -1,0 +1,112 @@
+{
+ "about": "Canva create-video, free engine h3max, 15 s, three silent shots of the cabin on the cable for the long film. The monthly limit of the free plan was used up on 31 December; new one from 1 January, 01:00 Warsaw. First call get-video-production-guide (generic, h3max), then create-video with this production_spec, then poll the status.",
+ "video_title": "Space elevator climb, raw clip 1",
+ "user_intent": "Three short silent shots of a space elevator cabin climbing its cable, raw material for an educational film the user is making",
+ "production_spec": {
+  "schema_version": 1,
+  "blueprint": {
+   "id": "generic",
+   "selection_reason": "No template covers a plain, silent documentary clip of an engineering object that does not exist yet; the free film is the closest and needs no presenter or real product."
+  },
+  "brief": {
+   "objective": "Show plainly what a ride on a space elevator would look like: one cabin climbs one very long, thin, hanging cable from the ocean into space. A viewer without sound must understand at once: a cabin is climbing a cable.",
+   "audience": "Curious adults watching a calm science documentary about why a space elevator has not been built",
+   "placement": "Raw footage cut into a horizontal YouTube documentary, watched on phones and televisions, narration added later by the editor",
+   "subject": "A fictional space elevator: a plain white cylindrical cabin about ten metres tall with a ring of small round windows, clamped onto one flat, dark grey ribbon cable that hangs from space down to the ocean",
+   "verified_claims": [],
+   "call_to_action": "none"
+  },
+  "output": {
+   "engine": "h3max",
+   "aspect_ratio": "16:9",
+   "duration_seconds": 15,
+   "resolution": "768p"
+  },
+  "visual_direction": {
+   "concept": "One simple physical event seen from three distances: the cabin climbs, steadily and quietly, and the Earth stays behind. Awe comes from the scale and the emptiness, not from effects.",
+   "setting": "The upper edge of the atmosphere above the equator: a dark blue to black sky above, a thin bright blue line of air on the curved horizon, a wide sea of white clouds with gaps of deep blue ocean far below. Nothing else is in the sky.",
+   "look": "Looks like real footage from a high-altitude balloon camera: hard clear sunlight from the left, deep black shadows, natural colours, fine detail on brushed white metal, no glow, no lens flare, no haze effects.",
+   "continuity": "It is the same white cabin and the same single flat dark ribbon in all shots. The ribbon is always straight, taut and vertical and runs through the cabin's grip. The cabin always moves upwards along the ribbon at one slow, steady speed. There is exactly one cabin and one ribbon."
+  },
+  "storyboard": [
+   {
+    "id": "wide",
+    "start_ms": 0,
+    "end_ms": 5000,
+    "intention": "Hook: understand the whole machine in one look",
+    "framing": "Very wide side view, the ribbon vertical slightly right of the centre from the top edge of the frame down into the clouds, the cabin small in the lower third, the curved horizon low in the frame",
+    "action": "The white cabin climbs steadily up along the thin dark ribbon, from the lower third of the frame to the middle, away from the clouds.",
+    "camera_movement": "Locked-off.",
+    "lighting": "Hard clear sunlight from the left, the right side of the cabin in deep shadow",
+    "reference_ids": [
+     "cabin"
+    ],
+    "dialogue": "",
+    "transition": "cut"
+   },
+   {
+    "id": "near",
+    "start_ms": 5000,
+    "end_ms": 10000,
+    "intention": "Proof: see how the cabin holds on and climbs",
+    "framing": "Medium close side view at the height of the cabin's upper end, where two pairs of large dark rollers press the flat ribbon between them; round windows below, the bright curved horizon far behind",
+    "action": "The rollers turn and pull the cabin upwards; the ribbon slides down between them, straight and taut, while the clouds far below sink slowly.",
+    "camera_movement": "The camera rises slowly together with the cabin.",
+    "lighting": "The same hard sunlight from the left, soft blue light from the Earth below on the underside",
+    "reference_ids": [
+     "cabin"
+    ],
+    "dialogue": "",
+    "transition": "cut"
+   },
+   {
+    "id": "down",
+    "start_ms": 10000,
+    "end_ms": 15000,
+    "intention": "Payoff: feel the height and see where the cable begins",
+    "framing": "View from directly under the cabin straight down along the ribbon, the ribbon running to one point in the middle of the frame, where a tiny square platform lies in the deep blue ocean between the clouds",
+    "action": "The platform far below grows slowly smaller as the camera climbs with the cabin; thin clouds pass beneath; the ribbon stays perfectly straight.",
+    "camera_movement": "The camera rises slowly and steadily, always looking straight down.",
+    "lighting": "Bright sunlight on the clouds and the ocean, the ribbon a dark line",
+    "reference_ids": [],
+    "dialogue": "",
+    "transition": "cut"
+   }
+  ],
+  "reference_images": [
+   {
+    "id": "cabin",
+    "role": "product",
+    "subject_kind": "fictional",
+    "description": "The fictional elevator cabin on its ribbon, used for its shape and materials in the first two shots",
+    "preserve_details": [
+     "plain white cylinder with rounded ends, about three times as tall as wide",
+     "one ring of small round dark windows around the middle",
+     "one flat dark grey ribbon cable running vertically through a grip with dark rollers at the upper end",
+     "no lettering, no logos, no flames, no wings"
+    ],
+    "source": {
+     "kind": "generate",
+     "image_prompt": "Photorealistic side view of a fictional space elevator cabin: a plain white metal cylinder with rounded ends, about ten metres tall and three metres wide, one ring of small round dark windows around its middle. A single flat dark grey ribbon cable, one metre wide and very thin, runs perfectly vertical from the top edge to the bottom edge of the picture and passes through a grip with two pairs of large dark rubber rollers at the upper end of the cabin. Full silhouette visible, neutral light grey background, hard sunlight from the left, brushed white metal with fine panel lines, no lettering, no logos, no people, no engines, no flames."
+    }
+   }
+  ],
+  "audio": {
+   "mode": "none",
+   "music": "none",
+   "ambience": "none"
+  },
+  "constraints": [
+   "No captions, letters, numbers, flags or logos anywhere in the picture",
+   "No people, no rockets, no satellites, no planets other than the Earth",
+   "Exactly one cabin and exactly one ribbon cable; the ribbon never bends, swings, breaks or ends",
+   "The cabin only moves upwards along the ribbon, never sideways and never away from it",
+   "No explosions, no light beams, no glow, no smoke"
+  ],
+  "assumptions": [
+   "The cabin is a fictional design, because no space elevator exists",
+   "The clip is raw material without sound; music and narration are added by the editor",
+   "The closest template would be a product showcase; it is not used because nothing is advertised"
+  ]
+ }
+}

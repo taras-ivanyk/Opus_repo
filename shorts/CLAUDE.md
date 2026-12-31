@@ -14,6 +14,8 @@ Standing wish of the owner (30 December 2026): the token limits are used every d
 - When a window is nearly used: stop the helpers (TaskStop, their work is kept), note their ids and the order in `long.json` or in a reminder, continue them with SendMessage after the reset.
 - The night belongs to the channel, but other scheduled tasks of the account run between 6:30 and 9:00 Warsaw and live on the same limits: that is what the reserve is for.
 - A helper reads its whole context again at every step. Above about 300,000 tokens do not continue it: let it write `state.md` (done, half finished, next) and start a fresh one with an `order.md` in the work folder.
+- Until Monday 4 January 2027, 01:00 Warsaw, usage counts only half (holiday promotion of the plan): heavy work belongs before that hour. The owner's job-search routines pause until 7 January, so the mornings are freer than usual.
+- A second machine: `parallel.md` is the order for another session. It shares the plan's limits, but has its own processor.
 - Never pay for extra usage. Never make a video, a check or a rewrite only to use tokens.
 
 ## Order of work
