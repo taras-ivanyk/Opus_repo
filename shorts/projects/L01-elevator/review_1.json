@@ -1,0 +1,384 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "opening": 6,
+  "clarity": 6,
+  "beauty": 7,
+  "realism": 6,
+  "pacing": 6,
+  "payoff": 6,
+  "originality": 8,
+  "trust": 7
+ },
+ "problems": [
+  {
+   "level": "blocker",
+   "time": "0:06-0:11",
+   "shot": 3,
+   "what": "The text says CABLE LET OUT 19.7 km, but the satellite hangs a few dozen metres from the boom. NASA's own caption for this photo (sts075-711-024) says 'early stages of deployment'. The first number of the film is visibly false for the picture it stands on. The real photo of the lost cable (shot 5) has no text and looks like a scratch or a contrail.",
+   "fix": "Move the text: nothing on shot 3, and on shot 5 from 0:16.0 to 0:20.2 '19.7 km OF CABLE, LOST (REAL PHOTO)'."
+  },
+  {
+   "level": "major",
+   "time": "0:11-0:15",
+   "shot": 4,
+   "what": "The voice speaks of one burned spot on a cable thinner than a pencil. The eye goes to a broad, undamaged white band in the middle. Nobody finds the real burned end, a thin thread on the right, so the proof of the story is wasted.",
+   "fix": "Arrow tag 'THE BURNED END' from 0:11.5 to 0:15.0, text around x 1500 / y 766, arrow tip at about x 1150 / y 766."
+  },
+  {
+   "level": "major",
+   "time": "0:20-0:26",
+   "shot": 6,
+   "what": "This is the first picture of the actual subject, and it lasts five seconds. A thread from a globe splits in two: one half goes to a weight hanging from a desk lamp, the other to a book. It reads as a failed craft project and is clearly AI.",
+   "fix": "Show ph/platform.png (now shot 10) here, the best single picture of the idea. At 0:36, on 'So why can't we build it?', return to the frayed tether end (a04.jpg, tight crop)."
+  },
+  {
+   "level": "major",
+   "time": "0:33-0:39",
+   "shot": 9,
+   "what": "The strongest line, a cable heavier than the Sun, comes only at 2:22. Thumbnail 1 sells exactly that, and the first two minutes never mention it. People who clicked for it think they are in the wrong video.",
+   "fix": "After 'So why can't we build it?' add one sentence over 2.5 s of the Sun (b05.mp4): 'Made of steel, the cable alone would have to be heavier than the Sun.'"
+  },
+  {
+   "level": "major",
+   "time": "0:25-0:33",
+   "shot": 8,
+   "what": "Nobody says why anyone would want this thing, so the question has no stakes for a stranger.",
+   "fix": "Extend the sentence that ends at 0:33: '... and ride up it, all the way to space. No rocket, and no fuel on board.'"
+  },
+  {
+   "level": "major",
+   "time": "1:52-2:03",
+   "shot": 33,
+   "what": "The voice lets a wire hang straight down until it snaps under its own weight. The pictures are 6.5 s of a suspension bridge, then a horizontal wire that breaks in two places at once (shot 34). The key experiment of the chapter is never seen.",
+   "fix": "One drawing for both shots: a wire comes down from the top edge, a counter runs from 0 to 65 km, the wire snaps on the existing sound, the counter stops in red."
+  },
+  {
+   "level": "major",
+   "time": "2:15-2:23",
+   "shot": 38,
+   "what": "'Hold one kilogram at the bottom' is shown as a blank lunch bag on a horizontal washing line. Then comes a needle that gets thinner towards the sky (shot 39), ten seconds after the film said the cable gets thicker upwards. This is the central thought experiment and both pictures say something else.",
+   "fix": "New picture: a paper bag marked SUGAR 1 kg hooked to the lower end of a vertical steel cable that leaves the frame at the top. Use it with a slow tilt up for 2:15.6-2:22.8, and again at 2:48.7."
+  },
+  {
+   "level": "blocker",
+   "time": "3:05-3:10",
+   "shot": 49,
+   "what": "Green text '20 TIMES AS STRONG' and '1/6 OF THE WEIGHT' stands directly above a coil of steel wire. The voice says this about nanotubes. On the screen the film states the opposite of what it means.",
+   "fix": "Change the two texts to 'NANOTUBES: 20 TIMES STRONGER THAN THIS' and 'AT 1/6 OF ITS WEIGHT'."
+  },
+  {
+   "level": "major",
+   "time": "3:28-3:45",
+   "shot": 54,
+   "what": "This run is a hand leafing through an empty notebook beside a laptop, an old loom, a trophy and a test machine with a cable that is not clamped in it (shots 54-57). It looks like stock filler. The viewer never learns how strong the cable would have to be.",
+   "fix": "Replace shots 54-57 by one bar drawing: steel 5, Zylon 5.8, needed at least 50, nanotube on paper 100 (GPa). Bring it back at 3:55 with the flawed tube at 40, below the line. The 50 is from coverage of the Hong Kong study, techradar.com 1323426."
+  },
+  {
+   "level": "major",
+   "time": "3:26-3:29",
+   "shot": 53,
+   "what": "The text EDWARDS' RIBBON 100,000 km stands on a picture with three round cables going three ways, one of them a thick rod. Edwards chose a flat ribbon instead of round cables, and a stranger asks why there are three.",
+   "fix": "Use the true-scale drawing zoomed out until the whole 100,000 km fits. So far every drawing cuts the cable off at about 62,000 to 65,000 km, so this would be the first view of all of it."
+  },
+  {
+   "level": "major",
+   "time": "2:30-2:31",
+   "shot": 41,
+   "what": "There are 93 sentences at 168 words a minute, and the longest pause between sentences in 7.5 minutes is 0.7 s. The loudness range is only 1.9 LU. The surprises have no time to land and the voice becomes a carpet.",
+   "fix": "Insert 1.2 to 1.5 s without voice and with the music up at three places: after 'For a bag of sugar.' (2:30.3), after 'You don't.' (5:11.7) and after 'It is simply too heavy.' (6:56.3)."
+  },
+  {
+   "level": "major",
+   "time": "3:58-4:08",
+   "shot": 62,
+   "what": "A specialist stops here. The film compares the longest single tube (half a metre) with the 100,000 km cable, as if one tube had to be that long. Edwards' ribbon was a nanotube composite, not one tube. This claims more than the sources say.",
+   "fix": "New sentence at 4:03: 'So the cable would have to be spun from countless short tubes. And over a hundred thousand kilometres, mistakes are certain.'"
+  },
+  {
+   "level": "major",
+   "time": "4:20-4:30",
+   "shot": 68,
+   "what": "'900 METRES UP' stands on a red hill filmed from near the ground, so a stranger thinks the hill is 900 m high. The helicopter before it has no cable, although the voice says the cable hangs from it.",
+   "fix": "On shot 67 draw a thin line from the helicopter straight down out of the frame with '900 m OF CABLE', and remove the text from shot 68."
+  },
+  {
+   "level": "major",
+   "time": "5:22-5:28",
+   "shot": 83,
+   "what": "A bird house on a pole in front of the whole globe, then a bent metal flap in a window frame (shot 84), while the voice says 'stepped out of the door'. There is no door. The whole globe is visible only from more than 20,000 km, and we are at 400 km. The bird house gets a laugh in the wrong place.",
+   "fix": "Shot 83: ph/climber.png. Shot 84: a slow zoom into the glass door of ph/cabin.png, so it is the same cabin as at 4:52."
+  },
+  {
+   "level": "major",
+   "time": "5:41-5:49",
+   "shot": 88,
+   "what": "The satellites are white dots that look like the stars behind them, and nothing happens when one passes the cable. 'That is exactly where the cable is' has no visible proof.",
+   "fix": "Make the satellites orange, twice as big and with a short tail, and let the cable flash red each time one crosses it."
+  },
+  {
+   "level": "major",
+   "time": "5:52-5:55",
+   "shot": 90,
+   "what": "A yellow-white blob with no text. A stranger thinks of the Sun or an explosion, not of a particle test.",
+   "fix": "Text for the whole shot: 'NASA TEST: A TINY PIECE HITS METAL'."
+  },
+  {
+   "level": "major",
+   "time": "5:57-6:05",
+   "shot": 93,
+   "what": "The cleverest trick, the ship pulling the cable out of the way, is shown by the platform from shot 10 again (shot 92) and an overexposed white boat with no cable. A thin line rising from the sea appears seven times in the film (10, 19, 29, 64, 91, 92, 98).",
+   "fix": "One drawing for shots 92 and 93: the ship slides to the left, the cable bends, an orange satellite passes."
+  },
+  {
+   "level": "major",
+   "time": "6:11-6:14",
+   "shot": 96,
+   "what": "The voice says 'On screen, it wraps around the planet' while the viewer's own screen shows exactly that. Many will take it as the film's claim. The label THE VERSION ON SCREEN has the same double meaning.",
+   "fix": "Voice: 'In the movies, it wraps around the planet like a whip.' Label: 'IN THE MOVIES'."
+  },
+  {
+   "level": "major",
+   "time": "6:32-6:51",
+   "shot": 102,
+   "what": "'Maybe. But not here.' sounds like the end. Then come 18 s of summary over clouds, a library, a cable drum and Tokyo at night, just before the best idea of the film. The drum is full of cable while the voice says there is none.",
+   "fix": "Cut 6:32.2-6:50.4 and go straight to 'The problem was never the elevator. The problem is the Earth.' Keep the only new fact and say it at 5:00 after 'In an elevator.': 'They wanted to start building in 2025. They didn't.'"
+  },
+  {
+   "level": "major",
+   "time": "7:01-7:08",
+   "shot": 109,
+   "what": "The answer of the whole film is shown as a pole standing on a plate on the Moon, with the Earth on top like a street lamp. The voice says a cable hangs towards the Earth. Nobody could draw the idea after seeing this.",
+   "fix": "True-scale drawing like the others: Earth left, Moon right, the line from the Moon to the 36,000 km mark, tags 'FIXED TO THE MOON' and 'A ROCKET REACHES THIS END'. With 400,000 km across the frame, Earth is 61 px and Moon 17 px wide."
+  },
+  {
+   "level": "major",
+   "time": "6:56-7:08",
+   "shot": 108,
+   "what": "For seven minutes the viewer learned to ask how heavy the cable is for one bag of sugar. The Moon part says 'the same calculation' and gives no result, so the payoff number is missing.",
+   "fix": "Add after 'for another place': 'We repeated ours. On the Moon, the steel cable for the same bag of sugar weighs about eight tonnes.' This is my calculation with the film's inputs, from the surface to the balance point 56,000 km up: steel 8.4 t, Kevlar 100 kg, Zylon 48 kg. Check it before recording."
+  },
+  {
+   "level": "minor",
+   "time": "0:53-0:58",
+   "shot": 16,
+   "what": "The inventor of the whole idea is only spoken, and Artsutanov is hard to catch by ear. The text gives the city instead.",
+   "fix": "Text 'YURI ARTSUTANOV, LENINGRAD, 1960'."
+  },
+  {
+   "level": "minor",
+   "time": "1:04-1:06",
+   "shot": 19,
+   "what": "'Lower it from space' is shown as a mast on the bow of a pleasure boat.",
+   "fix": "Drop the shot and let the view from orbit (shot 18) run 1.7 s longer."
+  },
+  {
+   "level": "minor",
+   "time": "1:06-1:09",
+   "shot": 20,
+   "what": "Flat and grey, the dullest picture of the first two minutes. Nobody notices that two small satellites are being released.",
+   "fix": "Raise contrast and colour, and add 'TWO SMALL SATELLITES, JUST RELEASED'."
+  },
+  {
+   "level": "minor",
+   "time": "2:12-2:16",
+   "shot": 37,
+   "what": "On 'We did the calculation' a stock hand writes a random integral that has nothing to do with it, exactly where the film claims its own work.",
+   "fix": "Show the real formula and inputs on black: steel 5 GPa, 7,900 kg/m3, 35,786 km, 1 kg."
+  },
+  {
+   "level": "minor",
+   "time": "2:25-2:31",
+   "shot": 41,
+   "what": "A commenter will do the sum. With the 7 GPa laboratory wire named in the film's own sources, the cable weighs about 8 Earths, not 100,000 Suns. 'STEEL' alone promises too much.",
+   "fix": "Text 'BEST STEEL ON SALE, FOR 1 kg' instead of 'STEEL CABLE FOR 1 kg'."
+  },
+  {
+   "level": "minor",
+   "time": "2:52-2:58",
+   "shot": 47,
+   "what": "Four results in 35 seconds are never shown side by side. When the 8 kg comes, the first number is forgotten.",
+   "fix": "Replace the microscope by a list that fills line by line: STEEL 100,000 SUNS, KEVLAR 13,000,000 t, ZYLON 18,000 t, NANOTUBES 8 kg."
+  },
+  {
+   "level": "minor",
+   "time": "2:35-2:40",
+   "shot": 43,
+   "what": "13,000,000 tonnes stands on one ship, so people think this ship weighs that. A small MSC logo is readable on a white container.",
+   "fix": "Add a comparison such as '= ABOUT 40 OF THE LARGEST CONTAINER SHIPS, FULL' (my estimate at 300,000 t each, check it) and blur the logo."
+  },
+  {
+   "level": "minor",
+   "time": "4:48-4:52",
+   "shot": 75,
+   "what": "The Japanese company never gets a name, although the picture shows the Tokyo Skytree, which this very company built. A free surprise is lost.",
+   "fix": "Tag 'OBAYASHI: THEY BUILT THIS TOWER'."
+  },
+  {
+   "level": "minor",
+   "time": "6:45-6:51",
+   "shot": 105,
+   "what": "'START OF CONSTRUCTION: NOT YET' stands beside a finished tower. It is Tokyo Tower, which the builder Takenaka lists in its own history, not Obayashi.",
+   "fix": "Drop this shot. If the 2025 sentence stays, put it over the Skytree (c01.mp4)."
+  },
+  {
+   "level": "minor",
+   "time": "4:55-5:01",
+   "shot": 77,
+   "what": "The best joke, 'One way. In an elevator.', passes without a pause or a sound.",
+   "fix": "Bring in the elevator tune from the music folder (01.mp3, Local Forecast - Elevator, add its credit) at 4:55 and let it stand alone for 1.5 s after the line."
+  },
+  {
+   "level": "minor",
+   "time": "7:15-7:25",
+   "shot": 113,
+   "what": "The quote that carries the ending has no text and no year. Purple sand does not explain it.",
+   "fix": "Show the words from 7:20: 'ABOUT 50 YEARS AFTER EVERYBODY QUITS LAUGHING. ARTHUR C. CLARKE, 1979'."
+  },
+  {
+   "level": "minor",
+   "time": "7:28-7:31",
+   "shot": 114,
+   "what": "The last sentence ends 2.5 s before the end. A YouTube end card needs at least 5 s and would cover the punchline.",
+   "fix": "Hold the last picture about 8 s longer with music only."
+  },
+  {
+   "level": "minor",
+   "time": "5:28-5:30",
+   "shot": 85,
+   "what": "The dark mug on the table at 5:12 is a white mug when it falls, and it falls over a cloud layer as seen from an airliner, not from 400 km.",
+   "fix": "Same dark mug, in front of the curved Earth and black sky of shot 80."
+  },
+  {
+   "level": "minor",
+   "time": "6:25-6:29",
+   "shot": 100,
+   "what": "The voice says two sheets of paper, but three lie on the scale and its display is unreadable.",
+   "fix": "New picture with exactly two sheets."
+  },
+  {
+   "level": "minor",
+   "time": "1:45-1:49",
+   "shot": 31,
+   "what": "A blue tag with the rest of a brand name and an R sign hangs from the rope.",
+   "fix": "Zoom 1.3 with py 0, so the tag is outside the frame."
+  },
+  {
+   "level": "minor",
+   "time": "0:00-7:31",
+   "shot": 50,
+   "what": "40 of 114 shots are AI pictures. The description names the elevator pictures and a few objects, but not those that look like documentary footage. It also does not say that two logos were painted out of the NASA painting.",
+   "fix": "Add one line: 'Also AI-generated: the laboratory, the test machine, the Kevlar and Zylon rolls, the steel wire, the roof dish and the lift shaft. We removed two logos from the NASA painting.'"
+  },
+  {
+   "level": "minor",
+   "time": "0:00-0:20",
+   "shot": 1,
+   "what": "In thumbnail 1 the cabin hangs from a slanted, frayed rope like a ski lift. It is not recognisable as a space elevator.",
+   "fix": "Put the words and the arrow of 1.jpg on the picture of 3.jpg, with the arrow on the vertical cable."
+  }
+ ],
+ "facts_checked": [
+  {
+   "claim": "1996: 19.7 km of cable were out, and an arc had burned most of it away at one place",
+   "result": "true",
+   "source": "ntrs.nasa.gov/citations/19970021635; nssdc.gsfc.nasa.gov/space/text/tss-1r_report.txt. Only the label on shot 3 is wrong (NASA caption of sts075-711-024)."
+  },
+  {
+   "claim": "One wrong atom costs a nanotube more than half of its strength (screen: 60 %)",
+   "result": "true",
+   "source": "smithsonianmag.com 180959417; techradar.com 1323426"
+  },
+  {
+   "claim": "The longest nanotubes are a little over half a metre, up to 65 cm",
+   "result": "true",
+   "source": "tsinghua.edu.cn/en/info/1245/5206.htm (550 mm record, up to 650 mm); chemistryworld.com 6365. No longer one found."
+  },
+  {
+   "claim": "'You need a hundred thousand kilometres' as a comparison with a single tube",
+   "result": "false",
+   "source": "Edwards planned a ribbon of nanotube composite: Wikipedia 'Space elevator'. His NIAC phase 2 report (nss.org, 2003) has chapters on composites and the ribbon; I did not read them in full."
+  },
+  {
+   "claim": "NASA's contest for a stronger cable had no winner by 2011 and was closed",
+   "result": "true",
+   "source": "arxiv.org/pdf/1810.03426; seattleweekly.com/?p=77360"
+  },
+  {
+   "claim": "The Japanese company wanted to begin building in 2025",
+   "result": "true",
+   "source": "sciencealert.com/?p=129141 (Business Insider); yourstory.com/2024/05/japan-space-elevator-2050-launch"
+  },
+  {
+   "claim": "It didn't begin in 2025",
+   "result": "not confirmed",
+   "source": "Only the company's earlier statement that a start in 2025 was unlikely (sciencealert.com/?p=129141). I found no later report and none that says the opposite. The sources in meta.json (herox blog, aitimeline.in) are weak: replace them with this one."
+  },
+  {
+   "claim": "Seattle team 2009: 900 m, helicopter, laser, about four minutes, $900,000",
+   "result": "true",
+   "source": "nbcnews.com wbna33737313; universetoday.com (3.72 m/s, which gives about 4 minutes)"
+  },
+  {
+   "claim": "Cable for 1 kg: steel 100,000 Suns, Kevlar 13 million t, Zylon 18,000 t, nanotube 8 kg",
+   "result": "true",
+   "source": "Recalculated from the inputs in the description: 95,000 Suns, 13.2 million t, 18,200 t, 7.7 kg"
+  },
+  {
+   "claim": "Steel snaps at 65 km; 88 % weight at 400 km; letting go stays in orbit only above 23,500 km",
+   "result": "true",
+   "source": "Recalculated: 64.5 km; 88 %; 23,412 to 23,571 km depending on the lowest allowed point of the orbit"
+  },
+  {
+   "claim": "2019: two astronomers, a cable from the Moon towards the Earth with existing fibres",
+   "result": "true",
+   "source": "arxiv.org/abs/1908.09339; magazine.columbia.edu/article/elevator-moon"
+  },
+  {
+   "claim": "Clarke: probably about 50 years after everybody quits laughing",
+   "result": "true",
+   "source": "quoteinvestigator.com/2017/06/09/elevator (said in 1979). By 2008 he said ten years: spectrum.ieee.org/final-thoughts-from-sir-arthur-c-clarke-19172008"
+  },
+  {
+   "claim": "All numbers on the screen agree with the voice and meta.json",
+   "result": "true",
+   "source": "edit.json, report.json, meta.json. Two texts are on the wrong picture: shots 3 and 49."
+  }
+ ],
+ "leave_moments": [
+  {
+   "time": "0:11-0:26",
+   "why": "Three pictures in a row do not explain themselves: a white band, a blue scratch, a globe on strings. The words 'space elevator' come only at 0:21.",
+   "repair": "Label the two real photos ('THE BURNED END', '19.7 km OF CABLE, LOST') and open the elevator part with the platform picture instead of the globe."
+  },
+  {
+   "time": "3:10-3:45",
+   "why": "35 seconds of history, mostly over filler: notebook, loom, trophy, empty hall. Nothing to look at and no number that says how far away the goal is.",
+   "repair": "One bar drawing instead of shots 54-57: steel 5, Zylon 5.8, needed 50, nanotube 100. Return at 3:55 with the flawed tube at 40."
+  },
+  {
+   "time": "6:29-6:51",
+   "why": "'Maybe. But not here.' is heard as the end, then a summary repeats what was already said.",
+   "repair": "Cut 6:32.2-6:50.4 and go straight to 'The problem was never the elevator', then to the Moon with a drawing and a number."
+  }
+ ],
+ "title": "a, because it is the question the film asks at 0:37 and answers at 6:50, while b spends the best surprise on 25 seconds of the film and c gives away the ending and promises a place that gets 20 seconds.",
+ "thumbnail": "1.jpg, because HEAVIER THAN THE SUN is the only text that makes a riddle together with title a, and HEAVIER and SUN stay readable at 160 pixels; 2.jpg is two twigs at that size and 7.5 DAYS ONE WAY does not fit 'can't build'.",
+ "keep": [
+  "The opening with a real accident: launch, the satellite with the face, the real photos of 1996",
+  "'Not a little heavier. About a hundred thousand Suns. For a bag of sugar.' with the Sun and the Milky Way",
+  "The true-scale drawings from 1:14 to 1:38 and the chain swing for 'wants to fly off'",
+  "The drawing of the cable that gets thicker, with the honest 'WIDTH EXAGGERATED'",
+  "The nanotube with the single red atom",
+  "'The astronauts there float. You don't.' with the station and the free-floating astronaut",
+  "The pan over the NASA painting that ends on the Earth",
+  "The low cut with the flash at 6:17 and 'FLIES AWAY'",
+  "The jumping astronaut with 1/6, and the last picture with the last sentence",
+  "The description: open calculation, real and AI separated, sources, all four music credits",
+  "Rights: all 114 shots have an entry in sources.json; I saw no recognisable face of a living person and no child"
+ ],
+ "not_checked": [
+  "I could not listen to the sound and no speech recognition was available. The voice, the pronunciation of Tsiolkovsky, Artsutanov and Zylon, and the music cuts were judged only by timing and loudness.",
+  "The sound effects have no entry in sources.json, so their origin is not confirmed."
+ ]
+}
