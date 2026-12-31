@@ -20,16 +20,17 @@ st('27+0.3','WE NEED','36,000 km',1.5),
 tg('28+2.5','THICKER TOWARDS THE SATELLITE',1240,420,4.3,80),tg('28+2.5','WIDTH EXAGGERATED',1240,720,4.3,56,'white'),
 tg('30+1.','SUGAR, 1 kg',420,560,2.6,120),
 st('32+1.4','BEST STEEL ON SALE, FOR 1 kg','100,000 SUNS',3.,'red'),
-tg('33+1.3','KEVLAR',330,540,3.,120),tg('35+0.2','ZYLON',1560,200,3.4,120),
+tg('33+1.3','KEVLAR',330,540,3.,120),tg('35+0.2','ZYLON',1590,330,3.5,140),tg('35+0.6','ITS CORDS HOLD',1590,455,3.1,66,'white'),tg('35+0.6','THIS NASA BALLOON',1590,530,3.1,66,'white'),
 tg('34+0.9','KEVLAR CABLE FOR 1 kg',1500,720,3.7,62,'white'),tg('34+0.9','13,000,000 tonnes',1500,835,3.7,104,'red'),tg('34+2.5','= ABOUT 130 AIRCRAFT CARRIERS',1500,945,2.1,66),tg('36+1.','ZYLON CABLE FOR 1 kg',1480,220,2.6,66,'white'),tg('36+1.','18,000 tonnes',1480,340,2.6,130,'orange'),
 tg('37+0.9','STILL ONLY 1 kg',960,170,2.8,90,'white'),tg('37+2.1','NO SAFETY MARGIN',960,300,1.6,84,'red'),
 tg('40+0.9','NANOTUBES: 20 TIMES STRONGER THAN STEEL WIRE',960,150,3.2,84,'green'),tg('40+4.3','AT 1/6 OF THE WEIGHT',960,150,1.35,84,'green'),
+tg('41+0.4','REAL CARBON NANOTUBES',1100,925,4.6,80,'white'),tg('41+0.9','PULLED INTO A THREAD, ELECTRON MICROSCOPE',1100,1000,4.1,52,'white'),
 tg('42+0.5','NASA CONCEPT ART, 2000',400,980,4.5,62,'white'),
 st('47+1.0','NASA CABLE CONTEST, 2005 TO 2011','NO WINNER',3.0,'red'),
 st('51+2.6','LONGEST NANOTUBES','UP TO 65 cm',1.85,'red'),
 tg('56+0.2','NOVEMBER 2009 (STOCK FOOTAGE)',520,960,3.2,72,'white'),tg('56+4.1','900 m OF CABLE',700,800,1.9,100),
 st('58+3.6','PRIZE','$900,000',2.,'green'),
-st('62+1.5','ONE WAY','7.5 DAYS',3.),
+tg('62+0.5','TO THE STATION UP THERE',1260,150,2.5,70,'white'),tg('62+1.1','7.5 DAYS',1260,275,1.9,190),tg('62+3.15','7.5 DAYS',1500,410,2.9,70,'white'),tg('62+3.15','ONE WAY',1500,535,2.9,180),
 tg('63+0.4','OBAYASHI: THE BUILDERS OF THIS TOWER',960,960,4.2,72,'white'),
 st('64+0.6','AFTER 2 HOURS','400 km UP',2.),
 st('67+2.6','YOUR WEIGHT AT 400 km','88 %',2.6),
@@ -47,9 +48,9 @@ tg('91+0.3','ABOUT 50 YEARS',960,400,4.6,150),tg('91+2.4','AFTER EVERYBODY QUITS
 ]
 F=[]                                                                       # no sound effects at all
 from music import P as MP,END                                              # the pieces are laid and cut by music.py
-DB={'12':-13,'11':-11.5,'20':-13.5,'01':-10,'15':-10}
+DB={'12':-13,'11':-11.5,'20':-13.5,'01':-12.7,'15':-10}
 SG=json.load(open('seg.json'))
 def at(t):n=max([1]+[i+1 for i,x in enumerate(SG) if x['start']<=t]);return '1' if t==0 else f"{n}+{t-SG[n-1]['start']:.3f}"
-M=[dict(file=f"mus/{m['n']}/{m['id']}.wav",when=at(m['a']),db=DB[m['id']]) for m in MP]
+M=[dict(file=f"mus/{m['n']}/{m['id']}.wav",when=at(m['a']),db=DB[m['id']],**({'ring':m['ring']} if 'ring' in m else {})) for m in MP]
 C=[('1','The cable that snapped'),('10','An elevator with no building'),('23','What one kilogram costs'),('39','One atom'),('53','The climb'),('71','Everything in the way'),('82','Where it would work')]
 json.dump(dict(tail=6.5,music=M,chapters=[dict(at=a,title=t) for a,t in C],shots=S,hud=H,sfx=F),open('plan.json','w'),indent=1)

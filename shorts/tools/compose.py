@@ -487,8 +487,8 @@ def sound(P, E, dur):
     n = int(dur * SR); v = np.zeros((n, 2), 'f4'); raw = dec(os.path.join(P, 'voice.wav'))[:n]; v[:len(raw)] = raw
     env = smooth(np.abs(v).max(1), .18); talk = v[np.abs(v).max(1) > .02]; ref = rms(talk); duck = 1 - .45 * np.clip(env / .05, 0, 1); y = v.copy()
     M = E.get('music'); M = M if isinstance(M, list) else [M] if M else []
-    for mi, m in enumerate(M):                              # one track, or a list: every track has "at" and plays until the next one starts
-        A = int(m.get('at', 0) * SR); n1 = int(M[mi + 1]['at'] * SR) if mi + 1 < len(M) else n; full, n, D = n, n1 - A, duck[A:n1]; dur_ = n / SR
+    for mi, m in enumerate(M):                              # one track, or a list: every track has "at" and plays until the next one starts, with "ring" so many seconds longer
+        A = int(m.get('at', 0) * SR); n1 = min(n, int((M[mi + 1]['at'] + m.get('ring', 0)) * SR)) if mi + 1 < len(M) else n; full, n, D = n, n1 - A, duck[A:n1]; dur_ = n / SR
         f = os.path.normpath(os.path.join(os.path.abspath(P), m['file']))                     # normpath, because work/NAME may be a link to another disk
         if not os.path.exists(f):
             raise SystemExit(f'music file {f} is missing: run setup.sh')

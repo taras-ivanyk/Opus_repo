@@ -1,0 +1,114 @@
+{
+ "opener.mp4": {
+  "licence": "Pexels",
+  "from": "old railway bridge in the Florida Keys, 0.4-4 s, three times as fast, brighter (small.py)",
+  "url": "https://www.pexels.com/video/9431639/"
+ },
+ "globe.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "one frame of the animation \"Greenland hotspot track\", own line on it (globe.py)",
+  "url": "https://images.nasa.gov/details/GSFC_20180801_Greenland_m13025_Hotspot",
+  "credit": "NASA Goddard Space Flight Center"
+ },
+ "ggate.mp4": {
+  "licence": "Pexels",
+  "from": "tower of the Golden Gate Bridge from the air, 8.5-11.6 s",
+  "url": "https://www.pexels.com/video/14623513/"
+ },
+ "burjup.mp4": {
+  "licence": "Pexels",
+  "from": "the camera tilts up along the Burj Khalifa, 1.2-10.3 s, five times as fast",
+  "url": "https://www.pexels.com/video/7168745/"
+ },
+ "depth.mp4": {
+  "licence": "Pexels",
+  "from": "own drawing true to scale: section through the Atlantic (depth.py); the Burj Khalifa is cut out of this photo (burjcut.py), sky and top of the sea from the clip Pexels 856204",
+  "url": "https://www.pexels.com/photo/24862683/"
+ },
+ "src/float_full.jpg": {
+  "licence": "Pexels",
+  "from": "the two floating bridges of Interstate 90, Seattle; plain sky continued upwards (plates.py)",
+  "url": "https://www.pexels.com/photo/28374671/"
+ },
+ "src/ohio_up.jpg": {
+  "licence": "public domain (U.S. Navy)",
+  "from": "USS Ohio passes the open Hood Canal Bridge, 12 March 1998; enlarged with Real-ESRGAN",
+  "url": "https://commons.wikimedia.org/wiki/File:USS_Ohio_(SSBN-726)_at_Hood_Canal_Bridge.jpg"
+ },
+ "stormpier2_c.mp4": {
+  "licence": "Pexels",
+  "from": "waves break over a walkway, another storm, 36.1-38.3 s, more contrast (small.py)",
+  "url": "https://www.pexels.com/video/1582318/"
+ },
+ "stormpier_c.mp4": {
+  "licence": "Pexels",
+  "from": "a wave swallows the walkway, another storm, 24.1-25.7 s, more contrast (small.py)",
+  "url": "https://www.pexels.com/video/1582317/"
+ },
+ "src/fjord.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "Hood Canal and the Olympic Mountains from space, Landsat; brighter, water a little bluer (plates.py)",
+  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000239",
+  "credit": "NASA Goddard Space Flight Center"
+ },
+ "low.mp4": {
+  "licence": "Pexels",
+  "from": "own drawing of two water heights, true to scale (120 pixels = 1 m), on a real photo of Felgueiras lighthouse, Porto; the spray drifts, sea and sky continued beyond the photo with its own pixels (waves.py)",
+  "url": "https://www.pexels.com/photo/2683365/"
+ },
+ "high.mp4": {
+  "licence": "Pexels",
+  "from": "own drawing of two water heights, true to scale (120 pixels = 1 m), on a real photo of Felgueiras lighthouse, Porto; the spray drifts, sea and sky continued beyond the photo with its own pixels (waves.py)",
+  "url": "https://www.pexels.com/photo/2683365/"
+ },
+ "src/wave.jpg": {
+  "licence": "public domain (NOAA)",
+  "from": "merchant ship and a huge wave, Bay of Biscay, about 1940, NOAA Photo Library; enlarged with Real-ESRGAN, tone of an old print (small.py)",
+  "url": "https://commons.wikimedia.org/wiki/File:Wea00800,1.jpg"
+ },
+ "src/dive.jpg": {
+  "licence": "Pexels",
+  "from": "freediver goes down along a rope; darker towards the bottom",
+  "url": "https://www.pexels.com/photo/35065919/"
+ },
+ "trawler_c.mp4": {
+  "licence": "Pexels",
+  "from": "fishing boat disappears behind a swell, 33.4-36 s, twice as fast, enlarged with Real-ESRGAN (up.py), more contrast (small.py)",
+  "url": "https://www.pexels.com/video/5208337/"
+ },
+ "plates.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "animation \"Greenland hotspot track\": the plate boundary through Iceland, 7-9.1 s",
+  "url": "https://images.nasa.gov/details/GSFC_20180801_Greenland_m13025_Hotspot",
+  "credit": "NASA Goddard Space Flight Center"
+ },
+ "icecoast.mp4": {
+  "licence": "Pexels",
+  "from": "coast of Iceland from the air, 11-12.7 s",
+  "url": "https://www.pexels.com/video/11980439/"
+ },
+ "src/thingvellir.jpg": {
+  "licence": "CC BY 2.0",
+  "from": "crack in the ground at Thingvellir, Iceland",
+  "url": "https://commons.wikimedia.org/wiki/File:Iceland_-_Thingvellir_15_-_plate_boundary_fault_line_(6571210667).jpg",
+  "credit": "\"Iceland - Thingvellir 15 - plate boundary fault line\" by McKay Savage, CC BY 2.0, via Wikimedia Commons"
+ },
+ "src/walk_up.jpg": {
+  "licence": "CC BY 3.0",
+  "from": "walkway of the Bridge Between Continents at sunset; enlarged with Real-ESRGAN",
+  "url": "https://commons.wikimedia.org/wiki/File:Bridge_Between_Continents_Iceland_Travel_Photography_(132467725).jpeg",
+  "credit": "\"Bridge Between Continents Iceland Travel Photography\" by Giuseppe Milo, CC BY 3.0, via Wikimedia Commons"
+ },
+ "src/sign_full.jpg": {
+  "licence": "CC BY 3.0",
+  "from": "sign in the middle of the Bridge Between Continents; enlarged with Real-ESRGAN, boards continued downwards (plates.py)",
+  "url": "https://commons.wikimedia.org/wiki/File:Bridge_over_the_Atlantic_Rim_-_panoramio.jpg",
+  "credit": "\"Bridge between two continents\" and \"Bridge over the Atlantic Rim\" by josef knecht, CC BY 3.0, via Wikimedia Commons"
+ },
+ "bridge.mp4": {
+  "licence": "CC BY 3.0",
+  "from": "the whole Bridge Between Continents; enlarged with Real-ESRGAN, the camera draws back, own line of 15 m, sky continued with clouds of the clip Pexels 11980439, rock continued at the bottom (plates.py)",
+  "url": "https://commons.wikimedia.org/wiki/File:Bridge_between_two_continents_-_panoramio.jpg",
+  "credit": "\"Bridge between two continents\" and \"Bridge over the Atlantic Rim\" by josef knecht, CC BY 3.0, via Wikimedia Commons"
+ }
+}

@@ -7,7 +7,7 @@ YEL,ORA,RED,WHI,GRE,GRY=(64,214,255),(40,150,255),(64,86,255),(255,255,255),(130
 ez=lambda u:(lambda v:v*v*(3-2*v))(min(1.,max(0.,u)));yy,xx=np.mgrid[0:H,0:W].astype('f4');rn=np.random.default_rng(5);rg=np.random.default_rng(4)
 S0=[(rn.integers(-300,W+900),rn.integers(-300,H+300),rn.uniform(70,235)*rn.random()**1.6,rn.uniform(.6,1.4)) for _ in range(1300)]
 VIG=(1-.28*(((xx-W/2)/W)**2+((yy-H/2)/H)**2))[...,None];_f={}
-CUE=dict(wire=dict(snap=6.8),formula=dict(a=-.2,b=.45,c=.8,d=1.3),list=dict(k=1.2,last=4.15),bars=dict(st=.3,zy=1.1,need=3.0,nt=6.2),bars2=dict(fall=.55),whole=dict(num=.9),flaws=dict(a=1.5),moon=dict(a=.9,b=2.2,c=4.7),result=dict(a=.1,b=4.2),drop=dict(go=2.3),ask=dict(q=.9),ship=dict(sat=3.3,go=4.9,hit=6.9))
+CUE=dict(wire=dict(snap=6.8),formula=dict(a=-.2,b=.45,c=.8,d=1.3),list=dict(k=1.2,last=4.15),bars=dict(st=.3,zy=1.1,need=3.0,nt=6.2),bars2=dict(fall=.55),whole=dict(num=.9),flaws=dict(a=1.5),moon=dict(a=.9,b=2.2,c=4.7),result=dict(bag=.0,st=1.35,q=2.75,b=4.15),drop=dict(go=2.3),ask=dict(q=.9),ship=dict(sat=3.3,go=4.9,hit=6.9))
 for a in sys.argv[3:]:
     if '=' in a:k,v=a.split('=');CUE[SC][k]=float(v)
 C=CUE.get(SC,{})
@@ -55,13 +55,13 @@ def disc(path,crop=None,thr=14):
     if crop:G=G[crop[1]:crop[3],crop[0]:crop[2]]
     g=cv2.cvtColor(G,6);y,x=np.where(cv2.medianBlur(g,9)>thr);return G.astype('f4'),(x.min()+x.max())/2,(y.min()+y.max())/2,(x.max()-x.min())/2-3
 _e=None
-def earth(f,X,Y,D,glow=1.):
+def earth(f,X,Y,D,glow=1.,rot=0):                                         # rot: degrees, another edge of the disc on top
     global _e
     if _e is None:
         G=cv2.imread('GSFC_20171208_Archive_e002012_orig.jpg');G[:60,:900]=0;g=cv2.cvtColor(G,6);y,x=np.where(cv2.medianBlur(g,9)>14);_e=(np.clip(G.astype('f4')*1.12,0,255),(x.min()+x.max())/2,(y.min()+y.max())/2,(x.max()-x.min())/2-3)
     G,cx,cy,r=_e;k=D/(2*r);R=D/2;s=max(.01,.45/k);key=round(D);B=_t.setdefault(('E',round(s)),None)
     if B is None:B=_t['E',round(s)]=cv2.GaussianBlur(G,(0,0),s)
-    e=cv2.warpAffine(B,np.float32([[k,0,X-cx*k],[0,k,Y-cy*k]]),(W,H),flags=cv2.INTER_LINEAR);d=np.hypot(xx-X,yy-Y);a=np.clip((R-d)/1.5+.5,0,1)[...,None];f[:]=f*(1-a)+e*a;f+=np.exp(-np.clip(d-R,0,None)/max(3,R*.05))[...,None]*(1-a)*np.array([90,56,22],'f4')*glow
+    q=math.radians(rot);C_,S_=k*math.cos(q),k*math.sin(q);e=cv2.warpAffine(B,np.float32([[C_,-S_,X-cx*C_+cy*S_],[S_,C_,Y-cx*S_-cy*C_]]),(W,H),flags=cv2.INTER_LINEAR);d=np.hypot(xx-X,yy-Y);a=np.clip((R-d)/1.5+.5,0,1)[...,None];f[:]=f*(1-a)+e*a;f+=np.exp(-np.clip(d-R,0,None)/max(3,R*.05))[...,None]*(1-a)*np.array([90,56,22],'f4')*glow
 _m=None
 def moon(f,X,Y,D):
     global _m
@@ -177,8 +177,22 @@ def s_moon(t):
     if q>0:
         poly(f,[(e,Y+190),(e,Y+190-165*q)],ORA,5,0);cv2.fillPoly(f,[np.int32([(e-15,Y+42),(e+15,Y+42),(e,Y+16)])],tuple(map(float,ORA)),cv2.LINE_AA);text(f,'A ROCKET REACHES THIS END',e-20,Y+240,80,ORA,q,'lm')
     text(f,'TRUE SCALE',960,Y+400,56,WHI,A(t,.3));return f
+ROT=235
+def bag(f,X,yb,s=1.):
+    P=np.array([(-92,0),(92,0),(100,-215),(-100,-215)])*s+[X,yb];cv2.fillPoly(f,[np.int32(P*16)],(120.,168.,206.),cv2.LINE_AA,4);cv2.rectangle(f,(int(X-104*s),int(yb-250*s)),(int(X+104*s),int(yb-205*s)),(96.,142.,180.),-1);text(f,'SUGAR',X,yb-125*s,round(62*s),(40,52,70));text(f,'1 kg',X,yb-60*s,round(84*s),(40,52,70))
+def horn(f,X,y1,w0,w1,p=2.6,glow=1.):
+    """a steel cable that gets wider upwards; w0 below at y1, w1 at the upper edge of the frame"""
+    u=np.clip((y1-yy)/y1,0,1);hw=(w0+(w1-w0)*u**p)/2;s=(xx-X)/hw;c=(np.clip(hw-np.abs(xx-X)+.5,0,1)*(yy<y1))[...,None];v=(120+118*np.clip(np.cos(np.arcsin(np.clip(s,-1,1))+.6),0,1))[...,None]*np.array([1.,1.,.985],'f4')
+    f+=cv2.GaussianBlur(c[...,0],(0,0),9)[...,None]*np.array((150,120,80),'f4')*.55*glow;f[:]=f*(1-c)+v*c
 def s_result(t):
-    f=sky(t,.7);X=250;moon(f,X,860,980);text(f,'STEEL CABLE FOR 1 kg, ON THE MOON',1290,330,76,WHI,A(t,C['a']),w=600);q=A(t,C['b']);text(f,'8 tonnes',1290,520,250,GRE,q);text(f,'ON EARTH: 100,000 SUNS',1290,730,76,RED,A(t,C['a']+.4));return f
+    """the same bag of sugar on the same steel cable, on the Earth and on the Moon; Earth and Moon in their true sizes to each other"""
+    f=sky(t,.75);G,R=808.,1500.;L,Q=250.,1670.;a=f.copy();earth(a,L,G+R,2*R,.8,ROT);b=f.copy();moon(b,Q,G+R*.2727,2*R*.2727);k=1-.5*ez((t-C['q'])/.5)+.38*ez((t-C['b']-.25)/.5);d=260*(1-ez((t-C['bag'])/.95))
+    yb=G-62-d
+    for g,X,w in((a,L,104.),(b,Q,15.)):horn(g,X,yb-248,6.,w);bag(g,X,yb)
+    f=np.where((xx<960)[...,None],a*k,b);cv2.line(f,(960,110),(960,770),(74.,70.,66.),2,cv2.LINE_AA);text(f,'NOT TO SCALE',960,60,48,GRY,1);q=A(t,C['st'])
+    text(f,'STEEL CABLE',L+74,150,64,(225*k,225*k,225*k),q,'lm',600);text(f,'STEEL CABLE',Q-34,150,64,(225,225,225),q,'rm',600)
+    text(f,'ON EARTH',664,400,88,tuple(255*k for _ in range(3)),A(t,.15));text(f,'100,000 SUNS',664,526,100,tuple(c*(.45+.55*(k*2-1)) for c in RED),A(t,.5));text(f,'ON THE MOON',1256,400,88,WHI,A(t,.15))
+    text(f,'?',1256,540,170,GRE,A(t,C['q'])*(1-A(t,C['b'],.12))*(.7+.3*math.sin(t*7)));text(f,'8 tonnes',1256,540,164,GRE,A(t,C['b'],.2));return f
 def s_stars(t):return sky(t,1.)+band()
 def s_ask(t):
     """One kilogram of sugar at the end of the cable, the satellite above.  Not to scale"""

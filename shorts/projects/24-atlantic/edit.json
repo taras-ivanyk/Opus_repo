@@ -1,0 +1,546 @@
+{
+ "title": "You Can't Build a Bridge Across the Atlantic",
+ "highlight": [
+  "can't",
+  "Atlantic",
+  "four",
+  "tallest",
+  "surface",
+  "float",
+  "Seattle",
+  "1979",
+  "sank",
+  "fjord",
+  "5",
+  "29",
+  "deep",
+  "rough",
+  "apart",
+  "Iceland",
+  "ashore",
+  "walk",
+  "Continents",
+  "15"
+ ],
+ "music": {
+  "file": "../../.cache/music/14.mp3",
+  "start": 10.64,
+  "db": -11.2
+ },
+ "shots": [
+  {
+   "src": "opener.mp4",
+   "in": 0,
+   "from": 0.0,
+   "to": 1.125,
+   "sound_db": null
+  },
+  {
+   "src": "globe.mp4",
+   "in": 0,
+   "from": 1.125,
+   "to": 2.5833,
+   "sound_db": null
+  },
+  {
+   "src": "ggate.mp4",
+   "in": 2.5,
+   "from": 2.5833,
+   "to": 4.6666,
+   "sound_db": null,
+   "speed": 1.5,
+   "px": 0.5,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "burjup.mp4",
+   "in": 0.7,
+   "from": 4.6666,
+   "to": 6.4166,
+   "sound_db": null,
+   "speed": 5.2,
+   "px": [
+    0.6,
+    0.51
+   ]
+  },
+  {
+   "src": "depth.mp4",
+   "in": 0,
+   "from": 6.4166,
+   "to": 8.5833,
+   "sound_db": null
+  },
+  {
+   "src": "src/float_full.jpg",
+   "in": 0,
+   "from": 8.5833,
+   "to": 9.75,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.03
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "px": 0.5,
+   "py": 0.52
+  },
+  {
+   "src": "src/ohio_up.jpg",
+   "in": 0,
+   "from": 9.75,
+   "to": 11.2083,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.04
+   ],
+   "px": [
+    0.55,
+    0.66
+   ],
+   "py": [
+    0.4,
+    0.7
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "src": "stormpier2_c.mp4",
+   "in": 0.95,
+   "from": 11.2083,
+   "to": 13.3333,
+   "sound_db": null,
+   "px": [
+    0.44,
+    0.56
+   ],
+   "zoom": [
+    1.28,
+    1.36
+   ],
+   "py": 0.86,
+   "grade": [
+    {
+     "name": "deep",
+     "k": 0.35
+    }
+   ]
+  },
+  {
+   "src": "stormpier_c.mp4",
+   "in": 2.6,
+   "from": 13.3333,
+   "to": 14.9583,
+   "sound_db": null,
+   "px": 0.5,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "py": 0.8,
+   "grade": [
+    {
+     "name": "deep",
+     "k": 0.35
+    }
+   ]
+  },
+  {
+   "src": "src/fjord.jpg",
+   "in": 0,
+   "from": 14.9583,
+   "to": 16.375,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.05
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "px": [
+    0.4,
+    0.6
+   ]
+  },
+  {
+   "src": "low.mp4",
+   "in": 0,
+   "from": 16.375,
+   "to": 18.5416,
+   "sound_db": null
+  },
+  {
+   "src": "src/wave.jpg",
+   "in": 0,
+   "from": 18.5416,
+   "to": 20.0416,
+   "sound_db": null,
+   "px": [
+    0.6,
+    0.74
+   ],
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "dolly": [
+    0,
+    0.03
+   ],
+   "py": 0.5
+  },
+  {
+   "src": "high.mp4",
+   "in": 0,
+   "from": 20.0416,
+   "to": 21.8333,
+   "sound_db": null
+  },
+  {
+   "src": "src/dive.jpg",
+   "in": 0,
+   "from": 21.8333,
+   "to": 23.125,
+   "sound_db": null,
+   "px": 0.47,
+   "py": [
+    0.05,
+    0.75
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dolly": [
+    0,
+    0.05
+   ]
+  },
+  {
+   "src": "trawler_c.mp4",
+   "in": 0.12,
+   "from": 23.125,
+   "to": 24.3333,
+   "sound_db": null,
+   "px": 0.45,
+   "grade": [
+    {
+     "name": "deep",
+     "k": 0.35
+    }
+   ]
+  },
+  {
+   "src": "plates.mp4",
+   "in": 2.35,
+   "from": 24.3333,
+   "to": 26.4583,
+   "sound_db": null,
+   "px": 0.55,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "icecoast.mp4",
+   "in": 1.0,
+   "from": 26.4583,
+   "to": 27.5833,
+   "sound_db": null,
+   "px": [
+    0.66,
+    0.6
+   ],
+   "speed": 1.5
+  },
+  {
+   "src": "src/thingvellir.jpg",
+   "in": 0,
+   "from": 27.5833,
+   "to": 29.5416,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.16
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "py": 0.6
+  },
+  {
+   "src": "src/walk_up.jpg",
+   "in": 0,
+   "from": 29.5416,
+   "to": 31.125,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.06
+   ],
+   "px": [
+    0.14,
+    0.16
+   ],
+   "py": 0.44,
+   "zoom": [
+    1.0,
+    1.14
+   ]
+  },
+  {
+   "src": "src/sign_full.jpg",
+   "in": 0,
+   "from": 31.125,
+   "to": 33.1666,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.02
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "py": 0.5
+  },
+  {
+   "src": "bridge.mp4",
+   "in": 0,
+   "from": 33.1666,
+   "to": 35.9583,
+   "sound_db": null
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.45,
+   "l1": "LONGEST BRIDGE SPAN: 2 km",
+   "l2": "NEEDED: 3,000 km",
+   "color": "yellow",
+   "s1": 112,
+   "s2": 160,
+   "y": 326
+  },
+  {
+   "type": "tag",
+   "from": 0,
+   "to": 2.0,
+   "l1": "IMPOSSIBLE #13",
+   "x": 540,
+   "at": 524,
+   "s1": 50,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 8.6667,
+   "to": 9.7083,
+   "l1": "THESE HIGHWAYS FLOAT",
+   "x": 540,
+   "at": 300,
+   "s1": 88,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 9.8333,
+   "to": 11.1667,
+   "l1": "HOOD CANAL BRIDGE",
+   "x": 540,
+   "at": 236,
+   "s1": 84,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 11.2917,
+   "to": 14.9167,
+   "l1": "FOOTAGE: ANOTHER STORM",
+   "x": 540,
+   "at": 196,
+   "s1": 46,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 15.0417,
+   "to": 16.3333,
+   "l1": "HOOD CANAL: A FJORD",
+   "x": 540,
+   "at": 236,
+   "s1": 84,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 18.625,
+   "to": 20.0,
+   "l1": "THE ATLANTIC, ABOUT 1940",
+   "x": 540,
+   "at": 236,
+   "s1": 66,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 18.75,
+   "to": 20.0416,
+   "l1": "ONE WAVE",
+   "x": 300,
+   "at": 640,
+   "s1": 100,
+   "color": "yellow",
+   "point": [
+    250,
+    960
+   ],
+   "hold": true
+  },
+  {
+   "type": "tag",
+   "from": 24.4167,
+   "to": 26.4167,
+   "l1": "ABOUT 2 cm A YEAR",
+   "x": 540,
+   "at": 236,
+   "s1": 104,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 24.6667,
+   "to": 26.4583,
+   "l1": "AMERICA",
+   "x": 230,
+   "at": 1010,
+   "s1": 76,
+   "color": "white",
+   "point": [
+    40,
+    1010
+   ],
+   "hold": true
+  },
+  {
+   "type": "tag",
+   "from": 24.6667,
+   "to": 26.4583,
+   "l1": "EUROPE",
+   "x": 800,
+   "at": 1010,
+   "s1": 76,
+   "color": "white",
+   "point": [
+    1010,
+    1010
+   ],
+   "hold": true
+  },
+  {
+   "type": "tag",
+   "from": 26.5417,
+   "to": 27.5417,
+   "l1": "ICELAND",
+   "x": 540,
+   "at": 250,
+   "s1": 140,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 27.6667,
+   "to": 29.5,
+   "l1": "THE RIFT, ON LAND",
+   "x": 540,
+   "at": 236,
+   "s1": 84,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 29.625,
+   "to": 31.0833,
+   "l1": "BRIDGE BETWEEN CONTINENTS",
+   "x": 540,
+   "at": 236,
+   "s1": 78,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 31.25,
+   "to": 33.1666,
+   "l1": "AMERICA",
+   "x": 300,
+   "at": 470,
+   "s1": 92,
+   "color": "yellow",
+   "point": [
+    66,
+    470
+   ],
+   "hold": true
+  },
+  {
+   "type": "tag",
+   "from": 31.25,
+   "to": 33.1666,
+   "l1": "EUROPE",
+   "x": 790,
+   "at": 470,
+   "s1": 92,
+   "color": "yellow",
+   "point": [
+    1014,
+    470
+   ],
+   "hold": true
+  },
+  {
+   "type": "tag",
+   "from": 34.55,
+   "to": 35.9583,
+   "l1": "A SYMBOL, BUT A REAL ONE",
+   "x": 540,
+   "at": 330,
+   "s1": 84,
+   "color": "white",
+   "hold": true
+  }
+ ],
+ "sfx": [],
+ "cap_y": {
+  "Just to reach": 1375,
+  "the surface.": 1375,
+  "we've measured 29.": 1410,
+  "the Bridge Between": 1400,
+  "Continents.": 1400
+ }
+}

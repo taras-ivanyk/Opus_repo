@@ -1,102 +1,191 @@
 [
  {
+  "from": 0.0,
+  "to": 1.12,
   "words": "You can't build a bridge",
-  "see": "A road floats on a grey storm sea. Within the first half second its middle snaps: two pontoons tilt and slide under, the road hangs into the gap.",
-  "from": "own: two matching pictures, the broken part tilts and sinks from 0.3 s on (tools/layers.py), the water moves. First picture, photo: Photorealistic aerial photograph, three-quarter view from a low-flying aircraft, of a long low floating road bridge made of linked grey concrete pontoons with a two-lane asphalt road on top, lying directly on a dark grey stormy sea, white wave crests breaking over the left side of the deck, spray, low rain clouds, the bridge runs from the lower left to the upper right and fades into the rain, empty road, no vehicles, no people, no text, no logos, cold daylight, vertical frame. Second picture with the first as reference: The middle section of the bridge has broken off, two pontoons are tilted and half under water, white foam in the gap, both road ends hang into the sea. Keep the camera, the light, the sea and everything else exactly where they are."
+  "see": "old bridge runs out to sea",
+  "src": "opener.mp4",
+  "origin": "https://www.pexels.com/video/9431639/",
+  "kind": "real"
  },
  {
+  "from": 1.12,
+  "to": 2.58,
   "words": "across the Atlantic.",
-  "see": "The whole ocean from space: Canada at one edge, Ireland at the other, only water between them.",
-  "from": "own: tools/globe.py with a real full-disc satellite picture (NASA/NOAA GOES, public domain), turned until the North Atlantic fills the frame from coast to coast"
+  "see": "line from Canada to Ireland",
+  "src": "globe.mp4",
+  "origin": "https://images.nasa.gov/details/GSFC_20180801_Greenland_m13025_Hotspot",
+  "kind": "NASA animation"
  },
  {
+  "from": 2.58,
+  "to": 4.67,
   "words": "You'd need towers four times as tall",
-  "see": "The camera falls along a giant bridge pier, from bright water into blue and then black. No bottom.",
-  "from": "photo: Photorealistic underwater photograph looking straight down along one colossal round concrete bridge pier that starts at the bright surface and disappears into deep black water, fine particles in the water, blue light fading to black, no bottom visible, no divers, no fish, no text, no logos, vertical frame. Camera move downwards with tools/depth.py"
+  "see": "huge red bridge tower in water",
+  "src": "ggate.mp4",
+  "origin": "https://www.pexels.com/video/14623513/",
+  "kind": "real"
  },
  {
+  "from": 4.67,
+  "to": 6.42,
   "words": "as the tallest building on Earth.",
-  "see": "The Burj Khalifa stands like a needle above all other towers of the city.",
-  "from": "pexels: Burj Khalifa aerial (31257754 is vertical 4K, reserve 7168745)"
+  "see": "camera climbs endless skyscraper",
+  "src": "burjup.mp4",
+  "origin": "https://www.pexels.com/video/7168745/",
+  "kind": "real"
  },
  {
+  "from": 6.42,
+  "to": 8.58,
   "words": "Just to reach the surface.",
-  "see": "The sea cut open, true to scale: four Burj Khalifas stacked on the sea floor, and the tip of the top one is still under water. A tiny ship on the surface.",
-  "from": "own: section to scale from real photographs: sea floor at 3,646 m, four times 828 m = 3,312 m, tip 334 m below the surface, ship 300 m long. Label: AVERAGE DEPTH 3,646 m"
+  "see": "bridge legs, four skyscrapers deep",
+  "src": "depth.mp4",
+  "origin": "https://www.pexels.com/photo/24862683/",
+  "kind": "own drawing"
  },
  {
-  "words": "So let it float. Near Seattle, they did.",
-  "see": "From the air: a long road lies flat on the water, cars drive just above it.",
-  "from": "pexels: floating bridge Seattle Lake Washington aerial (candidate 28638158, tagged Seattle Washington Bridge: check that it is one of the floating ones; photograph of the same bridges 28374671)"
+  "from": 8.58,
+  "to": 9.75,
+  "words": "So let it float.",
+  "see": "two highways lie on lake",
+  "src": "src/float_full.jpg",
+  "origin": "https://www.pexels.com/photo/28374671/",
+  "kind": "real"
  },
  {
+  "from": 9.75,
+  "to": 11.21,
+  "words": "Near Seattle, they did.",
+  "see": "floating bridge open for submarine",
+  "src": "src/ohio_up.jpg",
+  "origin": "https://commons.wikimedia.org/wiki/File:USS_Ohio_(SSBN-726)_at_Hood_Canal_Bridge.jpg",
+  "kind": "real"
+ },
+ {
+  "from": 11.21,
+  "to": 13.33,
   "words": "Then, in nineteen seventy-nine,",
-  "see": "Storm. Waves hammer against a long concrete wall, spray flies over the road.",
-  "from": "pexels: storm waves hitting breakwater road spray. No label with the year on this shot, it is another storm"
+  "see": "storm wave hits a walkway",
+  "src": "stormpier2_c.mp4",
+  "origin": "https://www.pexels.com/video/1582318/",
+  "kind": "real"
  },
  {
+  "from": 13.33,
+  "to": 14.96,
   "words": "one storm sank half of it.",
-  "see": "At the height of a driver's eyes: the road ends. The last slab tilts and slides into the waves.",
-  "from": "own: the slab moves (tools/layers.py). photo: Photorealistic photograph from the height of a driver's eyes on an empty two-lane concrete bridge road at dawn in heavy rain, twenty metres ahead the road is torn off and only dark waves with white foam lie beyond, one last concrete slab leans towards the water, a bent guard rail hangs down, no vehicles, no people, no text, no logos, vertical frame. Label: HOOD CANAL BRIDGE, 1979"
+  "see": "wave swallows half the walkway",
+  "src": "stormpier_c.mp4",
+  "origin": "https://www.pexels.com/video/1582317/",
+  "kind": "real"
  },
  {
+  "from": 14.96,
+  "to": 16.38,
   "words": "And that was in a fjord,",
-  "see": "From the air: a narrow arm of the sea, green hills close on both sides, flat water.",
-  "from": "pexels: fjord aerial forest calm water (best Puget Sound or Hood Canal, Washington)"
+  "see": "narrow water between green mountains",
+  "src": "src/fjord.jpg",
+  "origin": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000239",
+  "kind": "real"
  },
  {
+  "from": 16.38,
+  "to": 18.54,
   "words": "with waves under five metres.",
-  "see": "A car on the bridge deck and next to it a wave three times as high as the car.",
-  "from": "own: to scale: car 1.5 m high, wave 4.6 m from trough to crest, water from real storm footage. Label: UNDER 5 m"
+  "see": "water reaches only harbour wall",
+  "src": "low.mp4",
+  "origin": "https://www.pexels.com/photo/2683365/",
+  "kind": "real photo with own lines"
  },
  {
+  "from": 18.54,
+  "to": 20.04,
   "words": "Out in the Atlantic,",
-  "see": "Open ocean in a storm, grey hills of water, no coast.",
-  "from": "pexels: storm at sea Atlantic (1879456, reserve 40203157)"
+  "see": "old ship before giant wave",
+  "src": "src/wave.jpg",
+  "origin": "https://commons.wikimedia.org/wiki/File:Wea00800,1.jpg",
+  "kind": "real"
  },
  {
+  "from": 20.04,
+  "to": 21.83,
   "words": "we've measured twenty-nine.",
-  "see": "The same car on the same deck. The camera pulls back, and the next wave is as tall as a nine-storey house.",
-  "from": "own: same scene and same scale as before, wave 29.1 m from trough to crest. Label: 29.1 m"
+  "see": "water rises above whole lighthouse",
+  "src": "high.mp4",
+  "origin": "https://www.pexels.com/photo/2683365/",
+  "kind": "real photo with own lines"
  },
  {
+  "from": 21.83,
+  "to": 23.12,
   "words": "Too deep to stand.",
-  "see": "Sinking through blue water until the last light is gone.",
-  "from": "pexels: underwater descent deep blue dark ocean"
+  "see": "diver goes down into dark",
+  "src": "src/dive.jpg",
+  "origin": "https://www.pexels.com/photo/35065919/",
+  "kind": "real"
  },
  {
+  "from": 23.12,
+  "to": 24.33,
   "words": "Too rough to float.",
-  "see": "The bow of a ship drops into a trough and the sea explodes over the deck.",
-  "from": "pexels: ship bow heavy sea storm wave over deck"
+  "see": "fishing boat vanishes behind swell",
+  "src": "trawler_c.mp4",
+  "origin": "https://www.pexels.com/video/5208337/",
+  "kind": "real"
  },
  {
+  "from": 24.33,
+  "to": 26.46,
   "words": "And the two sides keep moving apart.",
-  "see": "From space: a thin glowing line opens in the middle of the ocean, both coasts slide outwards.",
-  "from": "own: NASA Blue Marble map (public domain), line along the Mid-Atlantic Ridge down from Iceland, both halves move by some pixels. Label: ABOUT 2 cm A YEAR. The movement is exaggerated, the description must say so"
+  "see": "glowing crack parts the ocean",
+  "src": "plates.mp4",
+  "origin": "https://images.nasa.gov/details/GSFC_20180801_Greenland_m13025_Hotspot",
+  "kind": "NASA animation"
  },
  {
+  "from": 26.46,
+  "to": 27.58,
   "words": "But in Iceland,",
-  "see": "A black lava coast, surf breaks on it, no tree and no house.",
-  "from": "pexels: Iceland black lava coast aerial (28831774 is a lava field from the air, 31310225 a stormy rocky shore); nasa: Iceland geology training (jsc2024m000185-Artemis_II_Iceland_Geology_Training_Reel_UHD_MP4, landscape only, no faces)"
+  "see": "black cliffs, white surf, Iceland",
+  "src": "icecoast.mp4",
+  "origin": "https://www.pexels.com/video/11980439/",
+  "kind": "real"
  },
  {
+  "from": 27.58,
+  "to": 29.54,
   "words": "the rift between them comes ashore.",
-  "see": "From above: one long open crack runs through the black rock to the horizon.",
-  "from": "pexels: Iceland fissure Thingvellir aerial; reserve: real photograph 19499970 (Flosagja, Thingvellir) with a camera move"
+  "see": "long dark crack through land",
+  "src": "src/thingvellir.jpg",
+  "origin": "https://commons.wikimedia.org/wiki/File:Iceland_-_Thingvellir_15_-_plate_boundary_fault_line_(6571210667).jpg",
+  "kind": "real"
  },
  {
+  "from": 29.54,
+  "to": 31.12,
   "words": "And there, you can walk across",
-  "see": "Hiking boots on a steel grating, black sand some metres below. Only the boots, the bridge is not shown yet.",
-  "from": "pexels: hiking boots walking metal footbridge close up; reserve photo: Photorealistic close-up photograph at ankle height of two worn hiking boots walking on a narrow steel grating footbridge, black volcanic sand visible several metres below through the grating, overcast daylight, no face, no text, no logos, vertical frame"
+  "see": "steel walkway leads across gap",
+  "src": "src/walk_up.jpg",
+  "origin": "https://commons.wikimedia.org/wiki/File:Bridge_Between_Continents_Iceland_Travel_Photography_(132467725).jpeg",
+  "kind": "real"
  },
  {
+  "from": 31.12,
+  "to": 33.17,
   "words": "the Bridge Between Continents.",
-  "see": "Close, along the handrail: wind, black rock on the left, black rock on the right.",
-  "from": "pexels: metal handrail footbridge black rocks wind; reserve: enlarged detail of the real photograph of the next shot, both ends of the bridge outside the frame"
+  "see": "sign between America and Europe",
+  "src": "src/sign_full.jpg",
+  "origin": "https://commons.wikimedia.org/wiki/File:Bridge_over_the_Atlantic_Rim_-_panoramio.jpg",
+  "kind": "real"
  },
  {
+  "from": 33.17,
+  "to": 35.96,
   "words": "It's fifteen metres long.",
-  "see": "The whole bridge in one frame, both ends visible: a short footbridge over a sandy crack. The number appears with its word and stays to the last frame.",
-  "from": "commons: File:Bridge Between Continents Iceland Travel Photography (132467725).jpeg, Giuseppe Milo, CC BY 3.0, 15 December 2015 (real photograph, credit needed), camera moves back, clouds drift. Labels: ICELAND / A SYMBOL, BUT A REAL ONE and 15 m"
+  "see": "tiny bridge over rocky crack",
+  "src": "bridge.mp4",
+  "origin": "https://commons.wikimedia.org/wiki/File:Bridge_between_two_continents_-_panoramio.jpg",
+  "kind": "real"
  }
 ]

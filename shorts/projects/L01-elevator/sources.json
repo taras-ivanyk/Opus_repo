@@ -113,12 +113,6 @@
   "url": "https://www.pexels.com/video/856056/",
   "cmd": ".cache/venv/bin/python tools/pexels.py cut 856056 2 6.39 work/L01-elevator/b08.mp4"
  },
- "b09.mp4": {
-  "licence": "Pexels",
-  "from": "9430414: microscope close-up",
-  "url": "https://www.pexels.com/video/9430414/",
-  "cmd": ".cache/venv/bin/python tools/pexels.py cut 9430414 2 7.15 work/L01-elevator/b09.mp4"
- },
  "b11.mp4": {
   "licence": "Pexels",
   "from": "8852659: gloved hands setting a slide under a microscope",
@@ -475,7 +469,7 @@
  },
  "d_result.mp4": {
   "licence": "own work",
-  "from": "own drawing on a real photo of the Moon (c07.mp4, Pexels 5509496): result for the Moon",
+  "from": "own drawing on two real photos, the Earth (GSFC_20171208_Archive_e002012, NASA/NOAA) and the Moon (c07.mp4, Pexels 5509496): the same bag of sugar on the same steel cable, 100,000 Suns against 8 tonnes",
   "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002012",
   "cmd": "(in work/L01-elevator) draw.py result 6.4"
  },
@@ -502,12 +496,6 @@
   "from": "pexels photo 9099796: body armour vest; the brand patch covered by a plain one, numbers removed (vest.py)",
   "url": "https://www.pexels.com/photo/9099796/",
   "cmd": "curl -L -A Mozilla/5.0 -o work/L01-elevator/px9099796.jpg https://images.pexels.com/photos/9099796/pexels-photo-9099796.jpeg; (in work/L01-elevator) vest.py"
- },
- "px15937623.jpg": {
-  "licence": "Pexels",
-  "from": "pexels photo 15937623: spools of golden thread",
-  "url": "https://www.pexels.com/photo/15937623/",
-  "cmd": "curl -L -A Mozilla/5.0 -o work/L01-elevator/px15937623.jpg https://images.pexels.com/photos/15937623/pexels-photo-15937623.jpeg"
  },
  "px4792290.jpg": {
   "licence": "Pexels",
@@ -545,17 +533,36 @@
   "url": "https://images.nasa.gov/details/NHQ202508030001",
   "cmd": ".cache/venv/bin/python tools/nasa.py get NHQ202508030001 work/L01-elevator; renamed p_meteor.jpg"
  },
+ "d_climb.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video",
+  "from": "ai_clips/cabin_2048.webp, a cabin on its cable above the clouds: the cabin cut out and moved up the cable, the place behind it filled from the same picture",
+  "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+  "cmd": "tools/matte.py work/L01-elevator/ai_clips/cabin_2048.webp work/L01-elevator/ai_clips/cabin_matte.png; (in work/L01-elevator) climb.py near 3.9"
+ },
+ "d_climbfar.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video",
+  "from": "the same cabin, small, in front of a real NASA photo: iss038e007550, the edge of the Earth over the sea (public domain)",
+  "url": "https://images.nasa.gov/details/iss038e007550",
+  "cmd": ".cache/venv/bin/python tools/nasa.py get iss038e007550 work/L01-elevator/nph; (in work/L01-elevator) climb.py far 3.3"
+ },
+ "f05.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20160519_SPB_m12262_Balloons: launch of a super pressure balloon in Wanaka, New Zealand, 17 May 2016; cropped, the caption of the film stays outside. Its load cords are PBO, sold as Zylon: ntrs.nasa.gov/citations/20070017848",
+  "url": "https://images.nasa.gov/details/GSFC_20160519_SPB_m12262_Balloons",
+  "cmd": ".cache/venv/bin/python tools/nasa.py cut GSFC_20160519_SPB_m12262_Balloons 3.55 4.2 work/L01-elevator/raw.mp4; ffmpeg -i raw.mp4 -vf crop=2540:1430:874:490,scale=1920:1080 work/L01-elevator/f05.mp4"
+ },
+ "cnt.jpg": {
+  "licence": "CC BY 3.0",
+  "credit": "CSIRO ScienceImage 1074, \"Carbon nanotubes being spun to form a yarn\", CC BY 3.0",
+  "from": "Wikimedia Commons, CSIRO ScienceImage 1074: carbon nanotubes being spun to form a yarn, electron microscope, 2005; three black scan lines removed",
+  "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1074_Carbon_nanotubes_being_spun_to_form_a_yarn.jpg",
+  "cmd": "the 1920 pixel version of the page, columns 1277, 1437 and 1597 filled from both sides"
+ },
  "ph/platform.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
   "cmd": "tools/photo.py work/L01-elevator/photos.json work/L01-elevator/ph_orig, then tools/upscale.py",
   "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A large floating ocean platform in the tropical Pacific at dawn, a thin black ribbon rises from its centre straight up into the clouds, small ship beside it, aerial view",
   "seed": 23
- },
- "ph/climber.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "cmd": "tools/photo.py work/L01-elevator/photos.json work/L01-elevator/ph_orig, then tools/upscale.py",
-  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A round white elevator cabin the size of a small house gripping a flat black vertical ribbon high above the clouds, curved horizon of the Earth, dark blue sky, large windows",
-  "seed": 16
  },
  "ph/tower.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
