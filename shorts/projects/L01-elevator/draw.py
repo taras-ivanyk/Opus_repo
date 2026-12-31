@@ -7,7 +7,7 @@ YEL,ORA,RED,WHI,GRE,GRY=(64,214,255),(40,150,255),(64,86,255),(255,255,255),(130
 ez=lambda u:(lambda v:v*v*(3-2*v))(min(1.,max(0.,u)));yy,xx=np.mgrid[0:H,0:W].astype('f4');rn=np.random.default_rng(5);rg=np.random.default_rng(4)
 S0=[(rn.integers(-300,W+900),rn.integers(-300,H+300),rn.uniform(70,235)*rn.random()**1.6,rn.uniform(.6,1.4)) for _ in range(1300)]
 VIG=(1-.28*(((xx-W/2)/W)**2+((yy-H/2)/H)**2))[...,None];_f={}
-CUE=dict(wire=dict(snap=6.5),formula=dict(a=.1,b=.45,c=.8,d=1.3),list=dict(k=1.35,last=3.9),bars=dict(st=.3,zy=1.1,need=2.85,nt=6.4),bars2=dict(fall=.25),whole=dict(num=.6),flaws=dict(a=1.2),moon=dict(a=.6,b=2.2,c=4.6),result=dict(a=.1,b=1.6),ship=dict(sat=3.2,go=4.7))
+CUE=dict(wire=dict(snap=6.8),formula=dict(a=-.2,b=.45,c=.8,d=1.3),list=dict(k=1.2,last=4.15),bars=dict(st=.3,zy=1.1,need=3.0,nt=6.2),bars2=dict(fall=.55),whole=dict(num=.9),flaws=dict(a=1.5),moon=dict(a=.9,b=2.2,c=4.7),result=dict(a=.1,b=2.0),ship=dict(sat=3.3,go=4.9,hit=6.9))
 for a in sys.argv[3:]:
     if '=' in a:k,v=a.split('=');CUE[SC][k]=float(v)
 C=CUE.get(SC,{})
@@ -23,6 +23,12 @@ def text(f,s,x,y,size,col=WHI,a=1.,anchor='mm',w=800):
     m=_t[k];h,q=m.shape;x0=int(x-(q/2 if anchor=='mm' else 10 if anchor=='lm' else q-10));y0=int(y-h/2);a0,b0=max(0,x0),max(0,y0);a1,b1=min(W,x0+q),min(H,y0+h)
     if a1<=a0 or b1<=b0:return
     m=m[b0-y0:b1-y0,a0-x0:a1-x0,None]*a;r=f[b0:b1,a0:a1];r[:]=r*(1-m)+m*np.array(col,'f4')
+_b=None
+def band():                                                                 # a faint Milky Way behind the drawings that are only text, so that no frame is black
+    global _b
+    if _b is None:
+        r=np.random.default_rng(9);z=sum(cv2.resize(r.random((n*9//16+2,n)).astype('f4'),(W,H),interpolation=cv2.INTER_CUBIC)*.55**i for i,n in enumerate((6,12,24,48,96)));z=(z-z.min())/(z.max()-z.min());d=(yy-H*.62+(xx-W/2)*.32)/230;_b=(np.exp(-d*d)*(20+34*z))[...,None]*np.array([1.25,.95,.85],'f4')
+    return _b
 def sky(t,k=1.):
     f=np.zeros((H,W,3),'f4')
     for x,y,b,s in S0:cv2.circle(f,(int((x-t*14)*16),int(y*16)),int(s*16),(b*1.5*k,b*1.5*k,b*1.42*k),-1,cv2.LINE_AA,4)
@@ -84,33 +90,35 @@ def s_wire(t):
     if fall:text(f,'BREAKS UNDER ITS OWN WEIGHT',X+70,top+58,76,RED,A(t,a+.35),'lm')
     text(f,'MOUNT EVEREST',1380,G-8.85*px-46,56,WHI,A(t,.3));text(f,'STEEL WIRE',X+60,top+150,64,WHI,A(t,.3)*(1-A(t,a,.1)),'lm');text(f,'TRUE HEIGHTS',1770,60,48,GRY,A(t,.3));return f
 def s_formula(t):
-    f=sky(t,.6);R=[('STEEL WIRE','5 GPa   ·   7,900 kg/m³',C['a']),('HEIGHT OF THE SATELLITE','35,786 km',C['b']),('WEIGHT AT THE BOTTOM','1 kg',C['c'])]
+    f=sky(t,.6)+band();R=[('STEEL WIRE','5 GPa   ·   7,900 kg/m³',C['a']),('HEIGHT OF THE SATELLITE','35,786 km',C['b']),('WEIGHT AT THE BOTTOM','1 kg',C['c'])]
     for i,(l,v,a) in enumerate(R):text(f,l,900,200+i*130,66,GRY,A(t,a),'rm',600);text(f,v,960,200+i*130,88,YEL,A(t,a),'lm')
-    q=A(t,C['d'],.4);y=790;text(f,'CABLE AREA  =',560,y,80,WHI,q,'rm',600);text(f,'AREA AT THE BOTTOM  ×  e',600,y,80,WHI,q,'lm',600);text(f,'DENSITY × LIFTING ENERGY / STRENGTH',1262,y-62,48,YEL,q,'lm',600)
-    if q>0:cv2.line(f,(330,655),(int(330+1300*q),655),(70.,66.,62.),2,cv2.LINE_AA)
+    q=A(t,C['d'],.4);y=790;a_,b_='CABLE AREA  =  AREA AT THE BOTTOM  ×  e','DENSITY × LIFTING ENERGY / STRENGTH';la,lb=font(68,600).getlength(a_),font(50,600).getlength(b_);x=960-(la+lb+8)/2;text(f,a_,x,y,68,WHI,q,'lm',600);text(f,b_,x+la+8,y-46,50,YEL,q,'lm',600)
+    if q>0:cv2.line(f,(330,625),(int(330+1300*q),625),(70.,66.,62.),2,cv2.LINE_AA)
     return f
 def rows(f,R,x0,x1,y,dy,s=104,t=0):
     for i,(l,v,c,a) in enumerate(R):
         q=A(t,a);text(f,l,x0,y+i*dy,s-14,WHI,q,'lm',600);text(f,v,x1,y+i*dy,s+8,c,q,'rm')
         if i:cv2.line(f,(x0,int(y+i*dy-dy/2)),(int(x0+(x1-x0)*A(t,a-.05,.4)),int(y+i*dy-dy/2)),(70.,66.,62.),2,cv2.LINE_AA)
 def s_list(t):
-    f=sky(t,.6);text(f,'CABLE TO HOLD 1 kg',960,150,72,GRY,A(t,0));k=C['k'];rows(f,[('STEEL','100,000 SUNS',RED,.15),('KEVLAR','13,000,000 tonnes',RED,.55),('ZYLON','18,000 tonnes',ORA,.95),('ONE MORE','8 kg',GRE,C['last'])],330,1590,330,165,112,t)
+    f=sky(t,.6)+band();text(f,'CABLE TO HOLD 1 kg',960,150,72,GRY,A(t,0));k=C['k'];rows(f,[('STEEL','100,000 SUNS',RED,.15),('KEVLAR','13,000,000 tonnes',RED,.55),('ZYLON','18,000 tonnes',ORA,.95),('ONE MORE','8 kg',GRE,C['last'])],330,1590,330,165,112,t)
     q=A(t,k)*(1-A(t,C['last'],.1));text(f,'ONE MORE',330,825,98,WHI,q,'lm',600);text(f,'?',1590,825,120,GRE,q*(.65+.35*math.sin(t*7)),'rm');return f
-def bars(f,B,need,t,na):
+def bars(f,B,need,t,na,inside=False):
     x0,x1=560,1640;K=(x1-x0)/100.;y=290
     for i,(l,v,c,a,ghost,lab) in enumerate(B):
         yc=y+i*205;q=A(t,a,.6);text(f,l,x0-40,yc,72,WHI,A(t,a),'rm',600);w=int(x0+v*K*q)
         if ghost:
             if q>0:cv2.rectangle(f,(x0,yc-46),(max(x0+4,w),yc+46),tuple(c_*.22 for c_ in c),-1);[dash(f,p,r,c,4,18,12) for p,r in(((x0,yc-46),(w,yc-46)),((x0,yc+46),(w,yc+46)),((w,yc-46),(w,yc+46))) if w>x0+30]
         elif q>0:cv2.rectangle(f,(x0,yc-46),(max(x0+4,w),yc+46),tuple(map(float,c)),-1)
-        text(f,lab,w+28,yc,96,c,A(t,a+.2),'lm')
+        if inside and i==2:text(f,lab,w-22,yc,88,(20.,20.,24.),1,'rm')
+        else:text(f,lab,w+28,yc,96,c,A(t,a+.2),'lm')
     cv2.line(f,(x0,190),(x0,800),(120.,116.,110.),3,cv2.LINE_AA);X=int(x0+need*K);q=A(t,na,.5)
-    if q>0:dash(f,(X,195),(X,800),YEL,7,30,16,q);text(f,'NEEDED: ABOUT 50',X,855,84,YEL,q)
+    if q>0:dash(f,(X,195),(X,800),YEL,7,30,16,q);text(f,'NEEDED: AT LEAST 50',X,855,84,YEL,q)
 def s_bars(t):
-    f=sky(t,.6);text(f,'PULLING STRENGTH, IN GIGAPASCALS',960,95,60,GRY,A(t,0));bars(f,[('STEEL',5,WHI,C['st'],0,'5'),('ZYLON',5.8,ORA,C['zy'],0,'5.8'),('NANOTUBE',100,GRE,C['nt'],1,'100')],50,t,C['need']);text(f,'ON PAPER',520,290+410+62,50,GRE,A(t,C['nt']),'rm',600);return f
+    f=sky(t,.6)+band();text(f,'PULLING STRENGTH, IN GIGAPASCALS',960,95,60,GRY,A(t,0));bars(f,[('STEEL',5,WHI,C['st'],0,'5'),('ZYLON',5.8,ORA,C['zy'],0,'5.8'),('NANOTUBE',100,GRE,C['nt'],1,'100')],50,t,C['need']);text(f,'ON PAPER',520,290+410+62,50,GRE,A(t,C['nt']),'rm',600);return f
 def s_bars2(t):
-    f=sky(t,.6);text(f,'PULLING STRENGTH, IN GIGAPASCALS',960,95,60,GRY);u=ez((t-C['fall'])/.55);v=100-60*u;c=tuple(GRE[i]*(1-u)+RED[i]*u for i in range(3))
-    bars(f,[('STEEL',5,WHI,-9,0,'5'),('ZYLON',5.8,ORA,-9,0,'5.8'),('NANOTUBE',v,c,-9,u==0,str(int(round(v))))],50,t,-9)
+    f=sky(t,.6)+band();text(f,'PULLING STRENGTH, IN GIGAPASCALS',960,95,60,GRY);u=ez((t-C['fall'])/.55);v=100-60*u;c=tuple(GRE[i]*(1-u)+RED[i]*u for i in range(3))
+    bars(f,[('STEEL',5,WHI,-9,0,'5'),('ZYLON',5.8,ORA,-9,0,'5.8'),('NANOTUBE',v,c,-9,u==0,str(int(round(v))))],50,t,-9,u>0)
+    text(f,'60 % WEAKER',1385,700,84,RED,A(t,C['fall']+.4))
     x=int(560+1000*1.08)
     if u>0:[dash(f,p,r,(90,150,96),4,18,12) for p,r in(((560+int(v*10.8),700-46),(x,654)),((560+int(v*10.8),746),(x,746)),((x,654),(x,746)))]
     text(f,'ONE WRONG ATOM' if u>0 else 'ON PAPER',520,762,50,c,1,'rm',600);return f
@@ -146,19 +154,22 @@ def s_layer(t):
 def s_ship(t):
     """The ship pulls the lower end aside, the bend runs up the cable, the satellite passes where the cable was.  Not to scale"""
     G=900.;f=sky(t*.4,.9);h=G-yy;f+=(np.exp(-np.clip(h,0,None)/170)*(h>0))[...,None]*np.array([120,70,28],'f4');m=(h<=0)[...,None];w=np.sin(xx*.012+t*1.1+yy*.05)*np.sin(xx*.031-t*.8+yy*.11);f=f*(1-m)+m*(np.array([92,62,30],'f4')*(1-.45*np.clip(-h/180,0,1))[...,None]+(np.clip(w,0,1)**3*26)[...,None])
-    near=[];g=C['go'];X0=1160.;sh=lambda q:-430*ez((q-g)/3.);v=620.;Yg=G-120
+    g=C['go'];X0=1160.;sh=lambda q:-450*ez((q-g)/2.5);v=620.;Yg=G-120
     P=[(X0+sh(t-(Yg-y)/v*.95),y) for y in np.linspace(Yg,-20,90)];xs=X0+sh(t);old=A(t,g+.5,.6)
     if old>0:
         for y in range(-10,int(Yg),44):cv2.line(f,(int(X0),y),(int(X0),y+22),(110.*old+20,106.*old+20,100.*old+20),3,cv2.LINE_AA)
-    poly(f,P,w=6,glow=1.6);s=C['sat'];q=(t-s)/3.9
-    if 0<q<1.15:e=q**3.2;near.append((X0+640*e,330-420*e,.55+3.4*q**2.6))
-    if near:x,y,k=near[0];sat(f,x,y,.84,-.55,k*A(t,C['sat']+.01,.3)+.05)
+    poly(f,P,w=6,glow=1.6);s=C['sat'];p=C['hit']                                               # on a collision course the bearing stays the same and only the size grows
+    if s<t<p:q=(t-s)/(p-s);k=.35+1.1*q**3;dot(f,X0,330,7*k,ORA);cv2.circle(f,(int(X0),330),int(6*k*16)//16+1,tuple(map(float,(120,200,255))),-1,cv2.LINE_AA)
+    elif t>=p:u=t-p;sat(f,X0+1500*u**1.15,330-760*u**1.15,.89,-.45,1.45+5*u)
+    ri=A(t,s-.1,.3)*(1-A(t,p+.05,.3))
+    if ri>0:
+        rr=int(46+7*math.sin(t*9));l=np.zeros((H,W),'f4');cv2.circle(l,(int(X0),330),rr,1.,6,cv2.LINE_AA);f[:]=f*(1-l[...,None]*ri)+l[...,None]*ri*np.array(ORA,'f4');text(f,'SATELLITE COMING',X0+85,330,76,ORA,ri,'lm')
     x=xs;hull=np.array([(-230,0),(210,0),(262,-62),(120,-62),(120,-50),(-236,-50)])+[x,G+16];cv2.fillPoly(f,[np.int32(hull*16)],(70.,60.,150.),cv2.LINE_AA,4);cv2.rectangle(f,(int(x-205),int(G-126)),(int(x-105),int(G-34)),(228.,230.,232.),-1);cv2.rectangle(f,(int(x-190),int(G-158)),(int(x-125),int(G-126)),(205.,208.,212.),-1)
     for i in range(4):cv2.rectangle(f,(int(x-197+i*23),int(G-112)),(int(x-183+i*23),int(G-98)),(70.,56.,40.),-1)
     cv2.rectangle(f,(int(x-34),int(G-62)),(int(x+34),int(G-34)),(180.,184.,190.),-1);cv2.fillPoly(f,[np.int32((np.array([(-26,-62),(26,-62),(5,-122),(-5,-122)])+[x,G])*16)],(200.,204.,210.),cv2.LINE_AA,4)
     text(f,'NOT TO SCALE',1770,60,48,GRY,A(t,.3));return f
 def s_moon(t):
-    px=1650/384400.;Xe,Y=130.,560.;Xm=Xe+384400*px;De,Dm=12742*px,3474.8*px;f=sky(t);earth(f,Xe,Y,De,.8);moon(f,Xm,Y,Dm);e=Xe+42164*px;b=C['b'];u=ez((t-b)/(max(.6,C['c']-b-.2)));x1=Xm-Dm/2
+    px=1650/384400.;Xe,Y=130.,560.;Xm=Xe+384400*px;De,Dm=12742*px,3474.8*px;f=sky(t)+band();earth(f,Xe,Y,De,.8);moon(f,Xm,Y,Dm);e=Xe+42164*px;b=C['b'];u=ez((t-b)/(max(.6,C['c']-b-.2)));x1=Xm-Dm/2
     if t>b:poly(f,[(x1-(x1-e)*u,Y),(x1,Y)],w=4);dot(f,x1-(x1-e)*u,Y,7,(255,255,255))
     text(f,'EARTH',Xe,Y+80,64,WHI,A(t,.1));text(f,'MOON',Xm,Y+80,64,WHI,A(t,.1));q=A(t,C['a']);text(f,'FIXED TO THE MOON',1880,Y-150,76,YEL,q,'rm')
     if q>0:poly(f,[(Xm,Y-105),(Xm,Y-105+82*q)],YEL,5,0);cv2.fillPoly(f,[np.int32([(Xm-15,Y-42),(Xm+15,Y-42),(Xm,Y-16)])],tuple(map(float,YEL)),cv2.LINE_AA) if q>.95 else None
@@ -167,8 +178,8 @@ def s_moon(t):
         poly(f,[(e,Y+190),(e,Y+190-165*q)],ORA,5,0);cv2.fillPoly(f,[np.int32([(e-15,Y+42),(e+15,Y+42),(e,Y+16)])],tuple(map(float,ORA)),cv2.LINE_AA);text(f,'A ROCKET REACHES THIS END',e-20,Y+240,80,ORA,q,'lm')
     text(f,'TRUE SCALE',960,Y+400,56,WHI,A(t,.3));return f
 def s_result(t):
-    f=sky(t,.7);X=330;moon(f,X,540,470);text(f,'STEEL CABLE FOR 1 kg, ON THE MOON',1190,330,76,WHI,A(t,C['a']),w=600);q=A(t,C['b']);text(f,'8 tonnes',1190,520,250,GRE,q);text(f,'ON EARTH: 100,000 SUNS',1190,730,76,RED,A(t,C['a']+.4));return f
-def s_stars(t):return sky(t,1.)
+    f=sky(t,.7);X=250;moon(f,X,860,980);text(f,'STEEL CABLE FOR 1 kg, ON THE MOON',1290,330,76,WHI,A(t,C['a']),w=600);q=A(t,C['b']);text(f,'8 tonnes',1290,520,250,GRE,q);text(f,'ON EARTH: 100,000 SUNS',1290,730,76,RED,A(t,C['a']+.4));return f
+def s_stars(t):return sky(t,1.)+band()
 SCN={'flaws':lambda t:s_whole(t,True)};fn=SCN.get(SC) or globals()['s_'+SC]
 def frame(t):return np.clip(fn(t)*VIG+4+rg.normal(0,3.4,(H//2,W//2)).repeat(2,0).repeat(2,1)[...,None],0,255).astype('u1')
 T=[a for a in sys.argv[3:] if '=' not in a]

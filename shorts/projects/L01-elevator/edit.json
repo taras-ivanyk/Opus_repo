@@ -1,0 +1,1694 @@
+{
+ "shots": [
+  {
+   "src": "nph/9605284_orig.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "py": [
+    0.82,
+    0.4
+   ],
+   "sound_db": null,
+   "from": 0.0,
+   "to": 2.5
+  },
+  {
+   "src": "a02.jpg",
+   "in": 0,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "sound_db": null,
+   "from": 2.5,
+   "to": 6.0
+  },
+  {
+   "src": "a03.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 6.0,
+   "to": 10.791666666666666
+  },
+  {
+   "src": "a04.jpg",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sound_db": null,
+   "from": 10.791666666666666,
+   "to": 15.333333333333334
+  },
+  {
+   "src": "a05.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 15.333333333333334,
+   "to": 20.458333333333332
+  },
+  {
+   "src": "ph/platform.png",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "sound_db": null,
+   "from": 20.458333333333332,
+   "to": 25.583333333333332
+  },
+  {
+   "src": "a06.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 25.583333333333332,
+   "to": 29.583333333333332
+  },
+  {
+   "src": "ph/climber.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 29.583333333333332,
+   "to": 33.416666666666664
+  },
+  {
+   "src": "ph/cableup.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 33.416666666666664,
+   "to": 36.125
+  },
+  {
+   "src": "a07.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 36.125,
+   "to": 39.625
+  },
+  {
+   "src": "a04.jpg",
+   "in": 0,
+   "zoom": [
+    1.75,
+    1.9
+   ],
+   "px": 0.72,
+   "py": 0.78,
+   "sound_db": null,
+   "from": 39.625,
+   "to": 41.458333333333336
+  },
+  {
+   "src": "e05b.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 41.458333333333336,
+   "to": 46.708333333333336
+  },
+  {
+   "src": "a08.mp4",
+   "in": 0.2,
+   "zoom": 1.22,
+   "py": 0.15,
+   "sound_db": null,
+   "from": 46.708333333333336,
+   "to": 50.916666666666664
+  },
+  {
+   "src": "ph/desk1895.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 50.916666666666664,
+   "to": 54.5
+  },
+  {
+   "src": "a09.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 54.5,
+   "to": 56.791666666666664
+  },
+  {
+   "src": "ph/tower.png",
+   "in": 0,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "sound_db": null,
+   "from": 56.791666666666664,
+   "to": 58.958333333333336
+  },
+  {
+   "src": "a10.mp4",
+   "in": 0.2,
+   "zoom": [
+    1.05,
+    1.08
+   ],
+   "sound_db": null,
+   "from": 58.958333333333336,
+   "to": 61.5
+  },
+  {
+   "src": "a12.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 61.5,
+   "to": 65.83333333333333
+  },
+  {
+   "src": "a13.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 65.83333333333333,
+   "to": 67.70833333333333
+  },
+  {
+   "src": "a14c.mp4",
+   "in": 0.1,
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "sound_db": null,
+   "from": 67.70833333333333,
+   "to": 73.5
+  },
+  {
+   "src": "c08c.mp4",
+   "in": 2.1,
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "sound_db": null,
+   "from": 73.5,
+   "to": 76.58333333333333
+  },
+  {
+   "src": "c05.mp4",
+   "in": 0,
+   "speed": 0.9,
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "sound_db": null,
+   "from": 76.58333333333333,
+   "to": 81.91666666666667
+  },
+  {
+   "src": "d_reach.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 81.91666666666667,
+   "to": 86.54166666666667
+  },
+  {
+   "src": "a17.mp4",
+   "in": 1,
+   "sound_db": null,
+   "from": 86.54166666666667,
+   "to": 88.83333333333333
+  },
+  {
+   "src": "ph/roofdish.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 88.83333333333333,
+   "to": 92.41666666666667
+  },
+  {
+   "src": "d_both.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 92.41666666666667,
+   "to": 99.08333333333333
+  },
+  {
+   "src": "d_both.mp4",
+   "in": 5.8,
+   "sound_db": null,
+   "from": 99.08333333333333,
+   "to": 101.20833333333333
+  },
+  {
+   "src": "a21.mp4",
+   "in": 0.6,
+   "sound_db": null,
+   "from": 101.20833333333333,
+   "to": 103.29166666666667
+  },
+  {
+   "src": "d_both.mp4",
+   "in": 10.9,
+   "sound_db": null,
+   "from": 103.29166666666667,
+   "to": 105.45833333333333
+  },
+  {
+   "src": "ph/nightcable.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 105.45833333333333,
+   "to": 108.95833333333333
+  },
+  {
+   "src": "a22.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 108.95833333333333,
+   "to": 112.95833333333333
+  },
+  {
+   "src": "a23.mp4",
+   "in": 0.2,
+   "zoom": 1.3,
+   "py": 0.0,
+   "sound_db": null,
+   "from": 112.95833333333333,
+   "to": 116.33333333333333
+  },
+  {
+   "src": "a24.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 116.33333333333333,
+   "to": 119.625
+  },
+  {
+   "src": "d_wire.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 119.625,
+   "to": 130.58333333333334
+  },
+  {
+   "src": "d_reach.mp4",
+   "in": 4,
+   "sound_db": null,
+   "from": 130.58333333333334,
+   "to": 132.70833333333334
+  },
+  {
+   "src": "d_taper.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 132.70833333333334,
+   "to": 140.20833333333334
+  },
+  {
+   "src": "d_formula.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 140.20833333333334,
+   "to": 143.29166666666666
+  },
+  {
+   "src": "ph/sugarcable1.png",
+   "in": 0,
+   "zoom": [
+    1.5,
+    1.62
+   ],
+   "px": 0.5,
+   "py": [
+    1.0,
+    0.05
+   ],
+   "sound_db": null,
+   "from": 143.29166666666666,
+   "to": 150.45833333333334
+  },
+  {
+   "src": "b05.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 150.45833333333334,
+   "to": 153.29166666666666
+  },
+  {
+   "src": "b06.mp4",
+   "in": 0.2,
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "sound_db": null,
+   "from": 153.29166666666666,
+   "to": 159.20833333333334
+  },
+  {
+   "src": "ph/kevlar.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 159.20833333333334,
+   "to": 163.70833333333334
+  },
+  {
+   "src": "b07c.mp4",
+   "in": 0,
+   "speed": 0.6,
+   "zoom": 1.65,
+   "px": 0.42,
+   "py": 0.8,
+   "sound_db": null,
+   "from": 163.70833333333334,
+   "to": 168.5
+  },
+  {
+   "src": "ph/zylon.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 168.5,
+   "to": 172.41666666666666
+  },
+  {
+   "src": "b08.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 172.41666666666666,
+   "to": 177.29166666666666
+  },
+  {
+   "src": "ph/sugarcable1.png",
+   "in": 0,
+   "zoom": [
+    2.1,
+    2.3
+   ],
+   "px": 0.5,
+   "py": 0.95,
+   "sound_db": null,
+   "from": 177.29166666666666,
+   "to": 181.16666666666666
+  },
+  {
+   "src": "d_list.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 181.16666666666666,
+   "to": 186.83333333333334
+  },
+  {
+   "src": "d_tube.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 186.83333333333334,
+   "to": 192.875
+  },
+  {
+   "src": "ph/pianowire.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 192.875,
+   "to": 198.66666666666666
+  },
+  {
+   "src": "ph/lab.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 198.66666666666666,
+   "to": 204.29166666666666
+  },
+  {
+   "src": "a30.jpg",
+   "in": 0,
+   "zoom": [
+    1.15,
+    1.2
+   ],
+   "px": 0.18,
+   "py": [
+    0.05,
+    1.0
+   ],
+   "sound_db": null,
+   "from": 204.29166666666666,
+   "to": 210.33333333333334
+  },
+  {
+   "src": "ph/ribbon.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 210.33333333333334,
+   "to": 214.54166666666666
+  },
+  {
+   "src": "d_whole.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 214.54166666666666,
+   "to": 217.25
+  },
+  {
+   "src": "d_bars.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 217.25,
+   "to": 226.95833333333334
+  },
+  {
+   "src": "b17.mp4",
+   "in": 0,
+   "speed": 0.9,
+   "sound_db": null,
+   "from": 226.95833333333334,
+   "to": 233.375
+  },
+  {
+   "src": "b11.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 233.375,
+   "to": 235.625
+  },
+  {
+   "src": "b19.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 235.625,
+   "to": 239.75
+  },
+  {
+   "src": "d_flaw.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 239.75,
+   "to": 244.375
+  },
+  {
+   "src": "d_bars2.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 244.375,
+   "to": 246.83333333333334
+  },
+  {
+   "src": "b21.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 246.83333333333334,
+   "to": 251.5
+  },
+  {
+   "src": "b14.mp4",
+   "in": 0,
+   "speed": 0.9,
+   "sound_db": null,
+   "from": 251.5,
+   "to": 255.41666666666666
+  },
+  {
+   "src": "d_flaws.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 255.41666666666666,
+   "to": 259.5416666666667
+  },
+  {
+   "src": "ph/hangdusk.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 259.5416666666667,
+   "to": 264.0416666666667
+  },
+  {
+   "src": "ph/climber.png",
+   "in": 0,
+   "zoom": [
+    1.5,
+    1.62
+   ],
+   "py": 0.35,
+   "sound_db": null,
+   "from": 264.0416666666667,
+   "to": 265.6666666666667
+  },
+  {
+   "src": "b23.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 265.6666666666667,
+   "to": 271.5833333333333
+  },
+  {
+   "src": "b24c.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 271.5833333333333,
+   "to": 277.9166666666667
+  },
+  {
+   "src": "b25.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 277.9166666666667,
+   "to": 281.5416666666667
+  },
+  {
+   "src": "b26.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 281.5416666666667,
+   "to": 285.125
+  },
+  {
+   "src": "d_robot.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 285.125,
+   "to": 288.625
+  },
+  {
+   "src": "b27.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 288.625,
+   "to": 291.0833333333333
+  },
+  {
+   "src": "b28.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 291.0833333333333,
+   "to": 294.9166666666667
+  },
+  {
+   "src": "ph/shaft.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 294.9166666666667,
+   "to": 297.4583333333333
+  },
+  {
+   "src": "c14.mp4",
+   "in": 0.2,
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "sound_db": null,
+   "from": 297.4583333333333,
+   "to": 299.7916666666667
+  },
+  {
+   "src": "e03.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 299.7916666666667,
+   "to": 302.7083333333333
+  },
+  {
+   "src": "ph/cabin.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 302.7083333333333,
+   "to": 306.5
+  },
+  {
+   "src": "c02.mp4",
+   "in": 0.1,
+   "sound_db": null,
+   "from": 306.5,
+   "to": 313.0416666666667
+  },
+  {
+   "src": "e02.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 313.0416666666667,
+   "to": 318.2916666666667
+  },
+  {
+   "src": "c03.mp4",
+   "in": 0.1,
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "sound_db": null,
+   "from": 318.2916666666667,
+   "to": 321.9166666666667
+  },
+  {
+   "src": "p_iss.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 321.9166666666667,
+   "to": 326.9583333333333
+  },
+  {
+   "src": "p_floating.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "py": 0.55,
+   "sound_db": null,
+   "from": 326.9583333333333,
+   "to": 330.5
+  },
+  {
+   "src": "ph/cabinfloor.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 330.5,
+   "to": 336.25
+  },
+  {
+   "src": "c04.mp4",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "sound_db": null,
+   "from": 336.25,
+   "to": 341.4583333333333
+  },
+  {
+   "src": "ph/climber.png",
+   "in": 0,
+   "zoom": [
+    1.3,
+    1.2
+   ],
+   "py": 0.2,
+   "sound_db": null,
+   "from": 341.4583333333333,
+   "to": 343.6666666666667
+  },
+  {
+   "src": "ph/cabin.png",
+   "in": 0,
+   "zoom": [
+    1.3,
+    1.9
+   ],
+   "px": 0.5,
+   "py": 0.6,
+   "sound_db": null,
+   "from": 343.6666666666667,
+   "to": 346.6666666666667
+  },
+  {
+   "src": "d_mug.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 346.6666666666667,
+   "to": 349.0416666666667
+  },
+  {
+   "src": "d_mark.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 349.0416666666667,
+   "to": 355.4166666666667
+  },
+  {
+   "src": "ph/lookdown.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 355.4166666666667,
+   "to": 360.2916666666667
+  },
+  {
+   "src": "d_layer.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 360.2916666666667,
+   "to": 368.0416666666667
+  },
+  {
+   "src": "c09.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 368.0416666666667,
+   "to": 371.0833333333333
+  },
+  {
+   "src": "c10.mp4",
+   "in": 0.35,
+   "sound_db": null,
+   "from": 371.0833333333333,
+   "to": 373.6666666666667
+  },
+  {
+   "src": "ph/storm.png",
+   "in": 0,
+   "zoom": [
+    1.45,
+    1.55
+   ],
+   "py": 0.12,
+   "sound_db": null,
+   "from": 373.6666666666667,
+   "to": 375.7916666666667
+  },
+  {
+   "src": "d_ship.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 375.7916666666667,
+   "to": 383.5416666666667
+  },
+  {
+   "src": "ph/holes.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 383.5416666666667,
+   "to": 388.0416666666667
+  },
+  {
+   "src": "ph/thumb1.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 388.0416666666667,
+   "to": 389.5833333333333
+  },
+  {
+   "src": "d_wrap.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 389.5833333333333,
+   "to": 395.7916666666667
+  },
+  {
+   "src": "d_cut.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 395.7916666666667,
+   "to": 399.9166666666667
+  },
+  {
+   "src": "ph/fallsea.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 399.9166666666667,
+   "to": 401.9166666666667
+  },
+  {
+   "src": "ph/burn.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 401.9166666666667,
+   "to": 404.125
+  },
+  {
+   "src": "ph/twosheets1.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "sound_db": null,
+   "from": 404.125,
+   "to": 408.0416666666667
+  },
+  {
+   "src": "p_globe.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "py": 0.45,
+   "sound_db": null,
+   "from": 408.0416666666667,
+   "to": 410.9166666666667
+  },
+  {
+   "src": "e04.mp4",
+   "in": 1.5,
+   "sound_db": null,
+   "from": 410.9166666666667,
+   "to": 413.3333333333333
+  },
+  {
+   "src": "p_earthfar.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "py": 0.1,
+   "sound_db": null,
+   "from": 413.3333333333333,
+   "to": 415.125
+  },
+  {
+   "src": "c18.mp4",
+   "in": 0.2,
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "sound_db": null,
+   "from": 415.125,
+   "to": 417.875
+  },
+  {
+   "src": "c07.mp4",
+   "in": 0.2,
+   "sound_db": null,
+   "from": 417.875,
+   "to": 423.0833333333333
+  },
+  {
+   "src": "d_moon.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 423.0833333333333,
+   "to": 428.9166666666667
+  },
+  {
+   "src": "p_moonjump.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 428.9166666666667,
+   "to": 434.0416666666667
+  },
+  {
+   "src": "ph/sugarcable2.png",
+   "in": 0,
+   "zoom": [
+    1.7,
+    1.55
+   ],
+   "px": 0.5,
+   "py": 0.9,
+   "sound_db": null,
+   "from": 434.0416666666667,
+   "to": 437.0416666666667
+  },
+  {
+   "src": "d_result.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 437.0416666666667,
+   "to": 440.0833333333333
+  },
+  {
+   "src": "c19.mp4",
+   "in": 0,
+   "speed": 0.93,
+   "sound_db": null,
+   "from": 440.0833333333333,
+   "to": 444.5833333333333
+  },
+  {
+   "src": "ph/veranda.png",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 444.5833333333333,
+   "to": 449.125
+  },
+  {
+   "src": "d_stars.mp4",
+   "in": 0,
+   "sound_db": null,
+   "from": 449.125,
+   "to": 453.9583333333333
+  },
+  {
+   "src": "p_earthmoon.jpg",
+   "in": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "sound_db": null,
+   "from": 453.9583333333333,
+   "to": 463.0416666666667
+  }
+ ],
+ "hud": [
+  {
+   "type": "tag",
+   "l1": "SPACE SHUTTLE COLUMBIA, FEBRUARY 1996",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "from": 0.5,
+   "to": 2.5
+  },
+  {
+   "type": "tag",
+   "l1": "THE BURNED END",
+   "x": 1510,
+   "at": 766,
+   "s1": 72,
+   "color": "red",
+   "point": [
+    1165,
+    766
+   ],
+   "from": 11.625,
+   "to": 14.825
+  },
+  {
+   "type": "tag",
+   "l1": "19.7 km OF CABLE, LOST",
+   "x": 960,
+   "at": 860,
+   "s1": 110,
+   "color": "yellow",
+   "from": 16.333333333333332,
+   "to": 19.933333333333334
+  },
+  {
+   "type": "tag",
+   "l1": "REAL PHOTO, 1996",
+   "x": 960,
+   "at": 970,
+   "s1": 62,
+   "color": "white",
+   "from": 16.333333333333332,
+   "to": 19.933333333333334
+  },
+  {
+   "type": "stat",
+   "l1": "SPACE ELEVATOR CABLE",
+   "l2": "100,000 km",
+   "color": "yellow",
+   "from": 27.625,
+   "to": 29.625
+  },
+  {
+   "type": "tag",
+   "l1": "THE CABLE:",
+   "x": 240,
+   "at": 400,
+   "s1": 72,
+   "color": "white",
+   "from": 44.375,
+   "to": 46.275
+  },
+  {
+   "type": "tag",
+   "l1": "HEAVIER",
+   "x": 240,
+   "at": 515,
+   "s1": 124,
+   "color": "red",
+   "from": 44.375,
+   "to": 46.275
+  },
+  {
+   "type": "tag",
+   "l1": "THAN THIS",
+   "x": 240,
+   "at": 640,
+   "s1": 104,
+   "color": "red",
+   "from": 45.25,
+   "to": 46.25
+  },
+  {
+   "type": "tag",
+   "l1": "KONSTANTIN TSIOLKOVSKY, 1895",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "from": 52.291666666666664,
+   "to": 54.49166666666667
+  },
+  {
+   "type": "tag",
+   "l1": "YURI ARTSUTANOV, LENINGRAD, 1960",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "from": 63.041666666666664,
+   "to": 65.74166666666666
+  },
+  {
+   "type": "tag",
+   "l1": "TWO SMALL SATELLITES, JUST RELEASED",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "from": 73.79166666666667,
+   "to": 75.69166666666668
+  },
+  {
+   "type": "stat",
+   "l1": "SPACE STATION, ONE LAP",
+   "l2": "90 MINUTES",
+   "color": "yellow",
+   "from": 77.83333333333333,
+   "to": 80.43333333333332
+  },
+  {
+   "type": "tag",
+   "l1": "35,786 km",
+   "x": 820,
+   "at": 450,
+   "s1": 110,
+   "color": "yellow",
+   "from": 82.66666666666667,
+   "to": 86.46666666666667
+  },
+  {
+   "type": "tag",
+   "l1": "TRUE SCALE",
+   "x": 820,
+   "at": 660,
+   "s1": 62,
+   "color": "white",
+   "from": 82.66666666666667,
+   "to": 86.46666666666667
+  },
+  {
+   "type": "tag",
+   "l1": "THE DISH NEVER HAS TO MOVE",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "from": 90.45833333333333,
+   "to": 92.25833333333333
+  },
+  {
+   "type": "tag",
+   "l1": "DOWN: 36,000 km",
+   "x": 820,
+   "at": 450,
+   "s1": 80,
+   "color": "yellow",
+   "from": 93.04166666666667,
+   "to": 98.84166666666667
+  },
+  {
+   "type": "tag",
+   "l1": "OUT: 64,000 km",
+   "x": 1580,
+   "at": 450,
+   "s1": 80,
+   "color": "blue",
+   "from": 96.20833333333333,
+   "to": 98.80833333333332
+  },
+  {
+   "type": "tag",
+   "l1": "WANTS TO FALL",
+   "x": 820,
+   "at": 450,
+   "s1": 80,
+   "color": "red",
+   "from": 99.79166666666667,
+   "to": 101.19166666666668
+  },
+  {
+   "type": "tag",
+   "l1": "WANTS TO FLY OFF",
+   "x": 960,
+   "at": 960,
+   "s1": 80,
+   "color": "blue",
+   "from": 101.79166666666667,
+   "to": 103.29166666666667
+  },
+  {
+   "type": "stat",
+   "l1": "WE NEED",
+   "l2": "36,000 km",
+   "color": "yellow",
+   "from": 131.0,
+   "to": 132.5
+  },
+  {
+   "type": "tag",
+   "l1": "THICKER TOWARDS THE SATELLITE",
+   "x": 1240,
+   "at": 420,
+   "s1": 80,
+   "color": "yellow",
+   "from": 135.33333333333334,
+   "to": 139.63333333333335
+  },
+  {
+   "type": "tag",
+   "l1": "WIDTH EXAGGERATED",
+   "x": 1240,
+   "at": 720,
+   "s1": 56,
+   "color": "white",
+   "from": 135.33333333333334,
+   "to": 139.63333333333335
+  },
+  {
+   "type": "tag",
+   "l1": "SUGAR, 1 kg",
+   "x": 1430,
+   "at": 640,
+   "s1": 120,
+   "color": "yellow",
+   "from": 144.41666666666666,
+   "to": 147.11666666666665
+  },
+  {
+   "type": "stat",
+   "l1": "BEST STEEL ON SALE, FOR 1 kg",
+   "l2": "100,000 SUNS",
+   "color": "red",
+   "from": 154.83333333333334,
+   "to": 157.83333333333334
+  },
+  {
+   "type": "tag",
+   "l1": "KEVLAR CABLE FOR 1 kg",
+   "x": 1500,
+   "at": 720,
+   "s1": 62,
+   "color": "white",
+   "from": 164.70833333333334,
+   "to": 168.40833333333333
+  },
+  {
+   "type": "tag",
+   "l1": "13,000,000 tonnes",
+   "x": 1500,
+   "at": 835,
+   "s1": 104,
+   "color": "red",
+   "from": 164.70833333333334,
+   "to": 168.40833333333333
+  },
+  {
+   "type": "tag",
+   "l1": "= ABOUT 130 AIRCRAFT CARRIERS",
+   "x": 1500,
+   "at": 945,
+   "s1": 66,
+   "color": "yellow",
+   "from": 166.33333333333334,
+   "to": 168.43333333333334
+  },
+  {
+   "type": "tag",
+   "l1": "ZYLON CABLE FOR 1 kg",
+   "x": 1480,
+   "at": 220,
+   "s1": 66,
+   "color": "white",
+   "from": 173.54166666666666,
+   "to": 176.14166666666665
+  },
+  {
+   "type": "tag",
+   "l1": "18,000 tonnes",
+   "x": 1480,
+   "at": 340,
+   "s1": 130,
+   "color": "orange",
+   "from": 173.54166666666666,
+   "to": 176.14166666666665
+  },
+  {
+   "type": "tag",
+   "l1": "NO SAFETY MARGIN",
+   "x": 1500,
+   "at": 560,
+   "s1": 84,
+   "color": "red",
+   "from": 179.54166666666666,
+   "to": 181.14166666666665
+  },
+  {
+   "type": "tag",
+   "l1": "NANOTUBES: 20 TIMES STRONGER THAN THIS",
+   "x": 960,
+   "at": 170,
+   "s1": 84,
+   "color": "green",
+   "from": 193.91666666666666,
+   "to": 197.11666666666665
+  },
+  {
+   "type": "tag",
+   "l1": "AT 1/6 OF ITS WEIGHT",
+   "x": 960,
+   "at": 170,
+   "s1": 84,
+   "color": "green",
+   "from": 197.29166666666666,
+   "to": 198.64166666666665
+  },
+  {
+   "type": "tag",
+   "l1": "NASA CONCEPT ART, 2000",
+   "x": 400,
+   "at": 980,
+   "s1": 62,
+   "color": "white",
+   "from": 204.91666666666666,
+   "to": 209.41666666666666
+  },
+  {
+   "type": "stat",
+   "l1": "NASA TETHER CONTEST",
+   "l2": "NO WINNER",
+   "color": "red",
+   "from": 230.375,
+   "to": 232.775
+  },
+  {
+   "type": "stat",
+   "l1": "LONGEST NANOTUBES",
+   "l2": "UP TO 65 cm",
+   "color": "red",
+   "from": 249.58333333333334,
+   "to": 251.43333333333334
+  },
+  {
+   "type": "tag",
+   "l1": "NOVEMBER 2009 (STOCK FOOTAGE)",
+   "x": 520,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "from": 271.9166666666667,
+   "to": 275.1166666666667
+  },
+  {
+   "type": "tag",
+   "l1": "900 m OF CABLE",
+   "x": 700,
+   "at": 800,
+   "s1": 100,
+   "color": "yellow",
+   "from": 275.7916666666667,
+   "to": 277.69166666666666
+  },
+  {
+   "type": "stat",
+   "l1": "PRIZE",
+   "l2": "$900,000",
+   "color": "green",
+   "from": 288.875,
+   "to": 290.875
+  },
+  {
+   "type": "stat",
+   "l1": "ONE WAY",
+   "l2": "7.5 DAYS",
+   "color": "yellow",
+   "from": 308.125,
+   "to": 311.125
+  },
+  {
+   "type": "tag",
+   "l1": "OBAYASHI: THE BUILDERS OF THIS TOWER",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "from": 313.5416666666667,
+   "to": 317.7416666666667
+  },
+  {
+   "type": "stat",
+   "l1": "AFTER 2 HOURS",
+   "l2": "400 km UP",
+   "color": "yellow",
+   "from": 319.0416666666667,
+   "to": 321.0416666666667
+  },
+  {
+   "type": "stat",
+   "l1": "YOUR WEIGHT AT 400 km",
+   "l2": "88 %",
+   "color": "yellow",
+   "from": 333.25,
+   "to": 335.85
+  },
+  {
+   "type": "tag",
+   "l1": "23,500 km",
+   "x": 955,
+   "at": 420,
+   "s1": 90,
+   "color": "yellow",
+   "from": 349.75,
+   "to": 354.85
+  },
+  {
+   "type": "tag",
+   "l1": "LET GO ABOVE THIS AND YOU STAY IN ORBIT",
+   "x": 1190,
+   "at": 680,
+   "s1": 66,
+   "color": "white",
+   "from": 352.6666666666667,
+   "to": 354.9666666666667
+  },
+  {
+   "type": "tag",
+   "l1": "400 km: THE SPACE STATION",
+   "x": 1330,
+   "at": 250,
+   "s1": 70,
+   "color": "white",
+   "point": [
+    545,
+    345
+   ],
+   "from": 361.2083333333333,
+   "to": 364.80833333333334
+  },
+  {
+   "type": "tag",
+   "l1": "HEIGHTS TO SCALE",
+   "x": 1330,
+   "at": 335,
+   "s1": 56,
+   "color": "white",
+   "from": 361.2083333333333,
+   "to": 364.80833333333334
+  },
+  {
+   "type": "tag",
+   "l1": "EVERY CROSSING IS A RISK",
+   "x": 1330,
+   "at": 480,
+   "s1": 80,
+   "color": "red",
+   "from": 366.2083333333333,
+   "to": 368.0083333333333
+  },
+  {
+   "type": "tag",
+   "l1": "NASA TEST: A TINY PIECE HITS METAL",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "from": 371.2916666666667,
+   "to": 373.5916666666667
+  },
+  {
+   "type": "tag",
+   "l1": "IN THE MOVIES",
+   "x": 960,
+   "at": 170,
+   "s1": 70,
+   "color": "white",
+   "from": 389.9166666666667,
+   "to": 392.9166666666667
+  },
+  {
+   "type": "tag",
+   "l1": "ONLY IF IT BREAKS FAR OUT",
+   "x": 960,
+   "at": 170,
+   "s1": 70,
+   "color": "yellow",
+   "from": 393.3333333333333,
+   "to": 395.5833333333333
+  },
+  {
+   "type": "tag",
+   "l1": "FLIES AWAY",
+   "x": 1250,
+   "at": 450,
+   "s1": 70,
+   "color": "blue",
+   "from": 398.125,
+   "to": 399.825
+  },
+  {
+   "type": "tag",
+   "l1": "ONE METRE OF THE RIBBON: UNDER 10 grams",
+   "x": 960,
+   "at": 95,
+   "s1": 80,
+   "color": "yellow",
+   "from": 404.625,
+   "to": 407.525
+  },
+  {
+   "type": "stat",
+   "l1": "GRAVITY ON THE MOON",
+   "l2": "1/6",
+   "color": "green",
+   "y": 850,
+   "scrim": 0,
+   "from": 430.0416666666667,
+   "to": 432.44166666666666
+  },
+  {
+   "type": "stat",
+   "l1": "ZYLON, ON THE MOON",
+   "l2": "48 kg",
+   "color": "green",
+   "from": 441.5833333333333,
+   "to": 444.5833333333333
+  },
+  {
+   "type": "tag",
+   "l1": "ABOUT 50 YEARS",
+   "x": 960,
+   "at": 400,
+   "s1": 150,
+   "color": "yellow",
+   "from": 449.5416666666667,
+   "to": 454.1416666666667
+  },
+  {
+   "type": "tag",
+   "l1": "AFTER EVERYBODY QUITS LAUGHING",
+   "x": 960,
+   "at": 560,
+   "s1": 110,
+   "color": "white",
+   "from": 451.6666666666667,
+   "to": 454.1666666666667
+  },
+  {
+   "type": "tag",
+   "l1": "ARTHUR C. CLARKE",
+   "x": 960,
+   "at": 700,
+   "s1": 60,
+   "color": "white",
+   "from": 451.6666666666667,
+   "to": 454.1666666666667
+  }
+ ],
+ "sfx": [
+  {
+   "name": "snap",
+   "len": 0.4,
+   "db": -8,
+   "at": 2.9166666666666665
+  },
+  {
+   "name": "boom",
+   "len": 1,
+   "db": -10,
+   "at": 2.9166666666666665
+  },
+  {
+   "name": "snap",
+   "len": 0.4,
+   "db": -7,
+   "at": 126.45833333333333
+  },
+  {
+   "name": "boom",
+   "len": 1.1,
+   "db": -10,
+   "at": 154.91666666666666
+  },
+  {
+   "name": "whoosh",
+   "len": 1.6,
+   "db": -16,
+   "at": 82.25
+  },
+  {
+   "name": "boom",
+   "len": 1.0,
+   "db": -13,
+   "at": 244.91666666666666
+  },
+  {
+   "name": "wind",
+   "len": 3.4,
+   "db": -18,
+   "at": 38.833333333333336
+  },
+  {
+   "name": "surf",
+   "len": 8,
+   "db": -17,
+   "at": 373.6666666666667
+  },
+  {
+   "name": "whoosh",
+   "len": 1.4,
+   "db": -13,
+   "at": 347.0833333333333
+  },
+  {
+   "name": "snap",
+   "len": 0.4,
+   "db": -8,
+   "at": 396.6666666666667
+  },
+  {
+   "name": "surf",
+   "len": 1.9,
+   "db": -15,
+   "at": 399.9166666666667
+  }
+ ],
+ "music": [
+  {
+   "file": "../../.cache/music/07.mp3",
+   "db": -19,
+   "at": 0.0
+  },
+  {
+   "file": "../../.cache/music/04.mp3",
+   "db": -19,
+   "at": 112.95833333333333
+  },
+  {
+   "file": "../../.cache/music/08.mp3",
+   "db": -19,
+   "at": 259.5416666666667
+  },
+  {
+   "file": "../../.cache/music/01.mp3",
+   "db": -9,
+   "at": 309.9166666666667
+  },
+  {
+   "file": "../../.cache/music/08.mp3",
+   "start": 51,
+   "db": -19,
+   "at": 313.3333333333333
+  },
+  {
+   "file": "../../.cache/music/02.mp3",
+   "db": -18,
+   "at": 408.0416666666667
+  }
+ ],
+ "cap_off": [
+  [
+   0,
+   1000000.0
+  ]
+ ]
+}

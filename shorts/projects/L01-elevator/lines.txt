@@ -1,0 +1,93 @@
+1:   0.12   5.87  In February nineteen ninety-six, a cable snapped in space, and a satellite was gone.
+2:   6.12  10.61  The cable was thinner than a pencil, and almost twenty kilometres of it were out.
+3:  10.91  14.94  An electric arc had burned almost through it, at one single spot.
+4:  15.44  20.23  The satellite shot away, trailing almost twenty kilometres of cable behind it.
+5:  20.58  25.45  Now here is the plan for a space elevator. It is more than sixty years old.
+6:  25.70  29.47  Take a cable like that. Make it five thousand times longer.
+7:  29.72  35.83  Hang it from the sky, and ride up it, all the way to space. No rocket, and no fuel on board.
+8:  36.23  39.46  On paper, it works. No law of physics forbids it.
+9:  39.76  46.15  So why can't we build it? Made of the best steel you can buy, the cable alone would be heavier than the Sun.
+10:  46.85  48.71  The obvious way up is a tower.
+11:  48.91  58.79  In eighteen ninety-five, a Russian schoolteacher called Konstantin Tsiolkovsky thought of the Eiffel Tower, and wondered what would happen if it never stopped.
+12:  59.09  61.29  But a tower that tall would crush itself.
+13:  61.64  67.51  Then, in nineteen sixty, an engineer from Leningrad turned the whole idea upside down.
+14:  67.81  73.22  Yuri Artsutanov's idea: don't build it up from the ground. Lower it from space.
+15:  73.62  76.47  It sounds like a trick, but it is only an orbit.
+16:  76.72  81.80  The space station needs ninety minutes for one lap. Higher up, it takes longer.
+17:  82.05  88.64  And at almost thirty-six thousand kilometres, one lap takes exactly as long as one turn of the Earth.
+18:  88.94  92.22  Above the equator, that satellite seems to stand still.
+19:  92.52  98.94  So let a cable down towards the ground, and at the same time let another one out, away from the Earth.
+20:  99.19 105.22  The lower part wants to fall. The upper part wants to fly off. Together, they stay where they are.
+21: 105.58 108.79  The cable doesn't stand on the Earth at all. It hangs.
+22: 109.09 112.36  All you have to do now is find a cable that can hang.
+23: 113.06 114.81  And this is where it gets ugly.
+24: 115.11 119.46  A hanging cable has to carry everything below it. Including itself.
+25: 119.76 124.14  Take one of the best steel wires you can buy, and let it hang straight down.
+26: 124.34 130.29  At about sixty-five kilometres, it snaps. Nothing is attached to it. Its own weight is enough.
+27: 130.69 132.43  We need thirty-six thousand.
+28: 132.82 140.05  There is a way around that. Make the cable thicker towards the satellite, so that every piece only carries what it can.
+29: 140.35 143.23  We did the calculation. The question was simple.
+30: 143.43 150.07  You want to hold one single kilogram at the bottom. A bag of sugar. How heavy does the cable have to be?
+31: 150.57 153.02  With steel, the answer is heavier than the Sun.
+32: 153.42 157.92  Not a little heavier. About a hundred thousand Suns. For a bag of sugar.
+33: 159.32 163.57  So forget steel. Try Kevlar, the fibre in bulletproof vests.
+34: 163.82 168.28  Now the cable weighs thirteen million tonnes. For the same bag of sugar.
+35: 168.62 172.34  Zylon is one of the strongest fibres you can actually buy.
+36: 172.54 177.08  That brings it down to eighteen thousand tonnes. Nearly two Eiffel Towers.
+37: 177.43 180.98  Better. But still one kilogram, with no safety margin.
+38: 181.28 186.24  And then there is one more material. In theory, it needs only eight kilograms.
+39: 186.94 192.70  Carbon nanotubes. A sheet of graphene, one atom thick, rolled into a tiny pipe.
+40: 193.00 198.50  On paper, they are about twenty times as strong as that steel wire, at a sixth of the weight.
+41: 198.80 204.12  When they became famous in the nineteen nineties, the space elevator stopped being a joke.
+42: 204.42 210.20  In the year two thousand, NASA paid a physicist called Bradley Edwards to work it out properly.
+43: 210.45 217.07  His cable was a ribbon, about a metre wide, thinner than paper, and a hundred thousand kilometres long.
+44: 217.37 220.93  He found no reason why it could not be built. Except one.
+45: 221.18 222.77  Nobody could make the ribbon.
+46: 223.27 228.81  So NASA offered prize money for a stronger cable. Teams came back year after year.
+47: 229.06 233.11  By twenty eleven, there was still no winner. The contest was closed.
+48: 233.51 235.51  Part of the reason is almost cruel.
+49: 235.76 242.87  In two thousand sixteen, researchers in Hong Kong simulated a nanotube with one atom in the wrong place.
+50: 243.17 246.57  One atom. The tube lost more than half of its strength.
+51: 246.97 251.31  And the longest nanotubes ever grown are a little over half a metre long.
+52: 251.61 258.97  So the cable would have to be spun from countless short tubes. And over a hundred thousand kilometres, mistakes are certain.
+53: 259.67 263.84  But let's say somebody solves it. Tomorrow morning, the cable is there.
+54: 264.14 265.52  Now you have to climb it.
+55: 265.77 271.40  You can't carry the fuel, it would be far too heavy. So the power has to come from outside.
+56: 271.70 281.34  In two thousand nine, a team from Seattle sent a robot up a cable, hanging from a helicopter, nine hundred metres above the Mojave Desert.
+57: 281.64 285.01  The power came from a laser, shining up from the ground.
+58: 285.26 290.85  And it went up. Four minutes, all the way to the top. They won nine hundred thousand dollars.
+59: 291.20 294.64  So that part works. For the first nine hundred metres.
+60: 295.05 299.70  The real ride would be a little longer, and it goes through the radiation belts.
+61: 299.90 306.37  A Japanese construction company has planned a cabin for thirty people, at two hundred kilometres an hour.
+62: 306.62 311.44  To the station up there, that takes seven and a half days. One way. In an elevator.
+63: 313.14 318.02  They wanted to start building in twenty twenty-five. The cable still doesn't exist.
+64: 318.42 321.79  And after only two hours, something strange happens.
+65: 322.04 326.81  At four hundred kilometres, you pass the height of the International Space Station.
+66: 327.06 329.34  The astronauts there float. You don't.
+67: 330.64 336.01  You are standing on the floor, and you still weigh almost ninety percent of what you weigh at home.
+68: 336.36 343.48  Because they are falling around the Earth, at twenty-eight thousand kilometres an hour. And you are just very high up.
+69: 343.78 348.77  If you stepped out of the door, you would not float beside them. You would drop like a stone.
+70: 349.17 354.84  Only above twenty-three and a half thousand kilometres does letting go mean staying in orbit.
+71: 355.54 360.13  All that time, the cable stays over one spot. Almost nothing else does.
+72: 360.43 365.19  Every satellite in a low orbit crosses the equator, twice on every lap.
+73: 365.49 367.83  And that is exactly where the cable is.
+74: 368.18 373.47  There are tens of thousands of pieces up there that we can track, and far more that we can't.
+75: 373.77 378.66  So the cable has to dodge. It would be tied to a ship, or a floating platform.
+76: 378.91 383.33  If something big comes, the ship moves, and pulls the cable out of the way.
+77: 383.68 387.83  Against the small pieces, you make the ribbon wide, and accept the holes.
+78: 388.18 389.41  And if it does break?
+79: 389.71 395.62  In the movies, it wraps around the planet like a whip. But that takes a cut far out in space.
+80: 395.92 399.77  If it is cut low down, most of it flies away from the Earth.
+81: 400.02 407.45  The rest falls into the sea, or burns up on the way. One metre of that ribbon weighs less than two sheets of paper.
+82: 408.15 410.77  So, can it be built? Maybe. But not here.
+83: 411.02 414.95  But the problem was never the elevator. The problem is the Earth.
+84: 415.25 416.61  It is simply too heavy.
+85: 418.01 422.94  In twenty nineteen, two astronomers did the same calculation for another place.
+86: 423.19 428.72  A cable fixed to the Moon, hanging so far down towards the Earth that a rocket can reach it.
+87: 429.02 433.84  The Moon pulls with a sixth of the force. And suddenly, you don't need a miracle.
+88: 434.14 439.79  The same bag of sugar, the same steel. On the Moon, the cable weighs about eight tonnes.
+89: 440.19 444.22  With a fibre that is on sale today, less than fifty kilograms.
+90: 444.72 449.00  Arthur C. Clarke was once asked when we would get the space elevator.
+91: 449.25 453.57  Probably about fifty years, he said, after everybody quits laughing.
+92: 454.07 457.55  The laughing has stopped. Maybe we just picked the wrong world.
+93: total 458.75 s

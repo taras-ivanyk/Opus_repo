@@ -495,7 +495,7 @@ def sound(P, E, dur):
         x = dec(f, ['-ss', str(m.get('start', 0)), '-t', str(dur_ + 1)])[:n]
         if len(M) > 1 and len(x) < n:
             raise SystemExit(f'{f} is too short for {dur_:.0f} s')
-        if len(x) < 5 * SR:
+        if len(x) < min(5, dur_ * .9) * SR:
             raise SystemExit(f'{f} gives no sound')
         if len(x) < n:
             x = np.vstack([x, np.zeros((n - len(x), 2), 'f4')])

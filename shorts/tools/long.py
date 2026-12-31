@@ -10,6 +10,7 @@ plan.json    {"music": [{"file": "../../.cache/music/05.mp3", "at": "1", "db": -
               "shots":  [{"at": "1", "src": "sea.mp4", "in": 2}, {"at": "3+1.5", "src": "photo.png", "in": 0, "zoom": [1, 1.1]}, ...],
               "hud":    [{"type": "stat", "at": "5+0.8", "for": 2.5, "l1": "SMALL", "l2": "BIG"}, {"type": "tag", "when": "9+1", "for": 2, "l1": "LABEL", "x": 1200, "at": 500}],
               "sfx":    [{"name": "boom", "when": "7", "len": 1, "db": -12}]}
+"tail": seconds after the last word, default 2.5 (an end card of YouTube needs 5 to 20).
 "at"/"when" = number of the line, optionally plus seconds. A shot lasts until the next one. In "tag" and "line" at is the height, so the moment is called "when" (allowed everywhere).
 All other fields are those of edit.json (README). Frame 1920x1080, no captions: YouTube makes its own subtitles.
 """
@@ -28,7 +29,7 @@ def when(o):
 
 
 def build():
-    G = load('plan.json'); end = round((seg[-1]['end'] + 2.5) * FPS) / FPS; S = []
+    G = load('plan.json'); end = round((seg[-1]['end'] + G.get('tail', 2.5)) * FPS) / FPS; S = []
     for s in G['shots']:
         q = {k: v for k, v in s.items() if k not in ('at', 'when')}; q.setdefault('in', 0); q.setdefault('sound_db', None); S.append(dict(q, **{'from': when(s)}))
     if S[0]['from'] != 0: raise SystemExit('the first shot must start at line 1')
