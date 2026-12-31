@@ -1,0 +1,178 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 6,
+  "clarity": 6,
+  "beauty": 7,
+  "realism": 7,
+  "pacing": 6,
+  "payoff": 8,
+  "originality": 7
+ },
+ "cold_look": [
+  "shot 1: the Burj Khalifa alone above a sea of fog, flat blue sky, very slow push-in; a postcard, looks like a real photo",
+  "shot 2: Dubai at dusk with '828 m' over the tower, then dark clouds and a yellow measuring line up to '5 km'; photo with graphics, clear",
+  "shot 3: a worker in an orange hoodie tipping a wheelbarrow of wet concrete; real",
+  "shot 4: men in orange vests spread wet concrete on top of a building, crane behind; real",
+  "shot 5: a finger with a red nail goes for a button on an elevator panel; real",
+  "shot 6: a pale city through a dirty window, black bar across the frame; soft and dull, I cannot say where we are",
+  "shot 7: steel framework of a shaft or a factory with neon tubes, teal and orange; real, but I cannot say what it is for",
+  "shot 8: close-up of thick steel wire ropes lying side by side; real",
+  "shot 9: a woman's arm on the rail of a metal elevator, no action; real",
+  "shot 10: the same woman walks through a door, soft; real",
+  "shot 11: a knuckle presses a big round metal button; real, a bit odd",
+  "shot 12: golden hall with ornate glass elevators from below; real and beautiful",
+  "shot 13: a dark skyscraper with its tip in grey clouds; real, gloomy",
+  "shot 14: elevator shaft with a steel frame, beige tiles and thin straight ropes; real",
+  "shot 15: red LED floor display, arrow up and a 6; real",
+  "shot 16: dark elevator doors in front of an orange corridor with another elevator, then almost black; looks put together from photos",
+  "shot 17: the Empire State Building lit blue at dusk; real and beautiful",
+  "shot 18: legs in running shoes on stone steps outdoors; real",
+  "shot 19: a square stairwell from above, scooters parked at the bottom, two or three floors; real, green tint",
+  "shot 20: hikers in black with poles on a snowy slope; real",
+  "shot 21: a man in a climbing helmet and red mask with an oxygen bottle in the mountains, maker's logo on the helmet; real",
+  "shot 22: bare concrete skeleton of a big building; real, grey",
+  "shot 23: two glass elevators in a dark round hall from below; real, good",
+  "shot 24: flat drawing of a floor plan on a dark aerial photo, elevator tiles cover everything, 6 % to 92 %; clear at once",
+  "shot 25: drawing, one little man at a desk in the only free square between elevator tiles, the rest goes dark; clear and funny"
+ ],
+ "problems": [
+  {
+   "level": "major",
+   "time": "0.0-4.6",
+   "shot": 1,
+   "what": "Nothing stops the thumb. For 2.1 s we see an almost still postcard of a tower that already exists (measured: second stillest shot of the film). The voice says 'five kilometres tall' at about 1.7-3.0 s, but '5 km' is on the screen only from about 4 s, when the voice is already at 'Not because it would fall'. The impossible tower itself is never shown in the whole film, only a thin yellow line.",
+   "fix": "Cut shot 1 to 0.8 s, start the rise of shot 2 at 0.8 s and let '5 km' land at about 2.4 s. Let a dark tower silhouette grow beside the line. Keep the hook text over both shots."
+  },
+  {
+   "level": "blocker",
+   "time": "18.1-22.1",
+   "shot": 14,
+   "what": "The only disaster of the film exists only in the voice (shots 14, 15, 16). 'The ropes start to swing': the label and its arrow point at ropes that hang dead straight, and the description even admits it. 'The elevator stops': the display runs from 5 up to 6 with the arrow still pointing up. 'With you in it': the doors slide shut in front of a floor you could simply walk out to, as two cut-out halves with no door frame above or below. Without sound this is an elevator that works normally.",
+   "fix": "Shot 14: make the ropes sway from side to side from 18.3 to 19.4 s while frame and wall stay still, or take real footage of swinging cables, and delete hud 7 with the arrow. Shot 15: freeze the display on one number by 19.9 s and let it flicker and die on the word 'stops'. Shot 16: begin with the doors already closed and let the light go out, no open floor."
+  },
+  {
+   "level": "blocker",
+   "time": "9.0-10.6",
+   "shot": 7,
+   "what": "The label 'LIMIT OF ONE STEEL ROPE / ABOUT 500 m' is wrong as written. The elevators of the Shanghai Tower travel 578.5 m in one run, a mine elevator at Mponeng drops 2,283 m in one go, and the film's own source ENR gives about 600 m for steel. Earlier material of this channel says one of the best steel wires snaps only at about 65 km under its own weight. Somebody will write this under the video. The picture does not help: a stranger sees beams and lamps, no rope.",
+   "fix": "Change hud 4 to 'ONE RIDE IN A TOWER' / '500 TO 600 m' and correct the claim in meta.json. The spoken sentence can stay."
+  },
+  {
+   "level": "major",
+   "time": "8.8-16.4",
+   "shot": 8,
+   "what": "The dullest stretch comes where viewers decide to leave: 7.6 s of rope theory (shots 7 to 12), with three labels and three numbers (500 m, 70 %, under 10 %) in 4.5 s on top of the captions. 'Of all the moving weight' means nothing to a stranger, and shot 9 is only an arm on a rail. There is no new disaster between 12 and 15 s; the wind comes at 16.6 s.",
+   "fix": "Delete hud 6 ('PEOPLE: UNDER 10 %'). Keep one number in words a stranger understands: 'WHAT THE MOTOR MOVES' / 'UP TO 70 % ROPE'. Re-record the sentence shorter, 'Past five hundred metres, the rope mostly lifts itself', which brings the wind to about 15 s."
+  },
+  {
+   "level": "major",
+   "time": "4.6-6.6",
+   "shot": 3,
+   "what": "Two clips in a row show men with wet concrete. Shot 3 is a small job at street level that stands only for the word 'concrete', and for its first moments the caption on it is 'fall.'. Nothing on the screen shows what 'might reach nine' means.",
+   "fix": "Delete shot 3. Keep shot 4 (top floor of a high-rise) for 'New concrete might', then let the yellow line of shot 2 climb on and touch '9 km' on the word 'nine', at about 6.1 s."
+  },
+  {
+   "level": "major",
+   "time": "33.4-39.8",
+   "shot": 24,
+   "what": "The number that carries the film, 99 % and '1 % left', is the maker's own calculation and holds only for a straight office tower. The description itself says that with flats it is about a fifth. On the screen it stands as a plain fact. Also, nothing in the picture says that the tower is getting taller while the elevators multiply.",
+   "fix": "In plan1 change 'GROUND FLOOR' to 'OFFICE TOWER, GROUND FLOOR' with a small 'our estimate', and let a thin tower bar grow to 5 km beside the plan while the percentage runs."
+  },
+  {
+   "level": "major",
+   "time": "22.1-23.8",
+   "shot": 17,
+   "what": "'NEW YORK, 2019 / STUCK FOR 85 MIN' stands right above the Empire State Building, the only tower that stands out, lit blue. A stranger learns that it happened there. It happened at 432 Park Avenue. Only the description says that the real tower is not shown.",
+   "fix": "Take a New York clip without one famous tower in the middle, or change the first line to 'ANOTHER NEW YORK TOWER, 2019'."
+  },
+  {
+   "level": "major",
+   "time": "7.7-8.8",
+   "shot": 6,
+   "what": "A washed-out city through dirty glass with black bars running through the frame, and it is soft. A stranger cannot say where the camera is, a photographer would delete it.",
+   "fix": "Replace it with a clean shot of a glass elevator rising, seen from outside. If there is none, drop it: let shot 5 run to 8.2 s and start shot 7 there."
+  },
+  {
+   "level": "major",
+   "time": "30.1-31.6",
+   "shot": 22,
+   "what": "'A NEW IMPOSSIBLE THING EVERY DAY' is an advertisement in the middle of the key sentence ('the more floors you add, the more elevators you need'). Small yellow letters on a pale concrete grid; the viewer reads one thing while the voice says another.",
+   "fix": "Delete hud 11, nothing replaces it."
+  },
+  {
+   "level": "blocker",
+   "time": "28.0-30.0",
+   "shot": 21,
+   "what": "Brand in the frame for 2 s: the maker's diamond mark and lettering (reads 'Black Diamond') on the helmet in the middle of the picture. In shot 1 the sign 'EMAAR' is readable on a building on the right, also in the first frame (about x 848, y 1495). The man's face is mostly covered by helmet and mask, that is fine.",
+   "fix": "Paint out the marks on the helmet and the sign in opener.mp4; both shots can stay. While there, start shot 10 about 0.4 s later, because part of the woman's profile is visible at 13.5-13.9 s."
+  },
+  {
+   "level": "minor",
+   "time": "25.0-26.6",
+   "shot": 19,
+   "what": "'28,000' steps over a stairwell of two or three floors with scooters parked at the bottom: the picture makes the number small.",
+   "fix": "Take a stairwell with ten or more floors and no visible ground."
+  },
+  {
+   "level": "minor",
+   "time": "0.1-1.2",
+   "shot": 1,
+   "what": "In the first caption the yellow word is 'You' instead of 'can't', so the emphasis of the hook is wasted. 'you' also turns yellow without a reason at 13.9, 31.3 and 32.7 s.",
+   "fix": "Remove 'you' from the highlight list and add 'can't'; colour 'you' only in 'With you in it' (21.0-21.9 s)."
+  },
+  {
+   "level": "minor",
+   "time": "18.25-18.50",
+   "shot": 14,
+   "what": "hear.py reports one unplanned sound just after the cut at 18.12 s, 20 dB below the voice. The sfx list is empty. It lies exactly on the word 'ropes': the limiter takes about 6 dB off that syllable, so it is the squeezed voice and not an effect.",
+   "fix": "Lower the word 'ropes' (18.35-18.50 s) by about 5 dB before the limiter and run hear.py again. Leave the music level alone: 16.3 LU below the voice is only 0.3 outside the wanted band, and 1 dB more would break the phone value (15.3, wanted 15 to 19)."
+  }
+ ],
+ "keep": [
+  "The paradox 'BUILD HIGHER. GET LESS ROOM.' and the last sentence 'There's no room left for a building.': the end answers the beginning, and the title is normal English",
+  "Shots 24 and 25 as a picture: the floor fills with elevators from 4 % to 99 % and one square with a man at a desk is left; understood without sound",
+  "Shot 2: 828 m against 5 km, true to scale (measured in the frame, within about 4 %)",
+  "Sound: no effects at all, nothing bangs at the cuts, no holes in the music; by measurement and track name (I cannot hear it) a dark, quiet choir that fits the subject and is not the track of the last three videos",
+  "Ending: last word ends at 38.64 s, film at 39.83 s, the music dies away (-12, -14, -18, -22, -29 dB against the voice) and is not cut off",
+  "Shots 5, 11, 12 and 23, and the three quick cuts on 'Again. And again.'",
+  "Size and place of the captions"
+ ],
+ "facts_checked": [
+  {
+   "claim": "New concrete might reach nine kilometres",
+   "result": "true",
+   "source": "SOM 'In the Press' page on the AGBI article: Bill Baker, 2021 study, ultra-high-performance concrete, 'might be possible to reach up to' 9 km. Read as a search summary, the page itself is blocked from here"
+  },
+  {
+   "claim": "New York 2019, a resident stuck for 85 minutes because of wind",
+   "result": "true",
+   "source": "Search summary of coverage of the New York Times report of February 2021 (Dezeen, The Real Deal and others): management e-mail, 31 October 2019, 1 hour 25 minutes, 432 Park Avenue. Second-hand quotation; the building in the picture is a different one"
+  },
+  {
+   "claim": "Label: LIMIT OF ONE STEEL ROPE ABOUT 500 m",
+   "result": "false",
+   "source": "Search summaries: https://www.enr.com/articles/41095-world-record-elevators-and-escalators (Shanghai Tower 578.5 m in one run; the same article says conventional elevators do not go farther than 500 m), ENR article 512 (about 600 m for steel), https://www.guinnessworldrecords.com/world-records/106866-tallest-elevator-in-a-mine (Mponeng 2,283 m; rope material not stated there). About 500 to 600 m is right for one ride in a tower, not for a steel rope as such"
+  },
+  {
+   "claim": "Labels: rope up to 70 % of the moving weight, people under 10 %",
+   "result": "not confirmed",
+   "source": "The two ENR articles named in meta.json could not be opened from here and the search did not show these numbers"
+  },
+  {
+   "claim": "Ground floor 99 % elevators, 1 % left",
+   "result": "not confirmed",
+   "source": "No outside source, own estimate in meta.json. Recalculated with its assumptions plus my own guess of about 200 s per round trip: about 100 %, but only for a straight office tower"
+  },
+  {
+   "claim": "28,000 steps",
+   "result": "true",
+   "source": "Calculation: 5,000 m / 0.178 m = 28,090 (step height from the building code in meta.json)"
+  },
+  {
+   "claim": "About half the oxygen in every breath at 5 km",
+   "result": "true",
+   "source": "Standard atmosphere, 54 of 101 kPa = 53 %; not looked up again"
+  }
+ ]
+}
