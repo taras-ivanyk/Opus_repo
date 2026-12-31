@@ -90,9 +90,11 @@ No 3D models and no drawings. No faces, logos, children. Note the origin of ever
 
 Only after `publish` from the reviewer. The permission in the prompt covers exactly this: scheduling this one video on this one channel.
 
-1. Public link to the file: Canva `create-upload-url` → POST the file → `read-design` with `open_transaction` → new page 1080x1920 → `add_video` full frame → commit → `export-design` mp4 `vertical_1080p`, only that page. Check the export with `ffprobe`: 1080x1920, sound, same length.
-2. Metricool `createScheduledPost`: `autoPublish` true, type `short`, `privacy` public, `madeForKids` false, `isAiGeneratedContent` = `ai` from `meta.json`, text = the whole description with the music credit, and before the hashtags one line with a choice of two spectacular next topics from `topics.json`, for example `What next: a 5 km skyscraper or a bridge across the Atlantic?` ; the same line goes into `firstCommentText`, Metricool posts it as the first comment of the channel (no yes-or-no question, and never a question or a call to subscribe in the video itself: the hard ending makes people watch again) If Metricool refuses (20 posts a month on the free plan), use Buffer: `upload_asset` with the static Metricool or Canva link, `create_post` with `customScheduled`, `isAiGenerated`, `categoryId` "27".
-3. Read the post back and compare title, time, privacy and music credit.
+**State on 31 December 2026:** the free plan of Metricool publishes only 4 YouTube videos a month (kept for the long videos), the free plan of Buffer none automatically. Both say so only at publishing time, so a post that looks scheduled may never appear.
+
+1. Link to the file: the owner's vidIQ library: `vidiq_video_upload` with `localFile` (path, exact size, `video/mp4`), `tools/upload.sh FILE 'the storage link of the returned command'`, `vidiq_video_upload` with the `uploadId` gives the `videoUrl`. File under 95 MB.
+2. Windsor.ai `youtube_upload_video` (account from the prompt, never the other channel): title, whole description with the music credit and, before the hashtags, one line with a choice of two spectacular next topics (`What next: a 5 km skyscraper or a bridge across the Atlantic?`; no yes-or-no question, and never a question or a call to subscribe in the video itself), tags, `category_id` 27, `made_for_kids` false, languages en. For a slot in the future: `privacy_status` private and `publish_at` with the time zone, then YouTube publishes it by itself. For now: public. This tool cannot set YouTube's label for AI pictures: a video with generated pictures goes through Metricool with `isAiGeneratedContent` true, or it is made without them.
+3. Check: `https://www.youtube.com/oembed?url=...&format=json` answers 200 as soon as the video is public (403 while private); look again a few minutes after the slot.
 4. Never delete or change posts that you did not create in this run.
 
 ## 6. Finish
