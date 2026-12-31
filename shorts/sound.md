@@ -10,6 +10,7 @@ Read before every edit. Behind every rule stands what it rests on: [owner] = he 
   Its limit: it knows what, when and how loud, not whether it is beautiful. That only the owner can tell.
 
 **Music**
+- **The owner listened to three tracks under the mountain video on 31 December 2026 and chose Immersed: piano and strings, slow, wide** (not the dark pads of Ossuary 7, not the quiet choir of Darkness is Coming). Take this style first, but not the same track every time [owner].
 - Jazz only where the subject is light or comic [owner: "if the jazz does not fit, find something normal"; skill]. For everything else pads, strings, a low drone, at most a soft slow pulse; no drum kit, no tune that sings along with the voice [opinion]. One track from the first frame to the last [opinion].
 - At least 10 LU below the voice while it speaks (listening test with 22 people, Torcoli and others, Journal of the AES 2019; people outside the trade wanted 4 LU more) [source]. compose.py lifts it by 5 dB in the pauses: keep that.
 - A phone plays almost nothing below 300 Hz: a track that lives down there is not heard. That is why "phone" is measured too. Our old jazz lay 21 LU below the voice there, so the booms and whooshes stood nearly alone [measured].

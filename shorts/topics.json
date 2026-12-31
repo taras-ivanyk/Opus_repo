@@ -90,13 +90,13 @@
   {
    "id": "09",
    "title": "Earth Can't Hold a 20 km Mountain",
-   "status": "todo",
-   "date": "2026-12-31 09:20",
-   "length": 38.4,
-   "hook": "contradiction",
+   "status": "scheduled",
+   "date": "2026-12-31 14:36",
+   "length": 40.5,
+   "hook": "disaster",
    "number": 11,
    "tagline": false,
-   "note": "published on 31 December, hidden the same day with the owner's yes (4 views): too many generated inserts nobody understands, clips with trucks, wrong title. Make it again with real footage and the new title; the first sentence must change too (nobody builds a mountain), and no trucks piling up rock. Keep the number of the series.",
+   "note": "second version: real pictures, own cross-section, no effects, music Immersed (chosen by the owner by ear); the first version of the same morning is hidden",
    "folder": "09b-mountain"
   },
   {
@@ -198,7 +198,8 @@
    "title": "You Can't Build a 5 km Skyscraper",
    "status": "todo",
    "folder": "26-skyscraper",
-   "note": "facts, script and shot list are ready in the folder; producer: keep the corrected sentences (office on the ground floor; by NASA's numbers)"
+   "note": "facts, script and shot list are ready in the folder; producer: keep the corrected sentences (office on the ground floor; by NASA's numbers)",
+   "number": 12
   },
   {
    "id": "27",

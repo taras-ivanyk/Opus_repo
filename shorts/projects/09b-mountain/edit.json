@@ -28,11 +28,6 @@
   "lighter",
   "world"
  ],
- "music": {
-  "file": "../../.cache/music/11.mp3",
-  "start": 210.1,
-  "db": -11
- },
  "shots": [
   {
    "src": "usgs.mp4",
@@ -506,5 +501,10 @@
    ]
   }
  ],
- "sfx": []
+ "sfx": [],
+ "music": {
+  "file": "../../.cache/music/12.mp3",
+  "start": 200.2,
+  "db": -11.5
+ }
 }
