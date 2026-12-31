@@ -1,7 +1,7 @@
 {
  "opener.mp4": {
   "licence": "Pexels",
-  "from": "old railway bridge in the Florida Keys, 0.4-4 s, three times as fast, brighter (small.py)",
+  "from": "old railway bridge in the Florida Keys, 8.95-12.1 s, almost three times as fast, brighter (small.py)",
   "url": "https://www.pexels.com/video/9431639/"
  },
  "globe.mp4": {
@@ -30,51 +30,46 @@
   "from": "the two floating bridges of Interstate 90, Seattle; plain sky continued upwards (plates.py)",
   "url": "https://www.pexels.com/photo/28374671/"
  },
- "src/ohio_up.jpg": {
+ "src/hood.jpg": {
   "licence": "public domain (U.S. Navy)",
-  "from": "USS Ohio passes the open Hood Canal Bridge, 12 March 1998; enlarged with Real-ESRGAN",
+  "from": "Hood Canal Bridge, 12 March 1998 (lower right corner of the photo of USS Ohio, darker below its edge); enlarged with Real-ESRGAN (plates.py)",
   "url": "https://commons.wikimedia.org/wiki/File:USS_Ohio_(SSBN-726)_at_Hood_Canal_Bridge.jpg"
  },
- "stormpier2_c.mp4": {
+ "storm1.mp4": {
   "licence": "Pexels",
-  "from": "waves break over a walkway, another storm, 36.1-38.3 s, more contrast (small.py)",
-  "url": "https://www.pexels.com/video/1582318/"
- },
- "stormpier_c.mp4": {
-  "licence": "Pexels",
-  "from": "a wave swallows the walkway, another storm, 24.1-25.7 s, more contrast (small.py)",
+  "from": "the biggest wave breaks over a walkway, another storm, 4.75-6.65 s, a little slower, enlarged with Real-ESRGAN, more contrast (storm.py)",
   "url": "https://www.pexels.com/video/1582317/"
  },
- "src/fjord.jpg": {
-  "licence": "public domain (NASA)",
-  "from": "Hood Canal and the Olympic Mountains from space, Landsat; brighter, water a little bluer (plates.py)",
-  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000239",
-  "credit": "NASA Goddard Space Flight Center"
+ "storm2.mp4": {
+  "licence": "Pexels",
+  "from": "a wave swallows the walkway, another storm, 42.3-43.3 s, same treatment (storm.py)",
+  "url": "https://www.pexels.com/video/1582317/"
+ },
+ "sink.mp4": {
+  "licence": "public domain (USGS/NASA, Landsat 8)",
+  "from": "Hood Canal and its bridge from space, Landsat 8, scene LC08_L1TP_047027_20210529_20210608_01_T1, 29 May 2021, colours and sharpness from bands 2 3 4 5 8 (sat.py), close-up enlarged with Real-ESRGAN; bridge line, sinking half and bright fjord drawn by us, the rebuilt west half taken out (sink.py)",
+  "url": "https://storage.googleapis.com/gcp-public-data-landsat/LC08/01/047/027/LC08_L1TP_047027_20210529_20210608_01_T1/",
+  "credit": "USGS/NASA Landsat 8"
  },
  "low.mp4": {
   "licence": "Pexels",
-  "from": "own drawing of two water heights, true to scale (120 pixels = 1 m), on a real photo of Felgueiras lighthouse, Porto; the spray drifts, sea and sky continued beyond the photo with its own pixels (waves.py)",
-  "url": "https://www.pexels.com/photo/2683365/"
+  "from": "own drawing of two waves, true to scale, on a real photo of the lighthouse of Port Tudy, Groix, Brittany; sky continued, the sea in front from the clip Pexels 856204, foam of the drawn waves from the storm clip Pexels 1582317 (waves.py)",
+  "url": "https://www.pexels.com/photo/20207103/"
  },
  "high.mp4": {
   "licence": "Pexels",
-  "from": "own drawing of two water heights, true to scale (120 pixels = 1 m), on a real photo of Felgueiras lighthouse, Porto; the spray drifts, sea and sky continued beyond the photo with its own pixels (waves.py)",
-  "url": "https://www.pexels.com/photo/2683365/"
+  "from": "own drawing of two waves, true to scale, on a real photo of the lighthouse of Port Tudy, Groix, Brittany; sky continued, the sea in front from the clip Pexels 856204, foam of the drawn waves from the storm clip Pexels 1582317 (waves.py)",
+  "url": "https://www.pexels.com/photo/20207103/"
  },
  "src/wave.jpg": {
   "licence": "public domain (NOAA)",
   "from": "merchant ship and a huge wave, Bay of Biscay, about 1940, NOAA Photo Library; enlarged with Real-ESRGAN, tone of an old print (small.py)",
   "url": "https://commons.wikimedia.org/wiki/File:Wea00800,1.jpg"
  },
- "src/dive.jpg": {
+ "dive.mp4": {
   "licence": "Pexels",
-  "from": "freediver goes down along a rope; darker towards the bottom",
-  "url": "https://www.pexels.com/photo/35065919/"
- },
- "trawler_c.mp4": {
-  "licence": "Pexels",
-  "from": "fishing boat disappears behind a swell, 33.4-36 s, twice as fast, enlarged with Real-ESRGAN (up.py), more contrast (small.py)",
-  "url": "https://www.pexels.com/video/5208337/"
+  "from": "own drawing true to scale: the same section through the Atlantic, the camera goes down along one tower (depth.py dive); sky and top of the sea from this clip",
+  "url": "https://www.pexels.com/video/856204/"
  },
  "plates.mp4": {
   "licence": "public domain (NASA)",

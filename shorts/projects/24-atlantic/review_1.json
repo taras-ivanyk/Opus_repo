@@ -1,0 +1,154 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 6,
+  "clarity": 5,
+  "beauty": 6,
+  "realism": 7,
+  "pacing": 8,
+  "payoff": 7,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1: an old steel bridge on concrete piers runs over shallow green water to the horizon, hazy daylight; real drone footage, calm",
+  "shot 2: satellite globe with a white Greenland, a yellow line grows from CANADA to IRELAND; real satellite picture with a drawn line, the lowest part looks mirrored",
+  "shot 3: one orange tower of the Golden Gate Bridge from the air, cars on the deck, Alcatraz behind; real footage, good",
+  "shot 4: the Burj Khalifa, the camera tilts up to its tip; real footage",
+  "shot 5: cut-away drawing: four numbered skyscrapers stacked from the sea floor almost to the surface, a red bridge on very long legs, 'average depth 3,646 m'; a drawing, understood at once",
+  "shot 6: two long roads lying low on a lake, cars, building work between them; real photo",
+  "shot 7: a submarine sails past the end of a dock with a small white tower; real photo, oversharpened; it seems to be about the submarine",
+  "shot 8: waves break over a walkway with a railing at a beach; real footage, grey and soft",
+  "shot 9: the same walkway again with more spray; real footage, soft",
+  "shot 10: green mountains with snow and a long narrow water seen from space; real satellite picture, no idea which place or why",
+  "shot 11: a lighthouse in a storm, spray as high as its lamp, and a blue see-through band across the wall, 'UNDER 5 m'; real photo with a drawing on it, the band looks like a sheet of glass",
+  "shot 12: very hard black and white photo, parts of a ship, behind it a dark strip that could be a hill; real, but hard to read",
+  "shot 13: the same lighthouse, blue water rises far above it, '29.1 m'; drawing on a photo, understood",
+  "shot 14: a freediver glides head first down a rope into dark blue water; real photo, beautiful",
+  "shot 15: a small dark fishing boat far away, half hidden by a swell, birds like scribbles; real, but smeared and gloomy",
+  "shot 16: dark map of the North Atlantic with a glowing orange crack through Iceland; computer animation, some border or fault",
+  "shot 17: wild coast with dark cliffs and white surf; real footage",
+  "shot 18: autumn bushes, a deep dark crack in the ground, a flat mountain behind; real photo",
+  "shot 19: a narrow metal footbridge under a burning sunset; real photo, strong",
+  "shot 20: a sign on a footbridge: Midlina, Mid-Point, Welcome to N America, Welcome to Europe; real photo, understood",
+  "shot 21: a small footbridge over a sandy gap between two rock walls, '15 m' above it; real photo, understood"
+ ],
+ "problems": [
+  {
+   "level": "blocker",
+   "time": "11.2-15.0",
+   "shot": 8,
+   "what": "This is the disaster of the film ('one storm sank half of it') and nothing sinks. Shots 8 and 9 show a beach walkway on piles in a storm. The clip stands only for the word 'storm', and its own label says 'ANOTHER STORM'. Both shots are the same grey walkway, enlarged 1.8 times and soft.",
+   "fix": "Keep shot 8 for 'Then in 1979, one storm' (11.2-13.8). On the word 'sank' (13.8 s) cut to the satellite picture of Hood Canal with the bridge drawn as a thick line. Its west half breaks off and disappears, label 'WEST HALF SANK, 1979'. Then pull back to the whole fjord for shot 10. The present crop seems to end south of the bridge, so first check that src/GSFC_20171208_Archive_e000239_orig.jpg reaches the north end of the canal."
+  },
+  {
+   "level": "blocker",
+   "time": "9.8-11.2",
+   "shot": 7,
+   "what": "The voice says 'Near Seattle, they did [let it float]', but the picture is about a submarine. The label 'HOOD CANAL BRIDGE' stands right above the submarine. The bridge looks like a dock that ends in the water, and the caption 'they did.' lies on it. A stranger never sees the bridge that sinks next and will think it was the highway of shot 6.",
+   "fix": "Same photo src/ohio_up.jpg, crop on its lower right corner: px 0.92, py 1.0, zoom about 1.35 (tested, third picture in /tmp/rv24/crops.jpg). The submarine is gone and a road on pontoons lies on the water. Put the caption on the empty water above the road (cap_y about 900)."
+  },
+  {
+   "level": "major",
+   "time": "0.0-2.5",
+   "shot": 1,
+   "what": "The numbers are strong, but the picture is calm: a hazy bridge, with more than half the frame empty green water. 'NEEDED: 3,000 km' does not say for what; the word Atlantic comes only at 1.1 s. It also compares one span with a whole distance, above a bridge that stands on a dozen piers. Engineers will object, because the film's own drawing at 8 s crosses the sea with 2 km spans.",
+   "fix": "Change the second line from 'NEEDED: 3,000 km' to 'ATLANTIC: 3,000 km' (true, and it names the subject in the first frame). Take the opener from 8.9-12.2 s of bahia.mp4, where the truss and its piers are clearly larger."
+  },
+  {
+   "level": "blocker",
+   "time": "23.1-24.3",
+   "shot": 15,
+   "what": "The voice says 'Too rough to float' and the picture shows a boat that floats. It is also the ugliest frame of the film: more than half is empty grey sky, the boat is smeared by the enlargement and the birds are scribbles.",
+   "fix": "Remove the trawler. Put the walkway swallowed by the wave here (stormpier_c.mp4, now 13.3-15.0 s, free after the first repair): a bridge-like thing that disappears in the sea fits the sentence."
+  },
+  {
+   "level": "blocker",
+   "time": "21.8-23.1",
+   "shot": 14,
+   "what": "'Too deep to stand' is about the bridge, but the picture is a freediver who stands only for the word 'deep'. The sentence that sums up the whole argument has no bridge in it. A gold maker's emblem is also visible on both fins.",
+   "fix": "Use the scene of depth.mp4 with a new camera move: from the red bridge at the surface down along one tower to the sea floor, no numbers, 1.3 s."
+  },
+  {
+   "level": "major",
+   "time": "16.4-18.5",
+   "shot": 11,
+   "what": "The label and the voice say waves under 5 m, but the photo behind them shows real spray as high as the lighthouse lamp, so the eye sees a giant wave. The drawn water has a flat lower edge and lies on the sea like a sheet of blue glass. In shot 13 the line marked '5 m' stands at about 4.6 m on the scale of the yellow arrow.",
+   "fix": "Make both water heights on a plate without a storm (the same lighthouse with the spray removed, or another lighthouse on a calm day), so that the drawn wave is the only wave. Let the lower edge fade into the sea and raise the dashed line to 5 m."
+  },
+  {
+   "level": "major",
+   "time": "18.5-20.0",
+   "shot": 12,
+   "what": "The white decks of the ship fill the frame. The wave is a dark strip that reads as a hillside, so it needs the arrow 'ONE WAVE' to be understood, and the caption lies on the ship.",
+   "fix": "Move the crop to the left: px about 0.45 to 0.38 instead of 0.60 to 0.74 (tested, fifth and sixth picture in /tmp/rv24/crops.jpg). The wall of water then runs across the whole width with only the edge of the ship for size. Remove 'ONE WAVE' if it is clear without it."
+  },
+  {
+   "level": "major",
+   "time": "34.55-36.0",
+   "shot": 21,
+   "what": "After the punchline 'It's 15 metres long' a new label appears: 'A SYMBOL, BUT A REAL ONE'. A stranger does not know what it means. It explains the joke and takes the eye away from '15 m' in the last frame.",
+   "fix": "Delete this label. The voice uses only the official name of the bridge, and the description already says that it is a symbol."
+  },
+  {
+   "level": "minor",
+   "time": "7.2-8.6",
+   "shot": 5,
+   "what": "'AVERAGE DEPTH 3,646 m' does not say of what. Right after the line Canada-Ireland it is taken for that route, where by the maker's own note in meta.json an average tower would be about three times the Burj Khalifa, not four.",
+   "fix": "Label: 'ATLANTIC, AVERAGE DEPTH'."
+  },
+  {
+   "level": "minor",
+   "time": "2.0-2.6, 20.8-21.8, 31.1-33.2",
+   "shot": 2,
+   "what": "Pictures continued by mirroring show it. The globe has a second Spain at the lower right and no Africa. The spray right of the yellow arrow forms a symmetrical funnel. The boards under the sign look like an ink blot.",
+   "fix": "Globe and boards: fade to dark from about y 1600. Lighthouse: move the crop so that the strip right of x 900 is not mirrored spray."
+  },
+  {
+   "level": "minor",
+   "time": "11.3-14.9",
+   "shot": 8,
+   "what": "'FOOTAGE: ANOTHER STORM' is the smallest text of the film (46) and sits at y 196, close to the YouTube icons. The honest note is easy to miss on a phone.",
+   "fix": "Size about 60 at y 240, like the other labels, and only while the walkway plays the storm of 1979."
+  }
+ ],
+ "keep": [
+  "The argument and the voice: too deep to stand, too rough to float, then the turn to a 15 m bridge in Iceland. From 3,000 km to 15 m is a real payoff.",
+  "Shots 3, 4 and 5: Golden Gate, Burj Khalifa, then the drawing with four numbered towers. Understood without sound.",
+  "Shot 6 with 'THESE HIGHWAYS FLOAT', and the idea of the same lighthouse under 5 m and 29.1 m.",
+  "Shots 16 to 21 as a sequence, with the sign America / Europe and the whole bridge under '15 m'.",
+  "Rhythm: 21 shots in 36 s, clean cuts without stray frames, no clip shared with earlier videos.",
+  "Sound: no effects planned and none heard, no holes, music 12.6 LU under the voice (15.9 on a phone). It dies away by itself, with 1.3 s of calm after the last word. Track 14 differs from the last three videos, its mood fits, and its credit is in the description."
+ ],
+ "facts_checked": [
+  {
+   "claim": "In 1979 one storm sank half of the Hood Canal Bridge, with waves under 5 metres",
+   "result": "true",
+   "source": "[HistoryLink 5501](https://historylink.org/file/5501): the western half sank on 13 February 1979, waves of 10 to 15 feet (3.0 to 4.6 m)"
+  },
+  {
+   "claim": "Out in the Atlantic, 29 metres have been measured",
+   "result": "true",
+   "source": "[Holliday et al., GRL 2006](https://data-ww3.ifremer.fr/BIB/Holliday_etal_GRL2006.pdf): individual waves up to 29.1 m from crest to trough, RRS Discovery near Rockall, 8-9 February 2000"
+  },
+  {
+   "claim": "Longest bridge span: 2 km",
+   "result": "true",
+   "source": "[ENR](https://www.enr.com/articles/53809-worlds-longest-suspension-bridge-opens-in-turkey): 1915 Canakkale Bridge, 2,023 m. The 2,300 m Zhangjinggao bridge was still being built in August 2026: [ECNS](https://www.ecns.cn/cns-wire/2026-08-25/detail-ihfirzsm0914940.shtml)"
+  },
+  {
+   "claim": "The Bridge Between Continents is 15 metres long",
+   "result": "true",
+   "source": "[Lonely Planet](https://www.lonelyplanet.com/points-of-interest/bridge-between-two-continents/1601997) and [Adventures.is](https://adventures.is/iceland/attractions/bridge-between-continents): 15 m (50 ft)"
+  },
+  {
+   "claim": "Canada to Ireland is about 3,000 km",
+   "result": "true",
+   "source": "own great-circle calculation, Cape Spear to Slea Head: about 3,024 km. It is a distance, not a span that is 'needed'"
+  },
+  {
+   "claim": "Average depth of the Atlantic 3,646 m",
+   "result": "not confirmed",
+   "source": "not looked up in this review; meta.json names the NOAA ETOPO1 table of 2010"
+  }
+ ]
+}

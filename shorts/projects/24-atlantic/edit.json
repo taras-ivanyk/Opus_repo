@@ -92,87 +92,34 @@
    "py": 0.52
   },
   {
-   "src": "src/ohio_up.jpg",
+   "src": "src/hood.jpg",
    "in": 0,
    "from": 9.75,
    "to": 11.2083,
    "sound_db": null,
-   "dolly": [
-    0,
-    0.04
-   ],
    "px": [
-    0.55,
-    0.66
+    0.34,
+    0.62
    ],
-   "py": [
-    0.4,
-    0.7
-   ],
+   "py": 1.0,
    "zoom": [
-    1.0,
-    1.12
+    1.13,
+    1.2
    ]
   },
   {
-   "src": "stormpier2_c.mp4",
-   "in": 0.95,
-   "from": 11.2083,
-   "to": 13.3333,
-   "sound_db": null,
-   "px": [
-    0.44,
-    0.56
-   ],
-   "zoom": [
-    1.28,
-    1.36
-   ],
-   "py": 0.86,
-   "grade": [
-    {
-     "name": "deep",
-     "k": 0.35
-    }
-   ]
-  },
-  {
-   "src": "stormpier_c.mp4",
-   "in": 2.6,
-   "from": 13.3333,
-   "to": 14.9583,
-   "sound_db": null,
-   "px": 0.5,
-   "zoom": [
-    1.0,
-    1.03
-   ],
-   "py": 0.8,
-   "grade": [
-    {
-     "name": "deep",
-     "k": 0.35
-    }
-   ]
-  },
-  {
-   "src": "src/fjord.jpg",
+   "src": "storm1.mp4",
    "in": 0,
-   "from": 14.9583,
+   "from": 11.2083,
+   "to": 13.5833,
+   "sound_db": null
+  },
+  {
+   "src": "sink.mp4",
+   "in": 0,
+   "from": 13.5833,
    "to": 16.375,
-   "sound_db": null,
-   "dolly": [
-    0,
-    0.05
-   ],
-   "zoom": [
-    1.0,
-    1.1
-   ],
-   "px": [
-    0.4,
-    0.6
-   ]
+   "sound_db": null
   },
   {
    "src": "low.mp4",
@@ -188,8 +135,8 @@
    "to": 20.0416,
    "sound_db": null,
    "px": [
-    0.6,
-    0.74
+    0.45,
+    0.38
    ],
    "zoom": [
     1.04,
@@ -209,38 +156,18 @@
    "sound_db": null
   },
   {
-   "src": "src/dive.jpg",
+   "src": "dive.mp4",
    "in": 0,
    "from": 21.8333,
    "to": 23.125,
-   "sound_db": null,
-   "px": 0.47,
-   "py": [
-    0.05,
-    0.75
-   ],
-   "zoom": [
-    1.1,
-    1.18
-   ],
-   "dolly": [
-    0,
-    0.05
-   ]
+   "sound_db": null
   },
   {
-   "src": "trawler_c.mp4",
-   "in": 0.12,
+   "src": "storm2.mp4",
+   "in": 0,
    "from": 23.125,
    "to": 24.3333,
-   "sound_db": null,
-   "px": 0.45,
-   "grade": [
-    {
-     "name": "deep",
-     "k": 0.35
-    }
-   ]
+   "sound_db": null
   },
   {
    "src": "plates.mp4",
@@ -342,7 +269,7 @@
    "from": 0,
    "to": 2.45,
    "l1": "LONGEST BRIDGE SPAN: 2 km",
-   "l2": "NEEDED: 3,000 km",
+   "l2": "ATLANTIC: 3,000 km",
    "color": "yellow",
    "s1": 112,
    "s2": 160,
@@ -381,16 +308,26 @@
   {
    "type": "tag",
    "from": 11.2917,
-   "to": 14.9167,
+   "to": 13.5417,
    "l1": "FOOTAGE: ANOTHER STORM",
    "x": 540,
-   "at": 196,
-   "s1": 46,
+   "at": 240,
+   "s1": 60,
    "color": "white"
   },
   {
    "type": "tag",
-   "from": 15.0417,
+   "from": 13.875,
+   "to": 14.9167,
+   "l1": "WEST HALF SANK, 1979",
+   "x": 560,
+   "at": 390,
+   "s1": 88,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 15.125,
    "to": 16.3333,
    "l1": "HOOD CANAL: A FJORD",
    "x": 540,
@@ -407,21 +344,6 @@
    "at": 236,
    "s1": 66,
    "color": "white"
-  },
-  {
-   "type": "tag",
-   "from": 18.75,
-   "to": 20.0416,
-   "l1": "ONE WAVE",
-   "x": 300,
-   "at": 640,
-   "s1": 100,
-   "color": "yellow",
-   "point": [
-    250,
-    960
-   ],
-   "hold": true
   },
   {
    "type": "tag",
@@ -522,21 +444,26 @@
     470
    ],
    "hold": true
-  },
-  {
-   "type": "tag",
-   "from": 34.55,
-   "to": 35.9583,
-   "l1": "A SYMBOL, BUT A REAL ONE",
-   "x": 540,
-   "at": 330,
-   "s1": 84,
-   "color": "white",
-   "hold": true
   }
  ],
  "sfx": [],
+ "shake": [
+  {
+   "at": 13.85,
+   "k": 11,
+   "len": 0.55
+  }
+ ],
  "cap_y": {
+  "You can't build a bridge": 1440,
+  "Near Seattle,": 760,
+  "they did.": 760,
+  "Then in 1979,": 1440,
+  "one storm": 1440,
+  "with waves": 1390,
+  "under 5 metres.": 1390,
+  "Too deep to stand.": 1440,
+  "Too rough to float.": 1440,
   "Just to reach": 1375,
   "the surface.": 1375,
   "we've measured 29.": 1410,

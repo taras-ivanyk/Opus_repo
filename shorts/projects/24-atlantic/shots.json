@@ -57,52 +57,43 @@
   "from": 9.75,
   "to": 11.21,
   "words": "Near Seattle, they did.",
-  "see": "floating bridge open for submarine",
-  "src": "src/ohio_up.jpg",
+  "see": "road on pontoons over water",
+  "src": "src/hood.jpg",
   "origin": "https://commons.wikimedia.org/wiki/File:USS_Ohio_(SSBN-726)_at_Hood_Canal_Bridge.jpg",
   "kind": "real"
  },
  {
   "from": 11.21,
-  "to": 13.33,
-  "words": "Then, in nineteen seventy-nine,",
-  "see": "storm wave hits a walkway",
-  "src": "stormpier2_c.mp4",
-  "origin": "https://www.pexels.com/video/1582318/",
-  "kind": "real"
- },
- {
-  "from": 13.33,
-  "to": 14.96,
-  "words": "one storm sank half of it.",
-  "see": "wave swallows half the walkway",
-  "src": "stormpier_c.mp4",
+  "to": 13.58,
+  "words": "Then, in nineteen seventy-nine, one storm",
+  "see": "huge wave breaks over walkway",
+  "src": "storm1.mp4",
   "origin": "https://www.pexels.com/video/1582317/",
   "kind": "real"
  },
  {
-  "from": 14.96,
+  "from": 13.58,
   "to": 16.38,
-  "words": "And that was in a fjord,",
-  "see": "narrow water between green mountains",
-  "src": "src/fjord.jpg",
-  "origin": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000239",
-  "kind": "real"
+  "words": "sank half of it. And that was in a fjord,",
+  "see": "half the bridge breaks, sinks",
+  "src": "sink.mp4",
+  "origin": "https://storage.googleapis.com/gcp-public-data-landsat/LC08/01/047/027/LC08_L1TP_047027_20210529_20210608_01_T1/",
+  "kind": "satellite picture with own drawing"
  },
  {
   "from": 16.38,
   "to": 18.54,
   "words": "with waves under five metres.",
-  "see": "water reaches only harbour wall",
+  "see": "low wave reaches harbour wall",
   "src": "low.mp4",
-  "origin": "https://www.pexels.com/photo/2683365/",
+  "origin": "https://www.pexels.com/photo/20207103/",
   "kind": "real photo with own lines"
  },
  {
   "from": 18.54,
   "to": 20.04,
   "words": "Out in the Atlantic,",
-  "see": "old ship before giant wave",
+  "see": "wall of water beside ship",
   "src": "src/wave.jpg",
   "origin": "https://commons.wikimedia.org/wiki/File:Wea00800,1.jpg",
   "kind": "real"
@@ -111,27 +102,27 @@
   "from": 20.04,
   "to": 21.83,
   "words": "we've measured twenty-nine.",
-  "see": "water rises above whole lighthouse",
+  "see": "wave towers over whole lighthouse",
   "src": "high.mp4",
-  "origin": "https://www.pexels.com/photo/2683365/",
+  "origin": "https://www.pexels.com/photo/20207103/",
   "kind": "real photo with own lines"
  },
  {
   "from": 21.83,
   "to": 23.12,
   "words": "Too deep to stand.",
-  "see": "diver goes down into dark",
-  "src": "src/dive.jpg",
-  "origin": "https://www.pexels.com/photo/35065919/",
-  "kind": "real"
+  "see": "camera dives down bridge leg",
+  "src": "dive.mp4",
+  "origin": "https://www.pexels.com/video/856204/",
+  "kind": "own drawing"
  },
  {
   "from": 23.12,
   "to": 24.33,
   "words": "Too rough to float.",
-  "see": "fishing boat vanishes behind swell",
-  "src": "trawler_c.mp4",
-  "origin": "https://www.pexels.com/video/5208337/",
+  "see": "water swallows the walkway",
+  "src": "storm2.mp4",
+  "origin": "https://www.pexels.com/video/1582317/",
   "kind": "real"
  },
  {

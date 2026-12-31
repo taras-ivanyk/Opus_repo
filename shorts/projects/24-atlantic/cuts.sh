@@ -13,3 +13,8 @@ $P 3754337 0 7 under.mp4
 $P 856204 0 6 calmsea.mp4
 $N GSFC_20180801_Greenland_m13025_Hotspot 4.6 10.4 plates.mp4
 echo CUTS DONE
+# second version (after the first review)
+../../.cache/venv/bin/python ../../tools/pexels.py cut 1582317 4.4 3.0 stormA.mp4
+../../.cache/venv/bin/python ../../tools/pexels.py cut 1582317 41.2 2.4 stormB1.mp4
+curl -s -o src/px_20207103.jpg https://images.pexels.com/photos/20207103/pexels-photo-20207103.jpeg
+# satellite: gsutil -m cp 'gs://gcp-public-data-landsat/LC08/01/047/027/LC08_L1TP_047027_20210529_20210608_01_T1/*_B[23458].TIF' BANDFOLDER, then sat.py

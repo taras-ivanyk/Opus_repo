@@ -42,6 +42,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Never place a real person from a photo in a scene that did not happen to them: take the person out or show a faceless shape.
 - What moves needs a visible cause. Wings that beat while the arms hang idle look like a trick; put the arms into the wings and turn both as one piece.
 - A label with a size must be true in the picture: 25 m next to a man of 1.78 m are fourteen men. When something grows, pull back the camera and the ground together with the person, otherwise the person seems to shrink.
+- A drawn height needs a calm plate: over a storm photo the real spray is read as the wave, and a flat edge as a sheet of glass. Let the wave roll in, give it real foam, fade its foot into the sea (`projects/24-atlantic/waves.py`).
 - Machines are built from photos and moved by a small simulation (`projects/07-wheel`): one photo of the wheel from the front, one of the same place without it (the generator can remove it), one of a loose part. Cut the parts out, let gravity move them, and the viewer sees that it is true.
 - Keep the light where it is when a round thing turns: even out its own shading before turning, put the light of the room back afterwards, draw the metal hub without turning it.
 - The last shot is the strongest one. A black silhouette in front of the Sun beats a detailed cut-out with a wrong light.
@@ -53,6 +54,8 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - Squeezing works as a warp of the photo: waist and fingers move in together within a tenth of a second, the folds come from an edited second photo (`projects/03-balloon/can.py`).
 - Tiny people from the generator look like dolls. Leave the basket, the deck or the cabin empty.
 - Real test footage that nobody can name is worse than a plain photo of the thing the voice talks about.
+- A picture that fits only one word of the sentence is the wrong picture (a diver for "deep", a boat for "float", a submarine beside the bridge). Show the thing the sentence is about, and let the disaster itself be seen, if necessary drawn on a real picture of the place.
+- A drawing on a satellite picture: first compute whether the picture reaches the place. Any place on Earth, 15 m per pixel, public domain: `gsutil ls gs://gcp-public-data-landsat/LC08/01/PATH/ROW/`, colours, sharpness and water mask as in `projects/24-atlantic/sat.py`. Take today's object out of the picture before its loss is shown.
 - A person who pushes or pulls rocks with the whole body: hands and feet stay fixed, back and hips move a few pixels (`projects/03-balloon/push.py`).
 - One strip of texture tiled side by side shows its seams. Draw strands, bricks or scales from a formula, or blend the tiles.
 - Never black out or smear a face: it looks censored or like a picture error. Crop so that the face is outside the frame, enlarge the rest with `tools/upscale.py` (not for photos shown as evidence) and put the label on the part that stays free.

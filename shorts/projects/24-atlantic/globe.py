@@ -1,5 +1,5 @@
 """The North Atlantic from space (one frame of the NASA animation GSFC_20180801_Greenland_m13025_Hotspot, public domain) with our own line: the shortest way from Newfoundland (Cape Spear) to Ireland (Slea Head), 3,000 km.
-The position of the camera is worked out from ten capes, so the line lies where it belongs. The film ends at 33 degrees north: below that the sea goes over into the night. -> globe.mp4;  globe.py 0.9 = one picture"""
+The position of the camera is worked out from ten capes, so the line lies where it belongs. The film ends at 33 degrees north: below that the picture fades to dark. -> globe.mp4;  globe.py 0.9 = one picture"""
 import sys;sys.path.insert(0,'.');sys.path.insert(0,'../../tools')
 from vid import *
 import compose as C
@@ -24,10 +24,10 @@ for d0 in (3.,6.):
 P,r=best;print('camera',np.round(P,3),'mean error',round(float(np.hypot(*r.reshape(-1,2).T).mean()),1),'pixels')
 a,b=xyz(47.52,-52.62),xyz(52.10,-10.47);w=np.arccos(a@b);u=np.linspace(0,1,160)[:,None];G=(np.sin((1-u)*w)*a+np.sin(u*w)*b)/np.sin(w);print('distance',round(6371*w),'km');L=proj(P,G)[0];print('ends',L[0].round(),L[-1].round(),'middle',L[80].round())
 S=1.6;src=cv2.resize(im0,None,fx=S,fy=S,interpolation=cv2.INTER_CUBIC);src=cv2.addWeighted(src,1.35,cv2.GaussianBlur(src,(0,0),1.6),-.35,0)
-oc=src[int(1575*S):];src=np.vstack([src,oc[::-1],oc,oc[::-1]]).astype('f4')*1.24;src=np.where(src>176,176+(src-176)*.22,src)              # open sea only, mirrored; the ice is not brighter than the text;HB=int(1920*S)
+oc=src[int(1575*S):].astype('f4');src=src.astype('f4');e=cv2.GaussianBlur(src[-60:],(0,0),25,borderType=cv2.BORDER_REPLICATE).mean(0);sea=np.median(e[int(1000*S):int(1800*S)],0);e=cv2.GaussianBlur(np.minimum(e,sea*1.25)[None].repeat(3,0),(0,0),260,borderType=cv2.BORDER_REPLICATE)[1];n=3*len(oc);u=np.clip(np.arange(n,dtype='f4')/110,0,1)[:,None,None];m=np.vstack([oc[::-1],oc,oc[::-1]]);src=np.vstack([src,m*(1-u)+e[None]*u])*1.24;src=np.where(src>176,176+(src-176)*.22,src)              # open sea only, mirrored; the ice is not brighter than the text;HB=int(1920*S)
 def frame(t):
     z=.735*(1+.035*t/(N/24));cx,cy=(L[0]+L[-1])/2;sy=1120;A=np.float32([[z/S,0,540-cx*z],[0,z/S,sy-cy*z]]);im=cv2.warpAffine(src,A,(1080,1920),flags=cv2.INTER_AREA,borderMode=cv2.BORDER_CONSTANT)
-    yb=sy+(1920-cy)*z;yy=np.arange(1920,dtype='f4')[:,None,None];k=np.clip((yy-(yb-200))/640,0,1);k=k*k*(3-2*k);im=im*(1-.72*k);im=255*np.clip(im/255*1.12,0,1)
+    yb=sy+(1920-cy)*z;yy=np.arange(1920,dtype='f4')[:,None,None];k=np.clip((yy-(yb-170))/430,0,1);k=k*k*(3-2*k);im=im*(1-.93*k);im=255*np.clip(im/255*1.12,0,1)
     q=ease((t-.06)/.92);n=max(2,int(1+159*q));T=L[:n]*[1,1];T=np.stack([540+(T[:,0]-cx)*z,sy+(T[:,1]-cy)*z],1);pts=[np.round(T*16).astype('i4')]
     glow=np.zeros((1920,1080),'f4');cv2.polylines(glow,pts,False,1.,22,cv2.LINE_AA,4);glow=cv2.GaussianBlur(glow,(0,0),11)[...,None];im=im*(1-.55*glow)+np.array([30,120,170],'f4')*glow*.55
     cv2.polylines(im,pts,False,(20.,16.,10.),16,cv2.LINE_AA,4);cv2.polylines(im,pts,False,tuple(float(v) for v in YEL[::-1]),9,cv2.LINE_AA,4)
