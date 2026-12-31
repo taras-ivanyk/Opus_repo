@@ -1,92 +1,210 @@
 [
  {
-  "words": "You can't build a skyscraper",
-  "see": "0.0-2.2 s. Inside an elevator: it slams to a stop between two floors within the first half second, the picture jolts, the light flickers and dies, a dim red emergency lamp is left. The doors stand a hand's width open, behind them is only bare concrete. Text hook on top: TRAPPED BY WIND / FOR 85 MINUTES.",
-  "from": "pexels: elevator interior doors closing, empty elevator inside (own on top: jolt, flicker, emergency light). If nothing fits, photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. The inside of a modern empty elevator cabin seen from the back wall at eye level, brushed steel walls, handrail, one light panel in the ceiling, the double sliding doors stuck only a hand's width open, behind the narrow gap a bare grey concrete shaft wall, nobody inside, no buttons with numbers"
+  "from": 0.0,
+  "to": 0.92,
+  "words": "You can't build a",
+  "see": "tallest tower above the fog, camera rises",
+  "src": "opener.mp4",
+  "origin": "https://www.pexels.com/photo/6868159/"
  },
  {
-  "words": "five kilometres tall. Not because it would fall.",
-  "see": "2.2-4.6 s. The size at one glance: the tallest building on Earth stands tiny at the foot of a slim tower six times as high, true to scale. The camera tilts up along the tower, through one layer of clouds and far above it. Wind drives the clouds past, the tower stands still. Labels: TALLEST TODAY 828 m, then 5 km / 3 MILES.",
-  "from": "own: true to scale: tower 5,000 m high and 800 m wide at the foot, Burj Khalifa 828 m high beside it (one sixth), clouds at about 1,500 m, moving. Built from photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. One single enormous slender tapering skyscraper of pale concrete and glass, seen from the air from very far away at golden hour, rising from a flat desert city through a layer of clouds and far above it into dark blue sky, the city at its foot tiny, haze makes the lower part paler, no other tall buildings"
+  "from": 0.92,
+  "to": 3.12,
+  "words": "skyscraper five kilometers tall.",
+  "see": "drawn 5 km tower over Dubai, line lands on 5 km",
+  "src": "rise.mp4",
+  "origin": "https://www.pexels.com/photo/17865557/"
  },
  {
-  "words": "New concrete might reach nine.",
-  "see": "4.6-6.7 s. Fresh concrete shoots out of a pump hose onto steel bars, high above a city. Label: ULTRA-HIGH-PERFORMANCE CONCRETE / 9 km MIGHT BE POSSIBLE.",
-  "from": "pexels: concrete pump pouring construction site, fresh concrete pouring on rebar, skyscraper construction above city"
+  "from": 3.12,
+  "to": 4.75,
+  "words": "Not because it would fall,",
+  "see": "whole 5 km tower beside the 828 m one",
+  "src": "rise.mp4",
+  "origin": "https://www.pexels.com/photo/17865557/"
  },
  {
-  "words": "But past five hundred metres,",
-  "see": "6.7-8.7 s. The camera falls down a real elevator shaft along the steel ropes, the lit doors of the floors race past.",
-  "from": "pexels: elevator shaft looking down, elevator ropes moving, glass elevator shaft going down. If nothing fits, photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Looking straight down a very deep concrete elevator shaft, eight parallel shiny steel ropes in the middle running down into the dark, guide rails on both walls, small rows of light from the floors getting smaller with depth"
+  "from": 4.75,
+  "to": 5.54,
+  "words": "new concrete",
+  "see": "workers spread concrete on a roof",
+  "src": "src/p20591230c.jpg",
+  "origin": "https://www.pexels.com/photo/20591230/"
  },
  {
-  "words": "a steel elevator rope mostly carries itself.",
-  "see": "8.7-11.6 s. Rope against people: a heavy steel beam scale, on the left a coil of steel rope as big as a van, on the right a small elevator cabin. The side with the rope drops with a thud, the cabin flies up. Labels: ROPE 65-70 % OF THE WEIGHT, PEOPLE UNDER 10 %.",
-  "from": "own: tilt of the beam animated from the photo's own pixels, shake at the thud. Photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A huge industrial steel beam balance in an empty factory hall seen exactly from the side, the beam level, on the left hook a massive coil of shiny steel wire rope as big as a van, on the right hook a small empty elevator cabin with open doors, concrete floor, side light, nobody there"
+  "from": 5.54,
+  "to": 6.71,
+  "words": "might reach 9.",
+  "see": "line climbs on to 9 km",
+  "src": "nine.mp4",
+  "origin": "https://www.pexels.com/photo/17865557/"
  },
  {
-  "words": "So you change elevators.",
-  "see": "11.6-13.0 s. Elevator doors slide open, somebody walks out quickly, seen from behind.",
-  "from": "pexels: elevator doors opening person walking out from behind, businessman leaving elevator back view"
+  "from": 6.71,
+  "to": 7.71,
+  "words": "The problem is getting",
+  "see": "finger presses elevator button",
+  "src": "press.mp4",
+  "origin": "https://www.pexels.com/video/7701962/"
  },
  {
-  "words": "Again. And again.",
-  "see": "13.0-14.6 s. Two hard cuts with a ding, one on each word: other doors, other light, the same hurried walk in and out. Label: BEST CARBON ROPE: 1 km PER RIDE.",
-  "from": "pexels: person entering elevator back view, elevator doors closing, hand pressing elevator button"
+  "from": 7.71,
+  "to": 8.71,
+  "words": "upstairs.",
+  "see": "glass elevator rises, seen from outside",
+  "src": "lift2.mp4",
+  "origin": "https://www.pexels.com/photo/6249432/"
  },
  {
-  "words": "Then the wind picks up.",
-  "see": "14.6-16.1 s. Storm: clouds race over the tops of skyscrapers, palm trees or flags bend almost to the ground.",
-  "from": "pexels: storm clouds skyscraper timelapse, strong wind palm trees city, flag torn by storm"
+  "from": 8.71,
+  "to": 10.58,
+  "words": "Past 500 meters,",
+  "see": "very tall skyscraper from below",
+  "src": "burj2.mp4",
+  "origin": "https://www.pexels.com/video/7169069/"
  },
  {
-  "words": "The ropes start to swing,",
-  "see": "16.1-17.8 s. The moment the story is about: in the shaft eight steel ropes begin to swing, wider with every beat, until they slap the concrete wall: dust, sparks, a metallic crack. Label: ROPE SWAY.",
-  "from": "own: simulate the ropes as standing waves (one belly, all almost in step, the swing grows over four beats until it touches the wall), drawn with a real rope texture into an empty shaft. Photo of the shaft: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. The inside of a tall dark concrete elevator shaft seen from the side at eye level, guide rails on the left and right wall, one work lamp from below, dust in the light, no ropes, no cabin"
+  "from": 10.58,
+  "to": 11.67,
+  "words": "a steel rope mostly",
+  "see": "steel ropes, close up",
+  "src": "src/p41115659.jpg",
+  "origin": "https://www.pexels.com/photo/41115659/"
  },
  {
-  "words": "and the elevator stops. With you in it.",
-  "see": "17.8-19.95 s. The stuck cabin again, but close and dark: a thumb presses the alarm button, the lamp in the button goes out, nothing happens. Not the picture from shot 1: closer, only the hand and the panel.",
-  "from": "pexels: finger pressing elevator button close up, elevator alarm button (own: darken, light goes out on 'stops')"
+  "from": 11.67,
+  "to": 12.67,
+  "words": "lifts itself.",
+  "see": "winch with thick steel ropes",
+  "src": "src/p40624647.jpg",
+  "origin": "https://www.pexels.com/photo/40624647/"
  },
  {
+  "from": 12.67,
+  "to": 13.58,
+  "words": "So you change elevators,",
+  "see": "out of one elevator, next one ahead",
+  "src": "src/p28951257.jpg",
+  "origin": "https://www.pexels.com/photo/28951257/"
+ },
+ {
+  "from": 13.58,
+  "to": 14.33,
+  "words": "",
+  "see": "closed elevator in a red wall",
+  "src": "src/p31161354.jpg",
+  "origin": "https://www.pexels.com/photo/31161354/"
+ },
+ {
+  "from": 14.33,
+  "to": 15.04,
+  "words": "again and",
+  "see": "hand presses a round button",
+  "src": "button.mp4",
+  "origin": "https://www.pexels.com/video/4354915/"
+ },
+ {
+  "from": 15.04,
+  "to": 15.75,
+  "words": "again.",
+  "see": "golden glass elevator",
+  "src": "gold2.mp4",
+  "origin": "https://www.pexels.com/video/855191/"
+ },
+ {
+  "from": 15.75,
+  "to": 17.21,
+  "words": "Then the wind picks up,",
+  "see": "skyscraper tip in dark clouds",
+  "src": "wind.mp4",
+  "origin": "https://www.pexels.com/video/4161394/"
+ },
+ {
+  "from": 17.21,
+  "to": 19.58,
+  "words": "the ropes start to swing and the elevator stops.",
+  "see": "drawing: tower leans, ropes beat the wall, elevator stops, red lamp",
+  "src": "sway.mp4",
+  "origin": "own drawing"
+ },
+ {
+  "from": 19.58,
+  "to": 21.25,
+  "words": "with you in it.",
+  "see": "drawing: man alone in the stopped elevator",
+  "src": "sway.mp4",
+  "origin": "own drawing"
+ },
+ {
+  "from": 21.25,
+  "to": 22.96,
   "words": "It happened in New York.",
-  "see": "19.95-21.9 s. New York in bad weather: slim towers, clouds tear past their tops. Label: 31 OCTOBER 2019 / 1 h 25 min INSIDE. No single building is marked or named.",
-  "from": "pexels: New York skyline storm clouds, Manhattan skyscrapers fog timelapse, New York rain night aerial"
+  "see": "New York under storm clouds",
+  "src": "ny2.mp4",
+  "origin": "https://www.pexels.com/photo/15327232/"
  },
  {
-  "words": "Next time, you take the stairs.",
-  "see": "21.9-23.7 s. Shoes and legs hurry up a bare emergency staircase.",
-  "from": "pexels: legs walking up stairs stairwell close up, feet climbing stairs building"
+  "from": 22.96,
+  "to": 24.25,
+  "words": "Take the stairs,",
+  "see": "legs run up stairs",
+  "src": "feet.mp4",
+  "origin": "https://www.pexels.com/video/7876927/"
  },
  {
-  "words": "All twenty-eight thousand of them.",
-  "see": "23.7-25.75 s. Straight down through the eye of a staircase without an end, the camera turns and falls into it. Label: 28,000 STEPS.",
-  "from": "pexels: spiral staircase from above looking down, stairwell top view (own: the middle repeats itself, so the fall never ends)"
+  "from": 24.25,
+  "to": 25.75,
+  "words": "28 ,000 of them.",
+  "see": "man looks down an endless stairwell",
+  "src": "stairs2.mp4",
+  "origin": "https://www.pexels.com/photo/1581727/"
  },
  {
-  "words": "And at the top,",
-  "see": "25.75-27.0 s. The view from the top floor: a closed sea of clouds far below, dark blue sky, snow on the peaks that stick out. The height must look like 5 km, not like an airliner or an orbit.",
-  "from": "pexels: above the clouds mountain peak timelapse, sea of clouds from summit"
+  "from": 25.75,
+  "to": 27.0,
+  "words": "And at the top, every",
+  "see": "climbers on a snowy slope",
+  "src": "climb.mp4",
+  "origin": "https://www.pexels.com/video/20271232/"
  },
  {
-  "words": "every breath has half the oxygen.",
-  "see": "27.0-28.85 s. Somebody in a down jacket, from behind, bent over with the hands on the knees, chest heaving, breath steaming in the cold. Label: EARTH'S HIGHEST TOWN: ABOUT 5,000 m.",
-  "from": "pexels: exhausted hiker high altitude back view, climber breathing hard snow mountain, trekker resting Himalaya"
+  "from": 27.0,
+  "to": 29.12,
+  "words": "breath has about half the oxygen.",
+  "see": "climber with an oxygen bottle",
+  "src": "src/p9409990c.jpg",
+  "origin": "https://www.pexels.com/photo/9409990/"
  },
  {
-  "words": "So everyone wants the ground floor.",
-  "see": "28.85-31.0 s. Down to earth in one hard cut: a ground floor with an open door, warm light, trees, coffee tables, legs strolling in. The most normal thing suddenly looks like luxury.",
-  "from": "pexels: cozy street cafe evening ground floor, open front door garden walk in"
+  "from": 29.12,
+  "to": 30.83,
+  "words": "And the more floors you add,",
+  "see": "floors of a concrete shell",
+  "src": "floors.mp4",
+  "origin": "https://www.pexels.com/video/14134287/"
  },
  {
-  "words": "But everyone above has to come through it.",
-  "see": "31.0-33.4 s. Rush hour seen from above: a crowd pours through one hall, speeded up, more and more people, no face can be recognised.",
-  "from": "pexels: rush hour commuters station timelapse from above, crowd walking hall top view"
+  "from": 30.83,
+  "to": 32.54,
+  "words": "the more elevators you need.",
+  "see": "two glass elevators in a hall",
+  "src": "src/p18533100.jpg",
+  "origin": "https://www.pexels.com/photo/18533100/"
  },
  {
-  "words": "It's all elevators.",
-  "see": "33.4-35.75 s. One closed elevator door fills the picture. The camera pulls back fast: ten doors, a hundred, a hall made of nothing but elevator doors up to the vanishing point. On 'elevators' all doors slide open at the same moment with one ding, light falls out. The last frame stays.",
-  "from": "own: pull back and opening doors, animated from the photo's own pixels. Photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. An enormous lobby hall that consists only of elevators, left wall, right wall, back wall and rows of free-standing shafts in the middle, hundreds of identical closed brushed steel double doors repeating to the vanishing point, polished pale stone floor with reflections, warm indirect light, thin haze in the distance, one elevator door exactly in the centre, nobody there, no shops, no windows, no signs"
+  "from": 32.54,
+  "to": 35.88,
+  "words": "In the end, the ground floor is nothing but elevators.",
+  "see": "drawing: elevators fill the floor while the tower grows",
+  "src": "plan1.mp4",
+  "origin": "https://www.pexels.com/photo/20416555/"
+ },
+ {
+  "from": 35.88,
+  "to": 39.04,
+  "words": "There's no room left for a building.",
+  "see": "drawing: one man left between elevators",
+  "src": "plan2.mp4",
+  "origin": "own drawing"
  }
 ]

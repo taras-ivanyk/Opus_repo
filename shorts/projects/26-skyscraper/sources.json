@@ -1,22 +1,22 @@
 {
  "opener.mp4": {
   "licence": "Pexels",
-  "from": "photo of the Burj Khalifa above the fog; fog drifts, sky continued upwards (opener.py)",
+  "from": "photo of the Burj Khalifa above the fog; fog drifts, the camera rises, sky continued upwards, two signs painted out (clean.py, opener.py)",
   "url": "https://www.pexels.com/photo/6868159/"
  },
- "flight.mp4": {
+ "rise.mp4": {
   "licence": "Pexels",
-  "from": "Dubai at dusk; sky continued upwards with clouds from Pexels 9011099, own line true to scale: 5,000 / 828 m (flight.py)",
-  "url": "https://www.pexels.com/video/20242130/"
+  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, signs on two buildings painted out; clouds from the photo itself and from Pexels 9011099, nearer houses from the clip Pexels 20242130 (rise.py)",
+  "url": "https://www.pexels.com/photo/17865557/"
  },
- "chute.mp4": {
+ "nine.mp4": {
   "licence": "Pexels",
-  "from": "fresh concrete on a chute, 2.2-4.2 s",
-  "url": "https://www.pexels.com/video/4135408/"
+  "from": "own drawing true to scale (1,155 pixels = 828 m) on a real photo of Dubai, signs on two buildings painted out; clouds from the photo itself and from Pexels 9011099, nearer houses from the clip Pexels 20242130 (rise.py)",
+  "url": "https://www.pexels.com/photo/17865557/"
  },
- "src/p20591230.jpg": {
+ "src/p20591230c.jpg": {
   "licence": "Pexels",
-  "from": "concrete on the top floor of a high-rise, Mumbai",
+  "from": "concrete on the top floor of a high-rise, Mumbai; one face softened (clean.py)",
   "url": "https://www.pexels.com/photo/20591230/"
  },
  "press.mp4": {
@@ -24,30 +24,35 @@
   "from": "finger presses a floor button, 0.6-4 s",
   "url": "https://www.pexels.com/video/7701962/"
  },
- "ride.mp4": {
+ "lift2.mp4": {
   "licence": "Pexels",
-  "from": "ride in a glass elevator, 20-24 s",
-  "url": "https://www.pexels.com/video/5080921/"
+  "from": "two glass elevators, the left one cut out and moved up along its rails (lift.py)",
+  "url": "https://www.pexels.com/photo/6249432/"
  },
- "src/p31786111.jpg": {
+ "burj2.mp4": {
   "licence": "Pexels",
-  "from": "steel elevator shaft",
-  "url": "https://www.pexels.com/photo/31786111/"
+  "from": "the Burj Khalifa from below, 0-2.4 s, a sign on a building softened (burj.py)",
+  "url": "https://www.pexels.com/video/7169069/"
  },
  "src/p41115659.jpg": {
   "licence": "Pexels",
   "from": "coiled steel wire rope",
   "url": "https://www.pexels.com/photo/41115659/"
  },
- "inlift.mp4": {
+ "src/p40624647.jpg": {
   "licence": "Pexels",
-  "from": "passenger in an elevator, no face, 10-12.5 s",
-  "url": "https://www.pexels.com/video/8453071/"
+  "from": "winch with thick steel ropes",
+  "url": "https://www.pexels.com/photo/40624647/"
  },
- "enter.mp4": {
+ "src/p28951257.jpg": {
   "licence": "Pexels",
-  "from": "a woman walks into an elevator, from behind, 13-15.6 s",
-  "url": "https://www.pexels.com/video/8453075/"
+  "from": "out of one elevator, straight ahead the next one",
+  "url": "https://www.pexels.com/photo/28951257/"
+ },
+ "src/p31161354.jpg": {
+  "licence": "Pexels",
+  "from": "closed elevator doors in a red wall",
+  "url": "https://www.pexels.com/photo/31161354/"
  },
  "button.mp4": {
   "licence": "Pexels",
@@ -64,39 +69,34 @@
   "from": "clouds race over skyscrapers in Shanghai, 1-4 s",
   "url": "https://www.pexels.com/video/4161394/"
  },
- "disp_stop.mp4": {
-  "licence": "Pexels",
-  "from": "floor display in an elevator, stopped at 6 and darkened (small.py)",
-  "url": "https://www.pexels.com/video/4354919/"
+ "sway.mp4": {
+  "licence": "own",
+  "from": "own drawing: section through the top of a tower in the wind (sway.py)",
+  "url": ""
  },
- "doors.mp4": {
+ "ny2.mp4": {
   "licence": "Pexels",
-  "from": "two photos from inside the same elevator (28951257 and 28951258), doors slide shut (doors.py)",
-  "url": "https://www.pexels.com/photo/28951258/"
- },
- "ny.mp4": {
-  "licence": "Pexels",
-  "from": "New York at dusk, 1-4 s",
-  "url": "https://www.pexels.com/video/5829171/"
+  "from": "Midtown Manhattan under low clouds, the clouds drift (small2.py)",
+  "url": "https://www.pexels.com/photo/15327232/"
  },
  "feet.mp4": {
   "licence": "Pexels",
   "from": "legs run up a long staircase, 3.5-7.5 s",
   "url": "https://www.pexels.com/video/7876927/"
  },
- "stairs.mp4": {
+ "stairs2.mp4": {
   "licence": "Pexels",
-  "from": "stairwell from above, turned and enlarged (small.py)",
-  "url": "https://www.pexels.com/photo/8984482/"
+  "from": "stairwell of more than ten floors from above, turned and enlarged (small2.py)",
+  "url": "https://www.pexels.com/photo/1581727/"
  },
  "climb.mp4": {
   "licence": "Pexels",
   "from": "climbers on snow, from behind, 5-8 s",
   "url": "https://www.pexels.com/video/20271232/"
  },
- "src/p9409990.jpg": {
+ "src/p9409990c.jpg": {
   "licence": "Pexels",
-  "from": "mountaineer with an oxygen bottle, near La Paz, Bolivia",
+  "from": "mountaineer with an oxygen bottle, near La Paz, Bolivia; maker's marks painted out, face in the shadow (clean.py)",
   "url": "https://www.pexels.com/photo/9409990/"
  },
  "floors.mp4": {
@@ -111,17 +111,12 @@
  },
  "plan1.mp4": {
   "licence": "Pexels",
-  "from": "own drawing of a ground floor, 100 fields (plan.py), on a photo of city blocks from above",
+  "from": "own drawing of a ground floor, 100 fields, and of the tower (plan.py), on a photo of city blocks from above",
   "url": "https://www.pexels.com/photo/20416555/"
  },
  "plan2.mp4": {
   "licence": "own",
   "from": "own drawing (plan.py)",
   "url": ""
- },
- "src/p40389896.jpg": {
-  "licence": "Pexels",
-  "from": "ropes and cabin in a steel elevator shaft",
-  "url": "https://www.pexels.com/photo/40389896/"
  }
 }

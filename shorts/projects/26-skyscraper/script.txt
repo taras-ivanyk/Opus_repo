@@ -1,7 +1,7 @@
 You can't build a skyscraper five kilometres tall.|.2
 Not because it would fall. New concrete might reach nine.|.25
 The problem is getting upstairs.|.25
-Past five hundred metres, a steel elevator rope mostly carries itself.|.2
+Past five hundred metres, a steel rope mostly lifts itself.|.2
 So you change elevators. Again. And again.|.25
 Then the wind picks up. The ropes start to swing, and the elevator stops.|.2
 With you in it.|.3
