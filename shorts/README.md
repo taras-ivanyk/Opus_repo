@@ -7,6 +7,9 @@ setup.sh            tools, voice model, fonts, jazz (30 s)
 tools/tts.py        script.txt  -> voice.wav, seg.json
 tools/nasa.py       real 4K footage, public domain
 tools/pexels.py     real 4K stock footage (Pexels licence), ids come from a web search
+tools/commons.py    real footage and photos from Wikimedia Commons: several searches, one sheet, only usable licences
+tools/look.py       one contact sheet from anything: pictures, folders, videos on disk or on the web (use it instead of own scripts)
+tools/cut.py        cuts pieces out of any video on disk or on the web, several in one call
 tools/photo.py      photorealistic pictures on the CPU (tools/photo_setup.sh first)
 tools/layers.py     one thing in a photo moves (a mountain sinks), the rest stands still
 tools/matte.py      cuts a real animal, aircraft or person out of a photo or clip (BiRefNet, needs 7 GB of memory)

@@ -7,7 +7,7 @@ YEL,ORA,RED,WHI,GRE,GRY=(64,214,255),(40,150,255),(64,86,255),(255,255,255),(130
 ez=lambda u:(lambda v:v*v*(3-2*v))(min(1.,max(0.,u)));yy,xx=np.mgrid[0:H,0:W].astype('f4');rn=np.random.default_rng(5);rg=np.random.default_rng(4)
 S0=[(rn.integers(-300,W+900),rn.integers(-300,H+300),rn.uniform(70,235)*rn.random()**1.6,rn.uniform(.6,1.4)) for _ in range(1300)]
 VIG=(1-.28*(((xx-W/2)/W)**2+((yy-H/2)/H)**2))[...,None];_f={}
-CUE=dict(wire=dict(snap=6.8),formula=dict(a=-.2,b=.45,c=.8,d=1.3),list=dict(k=1.2,last=4.15),bars=dict(st=.3,zy=1.1,need=3.0,nt=6.2),bars2=dict(fall=.55),whole=dict(num=.9),flaws=dict(a=1.5),moon=dict(a=.9,b=2.2,c=4.7),result=dict(a=.1,b=2.0),ship=dict(sat=3.3,go=4.9,hit=6.9))
+CUE=dict(wire=dict(snap=6.8),formula=dict(a=-.2,b=.45,c=.8,d=1.3),list=dict(k=1.2,last=4.15),bars=dict(st=.3,zy=1.1,need=3.0,nt=6.2),bars2=dict(fall=.55),whole=dict(num=.9),flaws=dict(a=1.5),moon=dict(a=.9,b=2.2,c=4.7),result=dict(a=.1,b=4.2),drop=dict(go=2.3),ask=dict(q=.9),ship=dict(sat=3.3,go=4.9,hit=6.9))
 for a in sys.argv[3:]:
     if '=' in a:k,v=a.split('=');CUE[SC][k]=float(v)
 C=CUE.get(SC,{})
@@ -180,6 +180,28 @@ def s_moon(t):
 def s_result(t):
     f=sky(t,.7);X=250;moon(f,X,860,980);text(f,'STEEL CABLE FOR 1 kg, ON THE MOON',1290,330,76,WHI,A(t,C['a']),w=600);q=A(t,C['b']);text(f,'8 tonnes',1290,520,250,GRE,q);text(f,'ON EARTH: 100,000 SUNS',1290,730,76,RED,A(t,C['a']+.4));return f
 def s_stars(t):return sky(t,1.)+band()
+def s_ask(t):
+    """One kilogram of sugar at the end of the cable, the satellite above.  Not to scale"""
+    f=sky(t*.4,1.);G=1010.;h=G-yy;f+=(np.exp(-np.clip(h,0,None)/150)*(h>0))[...,None]*np.array([120,70,28],'f4');m=(h<=0)[...,None];f=f*(1-m)+m*np.array([70,56,38],'f4')
+    X=620.;poly(f,[(X,120),(X,640)],w=7,glow=1.6);cv2.rectangle(f,(int(X-34),86),(int(X+34),134),(205.,208.,212.),-1)
+    for d in(-1,1):cv2.rectangle(f,(int(X+d*92-50),92),(int(X+d*92+50),128),(150.,96.,52.),-1)
+    text(f,'SATELLITE',X+190,110,64,WHI,1,'lm',600)
+    bag=np.array([(-92,0),(92,0),(100,-215),(-100,-215)])+[X,G-90];cv2.fillPoly(f,[np.int32(bag*16)],(120.,168.,206.),cv2.LINE_AA,4);cv2.rectangle(f,(int(X-104),int(G-90-250)),(int(X+104),int(G-90-205)),(96.,142.,180.),-1);poly(f,[(X,640),(X,G-90-250)],(200,204,210),7,0)
+    text(f,'SUGAR',X,G-90-125,62,(40,52,70));text(f,'1 kg',X,G-90-60,84,(40,52,70))
+    q=A(t,C['q'],.3);text(f,'HOW HEAVY MUST',1290,470,120,YEL,q);text(f,'THIS CABLE BE?',1290,600,120,YEL,q)
+    if q>0:poly(f,[(890,535),(890-(890-X-40)*q,535)],YEL,6,0);cv2.fillPoly(f,[np.int32([(X+52,517),(X+52,553),(X+22,535)])],tuple(map(float,YEL)),cv2.LINE_AA) if q>.95 else None
+    text(f,'NOT TO SCALE',1770,60,48,GRY,1);return f
+def s_drop(t):
+    """400 km up: the station flies past and stays up, what is let go at the cable falls.  Heights to scale"""
+    R=3400.;px=R/6371.;X=960.;Y=790+R;hh=400*px;f=sky(t,.9);earth(f,X,Y,2*R,1.);mm=np.clip((R-np.hypot(xx-X,yy-Y))/3,0,1)[...,None];f*=1-.38*mm;yc=Y-R-hh;an=lambda u:(t-1.6)*.17+u
+    ring=np.exp(-((np.hypot(xx-X,yy-Y)-R-hh)/1.5)**2)*.55;f+=ring[...,None]*np.array(ORA,'f4');poly(f,[(X,-20),(X,Y-R+4)],w=6,glow=1.4)
+    b=an(0);x,y=X+(R+hh)*math.sin(b),Y-(R+hh)*math.cos(b);sat(f,x,y,math.cos(b),math.sin(b),2.2);text(f,'SPACE STATION: FLIES, STAYS UP',1390,yc-120,64,ORA,A(t,.5))
+    cv2.rectangle(f,(int(X-26),int(yc-34)),(int(X+26),int(yc+30)),(235.,235.,235.),-1);cv2.rectangle(f,(int(X-15),int(yc-22)),(int(X+15),int(yc+2)),(120.,84.,40.),-1)
+    u=max(0,t-C['go']);d=min(hh-6,115*u*u*.62);x=X-62
+    if u>0:
+        for i in range(12):q=max(0,d-i*9);cv2.circle(f,(int(x*16),int((yc+q)*16)),int((8-i*.55)*16),tuple(c*(1-i/12)**1.4 for c in RED),-1,cv2.LINE_AA,4) if d>i*9 else None
+        cv2.circle(f,(int(x*16),int((yc+d)*16)),int(11*16),tuple(map(float,RED)),-1,cv2.LINE_AA,4)
+    text(f,'YOU: STRAIGHT DOWN',840,yc+70,76,RED,A(t,C['go']+.2),'rm');text(f,'400 km UP, TRUE SCALE',200,1010,52,WHI,1.,'lm',600);return f
 SCN={'flaws':lambda t:s_whole(t,True)};fn=SCN.get(SC) or globals()['s_'+SC]
 def frame(t):return np.clip(fn(t)*VIG+4+rg.normal(0,3.4,(H//2,W//2)).repeat(2,0).repeat(2,1)[...,None],0,255).astype('u1')
 T=[a for a in sys.argv[3:] if '=' not in a]

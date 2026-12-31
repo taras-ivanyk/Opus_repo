@@ -1,36 +1,35 @@
 {
- "tail": 5.5,
+ "tail": 6.5,
  "music": [
   {
-   "file": "../../.cache/music/07.mp3",
+   "file": "mus/1/12.wav",
    "when": "1",
-   "db": -19
+   "db": -13
   },
   {
-   "file": "../../.cache/music/04.mp3",
-   "when": "23",
-   "db": -19
+   "file": "mus/2/11.wav",
+   "when": "22+3.861",
+   "db": -11.5
   },
   {
-   "file": "../../.cache/music/08.mp3",
-   "when": "53",
-   "db": -19
+   "file": "mus/3/20.wav",
+   "when": "52+7.927",
+   "db": -13.5
   },
   {
-   "file": "../../.cache/music/01.mp3",
-   "when": "62+3.3",
-   "db": -9
+   "file": "mus/4/01.wav",
+   "when": "62+3.130",
+   "db": -10
   },
   {
-   "file": "../../.cache/music/08.mp3",
-   "when": "63+0.2",
-   "start": 51,
-   "db": -19
+   "file": "mus/5/15.wav",
+   "when": "63+0.189",
+   "db": -10
   },
   {
-   "file": "../../.cache/music/02.mp3",
-   "when": "82",
-   "db": -18
+   "file": "mus/6/20.wav",
+   "when": "81+8.024",
+   "db": -13.5
   }
  ],
  "chapters": [
@@ -138,28 +137,14 @@
   },
   {
    "at": "7+3.7",
-   "src": "ph/cableup.png",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.1
-   ]
+   "src": "f04.mp4",
+   "in": 0.2
   },
   {
    "at": "8",
    "src": "a07.mp4",
-   "in": 0.2
-  },
-  {
-   "at": "9",
-   "src": "a04.jpg",
    "in": 0,
-   "zoom": [
-    1.75,
-    1.9
-   ],
-   "px": 0.72,
-   "py": 0.78
+   "speed": 0.86
   },
   {
    "at": "9+1.7",
@@ -175,11 +160,15 @@
   },
   {
    "at": "11+2",
-   "src": "ph/desk1895.png",
+   "src": "px30082138.jpg",
    "in": 0,
    "zoom": [
     1.0,
-    1.1
+    1.05
+   ],
+   "py": [
+    0.88,
+    0.27
    ]
   },
   {
@@ -208,12 +197,8 @@
   {
    "at": "13",
    "src": "a12.mp4",
-   "in": 0
-  },
-  {
-   "at": "13+4.2",
-   "src": "a13.mp4",
-   "in": 0.2
+   "in": 0,
+   "speed": 0.78
   },
   {
    "at": "14",
@@ -255,12 +240,14 @@
   },
   {
    "at": "18",
-   "src": "ph/roofdish.png",
+   "src": "px5504455.jpg",
    "in": 0,
    "zoom": [
-    1.0,
-    1.1
-   ]
+    1.05,
+    1.2
+   ],
+   "px": 0.25,
+   "py": 0.45
   },
   {
    "at": "19",
@@ -298,15 +285,17 @@
   },
   {
    "at": "23",
-   "src": "a23.mp4",
-   "in": 0.2,
-   "zoom": 1.3,
-   "py": 0.0
+   "src": "a24.mp4",
+   "in": 0.2
   },
   {
    "at": "24+1.2",
-   "src": "a24.mp4",
-   "in": 0.2
+   "src": "a25.mp4",
+   "in": 0.2,
+   "zoom": [
+    1.0,
+    1.06
+   ]
   },
   {
    "at": "25",
@@ -330,17 +319,14 @@
   },
   {
    "at": "30",
-   "src": "ph/sugarcable1.png",
-   "in": 0,
-   "zoom": [
-    1.5,
-    1.62
-   ],
-   "px": 0.5,
-   "py": [
-    1.0,
-    0.05
-   ]
+   "src": "f01.mp4",
+   "in": 0.2,
+   "py": 0.62
+  },
+  {
+   "at": "30+3.8",
+   "src": "d_ask.mp4",
+   "in": 0
   },
   {
    "at": "31",
@@ -358,12 +344,13 @@
   },
   {
    "at": "33",
-   "src": "ph/kevlar.png",
+   "src": "vest.jpg",
    "in": 0,
    "zoom": [
-    1.0,
-    1.1
-   ]
+    1.05,
+    1.2
+   ],
+   "py": 0.33
   },
   {
    "at": "34",
@@ -376,11 +363,15 @@
   },
   {
    "at": "35",
-   "src": "ph/zylon.png",
+   "src": "px15937623.jpg",
    "in": 0,
    "zoom": [
     1.0,
-    1.1
+    1.06
+   ],
+   "py": [
+    0.12,
+    0.34
    ]
   },
   {
@@ -390,14 +381,8 @@
   },
   {
    "at": "37",
-   "src": "ph/sugarcable1.png",
-   "in": 0,
-   "zoom": [
-    2.1,
-    2.3
-   ],
-   "px": 0.5,
-   "py": 0.95
+   "src": "f02.mp4",
+   "in": 0.2
   },
   {
    "at": "38",
@@ -411,21 +396,18 @@
   },
   {
    "at": "40",
-   "src": "ph/pianowire.png",
+   "src": "px320335.jpg",
    "in": 0,
    "zoom": [
     1.0,
-    1.1
-   ]
+    1.14
+   ],
+   "py": 0.55
   },
   {
    "at": "41",
-   "src": "ph/lab.png",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.1
-   ]
+   "src": "b09.mp4",
+   "in": 0.3
   },
   {
    "at": "42",
@@ -462,9 +444,14 @@
   },
   {
    "at": "46+3.7",
-   "src": "b17.mp4",
+   "src": "a23.mp4",
    "in": 0,
-   "speed": 0.9
+   "speed": 0.76,
+   "zoom": [
+    1.3,
+    1.4
+   ],
+   "py": 0.0
   },
   {
    "at": "48",
@@ -508,18 +495,8 @@
    "in": 0,
    "zoom": [
     1.0,
-    1.1
+    1.14
    ]
-  },
-  {
-   "at": "54",
-   "src": "ph/climber.png",
-   "in": 0,
-   "zoom": [
-    1.5,
-    1.62
-   ],
-   "py": 0.35
   },
   {
    "at": "55",
@@ -558,12 +535,9 @@
   },
   {
    "at": "60",
-   "src": "ph/shaft.png",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.1
-   ]
+   "src": "f03.mp4",
+   "in": 0.5,
+   "speed": 1.4
   },
   {
    "at": "60+2.4",
@@ -639,35 +613,15 @@
    "at": "68",
    "src": "c04.mp4",
    "in": 0,
+   "speed": 0.71,
    "zoom": [
     1.12,
     1.18
    ]
   },
   {
-   "at": "68+5.1",
-   "src": "ph/climber.png",
-   "in": 0,
-   "zoom": [
-    1.3,
-    1.2
-   ],
-   "py": 0.2
-  },
-  {
    "at": "69",
-   "src": "ph/cabin.png",
-   "in": 0,
-   "zoom": [
-    1.3,
-    1.9
-   ],
-   "px": 0.5,
-   "py": 0.6
-  },
-  {
-   "at": "69+2.9",
-   "src": "d_mug.mp4",
+   "src": "d_drop.mp4",
    "in": 0
   },
   {
@@ -701,16 +655,11 @@
   },
   {
    "at": "75",
-   "src": "ph/storm.png",
-   "in": 0,
-   "zoom": [
-    1.45,
-    1.55
-   ],
-   "py": 0.12
+   "src": "c11.mp4",
+   "in": 0.3
   },
   {
-   "at": "75+2",
+   "at": "75+3.2",
    "src": "d_ship.mp4",
    "in": 0
   },
@@ -753,21 +702,24 @@
   },
   {
    "at": "81+1.9",
-   "src": "ph/burn.png",
+   "src": "p_meteor.jpg",
    "in": 0,
    "zoom": [
-    1.0,
-    1.1
-   ]
+    3.2,
+    3.5
+   ],
+   "px": 0.67,
+   "py": 0.59
   },
   {
    "at": "81+4.1",
-   "src": "ph/twosheets1.png",
+   "src": "px4792290.jpg",
    "in": 0,
    "zoom": [
     1.0,
-    1.06
-   ]
+    1.08
+   ],
+   "py": 0.6
   },
   {
    "at": "82",
@@ -824,17 +776,6 @@
   },
   {
    "at": "88",
-   "src": "ph/sugarcable2.png",
-   "in": 0,
-   "zoom": [
-    1.7,
-    1.55
-   ],
-   "px": 0.5,
-   "py": 0.9
-  },
-  {
-   "at": "88+2.9",
    "src": "d_result.mp4",
    "in": 0
   },
@@ -846,12 +787,8 @@
   },
   {
    "at": "90",
-   "src": "ph/veranda.png",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.1
-   ]
+   "src": "c20.mp4",
+   "in": 0.5
   },
   {
    "at": "91",
@@ -920,6 +857,16 @@
    "l2": "100,000 km",
    "color": "yellow",
    "for": 2.0
+  },
+  {
+   "type": "tag",
+   "when": "7+3.9",
+   "l1": "NO ROCKET, NO FUEL",
+   "x": 400,
+   "at": 300,
+   "s1": 90,
+   "color": "yellow",
+   "for": 2.1
   },
   {
    "type": "tag",
@@ -1091,11 +1038,11 @@
    "type": "tag",
    "when": "30+1.",
    "l1": "SUGAR, 1 kg",
-   "x": 1430,
-   "at": 640,
+   "x": 420,
+   "at": 560,
    "s1": 120,
    "color": "yellow",
-   "for": 2.7
+   "for": 2.6
   },
   {
    "type": "stat",
@@ -1104,6 +1051,26 @@
    "l2": "100,000 SUNS",
    "color": "red",
    "for": 3.0
+  },
+  {
+   "type": "tag",
+   "when": "33+1.3",
+   "l1": "KEVLAR",
+   "x": 330,
+   "at": 540,
+   "s1": 120,
+   "color": "yellow",
+   "for": 3.0
+  },
+  {
+   "type": "tag",
+   "when": "35+0.2",
+   "l1": "ZYLON",
+   "x": 1560,
+   "at": 200,
+   "s1": 120,
+   "color": "yellow",
+   "for": 3.4
   },
   {
    "type": "tag",
@@ -1157,10 +1124,20 @@
   },
   {
    "type": "tag",
+   "when": "37+0.9",
+   "l1": "STILL ONLY 1 kg",
+   "x": 960,
+   "at": 170,
+   "s1": 90,
+   "color": "white",
+   "for": 2.8
+  },
+  {
+   "type": "tag",
    "when": "37+2.1",
    "l1": "NO SAFETY MARGIN",
-   "x": 1500,
-   "at": 560,
+   "x": 960,
+   "at": 300,
    "s1": 84,
    "color": "red",
    "for": 1.6
@@ -1168,9 +1145,9 @@
   {
    "type": "tag",
    "when": "40+0.9",
-   "l1": "NANOTUBES: 20 TIMES STRONGER THAN THIS",
+   "l1": "NANOTUBES: 20 TIMES STRONGER THAN STEEL WIRE",
    "x": 960,
-   "at": 170,
+   "at": 150,
    "s1": 84,
    "color": "green",
    "for": 3.2
@@ -1178,9 +1155,9 @@
   {
    "type": "tag",
    "when": "40+4.3",
-   "l1": "AT 1/6 OF ITS WEIGHT",
+   "l1": "AT 1/6 OF THE WEIGHT",
    "x": 960,
-   "at": 170,
+   "at": 150,
    "s1": 84,
    "color": "green",
    "for": 1.35
@@ -1197,11 +1174,11 @@
   },
   {
    "type": "stat",
-   "when": "47+1.3",
-   "l1": "NASA TETHER CONTEST",
+   "when": "47+1.0",
+   "l1": "NASA CABLE CONTEST, 2005 TO 2011",
    "l2": "NO WINNER",
    "color": "red",
-   "for": 2.4
+   "for": 3.0
   },
   {
    "type": "stat",
@@ -1339,6 +1316,26 @@
   },
   {
    "type": "tag",
+   "when": "75+1.4",
+   "l1": "THE CABLE IS TIED TO A SHIP",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "for": 1.7
+  },
+  {
+   "type": "tag",
+   "when": "81+2.0",
+   "l1": "BURNS UP LIKE A METEOR",
+   "x": 960,
+   "at": 200,
+   "s1": 80,
+   "color": "yellow",
+   "for": 2.0
+  },
+  {
+   "type": "tag",
    "when": "79+0.2",
    "l1": "IN THE MOVIES",
    "x": 960,
@@ -1397,6 +1394,16 @@
   },
   {
    "type": "tag",
+   "when": "90+0.3",
+   "l1": "ARTHUR C. CLARKE, SCIENCE FICTION WRITER",
+   "x": 960,
+   "at": 960,
+   "s1": 72,
+   "color": "white",
+   "for": 3.6
+  },
+  {
+   "type": "tag",
    "when": "91+0.3",
    "l1": "ABOUT 50 YEARS",
    "x": 960,
@@ -1426,72 +1433,5 @@
    "for": 2.5
   }
  ],
- "sfx": [
-  {
-   "name": "snap",
-   "when": "1+2.8",
-   "len": 0.4,
-   "db": -8
-  },
-  {
-   "name": "boom",
-   "when": "1+2.8",
-   "len": 1,
-   "db": -10
-  },
-  {
-   "name": "snap",
-   "when": "26+2.1",
-   "len": 0.4,
-   "db": -7
-  },
-  {
-   "name": "boom",
-   "when": "32+1.5",
-   "len": 1.1,
-   "db": -10
-  },
-  {
-   "name": "whoosh",
-   "when": "17+0.2",
-   "len": 1.6,
-   "db": -16
-  },
-  {
-   "name": "boom",
-   "when": "50+1.75",
-   "len": 1.0,
-   "db": -13
-  },
-  {
-   "name": "wind",
-   "when": "8+2.6",
-   "len": 3.4,
-   "db": -18
-  },
-  {
-   "name": "surf",
-   "when": "75",
-   "len": 8,
-   "db": -17
-  },
-  {
-   "name": "whoosh",
-   "when": "69+3.3",
-   "len": 1.4,
-   "db": -13
-  },
-  {
-   "name": "snap",
-   "when": "80+0.75",
-   "len": 0.4,
-   "db": -8
-  },
-  {
-   "name": "surf",
-   "when": "81",
-   "len": 1.9,
-   "db": -15
-  }
- ]
+ "sfx": []
 }

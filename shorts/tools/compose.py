@@ -417,7 +417,7 @@ def render_shot(job):
     if stills is None and os.path.exists(out):                # unchanged since the last render
         return out
     if stills is None:
-        ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '19' if WIDE else '17', *(['-maxrate', '5500k', '-bufsize', '11000k'] if WIDE else []), '-preset', 'medium', '-pix_fmt', 'yuv420p', '-threads', '2', '-f', 'mp4', out + '.part'], stdin=subprocess.PIPE)
+        ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '19' if WIDE else '16', *(['-maxrate', '5500k', '-bufsize', '11000k'] if WIDE else []), '-preset', 'faster' if WIDE else 'veryfast', '-pix_fmt', 'yuv420p', '-threads', '2', '-f', 'mp4', out + '.part'], stdin=subprocess.PIPE)
     show = [n for n in range(f0, f1) if stills is None or any(abs(n / FPS - s) < .5 / FPS for s in stills)]; when = lambda t: max(0, sh['in'] + (L - (t - a) * sp - 1 / FPS if sh.get('reverse') else (t - a) * sp)); z = sh.get('zoom', 1.0)
     src = Source(os.path.join(P, sh['src']), [when(n / FPS) for n in show] or [sh['in']], sh.get('smooth', sp < .97), max(z) if isinstance(z, list) else z or 1.0)
     for n in show:
