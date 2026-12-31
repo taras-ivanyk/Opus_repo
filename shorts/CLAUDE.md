@@ -11,6 +11,8 @@ Standing wish of the owner (30 December 2026): the token limits are used every d
 - Reserve for the owner: from 6:30 to 23:00 Warsaw start nothing heavy above 75 % of the five hours, at night above 90 %. Weekly stop at 92 %; on the day of the reset, after 9:00, at 97 %.
 - Measured on 30 December: four helpers at the highest effort together with this conversation took 38 % of the five hours in 18 minutes; a full five-hour window is about 13 % of the week. So: read the limits BEFORE starting helpers, never in the same step; at most two at the highest effort at a time, started soon after a window reset and at night; the third and fourth only when the first ones are done.
 - When a window is nearly used: stop the helpers (TaskStop, their work is kept), note their ids and the order in `long.json` or in a reminder, continue them with SendMessage after the reset.
+- The night belongs to the channel, but other scheduled tasks of the account run between 6:30 and 9:00 Warsaw and live on the same limits: that is what the reserve is for.
+- A helper reads its whole context again at every step. Above about 300,000 tokens do not continue it: let it write `state.md` (done, half finished, next) and start a fresh one with an `order.md` in the work folder.
 - Never pay for extra usage. Never make a video, a check or a rewrite only to use tokens.
 
 ## Order of work
