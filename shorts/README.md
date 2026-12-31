@@ -27,7 +27,7 @@ projects/           script, edit and sources of every video    work/  files, not
 
 ## Project files
 
-`script.txt`: one phrase per line, `text|pause`. `meta.json`: `title`, `description`, `tags`, `category`, `ai`, `facts[{claim, source}]`. `sources.json`: `{"file.mp4": {"licence": "public domain (NASA)", "from": "...", "url": "...", "credit": "only for CC BY"}}`; allowed licences: public domain, CC0, CC BY, Pexels, Pixabay, `AI: model name`, own.
+`script.txt`: one phrase per line, `text|pause`. `meta.json`: `title`, `description`, `tags`, `category`, `ai`, `facts[{claim, source}]`. `sources.json`: `{"file.mp4": {"licence": "public domain (NASA)", "from": "...", "url": "...", "credit": "only for CC BY"}}`; allowed licences: public domain, CC0, CC BY, Pexels, Pixabay, Adobe Stock (free collection), `AI: model name`, own.
 
 `edit.json`, times in seconds, 24 frames per second:
 

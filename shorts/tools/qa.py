@@ -91,7 +91,7 @@ for h in E.get('hud', []):
     if h['to'] > dur + .1: err(f"text \"{h.get('l1', '')}\" runs past the end")
 
 # ---------- rights and publishing data ----------
-OKLIC = ('public domain', 'cc0', 'cc by 4', 'cc by 3', 'cc by 2', 'pexels', 'pixabay', 'ai:', 'own')
+OKLIC = ('public domain', 'cc0', 'cc by 4', 'cc by 3', 'cc by 2', 'pexels', 'pixabay', 'ai:', 'own', 'adobe stock (free')
 for s in sorted({s['src'] for s in shots}):
     q = sources.get(s)
     if not q: err(f'sources.json says nothing about {s}: where is it from and may we use it?'); continue
