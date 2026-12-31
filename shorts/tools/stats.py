@@ -11,8 +11,9 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); f, rows = sys.a
 S = json.load(open(f)) if os.path.exists(f) else dict(videos=[]); T = json.load(open(R + '/topics.json')); T = T if isinstance(T, list) else T['topics']; V = {v['title']: v for v in S['videos']}
 for t in T:                                                  # every published or scheduled topic has its line
     if t.get('status') in ('scheduled', 'published'):
-        v = V.setdefault(t['title'], dict(snaps=[])); v.update({k: t[k] for k in ('id', 'title', 'hook', 'length') if t.get(k)}); v['published'] = (t.get('date') or v.get('published') or '')[:10]
+        v = V.get(t['title']) or next((x for x in S['videos'] if x.get('id') == t['id'] and not x['snaps']), None) or dict(snaps=[]); V[t['title']] = v; v.update({k: t[k] for k in ('id', 'title', 'hook', 'length') if t.get(k)}); v['published'] = (t.get('date') or v.get('published') or '')[:10]
         if v not in S['videos']: S['videos'].append(v)
+live = {t['title'] for t in T if t.get('status') in ('scheduled', 'published')}; S['videos'] = [v for v in S['videos'] if v['snaps'] or v['title'] in live]      # a video taken out of the queue leaves the table
 for r in rows:
     v = V.get(r['title'])
     if not v: print('not in topics.json:', r['title']); continue
