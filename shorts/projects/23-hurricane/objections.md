@@ -1,0 +1,14 @@
+# Objections
+
+The honest main reason: a hurricane is not a thing that can break, it is an engine that keeps running on warm water.
+
+1. **"You compare the blast with the heat of the rain. Only a small part of that heat becomes wind."** Right, so the voice says "heat", never "power of the wind". The number is NOAA's own and the low one of its two (5 to 20 x 10^13 W; its second calculation gives 6 x 10^14 W, seventeen times ten megatons every twenty minutes). Measured by the wind alone, ten megatons are still only about eight hours of an average hurricane (1.5 x 10^12 W), and the warm sea goes on feeding it.
+2. **"Nobody has ever tried it, so you cannot know."** True, and the description says so: a calculation, not a test. But the pressure argument does not depend on the size of the bomb: after the shock wave the pressure is again the weight of the air above, and in the eye of a strong hurricane a tenth of that air is missing. "Radioactive hurricane" is also the answer of Kerry Emanuel (MIT).
+3. **"1947 and 1998 prove nothing. The chief scientist himself was 99 per cent sure that the ice had turned the storm, and Danielle had wind shear as well."** 1947: the later review calls the turn "apparently not the result of seeding"; two sources say it had begun before the aircraft came, and a storm of 1906 made the same turn with nobody near it. 1998: the voice tells only what happened: it crossed the trail, the winds dropped, Bonnie had left the trail. It does not say "because". The National Hurricane Center calls the cold water the possible main cause, "but this is uncertain"; NASA and the paper in Science are surer. The description names the doubt.
+
+For the pictures: this question became famous through politics. No politician, no quotation, no hint in the picture, title or comment. Put the flash into a hurricane that was over the open sea at that moment (Franklin, 2023), not into one that destroyed homes. No flooded houses, no victims.
+
+If 1947 brings too many weather-control comments, replace lines 6 to 9 (26 words) with Project Stormfury (28 words): "In nineteen sixty-nine, planes seeded one with silver iodide. Its winds dropped by about thirty per cent. Then it turned out that hurricanes do that on their own." Hurricane Debbie, 18 August 1969: minus 31 per cent; Willoughby et al., Bulletin of the American Meteorological Society 66, 1985.
+
+First lines tried: "You can't blow up a hurricane. There is nothing to break." / "You can't nuke a hurricane." / "You can't bomb a hurricane. It is the bigger bomb." / "You can't stop a hurricane, and every year somebody asks to bomb one."
+Last lines tried: "The hurricane never noticed." / "To stop one, you need another." / "Nobody had touched it." (Hurricane Kenneth, 2005, stood still and fell apart) / "They do that on their own." (Stormfury)

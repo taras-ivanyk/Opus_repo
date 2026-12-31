@@ -1,0 +1,20 @@
+[
+ {
+  "kind": "disaster",
+  "l1": "WASHINGTON FLOATED 4 BRIDGES",
+  "l2": "2 SANK",
+  "source": "practical.engineering/blog/2025/7/15/the-hidden-engineering-of-floating-bridges; historylink.org/file/5501 (1979) and historylink.org/file/2002 (1990)"
+ },
+ {
+  "kind": "contradiction",
+  "l1": "THE GAP GROWS",
+  "l2": "WHILE YOU BUILD",
+  "source": "pubs.usgs.gov/gip/dynamic/understanding.html: the Atlantic opens by about 2.5 cm a year"
+ },
+ {
+  "kind": "number",
+  "l1": "LONGEST SPAN: 2 km",
+  "l2": "NEEDED: 3,000",
+  "source": "en.wikipedia.org/wiki/List_of_longest_suspension_bridge_spans: 2,023 m; Canada to Ireland 2,960 to 2,995 km, measured on Natural Earth coastlines"
+ }
+]

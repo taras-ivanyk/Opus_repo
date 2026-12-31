@@ -1,0 +1,66 @@
+{
+ "title": "You Can't Stop a Hurricane With a Bomb",
+ "description": "A hurricane is not a thing that can break, it is an engine that keeps running: water evaporates from a warm sea and gives its heat back when it turns into rain. By NOAA's estimate that is at least the heat of a ten-megaton bomb every twenty minutes, and only a small part of it becomes wind. A shock wave changes nothing for long, because the low pressure in the eye is missing air: to turn a category 5 into a category 2, you would have to add more than half a billion tonnes of it. Nobody has ever tried, so this is a calculation and not a test, and the fallout would travel on with the wind. On 13 October 1947 a US Air Force B-17 dropped crushed dry ice into a hurricane off Florida, and the storm turned round and struck Savannah, Georgia; later studies found that the ice was almost certainly not the cause. What does weaken a hurricane is cold water. At the end of August 1998 Hurricane Danielle crossed the cold trail that Hurricane Bonnie had stirred up from below about a week before, and fell from a strong category 2 to a weak category 1, until it reached warm water again. NASA satellites saw the trail; the National Hurricane Center names it as the possible, but not certain, main cause.\n\nSources: NOAA Hurricane Research Division (why bombs do not work, and the first seeding of 1947); NASA Earth Observatory and F. Wentz et al., Science, 2000 (the cold trail); National Hurricane Center (report on Danielle, 1998); H. E. Willoughby et al., Bulletin of the American Meteorological Society, 1985, and EARTH Magazine (the storm of 1947).\n\n#shorts #science #hurricane #weather",
+ "tags": [
+  "hurricane",
+  "hurricane science",
+  "weather",
+  "storm",
+  "heat engine",
+  "NOAA",
+  "physics",
+  "science explained"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "A hurricane gives off the heat of a ten-megaton bomb every twenty minutes",
+   "source": "NOAA Hurricane Research Division, aoml.noaa.gov/hrd/tcfaq/C5c.html: 5 to 20 x 10^13 W, 'equivalent to a 10-megaton nuclear bomb exploding every 20 minutes'; same text prh.noaa.gov/cphc/pages/FAQ/Myths_Modifications.php. NOAA's second calculation gives more, 6 x 10^14 W: aoml.noaa.gov/hrd/tcfaq/D7.html and pbs.org/wgbh/nova/article/hurricane-power"
+  },
+  {
+   "claim": "The shock wave passes, the storm stays",
+   "source": "aoml.noaa.gov/hrd/tcfaq/C5c.html: a shock wave does not raise the barometric pressure after it has passed, because that pressure is the weight of the air above; about ten tonnes of air on every square metre, nine in the strongest hurricanes; half a billion tonnes would have to be added to an eye of 20 km radius"
+  },
+  {
+   "claim": "And now it's radioactive",
+   "source": "same page: the fallout would move with the trade winds and reach land; K. Emanuel (MIT): 'I think the most likely outcome is you'd have a radioactive hurricane', nationalgeographic.com/environment/article/beyond-nukes-how-scientists-dream-of-killing-hurricanes, and npr.org/2006/06/09/5475155/icebergs-a-bombs-and-other-hurricane-cure-alls"
+  },
+  {
+   "claim": "In 1947 a bomber dropped dry ice into a hurricane",
+   "source": "aoml.noaa.gov/hurricane_blog/70th-anniversary-of-the-first-hurricane-seeding-experiment/: 13 October 1947, Air Force B-17, crushed dry ice, 667 km east of Jacksonville; smithsonianmag.com/air-space-magazine/climate-control-181122/: about 180 pounds"
+  },
+  {
+   "claim": "The hurricane turned back and hit Georgia, people blamed the ice",
+   "source": "same NOAA page: a left turn of 135 degrees, then due west, Savannah on 15 October; the public blamed the seeding; earthmagazine.org/article/benchmarks-october-13-1947-disaster-project-cirrus/"
+  },
+  {
+   "claim": "It had already begun to turn",
+   "source": "H. E. Willoughby et al., Project STORMFURY: A Scientific Chronicle, Bulletin of the American Meteorological Society 66, 1985: 'apparently not the result of seeding', after Mook, Hoover and Hoover, Monthly Weather Review 85, 1957, journals.ametsoc.org/view/journals/bams/66/5/1520-0477_1985_066_0505_psasc_2_0_co_2.pdf; the turn had begun before the seeding: earthmagazine.org (same article) and utmsi.utexas.edu/science-and-the-sea/radio-program/bad-seeds/"
+  },
+  {
+   "claim": "A hurricane is an engine that runs on warm water",
+   "source": "svs.gsfc.nasa.gov/stories/hurricanes/: hurricanes as engines that draw their energy from warm tropical water; oceanservice.noaa.gov/facts/how-hurricanes-form.html: at least 26.5 C down to 50 m"
+  },
+  {
+   "claim": "In 1998 one crossed a trail of cold water, and its winds dropped",
+   "source": "earthobservatory.nasa.gov/features/HurricaneHeart/heart_5.php: Danielle, 'from a high Category 2 storm to a low Category 1'; F. Wentz et al., Satellite Measurements of Sea Surface Temperature Through Clouds, Science 288, 2000, science.sciencemag.org/content/288/5467/847. Doubt: nhc.noaa.gov/data/tcr/AL041998_Danielle.pdf: the cooled water 'may have been the main cause of weakening, but this is uncertain'"
+  },
+  {
+   "claim": "Another hurricane had left the trail",
+   "source": "same sources: Hurricane Bonnie, about a week earlier; svs.gsfc.nasa.gov/1068/ and svs.gsfc.nasa.gov/1065"
+  },
+  {
+   "claim": "Text hook: one day of a hurricane beats all nuclear tests",
+   "source": "72 times 10 = 720 megatons a day with NOAA's low number. All tests ever: 530 megatons, IAEA Bulletin 40/4, 1998, after UNSCEAR, iaea.org/sites/default/files/publications/magazines/bulletin/bull40-4/40405080211.pdf; 510 megatons up to 1980: ctbto.org/nuclear-testing/the-effects-of-nuclear-testing/general-overview-of-theeffects-of-nuclear-testing/"
+  },
+  {
+   "claim": "Text hook: 250 km/h",
+   "source": "nhc.noaa.gov/aboutsshws.php: category 5 begins at 252 km/h (157 mph)"
+  },
+  {
+   "claim": "Label: real test of 1952, ten megatons; fireball about 6 km wide, eye of a hurricane 30 to 60 km",
+   "source": "Ivy Mike, 10.4 megatons: time.com/4096424/ivy-mike-history/; fireball 5.8 to 6.6 km: en.wikipedia.org/wiki/Elugelab; eye: aoml.noaa.gov/hrd/tcfaq/A11.html"
+  }
+ ]
+}

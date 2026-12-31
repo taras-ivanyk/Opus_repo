@@ -1,0 +1,20 @@
+[
+ {
+  "kind": "disaster",
+  "l1": "FALLOUT",
+  "l2": "AT 250 km/h",
+  "source": "aoml.noaa.gov/hrd/tcfaq/C5c.html: the fallout would travel on with the wind; nhc.noaa.gov/aboutsshws.php: category 5 begins at 252 km/h"
+ },
+ {
+  "kind": "contradiction",
+  "l1": "THE BOMB",
+  "l2": "IS THE SMALL ONE",
+  "source": "aoml.noaa.gov/hrd/tcfaq/C5c.html: the heat of ten megatons every twenty minutes, and storms live for days"
+ },
+ {
+  "kind": "number",
+  "l1": "ONE DAY BEATS",
+  "l2": "ALL NUCLEAR TESTS",
+  "source": "720 megatons a day (aoml.noaa.gov/hrd/tcfaq/C5c.html, 72 times 10) against 530 megatons for all tests ever (IAEA Bulletin 40/4, 1998, after UNSCEAR)"
+ }
+]
