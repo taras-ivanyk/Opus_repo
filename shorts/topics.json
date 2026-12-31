@@ -187,11 +187,14 @@
   {
    "id": "24",
    "title": "You Can't Build a Bridge Across the Atlantic",
-   "status": "making",
+   "status": "ready",
    "folder": "24-atlantic",
-   "note": "facts, script and shot list are ready in the folder; producer: keep the label 'A SYMBOL, BUT A REAL ONE' at the Iceland bridge; check that the Pexels clip really shows a floating bridge",
+   "note": "passed the second review on 1 January 00:53; upload on 2 January at 09:01 (one upload a day) or earlier through a second service",
    "number": 13,
-   "since": "2026-12-31T17:12Z"
+   "date": "2027-01-02 09:20",
+   "length": 36.0,
+   "hook": "number",
+   "tagline": false
   },
   {
    "id": "25",
