@@ -5,9 +5,9 @@ An electric arc had burned almost through it, at one single spot.|.5
 The satellite shot away, trailing almost twenty kilometres of cable behind it.|.35
 Now here is the plan for a space elevator. It is more than sixty years old.|.25
 Take a cable like that. Make it five thousand times longer.|.25
-Hang it from the sky, and ride up it, all the way to space.|.4
+Hang it from the sky, and ride up it, all the way to space. No rocket, and no fuel on board.|.4
 On paper, it works. No law of physics forbids it.|.3
-So why can't we build it?|.7
+So why can't we build it? Made of the best steel you can buy, the cable alone would be heavier than the Sun.|.7
 # 2 An elevator with no building
 The obvious way up is a tower.|.2
 In eighteen ninety-five, a Russian schoolteacher called Konstantin Tsiolkovsky thought of the Eiffel Tower, and wondered what would happen if it never stopped.|.3
@@ -32,7 +32,7 @@ There is a way around that. Make the cable thicker towards the satellite, so tha
 We did the calculation. The question was simple.|.2
 You want to hold one single kilogram at the bottom. A bag of sugar. How heavy does the cable have to be?|.5
 With steel, the answer is heavier than the Sun.|.4
-Not a little heavier. About a hundred thousand Suns. For a bag of sugar.|.5
+Not a little heavier. About a hundred thousand Suns. For a bag of sugar.|1.4
 So forget steel. Try Kevlar, the fibre in bulletproof vests.|.25
 Now the cable weighs thirteen million tonnes. For the same bag of sugar.|.35
 Zylon is one of the strongest fibres you can actually buy.|.2
@@ -53,7 +53,7 @@ Part of the reason is almost cruel.|.25
 In two thousand sixteen, researchers in Hong Kong simulated a nanotube with one atom in the wrong place.|.3
 One atom. The tube lost more than half of its strength.|.4
 And the longest nanotubes ever grown are a little over half a metre long.|.3
-You need a hundred thousand kilometres. And over that length, mistakes are certain.|.7
+So the cable would have to be spun from countless short tubes. And over a hundred thousand kilometres, mistakes are certain.|.7
 # 5 The climb
 But let's say somebody solves it. Tomorrow morning, the cable is there.|.3
 Now you have to climb it.|.25
@@ -64,10 +64,11 @@ And it went up. Four minutes, all the way to the top. They won nine hundred thou
 So that part works. For the first nine hundred metres.|.4
 The real ride would be a little longer, and it goes through the radiation belts.|.2
 A Japanese construction company has planned a cabin for thirty people, at two hundred kilometres an hour.|.25
-To the station up there, that takes seven and a half days. One way. In an elevator.|.4
+To the station up there, that takes seven and a half days. One way. In an elevator.|1.7
+They wanted to start building in twenty twenty-five. The cable still doesn't exist.|.4
 And after only two hours, something strange happens.|.25
 At four hundred kilometres, you pass the height of the International Space Station.|.25
-The astronauts there float. You don't.|.3
+The astronauts there float. You don't.|1.3
 You are standing on the floor, and you still weigh almost ninety percent of what you weigh at home.|.35
 Because they are falling around the Earth, at twenty-eight thousand kilometres an hour. And you are just very high up.|.3
 If you stepped out of the door, you would not float beside them. You would drop like a stone.|.4
@@ -81,20 +82,18 @@ So the cable has to dodge. It would be tied to a ship, or a floating platform.|.
 If something big comes, the ship moves, and pulls the cable out of the way.|.35
 Against the small pieces, you make the ribbon wide, and accept the holes.|.35
 And if it does break?|.3
-On screen, it wraps around the planet like a whip. But that takes a cut far out in space.|.3
+In the movies, it wraps around the planet like a whip. But that takes a cut far out in space.|.3
 If it is cut low down, most of it flies away from the Earth.|.25
 The rest falls into the sea, or burns up on the way. One metre of that ribbon weighs less than two sheets of paper.|.7
 # 7 Where it would work
 So, can it be built? Maybe. But not here.|.25
-The orbit is real. The climbing works, for nine hundred metres. The mathematics has been checked for sixty years.|.3
-Everything else has to wait for the cable. And it has been waiting since nineteen sixty.|.4
-The Japanese company wanted to begin building in twenty twenty-five. It didn't.|.35
 But the problem was never the elevator. The problem is the Earth.|.3
-It is simply too heavy.|.4
+It is simply too heavy.|1.4
 In twenty nineteen, two astronomers did the same calculation for another place.|.25
 A cable fixed to the Moon, hanging so far down towards the Earth that a rocket can reach it.|.3
 The Moon pulls with a sixth of the force. And suddenly, you don't need a miracle.|.3
-You can use fibres that are on sale today.|.5
+The same bag of sugar, the same steel. On the Moon, the cable weighs about eight tonnes.|.4
+With a fibre that is on sale today, less than fifty kilograms.|.5
 Arthur C. Clarke was once asked when we would get the space elevator.|.25
 Probably about fifty years, he said, after everybody quits laughing.|.5
 The laughing has stopped. Maybe we just picked the wrong world.|1.2

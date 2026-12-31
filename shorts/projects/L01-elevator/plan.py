@@ -28,17 +28,17 @@ st('51+2.6','LONGEST NANOTUBES','UP TO 65 cm',1.85,'red'),
 tg('56+0.2','NOVEMBER 2009 (STOCK FOOTAGE)',960,960,3.2,72,'white'),tg('56+7.','900 METRES UP',960,950,2.2,84),
 st('58+3.6','PRIZE','$900,000',2.,'green'),
 st('62+1.5','ONE WAY','7.5 DAYS',3.),
-st('63+0.6','AFTER 2 HOURS','400 km UP',2.),
-st('66+2.6','YOUR WEIGHT AT 400 km','88 %',2.6),
-tg('69+0.6','23,500 km',955,420,5.1,90),tg('69+3.5','LET GO ABOVE THIS AND YOU STAY IN ORBIT',1190,680,2.3,66,'white'),
-tg('71+1.','400 km: THE SPACE STATION',1330,300,3.4,70,point=[640,360]),tg('71+1.','TRUE SCALE',1330,390,3.4,58,'white'),tg('72+0.9','THE CABLE',1330,540,1.5,80),
-tg('78+0.2','THE VERSION ON SCREEN',960,170,3.,70,'white'),tg('78+3.6','ONLY IF IT BREAKS FAR OUT',960,170,2.25,70),
-tg('79+2.2','FLIES AWAY',1250,450,1.7,70,'blue'),
-tg('80+4.9','ONE METRE OF THE RIBBON',330,855,2.4,52,'white'),tg('80+4.9','UNDER 10 grams',330,940,2.4,78),
-st('84+4.2','START OF CONSTRUCTION','NOT YET',1.6,'red'),
-st('89+1.','GRAVITY ON THE MOON','1/6',2.4,'green',y=850,scrim=0),
+st('64+0.6','AFTER 2 HOURS','400 km UP',2.),
+st('67+2.6','YOUR WEIGHT AT 400 km','88 %',2.6),
+tg('70+0.6','23,500 km',955,420,5.1,90),tg('70+3.5','LET GO ABOVE THIS AND YOU STAY IN ORBIT',1190,680,2.3,66,'white'),
+tg('72+1.','400 km: THE SPACE STATION',1330,300,3.4,70,point=[640,360]),tg('72+1.','TRUE SCALE',1330,390,3.4,58,'white'),tg('73+0.9','THE CABLE',1330,540,1.5,80),
+tg('79+0.2','THE VERSION ON SCREEN',960,170,3.,70,'white'),tg('79+3.6','ONLY IF IT BREAKS FAR OUT',960,170,2.25,70),
+tg('80+2.2','FLIES AWAY',1250,450,1.7,70,'blue'),
+tg('81+4.9','ONE METRE OF THE RIBBON',330,855,2.4,52,'white'),tg('81+4.9','UNDER 10 grams',330,940,2.4,78),
+st('None','START OF CONSTRUCTION','NOT YET',1.6,'red'),
+st('87+1.','GRAVITY ON THE MOON','1/6',2.4,'green',y=850,scrim=0),
 ]
-F=[dict(name='snap',when='1+2.8',len=.4,db=-8),dict(name='boom',when='1+2.8',len=1,db=-10),dict(name='snap',when='26+1.8',len=.4,db=-7),dict(name='boom',when='32+1.5',len=1.1,db=-10),dict(name='whoosh',when='17+0.2',len=1.6,db=-16),dict(name='boom',when='50+1.7',len=1.,db=-13),dict(name='wind',when='8+2.6',len=3.4,db=-18),dict(name='surf',when='74',len=5,db=-16),dict(name='whoosh',when='68+3.8',len=1.4,db=-13),dict(name='snap',when='79+0.75',len=.4,db=-8),dict(name='surf',when='80',len=1.9,db=-15)]
-M=[dict(file='../../.cache/music/07.mp3',when='1',db=-19),dict(file='../../.cache/music/04.mp3',when='23',db=-19),dict(file='../../.cache/music/08.mp3',when='53',db=-19),dict(file='../../.cache/music/02.mp3',when='81',db=-18)]
-C=[('1','The cable that snapped'),('10','An elevator with no building'),('23','What one kilogram costs'),('39','One atom'),('53','The climb'),('70','Everything in the way'),('81','Where it would work')]
+F=[dict(name='snap',when='1+2.8',len=.4,db=-8),dict(name='boom',when='1+2.8',len=1,db=-10),dict(name='snap',when='26+1.8',len=.4,db=-7),dict(name='boom',when='32+1.5',len=1.1,db=-10),dict(name='whoosh',when='17+0.2',len=1.6,db=-16),dict(name='boom',when='50+1.7',len=1.,db=-13),dict(name='wind',when='8+2.6',len=3.4,db=-18),dict(name='surf',when='75',len=5,db=-16),dict(name='whoosh',when='69+3.8',len=1.4,db=-13),dict(name='snap',when='80+0.75',len=.4,db=-8),dict(name='surf',when='81',len=1.9,db=-15)]
+M=[dict(file='../../.cache/music/07.mp3',when='1',db=-19),dict(file='../../.cache/music/04.mp3',when='23',db=-19),dict(file='../../.cache/music/08.mp3',when='53',db=-19),dict(file='../../.cache/music/02.mp3',when='82',db=-18)]
+C=[('1','The cable that snapped'),('10','An elevator with no building'),('23','What one kilogram costs'),('39','One atom'),('53','The climb'),('71','Everything in the way'),('82','Where it would work')]
 json.dump(dict(music=M,chapters=[dict(at=a,title=t) for a,t in C],shots=S,hud=H,sfx=F),open('plan.json','w'),indent=1)

@@ -9,27 +9,27 @@ def G(at,n,a=1.,b=1.1,**k):P(at,f'ph/{n}.png',a,b,**k)                          
 D=lambda at,n,i=0:V(at,'d_'+n,i)                                                            # diagram to scale
 E=dict(zoom=[1.12,1.18])                                                                    # views of the Earth with black borders
 # 1 the cable that snapped
-P(1,'nph/9605284_orig.jpg',1.,1.,py=[.82,.4]);P('1+2.4','a02.jpg',1.1,1.);P(2,'a03.jpg');P(3,'a04.jpg',1.12,1.);P(4,'a05.jpg',1.,1.1)
-G(5,'worldmodel',1.02,1.12);V(6,'a06');G(7,'climber');V('7+3.4','a07');G('8+2.6','platform',1.1,1.)
+P('1','nph/9605284_orig.jpg',1.,1.,py=[.82,.4]);P('1+2.4','a02.jpg',1.1,1.);P('2','a03.jpg');P('3','a04.jpg',1.12,1.);P('4','a05.jpg',1.,1.1)
+G('5','worldmodel',1.02,1.12);V('6','a06');G('7','climber');V('7+3.4','a07');G('8+2.6','platform',1.1,1.)
 # 2 an elevator with no building
-V(10,'a08',zoom=1.22,py=.15);G('11+2','desk1895');V('11+5.6','a09',0);G('11+7.9','tower',1.1,1.);V(12,'a10',zoom=[1.05,1.08]);V(13,'a12',0);V('13+4.2','a13')
-V(14,'a14',**E);G('14+4','hang');V(15,'c08',2.1,zoom=[1.05,1.12]);V(16,'c05',0,speed=.9,**E);D(17,'reach');V('17+4.5','a17',1);G(18,'roofdish')
-D(19,'both');D(20,'both',5.8);V('20+2','a21',.6);D('20+4.1','both',10.9);G(21,'nightcable',1.,1.1);V(22,'a22')
+V('10','a08',zoom=1.22,py=.15);G('11+2','desk1895');V('11+5.6','a09',0);G('11+7.9','tower',1.1,1.);V('12','a10',zoom=[1.05,1.08]);V('13','a12',0);V('13+4.2','a13')
+V('14','a14',**E);G('14+4','hang');V('15','c08',2.1,zoom=[1.05,1.12]);V('16','c05',0,speed=.9,**E);D('17','reach');V('17+4.5','a17',1);G('18','roofdish')
+D('19','both');D('20','both',5.8);V('20+2','a21',.6);D('20+4.1','both',10.9);G('21','nightcable',1.,1.1);V('22','a22')
 # 3 what one kilogram costs
-V(23,'a23');V('24+1.2','a24');V(25,'a25',0,speed=.86);G('26+1.75','snapwire2',1.12,1.);D(27,'reach',4);D(28,'taper');V(29,'b03');G(30,'sugar');G('30+4.6','cableup')
-V(31,'b05');V(32,'b06',**E);G(33,'kevlar');V(34,'b07',zoom=1.65,px=.3,py=1.);G(35,'zylon');V(36,'b08');G(37,'sugar',1.35,1.5);V(38,'b09')
+V('23','a23');V('24+1.2','a24');V('25','a25',0,speed=.86);G('26+1.75','snapwire2',1.12,1.);D('27','reach',4);D('28','taper');V('29','b03');G('30','sugar');G('30+4.6','cableup')
+V('31','b05');V('32','b06',**E);G('33','kevlar');V('34','b07',zoom=1.65,px=.3,py=1.);G('35','zylon');V('36','b08');G('37','sugar',1.35,1.5);V('38','b09')
 # 4 one atom
-D(39,'tube');G(40,'pianowire');G(41,'lab');P(42,'a30.jpg',1.15,1.2,px=.18,py=[.05,1.]);G(43,'ribbon');G('43+4.3','counterweight');V(44,'c13',.1);V(45,'b14')
-G(46,'prize');G('46+3.5','teststand');V(47,'b17');V(48,'b11');V(49,'b19');D('49+4','flaw');V(51,'b21');D(52,'both',1)
+D('39','tube');G('40','pianowire');G('41','lab');P('42','a30.jpg',1.15,1.2,px=.18,py=[.05,1.]);G('43','ribbon');G('43+4.3','counterweight');V('44','c13',.1);V('45','b14')
+G('46','prize');G('46+3.5','teststand');V('47','b17');V('48','b11');V('49','b19');D('49+4','flaw');V('51','b21');D('52','both',1)
 # 5 the climb
-G(53,'hangdusk');G(54,'climber',1.5,1.62,py=.35);V(55,'b23');V(56,'b24',0);V('56+6','b25');V(57,'b26');D(58,'robot');V('58+3.35','b27');V(59,'b28');G(60,'shaft');V('60+2.4','c14',**E)
-V(61,'c01');G('61+3.3','cabin');V(62,'c02');V(63,'c03',.1,**E);P(64,'p_iss.jpg');P(65,'p_floating.jpg',1.,1.1,py=.55);G(66,'cabinfloor');V(67,'c04',0,**E);G('67+5.1','farclimber');G(68,'door');D('68+3.35','cup');D(69,'mark')
+G('53','hangdusk');G('54','climber',1.5,1.62,py=.35);V('55','b23');V('56','b24',0);V('56+6','b25');V('57','b26');D('58','robot');V('58+3.35','b27');V('59','b28');G('60','shaft');V('60+2.4','c14',**E)
+V('61','c01');G('61+3.3','cabin');V('62','c02');V('64','c03',.1,**E);P('65','p_iss.jpg');P('66','p_floating.jpg',1.,1.1,py=.55);G('67','cabinfloor');V('68','c04',0,**E);G('68+5.1','farclimber');G('69','door');D('69+3.35','cup');D('70','mark')
 # 6 everything in the way
-G(70,'lookdown');D(71,'layer');V(73,'c09');V('73+2.9','c10',.35);G(74,'storm',1.45,1.55,py=.12);G('74+2.6','platform',1.25,1.12);V(75,'c11');G(76,'holes');G(77,'thumb1')
-D(78,'wrap');D(79,'cut');G(80,'fallsea');G('80+1.9','burn');G('80+3.9','paper',1.,1.06)
+G('71','lookdown');D('72','layer');V('74','c09');V('74+2.9','c10',.35);G('75','storm',1.45,1.55,py=.12);G('75+2.6','platform',1.25,1.12);V('76','c11');G('77','holes');G('78','thumb1')
+D('79','wrap');D('80','cut');G('81','fallsea');G('81+1.9','burn');G('81+3.9','paper',1.,1.06)
 # 7 where it would work
-P(81,'p_globe.jpg',1.,1.12,py=.45);V(82,'c16',0,**E);V('82+4.4','e01',.1);G(83,'emptydrum');V(84,'c17');V('85+0.8','c18',**E);P('85+2.6','p_earthfar.jpg',py=.1);V(87,'c07');G(88,'moonbase');P(89,'p_moonjump.jpg')
-V(90,'c19');G(91,'veranda');V(92,'c21');P(93,'p_earthmoon.jpg')
+P('82','p_globe.jpg',1.,1.12,py=.45);V('83+0.8','c18',**E);P('83+2.6','p_earthfar.jpg',py=.1);V('85','c07');G('86','moonbase');P('87','p_moonjump.jpg')
+V('89','c19');G('90','veranda');V('91','c21');P('92','p_earthmoon.jpg')
 
 def key(a):n,_,s=re.sub(r'\s','',a).partition('+');return int(n),float(s or 0)
 assert [key(s['at']) for s in S]==sorted(key(s['at']) for s in S)
