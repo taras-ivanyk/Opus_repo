@@ -1,0 +1,569 @@
+{
+ "title": "Earth Can't Hold a 20 km Mountain",
+ "highlight": [
+  "twenty",
+  "tried",
+  "Mauna",
+  "Loa",
+  "seventeen",
+  "four",
+  "five",
+  "eight",
+  "sunk",
+  "gave",
+  "way",
+  "planet",
+  "Mars",
+  "third",
+  "Olympus",
+  "Mons",
+  "twenty-two",
+  "neutron",
+  "star",
+  "billion",
+  "tallest",
+  "less",
+  "millimetre",
+  "climb"
+ ],
+ "music": {
+  "file": "../../.cache/music/06.mp3",
+  "start": 0,
+  "db": -13
+ },
+ "shots": [
+  {
+   "src": "usgs.mp4",
+   "in": 19.6,
+   "from": 0.0,
+   "to": 2.875,
+   "sound_db": null,
+   "px": [
+    0.52,
+    0.56
+   ],
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "py": 0.07
+  },
+  {
+   "src": "usgs.mp4",
+   "in": 26.6,
+   "from": 2.875,
+   "to": 4.375,
+   "sound_db": null,
+   "px": [
+    0.38,
+    0.42
+   ]
+  },
+  {
+   "src": "hawaii.jpg",
+   "in": 0,
+   "from": 4.375,
+   "to": 6.625,
+   "sound_db": null,
+   "zoom": [
+    1.05,
+    2.0
+   ],
+   "px": 0.496,
+   "py": 0.509
+  },
+  {
+   "src": "whole.mp4",
+   "in": 0,
+   "from": 6.625,
+   "to": 10.0,
+   "sound_db": null
+  },
+  {
+   "src": "island.jpg",
+   "in": 0,
+   "from": 10.0,
+   "to": 11.75,
+   "sound_db": null,
+   "zoom": [
+    1.55,
+    1.9
+   ],
+   "px": 0.435,
+   "py": 0.595
+  },
+  {
+   "src": "water.mp4",
+   "in": 0,
+   "from": 11.75,
+   "to": 13.458333333333334,
+   "sound_db": null
+  },
+  {
+   "src": "sink.mp4",
+   "in": 0,
+   "from": 13.458333333333334,
+   "to": 16.958333333333332,
+   "sound_db": null
+  },
+  {
+   "src": "src/tx_27564078.jpg",
+   "in": 0,
+   "from": 16.958333333333332,
+   "to": 18.708333333333332,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "px": 0.3
+  },
+  {
+   "src": "earth.mp4",
+   "in": 0,
+   "from": 18.708333333333332,
+   "to": 20.166666666666668,
+   "sound_db": null
+  },
+  {
+   "src": "globes.mp4",
+   "in": 0,
+   "from": 20.166666666666668,
+   "to": 22.416666666666668,
+   "sound_db": null
+  },
+  {
+   "src": "olympus2.jpg",
+   "in": 0,
+   "from": 22.416666666666668,
+   "to": 23.291666666666668,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "px": 0,
+   "py": 0.35
+  },
+  {
+   "src": "olympus.jpg",
+   "in": 0,
+   "from": 23.291666666666668,
+   "to": 25.916666666666668,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "px": 0.52,
+   "py": 0.46
+  },
+  {
+   "src": "crab2.jpg",
+   "in": 0,
+   "from": 25.916666666666668,
+   "to": 28.458333333333332,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    2.4
+   ],
+   "px": 0.5186,
+   "py": 0.54,
+   "grade": [
+    {
+     "name": "deep",
+     "k": 0.8
+    }
+   ]
+  },
+  {
+   "src": "star.mp4",
+   "in": 0.3,
+   "from": 28.458333333333332,
+   "to": 31.0,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.5
+   ]
+  },
+  {
+   "src": "star2.mp4",
+   "in": 0.2,
+   "from": 31.0,
+   "to": 33.75,
+   "sound_db": null,
+   "zoom": [
+    2.0,
+    2.6
+   ]
+  },
+  {
+   "src": "hand.jpg",
+   "in": 0,
+   "from": 33.75,
+   "to": 35.541666666666664,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    2.1
+   ],
+   "px": 0.466,
+   "py": 0.357
+  },
+  {
+   "src": "hand.jpg",
+   "in": 0,
+   "from": 35.541666666666664,
+   "to": 37.916666666666664,
+   "sound_db": null,
+   "zoom": [
+    4.6,
+    6.6
+   ],
+   "px": 0.466,
+   "py": 0.357
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "to": 2.83,
+   "l1": "20 KM MOUNTAIN:",
+   "l2": "TOO HEAVY",
+   "color": "red",
+   "s1": 120,
+   "s2": 190,
+   "y": 330,
+   "from": 0
+  },
+  {
+   "type": "tag",
+   "to": 2,
+   "l1": "IMPOSSIBLE #11",
+   "x": 540,
+   "at": 590,
+   "s1": 50,
+   "color": "white",
+   "from": 0
+  },
+  {
+   "type": "tag",
+   "to": 6.58,
+   "l1": "MAUNA LOA, HAWAII",
+   "x": 540,
+   "at": 560,
+   "s1": 92,
+   "color": "yellow",
+   "from": 4.55,
+   "point": [
+    536,
+    950
+   ]
+  },
+  {
+   "type": "stat",
+   "to": 9.95,
+   "l1": "FROM BASE TO TOP",
+   "l2": "17 km",
+   "color": "yellow",
+   "s2": 190,
+   "from": 8.35,
+   "y": 900,
+   "scrim": 0
+  },
+  {
+   "type": "stat",
+   "to": 11.7,
+   "l1": "ABOVE THE SEA",
+   "l2": "4 km",
+   "color": "yellow",
+   "s2": 190,
+   "from": 10.5
+  },
+  {
+   "type": "stat",
+   "to": 13.42,
+   "l1": "UNDER WATER",
+   "l2": "5 km",
+   "color": "blue",
+   "s2": 190,
+   "from": 11.95,
+   "y": 740
+  },
+  {
+   "type": "line",
+   "to": 16.92,
+   "at": 798,
+   "color": "white",
+   "from": 14.0
+  },
+  {
+   "type": "tag",
+   "to": 16.92,
+   "l1": "DOWN 8 km",
+   "x": 540,
+   "at": 920,
+   "s1": 140,
+   "color": "red",
+   "from": 14.9
+  },
+  {
+   "type": "tag",
+   "to": 16.92,
+   "l1": "SEA FLOOR",
+   "x": 850,
+   "at": 742,
+   "s1": 60,
+   "color": "white",
+   "from": 13.6
+  },
+  {
+   "type": "tag",
+   "to": 24.2,
+   "l1": "OLYMPUS MONS, MARS",
+   "x": 540,
+   "at": 300,
+   "s1": 84,
+   "color": "orange",
+   "from": 22.6
+  },
+  {
+   "type": "stat",
+   "to": 25.87,
+   "l1": "OLYMPUS MONS",
+   "l2": "22 km",
+   "color": "orange",
+   "s2": 190,
+   "from": 24.3
+  },
+  {
+   "type": "tag",
+   "to": 25.87,
+   "l1": "EVEREST: 8.8 km",
+   "x": 540,
+   "at": 575,
+   "s1": 64,
+   "color": "white",
+   "from": 24.7
+  },
+  {
+   "type": "tag",
+   "to": 28.42,
+   "l1": "NEUTRON STAR",
+   "x": 540,
+   "at": 640,
+   "s1": 84,
+   "color": "blue",
+   "from": 27.3,
+   "point": [
+    560,
+    1015
+   ]
+  },
+  {
+   "type": "stat",
+   "to": 31.92,
+   "l1": "GRAVITY x",
+   "l2": "100 BILLION",
+   "color": "blue",
+   "s2": 160,
+   "from": 29.6
+  },
+  {
+   "type": "tag",
+   "to": 33.7,
+   "l1": "NASA ANIMATION",
+   "x": 540,
+   "at": 1462,
+   "s1": 44,
+   "color": "white",
+   "from": 28.55
+  },
+  {
+   "type": "tag",
+   "to": 35.5,
+   "l1": "TALLEST MOUNTAIN: < 1 mm",
+   "x": 540,
+   "at": 395,
+   "s1": 88,
+   "color": "yellow",
+   "from": 33.95,
+   "point": [
+    503,
+    668
+   ]
+  },
+  {
+   "type": "tag",
+   "to": 37.9167,
+   "l1": "MOUNTAIN",
+   "x": 540,
+   "at": 300,
+   "s1": 130,
+   "color": "red",
+   "from": 35.7,
+   "point": [
+    506,
+    640
+   ],
+   "hold": true
+  },
+  {
+   "type": "tag",
+   "from": 3.0,
+   "to": 4.33,
+   "l1": "KILAUEA, HAWAII",
+   "x": 540,
+   "at": 300,
+   "s1": 72,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 6.7,
+   "to": 9.95,
+   "l1": "ILLUSTRATION, WIDTH NOT TO SCALE",
+   "x": 540,
+   "at": 1462,
+   "s1": 44,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 11.8,
+   "to": 13.42,
+   "l1": "ILLUSTRATION, WIDTH NOT TO SCALE",
+   "x": 540,
+   "at": 1462,
+   "s1": 44,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 13.5,
+   "to": 16.92,
+   "l1": "ILLUSTRATION, WIDTH NOT TO SCALE",
+   "x": 540,
+   "at": 1462,
+   "s1": 44,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 20.3,
+   "to": 22.37,
+   "l1": "EARTH: GRAVITY 100 %",
+   "x": 540,
+   "at": 300,
+   "s1": 76,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 20.8,
+   "to": 22.37,
+   "l1": "MARS: GRAVITY 38 %",
+   "x": 540,
+   "at": 942,
+   "s1": 76,
+   "color": "orange"
+  },
+  {
+   "type": "tag",
+   "from": 33.95,
+   "to": 35.5,
+   "l1": "BY COMPUTER MODELS, 2021",
+   "x": 540,
+   "at": 305,
+   "s1": 48,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 32.1,
+   "to": 33.7,
+   "l1": "TALLEST MOUNTAIN: ?",
+   "x": 540,
+   "at": 395,
+   "s1": 88,
+   "color": "yellow"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "boom",
+   "at": 0.05,
+   "len": 1.4,
+   "db": -10
+  },
+  {
+   "name": "rocks",
+   "at": 0,
+   "len": 2.8,
+   "db": -14
+  },
+  {
+   "name": "rocks",
+   "at": 2.88,
+   "len": 1.5,
+   "db": -16
+  },
+  {
+   "name": "whoosh",
+   "at": 4.3,
+   "len": 1.2,
+   "db": -17
+  },
+  {
+   "name": "surf",
+   "at": 10.0,
+   "len": 1.8,
+   "db": -14
+  },
+  {
+   "name": "boom",
+   "at": 13.55,
+   "len": 1.6,
+   "db": -9
+  },
+  {
+   "name": "rocks",
+   "at": 15.0,
+   "len": 1.9,
+   "db": -12
+  },
+  {
+   "name": "whoosh",
+   "at": 19.7,
+   "len": 1.2,
+   "db": -18
+  },
+  {
+   "name": "whoosh",
+   "at": 25.8,
+   "len": 1.6,
+   "db": -16
+  },
+  {
+   "name": "boom",
+   "at": 28.46,
+   "len": 1.6,
+   "db": -9
+  },
+  {
+   "name": "whoosh",
+   "at": 33.3,
+   "len": 0.8,
+   "db": -15
+  }
+ ],
+ "shake": [
+  {
+   "at": 13.55,
+   "k": 8,
+   "len": 1.2
+  }
+ ]
+}

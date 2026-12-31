@@ -1,0 +1,82 @@
+{
+ "usgs.mp4": {
+  "licence": "public domain (USGS)",
+  "from": "Kilauea, lower East Rift Zone, overflight of the fissure 20 complex, 21 May 2018; Wikimedia Commons, seconds 5-37, side bars cut off",
+  "url": "https://commons.wikimedia.org/wiki/File:Fissure_fountains_feed_lava_flows,_as_shown_in_this_overflight_video_of_the_F....webm"
+ },
+ "hawaii.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "iss068e068973, 6 March 2023, Mauna Loa (left) and Mauna Kea; contrast raised",
+  "url": "https://images.nasa.gov"
+ },
+ "island.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "iss068e033632, 27 December 2022, Mauna Loa (bottom) and Mauna Kea (top); contrast raised",
+  "url": "https://images.nasa.gov"
+ },
+ "earth.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20171208_Archive_e002012, GOES-13 full disk, 28 May 2010, NASA/NOAA, turned with tools/globe.py 3.2 385 925 -8 8",
+  "url": "https://images.nasa.gov"
+ },
+ "olympus2.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "PIA01476, Olympus Mons, Mars Global Surveyor 1998, enlarged",
+  "url": "https://images.nasa.gov"
+ },
+ "olympus.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "PIA00300, Viking mosaic of Olympus Mons, colours matched to PIA02982",
+  "url": "https://images.nasa.gov"
+ },
+ "star.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20181010_FERMI_m13058_Pulsar4K, animation, cut 5 5",
+  "url": "https://images.nasa.gov"
+ },
+ "star2.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GSFC_20181010_FERMI_m13058_Pulsar4K, animation, cut 12.5 5.5",
+  "url": "https://images.nasa.gov"
+ },
+ "hand.jpg": {
+  "licence": "Pexels",
+  "from": "photo 1362308, turned by 90 degrees",
+  "url": "https://www.pexels.com/photo/brown-sand-on-palm-1362308/"
+ },
+ "whole.mp4": {
+  "licence": "own drawing; sea floor texture NASA PIA20171 (public domain)",
+  "url": "https://images.nasa.gov",
+  "cmd": "cutaway.py",
+  "from": "cross-section of Mauna Loa, heights to scale, width not"
+ },
+ "water.mp4": {
+  "licence": "own drawing; sea floor texture NASA PIA20171 (public domain)",
+  "url": "https://images.nasa.gov",
+  "cmd": "cutaway.py",
+  "from": "the part under water"
+ },
+ "sink.mp4": {
+  "licence": "own drawing; sea floor texture NASA PIA20171 (public domain)",
+  "url": "https://images.nasa.gov",
+  "cmd": "cutaway.py",
+  "from": "the sea floor bends under the volcano"
+ },
+ "globes.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "GOES-13 full disk (GSFC_20171208_Archive_e002012) and PIA00407 (Viking), at their true relative size",
+  "url": "https://images.nasa.gov",
+  "cmd": "cutaway.py"
+ },
+ "crab2.jpg": {
+  "licence": "public domain (NASA)",
+  "from": "PIA03606, Hubble; the circle marks the neutron star",
+  "url": "https://images.nasa.gov",
+  "cmd": "cutaway.py"
+ },
+ "src/tx_27564078.jpg": {
+  "licence": "Pexels",
+  "from": "photo 27564078, basalt lava",
+  "url": "https://www.pexels.com/photo/27564078/"
+ }
+}

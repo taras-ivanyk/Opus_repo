@@ -1,0 +1,53 @@
+{
+ "title": "Earth Can't Hold a 20 km Mountain",
+ "description": "Mauna Loa in Hawaii is about 17 km of rock from base to top, and 8 of them have already sunk: the volcano is so heavy that the sea floor bends under it. On Mars, where gravity is about a third as strong, Olympus Mons stands about 22 km tall.\n\nWhy 17 km and not 9 or 10? From the sea floor around it Mauna Loa is about 9 km tall (its neighbour Mauna Kea about 10.2 km). But its weight has pressed the sea floor down by another 8 km, so the summit stands about 17 km above the real base (USGS).\n\nAbout 10 km is a rough limit for the height above the surroundings; Mauna Loa manages about 9.\n\n(The two heights are measured differently: Mauna Loa from its sunken base, Olympus Mons from the reference level of Mars.)\n\nOn a neutron star it goes the other way: according to computer models (Gittins and others, 2021) the tallest mountains there are only a fraction of a millimetre high.\n\nSources: A. Zlokapa (MIT), \"How tall is the tallest possible mountain, according to the Bohr model?\" (an estimate: about 10 km on Earth); USGS, Mauna Loa (4 km above sea level, 5 km under water, sea floor pushed down another 8 km); NASA/MOLA, Olympus Mons (21.9 km above the Martian reference level); NASA Goddard and Chandra, neutron stars; Royal Astronomical Society 2021, mountains on neutron stars.\n\nReal pictures: the eruption is Kilauea, the neighbour volcano in Hawaii, filmed by the USGS in 2018. Mauna Loa is photographed from the International Space Station (NASA). Mars and Olympus Mons: NASA Viking and Mars Global Surveyor. Earth: NASA/NOAA GOES-13 satellite image. The two globes are real satellite pictures, turned by computer. The Crab Nebula with its neutron star: NASA/ESA Hubble. The hand with sand and the basalt are stock pictures from Pexels. The turning neutron star is a NASA animation.\nIllustration: the cross-section of the volcano is our own drawing, the heights to scale, the width not. No AI pictures.\n\nMusic: \"Sidewalk Shade\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nWhat next: a 5 km skyscraper or a bridge across the Atlantic?\n\n#shorts #science #space #volcano",
+ "tags": [
+  "science",
+  "science explained",
+  "Mauna Loa",
+  "volcano",
+  "Hawaii",
+  "Olympus Mons",
+  "Mars",
+  "neutron star",
+  "gravity",
+  "mountain",
+  "geology"
+ ],
+ "category": "EDUCATION",
+ "ai": false,
+ "facts": [
+  {
+   "claim": "Earth can't hold a mountain twenty kilometres tall",
+   "source": "www.mit.edu/~azlokapa/questions/mountain.html: the energy needed for plastic flow of rock gives a maximum height of about 10 km; a rough estimate by Alexander Zlokapa"
+  },
+  {
+   "claim": "Mauna Loa: about 17 km from base to summit; 4 km above sea level, 5 km under water, 8 km of sea floor depression under the volcano's mass",
+   "source": "USGS, www.usgs.gov/volcanoes/mauna-loa: submarine flanks descend to the sea floor an additional 5 km, the sea floor is depressed by Mauna Loa's great mass another 8 km, summit about 17 km (55,700 ft) above its base; second: USGS Volcano Watch 'How high is Mauna Loa?', www.usgs.gov/news/volcano-watch-how-high-mauna-loa: seismic refraction, Moho bowed down by as much as 8 km (both seen as search extracts; both are USGS)"
+  },
+  {
+   "claim": "Olympus Mons is about 22 km tall",
+   "source": "en.wikipedia.org/wiki/Olympus_Mons after MOLA: 21.9 km above the Mars datum, local relief over 21 km; old meta.json: NASA/USGS 21.9 km above datum. NASA captions give up to 25-26 km above the surrounding plains, so 22 km is the careful figure"
+  },
+  {
+   "claim": "Gravity on Mars is about a third of Earth's",
+   "source": "NASA Mars fact sheet: 3.71 m/s2, 0.38 g; EBSCO, Olympus Mons: about one third"
+  },
+  {
+   "claim": "Gravity on a neutron star is more than a hundred billion times stronger",
+   "source": "chandra.harvard.edu/xray_sources/neutron_stars.html: more than 100 billion times; asd.gsfc.nasa.gov/Tod.Strohmayer/ns_intro.html: about one hundred billion times; Astronomy magazine: more than 100 billion times"
+  },
+  {
+   "claim": "The tallest mountain on a neutron star is less than a millimetre (computer models)",
+   "source": "ras.ac.uk, A bug's life: millimetre-tall mountains on neutron stars (2021): only fractions of a millimetre; Gittins, Andersson, Jones, MNRAS 500, 5570 (2021), eprints.soton.ac.uk/446567"
+  },
+  {
+   "claim": "Everest: 8.8 km (label)",
+   "source": "8,849 m above sea level, survey of Nepal and China 2020"
+  },
+  {
+   "claim": "Real pictures shown: Mauna Loa is the left of the two snowy volcanoes in iss068e068973 and the lower one in iss068e033632",
+   "source": "NASA captions of both photos"
+  }
+ ]
+}
