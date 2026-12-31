@@ -1,0 +1,71 @@
+{
+ "title": "You Can't Land on Jupiter",
+ "description": "Jupiter has no ground: going down, the hydrogen gets denser and hotter until it behaves like a liquid, and nowhere on the way is there a surface. We know the way down from one visitor. On 7 December 1995 the probe of NASA's Galileo mission hit Jupiter at about 47 kilometres per second. The gas in front of it heated up to about 16,000 °C, and more than half of the heat shield was gone after two minutes: 152 kilograms became 70. Then the probe sank under a parachute and measured for 58 minutes, until the heat silenced its transmitter, at about 150 °C and 23 times the air pressure on Earth. What came after that nobody saw. The order in which it melted (parachute, aluminium, titanium) and the ten hours until everything was vapour are estimates from the time of the mission. The probe was never meant to land, it was built to measure on the way down.\n\nSources: NASA (Jupiter Facts; Galileo Jupiter Atmospheric Probe; Mission to Jupiter: A History of the Galileo Project, SP-4231), JPL (Galileo End of Mission press kit, 2003), NASA Space Science Data Center (Galileo Probe Entry Timeline), The Baltimore Sun, 1 December 1995 (what melts when).\n\n#shorts #science #space #jupiter",
+ "tags": [
+  "Jupiter",
+  "space",
+  "NASA",
+  "Galileo probe",
+  "planets",
+  "gas giant",
+  "atmospheric entry",
+  "physics",
+  "science explained"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "You can't land on Jupiter: there is no ground",
+   "source": "NASA, Jupiter Facts: Jupiter 'doesn't have a true surface', a spacecraft would have nowhere to land: https://science.nasa.gov/jupiter/jupiter-facts/ ; https://earthsky.org/space/jupiter-doesnt-have-a-surface-how/"
+  },
+  {
+   "claim": "In 1995 NASA dropped a probe into it",
+   "source": "Entry on 7 December 1995, 5:04 p.m. EST: NASA Space Science Data Center, https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html ; https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe/"
+  },
+  {
+   "claim": "It came in so fast: about 47 km/s (label in shot 4)",
+   "source": "https://nssdc.gsfc.nasa.gov/planetary/galileo.html : 47 kilometres per second; JPL: over 106,000 miles per hour, https://www2.jpl.nasa.gov/galileo/mission/journey-arrival.html"
+  },
+  {
+   "claim": "The gas in front got twice as hot as the surface of the Sun",
+   "source": "JPL, Galileo End of Mission press kit: the probe withstood temperatures twice as hot as the Sun's surface: https://www.jpl.nasa.gov/news/press_kits/galileo-end.pdf ; NASA: 16,000 C about a minute after entry, https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe/ (14,000 K at https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-084E ). The Sun's surface has about 5,500 C, so 'twice' is careful"
+  },
+  {
+   "claim": "The heat shield held, but more than half of it was gone (also the text hook 'disaster')",
+   "source": "NASA SP-4231, Mission to Jupiter: 152 kg became 70 kg in the first two minutes: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf ; measured in flight: 79 +/- 4 kg of the front shield lost, Journal of Spacecraft and Rockets 34(6), 1997: https://scispace.com/pdf/galileo-probe-heat-shield-ablation-experiment-1npcs8zxen.pdf"
+  },
+  {
+   "claim": "The parachute opened",
+   "source": "NASA Space Science Data Center, Galileo Probe Entry Timeline: main parachute deployed at 5:05:54 p.m. EST, https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html"
+  },
+  {
+   "claim": "After fifty-eight minutes the heat killed its radio",
+   "source": "JPL: 'Fifty-eight minutes into its descent, high temperatures silenced the probe's transmitters': https://www.jpl.nasa.gov/news/press_kits/galileo-end.pdf ; 57.6 minutes of signal: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-084E ; J. Taylor et al., Galileo Telecommunications: the radio failed from the heat 61.4 minutes after entry (counted from the entry, not from the descent), https://descanso.jpl.nasa.gov/monograph/series13/DeepCommo_Chapter4--141029.pdf"
+  },
+  {
+   "claim": "About 150 C and 23 times the pressure on Earth at the end (label in shot 8)",
+   "source": "NASA: data from a depth with 23 times the pressure at the Earth's surface, https://science.nasa.gov/mission/galileo/ and the press kit https://www.jpl.nasa.gov/news/press_kits/galileo-end.pdf ; quick-look summary of the probe team: 23 bar, 305 F (152 C): https://astro.sci.muni.cz/pub/galileo/first_science_summary.html"
+  },
+  {
+   "claim": "First the parachute melted, then the aluminum, then the titanium",
+   "source": "Calculated, not observed. The Baltimore Sun, 1 December 1995: the parachute melts less than two hours after entry, by ten hours aluminium and titanium parts are vapour: https://www.baltimoresun.com/news/bs-xpm-1995-12-01-1995335125-story.html ; same order: https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/galileo-project ; times (105 minutes, 40 minutes more, about 6.5 hours more): https://encyclopedia.pub/entry/29485 . The description says that these are estimates"
+  },
+  {
+   "claim": "The gas thickens into a liquid, with no surface in between",
+   "source": "NASA, Jupiter Facts: deeper down the pressure turns the hydrogen gas into a liquid: https://science.nasa.gov/jupiter/jupiter-facts/ ; above 33 K and 13 bar hydrogen has no sharp boundary between gas and liquid: https://en.wikipedia.org/wiki/Atmosphere_of_Jupiter"
+  },
+  {
+   "claim": "Ten hours in, there was nothing left to land",
+   "source": "NASA estimate: by 3:00 a.m. EST on 8 December 1995 the probe was completely vaporized, that is 9 hours 56 minutes after entry: https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html ; https://science.nasa.gov/solar-system/resources/faq/what-was-the-galileo-probe-and-what-did-it-do-at-jupiter/"
+  },
+  {
+   "claim": "11 Earths wide (text hook 'contradiction')",
+   "source": "NASA, Jupiter Facts, https://science.nasa.gov/jupiter/jupiter-facts/ , and NASA's film of Hubble's Jupiter picture (images.nasa.gov/details/GSFC_20190808_HST_m13279_Jupiter): '11 times wider than Earth'"
+  },
+  {
+   "claim": "London to Paris in 7 seconds (text hook 'number')",
+   "source": "344 km in a straight line / 47 km per second = 7.3 seconds; speed: https://nssdc.gsfc.nasa.gov/planetary/galileo.html"
+  }
+ ]
+}

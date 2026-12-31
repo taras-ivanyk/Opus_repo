@@ -1,0 +1,20 @@
+[
+ {
+  "kind": "disaster",
+  "l1": "HALF THE HEAT SHIELD",
+  "l2": "GONE",
+  "source": "152 kg became 70 kg in two minutes: NASA SP-4231, https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf ; 79 +/- 4 kg measured: https://scispace.com/pdf/galileo-probe-heat-shield-ablation-experiment-1npcs8zxen.pdf"
+ },
+ {
+  "kind": "contradiction",
+  "l1": "11 EARTHS WIDE.",
+  "l2": "NOWHERE TO STAND.",
+  "source": "NASA, Jupiter Facts: 11 times wider than Earth, no true surface, https://science.nasa.gov/jupiter/jupiter-facts/"
+ },
+ {
+  "kind": "number",
+  "l1": "LONDON TO PARIS",
+  "l2": "IN 7 SECONDS",
+  "source": "entry speed 47 km/s, https://nssdc.gsfc.nasa.gov/planetary/galileo.html ; 344 km in a straight line / 47 = 7.3 s"
+ }
+]

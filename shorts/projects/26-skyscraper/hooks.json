@@ -1,0 +1,20 @@
+[
+ {
+  "kind": "disaster",
+  "l1": "TRAPPED BY WIND",
+  "l2": "FOR 85 MINUTES",
+  "source": "New York, 31 October 2019, 1 hour and 25 minutes: The New York Times, 3 February 2021 (management e-mail), https://www.thebuildingcodeforum.com/forum/threads/432-park-ave-design-problems-ny-times.29870/ ; https://www.dezeen.com/2021/02/05/floods-and-high-winds-plague-residents-of-rafael-vinolys-432-park-avenue/"
+ },
+ {
+  "kind": "contradiction",
+  "l1": "BUILD HIGHER.",
+  "l2": "GET LESS ROOM.",
+  "source": "Ron Klemencic, engineer, Popular Science 2003: above 80 stories the area for elevators versus rentable space 'just is not viable', https://www.popsci.com/scitech/article/2003-02/how-high-will-they-build/ ; H. E. Ilgin, Buildings 2023: usable space falls as height grows, https://cris.tuni.fi/ws/portalfiles/portal/103056634/buildings-13-02819-1.pdf"
+ },
+ {
+  "kind": "number",
+  "l1": "6x THE TALLEST",
+  "l2": "BUILDING EVER BUILT",
+  "source": "Burj Khalifa 828 m, https://www.skyscrapercenter.com/building/burj-khalifa/3 ; 5,000 / 828 = 6.04"
+ }
+]

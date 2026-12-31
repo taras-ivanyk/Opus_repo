@@ -1,0 +1,63 @@
+{
+ "title": "You Can't Build a 5 km Skyscraper",
+ "description": "You can't build a 5 km skyscraper, and strength is not the reason. Bill Baker, the structural engineer of the Burj Khalifa (828 m, the tallest building in the world), says that ultra-high-performance concrete might make 9 km possible. What gives up is the elevator. Past about 500 metres most of the moving weight is the steel rope itself, so more rope mainly carries more rope. The best carbon fibre rope is made for up to 1 km, which still means changing elevators four times. Wind makes a tall tower sway, the ropes swing with it (\"rope sway\"), and the elevators slow down or stop: in 2019 that trapped a resident of a New York tower for 1 hour and 25 minutes. The stairs would have about 28,000 steps, and at 5,000 metres every breath holds half the oxygen it holds at sea level.\n\nThe ground floor is our own estimate, for a straight tower full of offices: even with double-deck elevators for 80 people and transfer floors every 500 metres, the morning rush would need elevator shafts about as large as the whole ground floor. A wider base helps, but then most rooms are far from any window, and the tower turns into a mountain.\n\nWhere the record stands: Jeddah Tower in Saudi Arabia passed 500 metres in December 2026 and is planned to go beyond 1 km in 2028.\n\nSources: Arabian Gulf Business Insight 2024 and SOM (9 km); Engineering News-Record and KONE (ropes); The New York Times 2021 and Dezeen (New York); International Building Code (height of a step); NASA Earth Observatory (air at 5,000 m); Popular Science 2003, engineer Ron Klemencic (elevators and floor space).\n\n#shorts #science #engineering #skyscraper",
+ "tags": [
+  "skyscraper",
+  "elevator",
+  "tallest building",
+  "Burj Khalifa",
+  "Jeddah Tower",
+  "engineering",
+  "architecture",
+  "physics",
+  "science explained"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "facts": [
+  {
+   "claim": "The tallest building on Earth is the Burj Khalifa, 828 m; 5 km is six times as high (text hook 'number', label in shot 2)",
+   "source": "skyscrapercenter.com/building/burj-khalifa/3: 828 m; 5,000 / 828 = 6.04. Still the tallest at the end of 2026: https://www.mepmiddleeast.com/news/jeddah-tower-construction-125-floors says Jeddah Tower will overtake it in 2028"
+  },
+  {
+   "claim": "It would not have to fall: new concrete might reach nine kilometres",
+   "source": "Bill Baker (SOM), structural engineer of the Burj Khalifa: his firm studied a 3 km tower in 2021 for the Discovery Channel and found that with ultra-high-performance concrete 'it might be possible to reach up to nine kilometres': https://www.agbi.com/analysis/construction/2024/11/jeddah-tower-will-be-worlds-tallest-building-but-the-skys-the-limit/ and https://www.som.com/news/bill-baker-arabian-gulf/ ; the same engineer in another interview: 'I don't think there's a structural limit to how tall a building can be': https://newatlas.com/william-baker-interview-burj-khalifa/50751/"
+  },
+  {
+   "claim": "Past five hundred metres a steel elevator rope mostly carries itself",
+   "source": "KONE: more than about 500 m is not feasible with steel, because more ropes are needed to carry the ropes themselves: https://www.compositesworld.com/articles/in-super-tall-buildings-carbon-fiber-elevator-rope-rides-to-the-rescue ; in very tall buildings the ropes are 65-70 % of the total moving mass, the payload less than 10 % (Johannes de Jong, KONE, in Engineering News-Record): https://www.enr.com/articles/512-ultrarope-lightweight-elevator-system-can-double-the-maximum-run-to-1-kilometer-says-kone and https://www.enr.com/articles/513-kone-s-high-rise-elevator-system-called-breakthrough-technology ; steel ropes of a 400 m elevator weigh 18,650 kg: https://www.kone.com/en-ae/newsroom/press-releases/elevator-installation-prep-begins-at-kt.html ; independent: CIBSE Journal 2016 puts the limit at 600 m, where the cable alone weighs 14 tonnes: https://www.cibsejournal.com/technical/engineers-cut-lose-as-ropeless-lifts-enter-space-race/"
+  },
+  {
+   "claim": "So you change elevators again and again: even with the best carbon fibre rope four times",
+   "source": "KONE UltraRope: up to 1,000 m in one ride (company figure): ENR article 512 above and https://www.compositesworld.com/articles/cw-talks-how-carbon-fiber-beat-out-steel-in-elevator-cabling ; 5 km = five rides. Longest single ride planned so far: 660 m in Jeddah Tower (AGBI 2024 above)"
+  },
+  {
+   "claim": "Wind makes the ropes swing, and the elevators are stopped",
+   "source": "K. Al-Kodmany, Tall Buildings and Elevators, Buildings 2015: sway sensors, elevators are shut down temporarily: https://www.mdpi.com/2075-5309/5/3/1070 ; KONE: 'In strong winds buildings start to sway, which also causes ropes to sway ... for safety reasons elevator speed needs to be reduced or the elevators need to be completely stopped': https://www.compositesworld.com/articles/in-super-tall-buildings-carbon-fiber-elevator-rope-rides-to-the-rescue"
+  },
+  {
+   "claim": "It happened in New York: a resident was trapped for 1 hour and 25 minutes on 31 October 2019 (also the text hook 'disaster')",
+   "source": "The New York Times, 3 February 2021, from an e-mail of the building management ('a high-wind condition' stopped an elevator), text at https://www.thebuildingcodeforum.com/forum/threads/432-park-ave-design-problems-ny-times.29870/ ; https://www.dezeen.com/2021/02/05/floods-and-high-winds-plague-residents-of-rafael-vinolys-432-park-avenue/ . The video does not name the building"
+  },
+  {
+   "claim": "Twenty-eight thousand stairs",
+   "source": "International Building Code 2021, section 1011.5.2: a step of an exit staircase is at most 7 inches (178 mm) high: https://codes.iccsafe.org/s/IBC2021V2.0/chapter-10-means-of-egress/IBC2021V2.0-Ch10-Sec1011.5.2 ; 5,000 m / 0.178 m = 28,090"
+  },
+  {
+   "claim": "At the top every breath has half the oxygen",
+   "source": "NASA Earth Observatory on La Rinconada, Peru, the highest permanent town, about 5,000 m: 'each breath draws in half the amount of oxygen as at sea level': https://science.nasa.gov/earth/earth-observatory/the-highest-settlement-in-the-world-145864/ ; standard atmosphere: 54.05 kPa at 5,000 m = 53 % of sea level: https://datummark.com/reference/fluid-mechanics/atmosphere-pressure-altitude ; in the lungs, where the air is moist (6.3 kPa of vapour), exactly half: 47.7 / 95.0"
+  },
+  {
+   "claim": "Everyone above comes through the ground floor: it is all elevators",
+   "source": "Own estimate for a straight office tower: 1,190 floors of 4.2 m, one person per 15 m2, 12 % of them in 5 minutes (ISO 8100-32: https://elevatorworld.com/?p=20988 ), double-deck shuttles for 80 people, 80 % full, 10 m/s, transfer every 500 m, shaft 10.5 m2: the shuttles alone need 99 % of the ground floor. As flats about 20 %, plus 30-50 % for the concrete. The direction is confirmed by Ron Klemencic, engineer: 'Above 80 stories, the area you need to devote to vertical lift, like elevators, versus rentable space, just is not viable': https://www.popsci.com/scitech/article/2003-02/how-high-will-they-build/ , by Adrian Smith, architect of the Burj Khalifa and Jeddah Tower: 'The predominant problem is in the elevator and transportation system': https://www.citylab.com/design/2012/08/there-limit-how-tall-buildings-can-get/2963/ and by PBS NOVA: elevators were thought to limit how high skyscrapers could go: https://www.pbs.org/wgbh/nova/wtc/innovation.html"
+  },
+  {
+   "claim": "Build higher, get less room (text hook 'contradiction')",
+   "source": "Klemencic, Popular Science 2003, above; H. E. Ilgin, Space Efficiency in Tapered Super-Tall Towers, Buildings 2023: the core takes 26 % on average, and usable space falls as height grows: https://cris.tuni.fi/ws/portalfiles/portal/103056634/buildings-13-02819-1.pdf"
+  },
+  {
+   "claim": "Jeddah Tower passed 500 m in December 2026, more than 1 km planned for 2028 (description only)",
+   "source": "https://en.wikipedia.org/wiki/Jeddah_Tower (7 December 2026: over 125 floors, over 500 m), https://www.mepmiddleeast.com/news/jeddah-tower-construction-125-floors , https://www.agbi.com/real-estate/2026/10/worlds-tallest-tower-to-open-in-jeddah-in-late-2028/ ('a kilometre plus', late 2028)"
+  }
+ ]
+}

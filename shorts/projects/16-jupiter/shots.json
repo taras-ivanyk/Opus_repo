@@ -1,0 +1,97 @@
+[
+ {
+  "words": "You can't land on Jupiter.",
+  "see": "0.0-1.75 s. From the first frame a white and yellow fireball roars past, burning pieces tear off and fly at the camera, the picture shakes. Behind it brown and white cloud bands rush closer. Text hook on top: HALF THE HEAT SHIELD / GONE.",
+  "from": "nasa: art001m1203451716, 318-322 s (real plasma and sparks outside the window of NASA's Orion on its return from the Moon; crop the window frame out). own: the clouds of nasa: PIA22424 (real photo, Juno) rush closer behind the plasma instead of the Earth"
+ },
+ {
+  "words": "In nineteen ninety-five,",
+  "see": "1.75-3.7 s. The real probe before its flight: a silver metal ball above its dark cone-shaped shield, the camera slides along it. Label: GALILEO PROBE / 7 DECEMBER 1995.",
+  "from": "nasa: ARC-1984-AC84-0228-3 (photo of the real probe and heat shield; crop to the hardware, the two technicians must not be seen), depth and dolly"
+ },
+ {
+  "words": "NASA dropped a probe into it anyway.",
+  "see": "3.7-5.7 s. Seen from behind: the small closed cone falls away from us towards endless swirling clouds and shrinks to a dot. Only clouds up to all edges, never the whole planet: that one is kept for the last line.",
+  "from": "own: probe cut out of a photo, falling onto nasa: PIA22687 (real photo, Juno; camera dives in). Photo of the probe: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A small closed space probe seen from behind and slightly above, a blunt dark brown cone about one metre wide with a rounded pale back cover, scorched carbon texture, hard sunlight from the left, plain black background"
+ },
+ {
+  "words": "It came in so fast, the gas in front",
+  "see": "5.7-8.2 s. A blunt body from the side in a stream of hot gas: right in front of it stands a blinding glowing layer. That layer is what the voice talks about. Label: 47 km/s.",
+  "from": "nasa: ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb, 170-184 s (real test of heat shield material in the arc jet; turn it so that the glowing side points down)"
+ },
+ {
+  "words": "got twice as hot as the surface of the Sun.",
+  "see": "8.2-11.0 s. The real surface of the Sun in visible light with a dark sunspot. Labels one after the other: SUN 5,500 °C, then GAS AT THE PROBE 16,000 °C.",
+  "from": "nasa: GSFC_20170804_SDO_m12105_SunSpot, 3-8 s (visible light, right third of the picture; the ultraviolet films do not show the surface)"
+ },
+ {
+  "words": "The heat shield held.",
+  "see": "11.0-12.4 s. The shield from the front: orange glow, crumbs tear off, but it does not break. Label: 152 kg, then 70 kg.",
+  "from": "nasa: ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb, 192-206 s (same test, other view)"
+ },
+ {
+  "words": "The parachute opened.",
+  "see": "12.4-13.7 s. A white parachute snaps open in the dark.",
+  "from": "nasa: ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb, 137-139 s (real parachute test in a wind tunnel; darken the lamps of the hall)"
+ },
+ {
+  "words": "Then, after fifty-eight minutes,",
+  "see": "13.7-15.5 s. The silver ball hangs small under its parachute in a brown dusk that gets darker, lightning far below. Label: 150 °C / 23 x EARTH'S PRESSURE.",
+  "from": "photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A small silver metal ball with round ports hanging on long thin lines under a wide white parachute, seen from slightly above and far away, in an endless hazy brown and orange sky with towering dark clouds below, last light from above, no ground, no horizon (own: slow sinking, fog drifts, lightning inside the clouds below)"
+ },
+ {
+  "words": "the heat killed its radio.",
+  "see": "15.5-17.2 s. The wave on an old green measuring screen jumps, breaks into noise and dies to a flat line; the crackle of the radio stops at the same moment.",
+  "from": "pexels: oscilloscope signal wave, oscilloscope screen close up, tv static noise"
+ },
+ {
+  "words": "But the probe kept falling.",
+  "see": "17.2-18.9 s. The ball sinks past the camera, from the last light into the dark below. Looking down: nothing.",
+  "from": "own: ball and parachute cut out of the photo of the shot before, camera tilts down with them. Background pexels: flying through dark clouds, dark storm clouds from above"
+ },
+ {
+  "words": "First the parachute melted.",
+  "see": "18.9-20.4 s. Close: holes open in the white cloth, their edges shrink back and drip. No flames and no smoke, there is no oxygen on Jupiter. Small label: ESTIMATE. NOBODY SAW THIS.",
+  "from": "own: holes that grow and sag, made from the photo's own pixels. Photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Macro photograph of tightly stretched white woven parachute cloth with a seam and one cord, warm orange light shining through from below, dark background. Or pexels: plastic melting close up, melting nylon"
+ },
+ {
+  "words": "Then the aluminum.",
+  "see": "20.4-21.7 s. Bright silver metal goes soft and runs.",
+  "from": "pexels: molten aluminium pouring foundry close up, liquid metal flowing (found: 5121753, flowing molten steel, as a reserve)"
+ },
+ {
+  "words": "Then the titanium.",
+  "see": "21.7-23.2 s. The moment the story is about: the ball itself glows from red to white, sags and lets go of the first heavy drops. No flames.",
+  "from": "own: simulate the sagging ball (colour follows the temperature up to white, drops fall straight down). Photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A silver titanium metal ball with small round ports floating in dense dark orange haze, filling half of the picture, glowing dull red on its lower half, no fire, no smoke, no ground"
+ },
+ {
+  "words": "And still no ground.",
+  "see": "23.2-24.7 s. The camera dives straight down through dark red-brown fog, faster and faster. Nothing comes.",
+  "from": "pexels: flying down through clouds, dark smoke rising black background (own: brown grade, movement upwards = falling)"
+ },
+ {
+  "words": "There isn't any. The gas just thickens",
+  "see": "24.7-27.3 s. A real sea in thick fog: where the sky ends and the water begins cannot be found.",
+  "from": "pexels: foggy sea no horizon, misty ocean drone, fog over calm water"
+ },
+ {
+  "words": "into a liquid, with no surface in between.",
+  "see": "27.3-30.0 s. Falling on in one single shot: wisps of fog become slow heavy swirls, like cream in coffee, without a cut and without a line.",
+  "from": "own: slow cross-fade in the same direction of movement and the same brown gold colour from pexels: fog clouds close up to pexels: ink swirling in water macro, milk in coffee slow motion"
+ },
+ {
+  "words": "Ten hours in, there was nothing left to land.",
+  "see": "30.0-32.95 s. The last white-hot drop hangs in the glow, gets smaller, becomes a thread of vapour and is gone. Label: 10 HOURS AFTER ENTRY (NASA ESTIMATE).",
+  "from": "own: simulate the shrinking glowing drop and its vapour over the swirls of the shot before, darker"
+ },
+ {
+  "words": "The probe never touched down on Jupiter.",
+  "see": "32.95-35.35 s. Real clouds of Jupiter from above, a slow glide. Nothing is on them.",
+  "from": "nasa: PIA22687, PIA22424 or PIA21981 (real photos, Juno; not the one used in shot 3), depth and pan"
+ },
+ {
+  "words": "It became Jupiter.",
+  "see": "35.35-37.6 s. In one movement the camera pulls back: swirls become bands, bands become a ball. For the first time the whole planet, calm, turning in black space. The last frame stays.",
+  "from": "nasa: PIA02873 or PIA22946 (real full-disc photos), turned with tools/globe.py; start inside the clouds, end with the whole planet"
+ }
+]
