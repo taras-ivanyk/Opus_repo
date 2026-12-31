@@ -54,7 +54,7 @@ No recognisable faces of living people, logos, children, 3D models or cartoons. 
 
 ## Stage 4: edit
 
-`plan.json`, format in `tools/long.py`. Music: three to five tracks from `music.json`, a new one at a chapter, `db` -18 to -20. `long.py PROJECT build --stills`, look at `stills_*.jpg`, correct, then `long.py PROJECT build` in the background, then `long.py PROJECT check` and `listen.py`.
+`plan.json`, format in `tools/long.py`. The rules for sound and ending in `daily-short` section 4 count here too: no synthesised effects at cuts, music that fits and ends on its own last note. Music: three to five tracks from `music.json`, a new one at a chapter, `db` -18 to -20. `long.py PROJECT build --stills`, look at `stills_*.jpg`, correct, then `long.py PROJECT build` in the background, then `long.py PROJECT check` and `listen.py`.
 Description: two sentences that make sense alone, the chapters (`chapters.txt`), sources, what is real and what is AI, music credits, and the line `What should we try to build next? The best idea becomes a video.`
 Thumbnail: 1280x720 jpg, one object, one emotion or contradiction, at most four words, readable at 160 pixels. Look at it at that size.
 

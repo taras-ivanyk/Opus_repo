@@ -40,9 +40,12 @@ Zoom in when in doubt: `ffmpeg -ss 12.5 -i PROJECT/final.mp4 -frames:v 1 /tmp/x.
 | Facts | a number or claim without a source in `meta.json` → `facts`, or that you know to be false | rounded in a misleading way |
 | Hook | the first second does not say what is impossible; the title is not true or not normal English on its own (nobody "builds" a mountain) | the hook is there, but the picture is calm or generic |
 | Pacing | more than 5 s without anything new | two shots in a row that show the same thing; a shot longer than 3.5 s without its own action; no new disaster or reversal between 12 and 15 s |
-| Ending | no payoff | the last line is explained instead of landed |
+| Ending | no payoff; the last sentence does not close the question of the title, or a stranger does not understand it; the music is cut off instead of ending on its own last note or a clean loop point | the last line is explained instead of landed; less than half a second of calm after the last word |
+| Sound | any effect from our own synthesiser (`boom`, `whoosh`, `rocks`, `surf`, `wind` in `edit.json` → `sfx`); an effect without a visible cause, only because there is a cut; music whose mood does not fit the subject | more than three effects; an effect as loud as the voice; the same track as in the last three videos |
 | Rights | a source without a licence, missing music credit, logo or brand in the frame, face of a real person, a child, AI footage without `"ai": true` | |
 | Sameness | looks like the previous video with other words (compare with `shorts/projects/*/edit.json` and `shorts/lessons.md`) | same order of shots as the last two videos |
+
+**Sound is checked every time**, also when you cannot hear it: read `sfx` and `music` in `edit.json`, make a spectrogram and a loudness curve (`ffmpeg -i final.mp4 -lavfi showspectrumpic=s=1600x500 /tmp/s.png`, `ebur128`), and say for every effect at which second it comes, what causes it in the picture, and how loud it is against the voice. Look at the last two seconds: does the music end or is it cut?
 
 Check at least the two riskiest facts against a source, not from memory.
 

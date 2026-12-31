@@ -80,6 +80,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - After shots were swapped, read the description again: it names as real footage only what is still in the film.
 
 **Sound and rights**
+- The owner about our synthesised booms and whooshes at the cuts: awful. Real recordings with a visible cause, or silence. The music is not cut off at the end.
 - Let the machine listen too: `tools/listen.py` writes down what it hears over the music. All ten first videos passed; one number ("a hundred and sixteen") was heard as sixty. Put such a number on the screen or say it differently.
 - The mix is measured, not believed: `qa.py` checks that the pauses are not silent. A whole render once went out without its music because of a wrong path.
 - Stock clips often carry an empty sound track. Places get their own sound from the mixer: `surf`, `wind`, `rocks` at about -10 to -14 dB; below -18 dB nobody hears them under the voice.

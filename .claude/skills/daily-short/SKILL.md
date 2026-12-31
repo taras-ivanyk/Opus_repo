@@ -73,6 +73,12 @@ No 3D models and no drawings. No faces, logos, children. Note the origin of ever
 
 ## 4. Edit and check
 
+**Sound and ending.** The owner about the mountain video (31 December 2026): the noises at the cuts are awful, the jazz does not fit, the ending is bad. So:
+- **No effects from our own synthesiser** (`boom`, `whoosh`, `rocks`, `surf`, `wind` in `sfx`). An effect is a real recording, has a visible cause in the picture, and there are at most three in a Short. No sound just because there is a cut.
+- **The music fits the subject** and carries the story: tension before the turn, space for the voice, a change at the turn. Jazz only where the subject is light or comic.
+- **The music ends, it is not cut off:** lay the track so that its own last note comes with the last word, or on a clean loop point. Then 0.5 to 1 second of calm.
+- **The last sentence closes the question of the title** and is understood without knowing any physics. A joke that needs an explanation is not an ending.
+
 1. `edit.json` (format in the README), music from `music.json` that fits the mood and was not used in the last three videos.
 2. `compose.py PROJECT --stills ...` at one moment per shot; look at the pictures, correct.
 3. `compose.py PROJECT` in the background, then `qa.py PROJECT` and `.cache/ai/bin/python tools/listen.py PROJECT` (nobody else hears the voice). Errors and words that were heard wrongly are fixed before the review: say the line in other words, or turn the music down.
