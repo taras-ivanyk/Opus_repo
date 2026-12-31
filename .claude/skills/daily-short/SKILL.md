@@ -28,7 +28,7 @@ The evening task works like this: get views, engaged views, likes, comments, sha
 
 ## 2. Topic and script
 
-Take the first `todo` topic whose pictures you can really get. When fewer than 3 `todo` topics are left, turn two ideas into topics: check the facts first.
+Take the first `todo` topic that can be shown with real footage for at least two thirds of its length. When fewer than 3 `todo` topics are left, turn two ideas into topics: check the facts first.
 
 Script in `script.txt`, 75-105 words, 30-46 seconds, English:
 - line 1 says what is impossible;
@@ -49,13 +49,23 @@ Script in `script.txt`, 75-105 words, 30-46 seconds, English:
 
 Write three versions of the text hook, one of each kind: `disaster` (THEN THE ENGINE DIED), `contradiction` (MOONLIGHT IS SUNLIGHT. SO WHY NO FIRE?), `number` (20 YEARS OF DRILLING. 0.1 % OF THE WAY). Take the kind that `stats.py` recommends, otherwise the one that was used least. Write the kind into `topics.json` as `hook`. A text hook is a claim: it needs a source like any number.
 
+**The title** must be true and normal English on its own. `You Can't Build` only for things people build (a skyscraper, a bridge). Nobody builds a mountain or an ant: `Earth Can't Hold a 20 km Mountain`. The owner had that video renamed on the day it came out.
+
 Before the script is final write down the three strongest objections of a specialist (`objections.md`) and make the script survive them; use the word of the trade. Every number gets a source in `meta.json` → `facts` (search the web, two sources for the risky ones). `tools/tts.py PROJECT` makes the voice and prints the seconds.
 
 ## 3. Pictures
 
-Write a shot list before looking for anything: for every 2-3 seconds, what a stranger must see. Average 2-2.5 seconds per shot, none longer than 3.5. Then go down this list, for each shot separately:
+Write a shot list before looking for anything: for every 2-3 seconds, what a stranger must see. Average 2-2.5 seconds per shot, none longer than 3.5. 
 
-1. **Real footage.** `tools/nasa.py` (space, Earth, aircraft, rockets, Moon, Mars, labs). Search, `sheet`, `cut`. `tools/pexels.py` (animals, nature, sea, fire, industry, cities, sport): web search `pexels video SUBJECT` with `allowed_domains` pexels.com, take the ids from the addresses, `sheet`, `cut`. Most shots of a video should come from here.
+The owner about the mountain video (31 December 2026, 74 % generated pictures): too many generated inserts nobody understands, such as a mountain that slides down, and clips with trucks that have nothing to do with the story. The video that did best had 5 % generated pictures. So:
+- **Real footage for at least two thirds of the time.** Generated pictures only for the one thing that cannot be filmed.
+- **Mute test**, before anything is rendered: look at the sheet without the texts and write for every shot, in five words, what a stranger sees and why it is in this film. Cannot be said: another picture.
+- **A clip shows the thing the sentence is about**, never a stand-in for one of its words. No excavators for "piling up rock".
+- **No cut-out that is pushed across a photo like a stage set.** Something sinks, breaks or bends only when the eye sees why.
+
+Then go down this list, for each shot separately:
+
+1. **Real footage.** `tools/nasa.py` (space, Earth, aircraft, rockets, Moon, Mars, labs). Search, `sheet`, `cut`. `tools/pexels.py` (animals, nature, sea, fire, industry, cities, sport): web search `pexels video SUBJECT` with `allowed_domains` pexels.com, take the ids from the addresses, `sheet`, `cut`. Most shots of a video come from here.
 2. **AI video**, if a connector for it is available in this session (Canva `create-video`, Hugging Face Spaces, Kaggle). Free quotas are small: keep them for the shots nothing else can give. Never buy anything.
 3. **Photo.** `tools/photo.py`: any realistic picture, no quota, slow start (5 minutes of set-up, then 2-4 minutes per picture: start all of them early, in the background). A photo never stands still: `tools/depth.py`, then `dolly`, `pan`, `wind`, `fx`. The same tool edits a photo (`"ref"`): the place without the object, the object cut open, the same hand after the squeeze. The one thing the story is about must be seen happening: `move` (sink, spin, close, slide) or a small script like `projects/02-tree/straw.py`. At most 3.5 seconds per photo.
 

@@ -45,7 +45,7 @@ Read it once as a stranger: strike every sentence that could be missing. `tools/
 
 ## Stage 3: pictures
 
-80-120 shots, 3-7 seconds each, horizontal. Shot list first: for every line, what a stranger must see.
+80-120 shots, 3-7 seconds each, horizontal. Shot list first: for every line, what a stranger must see. The owner's rule from the Shorts counts here too: every picture must say without the voice what it shows and why it is in this film; no clip that only stands for one word of the sentence, no cut-out pushed across a photo like a stage set.
 1. Real footage, at least 60 % of the time: `tools/pexels.py` (web search `pexels video SUBJECT`, `allowed_domains` pexels.com), `tools/nasa.py`. Look at the `sheet` before cutting. Never the same clip twice, at most three pieces of one source.
 2. Historic pictures from Wikimedia Commons: only public domain, CC0 or CC BY, with the credit in the description.
 3. `tools/photo.py` with `"w": 1344, "h": 768`, then `tools/upscale.py`; `tools/depth.py` and `dolly`. At most 30 photos.
@@ -60,7 +60,7 @@ Thumbnail: 1280x720 jpg, one object, one emotion or contradiction, at most four 
 
 ## Stage 5: review
 
-A fresh general-purpose agent gets only the project folder and this order: read `qa/report.json` and the sheets `qa/full_*.jpg`, first look without the narration, then compare every picture with its sentence; check the five riskiest facts on the web; name the three moments where a viewer would leave; compare with the last three long videos for sameness; judge title, thumbnail and first 20 seconds together. Verdict `publish`, `fix` or `reject` with times and concrete repairs. Give it no opinion of yours. Three rounds at most, a fresh reviewer each time. After round three with blockers: `rejected`, with the reason.
+A fresh general-purpose agent gets only the project folder and this order: read `qa/report.json` and the sheets `qa/full_*.jpg`, first look without the narration and write for every shot what a stranger sees and why it is there (a shot where this cannot be said, or a clip that only stands for one word of the sentence, is a problem), then compare every picture with its sentence; check the five riskiest facts on the web; name the three moments where a viewer would leave; compare with the last three long videos for sameness; judge title, thumbnail and first 20 seconds together. Verdict `publish`, `fix` or `reject` with times and concrete repairs. Give it no opinion of yours. Three rounds at most, a fresh reviewer each time. After round three with blockers: `rejected`, with the reason.
 
 ## Stage 6: publish, only after `publish`
 

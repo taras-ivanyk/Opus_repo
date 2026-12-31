@@ -89,13 +89,14 @@
   },
   {
    "id": "09",
-   "title": "You Can't Build a 20 km Mountain",
-   "status": "scheduled",
+   "title": "Earth Can't Hold a 20 km Mountain",
+   "status": "published",
    "date": "2026-12-31 09:20",
    "length": 38.4,
    "hook": "contradiction",
    "number": 3,
-   "tagline": false
+   "tagline": false,
+   "note": "renamed on 31 December: the owner found 'You Can't Build a 20 km Mountain' wrong, nobody builds a mountain; also too many generated inserts"
   },
   {
    "id": "10",

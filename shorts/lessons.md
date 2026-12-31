@@ -5,6 +5,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 **Picture**
 - Real 4K footage beats AI, AI photo footage beats 3D. Look at Pexels (`tools/pexels.py`) and NASA (`tools/nasa.py`) before drawing anything; AI photos are for things that do not exist. Plastic 3D models were rejected by the owner ("what the hell are these lines and grass on top").
 - A picture that needs explaining is replaced, not explained.
+- The owner about the mountain video: too many generated inserts nobody understands (a mountain that slides down like a stage set), and clips with trucks that have nothing to do with it. Share of generated pictures: helicopter 5 % (the best start of all), mountain 74 %, tree 93 %. Real footage for at least two thirds of the time.
 - Keep the main object inside the middle third of a 16:9 frame before cropping to 9:16, and follow it with `px`.
 - Never bring the first shot back near the end: in a looping feed it looks as if the video has started again.
 - A colour grade does not make a new picture. "Dead" or "burnt" objects need their own footage or photo.

@@ -33,12 +33,12 @@ Zoom in when in doubt: `ffmpeg -ss 12.5 -i PROJECT/final.mp4 -frames:v 1 /tmp/x.
 
 | Area | Blocker | Major |
 |---|---|---|
-| Clarity | the main object cannot be named from the picture; the picture contradicts the voice | the idea is there, but small, dark or crowded |
-| Realism | plastic 3D, melted shapes, extra limbs, garbled letters, things that merge or teleport | soft or blurry shot, visible repeat of the same clip, odd physics |
+| Clarity | the main object cannot be named from the picture; the picture contradicts the voice; without the voice nobody can say what happens there or why it is in this film; a clip that only stands for one word of the sentence (excavators for "piling up rock") | the idea is there, but small, dark or crowded |
+| Realism | plastic 3D, melted shapes, extra limbs, garbled letters, things that merge or teleport; a cut-out that slides, sinks or shrinks like a stage set; generated pictures for more than half of the time | soft or blurry shot, visible repeat of the same clip, odd physics; generated pictures for more than a third of the time (`sources.json`) |
 | Beauty | flat, empty or ugly frame that a photographer would delete | no clear light or depth, dull colours |
 | Text | unreadable, covers the main object, sits under the YouTube buttons (right edge below the middle, bottom fifth, top strip) | typo, label points at the wrong thing, two texts compete |
 | Facts | a number or claim without a source in `meta.json` → `facts`, or that you know to be false | rounded in a misleading way |
-| Hook | the first second does not say what is impossible | the hook is there, but the picture is calm or generic |
+| Hook | the first second does not say what is impossible; the title is not true or not normal English on its own (nobody "builds" a mountain) | the hook is there, but the picture is calm or generic |
 | Pacing | more than 5 s without anything new | two shots in a row that show the same thing; a shot longer than 3.5 s without its own action; no new disaster or reversal between 12 and 15 s |
 | Ending | no payoff | the last line is explained instead of landed |
 | Rights | a source without a licence, missing music credit, logo or brand in the frame, face of a real person, a child, AI footage without `"ai": true` | |
