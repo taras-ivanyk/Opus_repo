@@ -1,0 +1,304 @@
+{
+ "src/hand.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/5720950/",
+  "cmd": "tools/pexels.py cut 5720950 0 5 src/hand.mp4"
+ },
+ "src/truck.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/17899033/",
+  "cmd": "tools/pexels.py cut 17899033 3.4 3.4 src/truck.mp4"
+ },
+ "src/burner.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/6407165/",
+  "cmd": "tools/pexels.py cut 6407165 3 4 src/burner.mp4"
+ },
+ "src/lighter.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/2548212/",
+  "cmd": "tools/pexels.py cut 2548212 6.3 2.6 src/lighter.mp4"
+ },
+ "src/candle.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/7034152/",
+  "cmd": "tools/pexels.py cut 7034152 0 6 src/candle.mp4"
+ },
+ "src/drift.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/8233979/",
+  "cmd": "tools/pexels.py cut 8233979 5 4 src/drift.mp4"
+ },
+ "src/smoke.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/7122113/",
+  "cmd": "tools/pexels.py cut 7122113 4 9 src/smoke.mp4"
+ },
+ "src/above.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/3129752/",
+  "cmd": "tools/pexels.py cut 3129752 4 5 src/above.mp4"
+ },
+ "src/cookies.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/852375/",
+  "cmd": "tools/pexels.py cut 852375 4 14 src/cookies.mp4"
+ },
+ "src/gold.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/6033520/",
+  "cmd": "tools/pexels.py cut 6033520 8 4 src/gold.mp4"
+ },
+ "src/steel.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/5121750/",
+  "cmd": "tools/pexels.py cut 5121750 4 4 src/steel.mp4"
+ },
+ "src/honey.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/3051356/",
+  "cmd": "tools/pexels.py cut 3051356 0 9 src/honey.mp4"
+ },
+ "src/arc1.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb",
+  "cmd": "tools/nasa.py cut \"ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb\" 170.3 3.5 src/arc1.mp4"
+ },
+ "src/arc2.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb",
+  "cmd": "tools/nasa.py cut \"ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb\" 181 3.3 src/arc2.mp4"
+ },
+ "src/arc3.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb",
+  "cmd": "tools/nasa.py cut \"ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb\" 196 3 src/arc3.mp4"
+ },
+ "src/chute.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/JPL-20201110-M2020f-0001-Preparing%20to%20Land%20Perseverance",
+  "cmd": "tools/nasa.py cut \"JPL-20201110-M2020f-0001-Preparing to Land Perseverance\" 69 5 src/chute.mp4"
+ },
+ "src/centri.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/JPL-20201110-M2020f-0001-Preparing%20to%20Land%20Perseverance",
+  "cmd": "tools/nasa.py cut \"JPL-20201110-M2020f-0001-Preparing to Land Perseverance\" 21 6.5 src/centri.mp4"
+ },
+ "src/three.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GP011149",
+  "cmd": "tools/nasa.py cut \"GP011149\" 598 3 src/three.mp4"
+ },
+ "src/hot1.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20130314_Jupiter_m11204_HotSpots",
+  "cmd": "tools/nasa.py cut \"GSFC_20130314_Jupiter_m11204_HotSpots\" 10.5 4 src/hot1.mp4"
+ },
+ "src/hot2.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20130314_Jupiter_m11204_HotSpots",
+  "cmd": "tools/nasa.py cut \"GSFC_20130314_Jupiter_m11204_HotSpots\" 65 5 src/hot2.mp4"
+ },
+ "src/sun.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20170804_SDO_m12105_SunSpot",
+  "cmd": "tools/nasa.py cut \"GSFC_20170804_SDO_m12105_SunSpot\" 3 4 src/sun.mp4"
+ },
+ "pho/4923123.jpg": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/4923123/",
+  "cmd": "https://images.pexels.com/photos/4923123/pexels-photo-4923123.jpeg?w=2200"
+ },
+ "pho/19667586.jpg": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/19667586/",
+  "cmd": "https://images.pexels.com/photos/19667586/pexels-photo-19667586.jpeg?w=2200"
+ },
+ "pho/12294063.jpg": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/12294063/",
+  "cmd": "https://images.pexels.com/photos/12294063/pexels-photo-12294063.jpeg?w=2200"
+ },
+ "pho/triga.jpg": {
+  "licence": "public domain (Idaho National Laboratory, US Department of Energy), Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:TrigaReactorCore.jpeg",
+  "cmd": "original file, 550x405"
+ },
+ "src/chair1.png": {
+  "licence": "own, GENERATED picture (FLUX.2 klein 4B, Apache-2.0)",
+  "cmd": "tools/photo.py gen/jobs.json gen/out; tools/upscale.py --scale 2",
+  "prompt": "Photograph taken from far away: a worn brown leather armchair and a lit brass floor lamp float in mid-air inside an endless sky of thick ochre, cream and rust-brown clouds. No floor, no ground, only towering clouds above and deep hazy brown clouds far below the chair legs. Warm lamp light glows softly on the haze around the chair. The empty chair is small in the middle of the tall frame. Telephoto lens, atmospheric haze, natural soft light, fine film grain, realistic photo.",
+  "seed": 11
+ },
+ "src/chair2.png": {
+  "licence": "own, GENERATED picture (FLUX.2 klein 4B, Apache-2.0)",
+  "cmd": "tools/photo.py gen/jobs.json gen/out; tools/upscale.py --scale 2",
+  "prompt": "Realistic photograph: an empty armchair hangs by four thin steel cables under a gigantic round silver foil balloon, high in a sky of thick ochre, cream and rust-brown clouds. The balloon fills the upper half of the tall frame and reflects the brown clouds, the armchair with a small lit floor lamp beside it is tiny below. Nothing below but deep hazy brown cloud. Soft diffuse light, atmospheric haze, fine film grain.",
+  "seed": 12
+ },
+ "opener.mp4": {
+  "licence": "own composition of the files named",
+  "from": "hand.mp4, PIA07782",
+  "cmd": "python scenes.py opener"
+ },
+ "away.mp4": {
+  "licence": "own composition of the files named",
+  "from": "hand.mp4, PIA24972",
+  "cmd": "python scenes.py away"
+ },
+ "turn.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA07782 on a sphere",
+  "cmd": "python scenes.py turn"
+ },
+ "approach.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA07782, ARC-1984-AC84-0228-3 cut out",
+  "cmd": "python scenes.py approach"
+ },
+ "dive.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA07782, PIA24972",
+  "cmd": "python scenes.py dive"
+ },
+ "europe.mp4": {
+  "licence": "own composition of the files named",
+  "from": "iss028e024360, line drawn",
+  "cmd": "python scenes.py europe"
+ },
+ "site.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA01259 (only enlarged)",
+  "cmd": "python scenes.py site"
+ },
+ "nofloor.mp4": {
+  "licence": "own composition of the files named",
+  "from": "chair1.png (generated), hand.mp4",
+  "cmd": "python scenes.py nofloor"
+ },
+ "heavy.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA24972, hand.mp4",
+  "cmd": "python scenes.py heavy"
+ },
+ "below.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA24972, hand.mp4",
+  "cmd": "python scenes.py below"
+ },
+ "sink.mp4": {
+  "licence": "own composition of the files named",
+  "from": "above.mp4, coloured brown",
+  "cmd": "python scenes.py sink"
+ },
+ "deeper.mp4": {
+  "licence": "own composition of the files named",
+  "from": "smoke2.mp4, coloured",
+  "cmd": "python scenes.py deeper"
+ },
+ "abyss.mp4": {
+  "licence": "own composition of the files named",
+  "from": "smoke.mp4, coloured",
+  "cmd": "python scenes.py abyss"
+ },
+ "wind.mp4": {
+  "licence": "own composition of the files named",
+  "from": "hot2.mp4, coloured: real cloud motion seen by Cassini",
+  "cmd": "python scenes.py wind"
+ },
+ "reactor.mp4": {
+  "licence": "own composition of the files named",
+  "from": "triga.jpg",
+  "cmd": "python scenes.py reactor"
+ },
+ "dead.mp4": {
+  "licence": "own composition of the files named",
+  "from": "triga.jpg, darkened",
+  "cmd": "python scenes.py dead"
+ },
+ "signal.mp4": {
+  "licence": "own composition of the files named",
+  "from": "own drawing",
+  "cmd": "python scenes.py signal"
+ },
+ "melt.mp4": {
+  "licence": "own composition of the files named",
+  "from": "chair2.png (generated), holes drawn",
+  "cmd": "python scenes.py melt"
+ },
+ "nosurf.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA24972, honey.mp4",
+  "cmd": "python scenes.py nosurf"
+ },
+ "evening.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA25691, hand.mp4",
+  "cmd": "python scenes.py evening"
+ },
+ "dusk.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA21984, hand.mp4",
+  "cmd": "python scenes.py dusk"
+ },
+ "src/drift2.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/6277472/",
+  "cmd": "tools/pexels.py cut 6277472 2 4 src/drift2.mp4"
+ },
+ "src/smoke2.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/3996046/",
+  "cmd": "tools/pexels.py cut 3996046 20 6 src/smoke2.mp4"
+ },
+ "src/fire.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GP011149",
+  "cmd": "tools/nasa.py cut \"GP011149\" 5 3 src/fire.mp4"
+ },
+ "src/chute_up.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/JPL-20201110-M2020f-0001-Preparing%20to%20Land%20Perseverance",
+  "cmd": "chute.mp4 turned by 90 degrees (ffmpeg transpose=2)"
+ },
+ "nasa/PIA25691_orig.jpg": {
+  "licence": "CC BY 3.0: NASA/JPL-Caltech/SwRI/MSSS, image processing by Kevin M. Gill",
+  "url": "https://images.nasa.gov/details/PIA25691",
+  "cmd": "tools/nasa.py get PIA25691 nasa"
+ },
+ "nasa/PIA07782_orig.jpg": {
+  "licence": "NASA/JPL/Space Science Institute, public domain: Cassini map of Jupiter",
+  "url": "https://images.nasa.gov/details/PIA07782",
+  "cmd": "tools/nasa.py get PIA07782 nasa"
+ },
+ "nasa/PIA24972_orig.jpg": {
+  "licence": "CC BY: NASA/JPL-Caltech/SwRI/MSSS, image processing by Brian Swift",
+  "url": "https://images.nasa.gov/details/PIA24972",
+  "cmd": "tools/nasa.py get PIA24972 nasa"
+ },
+ "nasa/PIA21984_orig.jpg": {
+  "licence": "CC BY: NASA/JPL-Caltech/SwRI/MSSS, image processing by Kevin M. Gill",
+  "url": "https://images.nasa.gov/details/PIA21984",
+  "cmd": "tools/nasa.py get PIA21984 nasa"
+ },
+ "nasa/PIA01259_orig.jpg": {
+  "licence": "public domain: R. Beebe (NMSU) and NASA, Hubble, real entry site",
+  "url": "https://images.nasa.gov/details/PIA01259",
+  "cmd": "tools/nasa.py get PIA01259 nasa"
+ },
+ "nasa/ARC-1984-AC84-0228-3_orig.jpg": {
+  "licence": "public domain (NASA): descent module and heat shield of the Galileo probe",
+  "url": "https://images.nasa.gov/details/ARC-1984-AC84-0228-3",
+  "cmd": "tools/nasa.py get ARC-1984-AC84-0228-3 nasa"
+ },
+ "nasa/iss028e024360_orig.jpg": {
+  "licence": "public domain (NASA): Europe at night, 10 August 2011",
+  "url": "https://images.nasa.gov/details/iss028e024360",
+  "cmd": "tools/nasa.py get iss028e024360 nasa"
+ },
+ "src/probe.jpg": {
+  "licence": "public domain (NASA): descent module and heat shield of the Galileo probe",
+  "url": "https://images.nasa.gov/details/ARC-1984-AC84-0228-3",
+  "cmd": "crop without the people of nasa/ARC-1984-AC84-0228-3_orig.jpg"
+ }
+}

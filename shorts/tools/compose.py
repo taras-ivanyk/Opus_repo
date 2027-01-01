@@ -370,6 +370,9 @@ def hud(img, t, items):
                     for r in (p0, q - e * 26 + n * 18, q - e * 26 - n * 18):
                         cv2.line(img, tuple(int(v) for v in r), tuple(int(v) for v in q), col, w, cv2.LINE_AA)
             paste(img, L, h['x'], h['at'], s, al)
+        elif h['type'] == 'gauge':                           # a running figure in one place: "keys": [[second, number, number], ...], "l1": "{0:,.0f} km DOWN   {1:,.0f} °C", "step": [1, 5]; counts between the keys, fades only at its two ends
+            K = h['keys']; v = [float(np.interp(t, [k[0] for k in K], [k[1 + j] for k in K])) for j in range(len(K[0]) - 1)]; st = h.get('step', [1] * len(v))
+            paste(img, text_layer(((h['l1'].format(*[round(x / q) * q + 0. for x, q in zip(v, st)]), c),), h.get('s1', 58), 800, 900), h.get('x', W / 2), h['at'], 1, min(1, (t - a) / .2, (b - t) / .2))
         elif h['type'] == 'line':
             q = ease((t - a) / .5); yy = int(h['at']); x1 = int(90 + (W - 180) * q); n = 0
             for x in range(90, x1, 46):

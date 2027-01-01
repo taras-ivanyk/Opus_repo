@@ -33,7 +33,8 @@ out['facts'].update(size=f"{v['width']}x{v['height']}", seconds=round(dur, 2), m
 if (v['width'], v['height']) != (1080, 1920): err(f"frame is {v['width']}x{v['height']}, must be 1080x1920")
 if v['codec_name'] != 'h264' or v['pix_fmt'] != 'yuv420p': err(f"video is {v['codec_name']} {v['pix_fmt']}, must be h264 yuv420p")
 if not a: err('no sound track')
-if not 15 <= dur <= 59.5: err(f'{dur:.1f} s long, must be 15-59.5 s')
+lo, hi = (65, 100) if E.get('format') == 'chain' else (15, 59.5)        # "format": "chain" in edit.json: the long form of format_chain.md
+if not lo <= dur <= hi: err(f'{dur:.1f} s long, must be {lo}-{hi} s')
 elif dur > 50: warn(f'{dur:.1f} s is long, 30-45 s holds attention better')
 if int(j['format']['size']) > 95e6: err('file is over 95 MB, Buffer takes 100 MB at most')
 
@@ -82,7 +83,7 @@ for t, v in E.get('cap_y', {}).items():
     if not 560 <= v <= 1440: err(f'caption "{t}" at y={v}: keep it between 560 and 1440, below lies the YouTube interface')
 if not any(h['type'] == 'hook' and h['from'] <= .05 for h in E.get('hud', [])): err('no hook text on the first frame')
 for h in E.get('hud', []):
-    y = h.get('at') if h['type'] in ('tag', 'line') else h.get('y', compose.HUD_Y); half = 48 if h['type'] == 'tag' else 10 if h['type'] == 'line' else 185
+    y = h.get('at') if h['type'] in ('tag', 'line', 'gauge') else h.get('y', compose.HUD_Y); half = 48 if h['type'] in ('tag', 'gauge') else 10 if h['type'] == 'line' else 185
     if y - half < 140 or (h['type'] != 'line' and y + half > 1520): err(f"text \"{h.get('l1', '')} {h.get('l2', '')}\" is under the YouTube interface (y={y})")
     cys = [E.get('cap_y', {}).get(''.join(p[0] for p in parts), cy) for s, e, parts in caps if s < h['to'] - .05 and e > h['from'] + .05]                # a caption may have been moved away from its usual height
     if h['type'] != 'line' and any(abs(y - v) < half + 58 for v in cys): err(f"text \"{h.get('l1', '')}\" overlaps the captions")

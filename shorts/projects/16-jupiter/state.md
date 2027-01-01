@@ -16,3 +16,7 @@ Finished: `script.txt`, `meta.json` (title, description, facts, objections, link
 - The second hook is line 6 (hotter than the Sun), the turn is line 25 (the signal dies), the quiet place is line 30 (no sound at all).
 - Lines 1, 31 and 32 show the same balloon in different light. The last picture is not the first one.
 - Never flames after line 10: nothing burns on Jupiter. The burner in line 17 and the candle in line 18 are on Earth, and that is the joke.
+
+# Film finished, 1 January 2027
+`final.mp4` 91.8 s. Order: `scenes.py NAME` (own scenes), `mk.py` (writes edit.json; it splits seg.json, so copy seg_raw.json over seg.json first), `compose.py`, `shrink.sh` (file below 95 MB). gen/jobs.json = the two generated pictures.
+The heart balloon replaces the plain red one (the best real clip with a hand). Instead of a slipper the heart falls past the chair; instead of a glass balance it sinks through the clouds.

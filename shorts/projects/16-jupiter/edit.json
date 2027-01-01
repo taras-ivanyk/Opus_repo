@@ -1,0 +1,839 @@
+{
+ "format": "chain",
+ "title": "What If You Tried to Land on Jupiter?",
+ "highlight": [
+  "falls",
+  "falls.",
+  "jupiter",
+  "jupiter.",
+  "forty-seven",
+  "47",
+  "seven",
+  "shield",
+  "hotter",
+  "hot",
+  "sun",
+  "half",
+  "truck",
+  "1995",
+  "twenty",
+  "floor",
+  "balloon",
+  "helium",
+  "heavy",
+  "oxygen",
+  "candle",
+  "nuclear",
+  "hundred",
+  "hair",
+  "land",
+  "off",
+  "oven",
+  "silent",
+  "ground",
+  "melts",
+  "ring",
+  "reactor",
+  "ocean",
+  "surface",
+  "splash",
+  "lands"
+ ],
+ "music": {
+  "file": "../../.cache/music/12.mp3",
+  "start": 153.77,
+  "db": -11.5
+ },
+ "shots": [
+  {
+   "src": "opener.mp4",
+   "in": 0,
+   "from": 0.0,
+   "to": 1.75,
+   "sound_db": null
+  },
+  {
+   "src": "away.mp4",
+   "in": 0,
+   "from": 1.75,
+   "to": 3.0,
+   "sound_db": null
+  },
+  {
+   "src": "turn.mp4",
+   "in": 0,
+   "from": 3.0,
+   "to": 4.3333,
+   "sound_db": null
+  },
+  {
+   "src": "approach.mp4",
+   "in": 0,
+   "from": 4.3333,
+   "to": 5.8333,
+   "sound_db": null
+  },
+  {
+   "src": "dive.mp4",
+   "in": 0,
+   "from": 5.8333,
+   "to": 8.5833,
+   "sound_db": null
+  },
+  {
+   "src": "europe.mp4",
+   "in": 0,
+   "from": 8.5833,
+   "to": 10.875,
+   "sound_db": null
+  },
+  {
+   "src": "src/chute_up.mp4",
+   "in": 0.6,
+   "from": 10.875,
+   "to": 12.7916,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "py": 0.5
+  },
+  {
+   "src": "src/arc3.mp4",
+   "in": 0,
+   "from": 12.7916,
+   "to": 14.5,
+   "sound_db": null,
+   "px": 0.5,
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "py": 0.6
+  },
+  {
+   "src": "src/arc1.mp4",
+   "in": 0.3,
+   "from": 14.5,
+   "to": 17.0,
+   "sound_db": null,
+   "px": 0.33,
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "src": "src/sun.mp4",
+   "in": 0.6,
+   "from": 17.0,
+   "to": 19.1666,
+   "sound_db": null,
+   "px": 0.74,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "py": 0.45
+  },
+  {
+   "src": "src/arc2.mp4",
+   "in": 0.5,
+   "from": 19.1666,
+   "to": 21.625,
+   "sound_db": null,
+   "px": 0.36,
+   "zoom": [
+    1.5,
+    1.75
+   ],
+   "py": 0.5
+  },
+  {
+   "src": "src/centri.mp4",
+   "in": 4.85,
+   "from": 21.625,
+   "to": 23.0833,
+   "sound_db": null,
+   "px": 0.5
+  },
+  {
+   "src": "src/truck.mp4",
+   "in": 0.6,
+   "from": 23.0833,
+   "to": 25.4166,
+   "sound_db": null,
+   "px": 0.8,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "src/probe.jpg",
+   "in": 0,
+   "from": 25.4166,
+   "to": 27.0833,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.13
+   ],
+   "px": 0.5,
+   "py": 0.35
+  },
+  {
+   "src": "site.mp4",
+   "in": 0,
+   "from": 27.0833,
+   "to": 28.8333,
+   "sound_db": null
+  },
+  {
+   "src": "src/fire.mp4",
+   "in": 0.1,
+   "from": 28.8333,
+   "to": 30.3333,
+   "sound_db": null,
+   "px": 0.22
+  },
+  {
+   "src": "src/three.mp4",
+   "in": 0.3,
+   "from": 30.3333,
+   "to": 31.625,
+   "sound_db": null,
+   "px": 0.42
+  },
+  {
+   "src": "sink.mp4",
+   "in": 0,
+   "from": 31.625,
+   "to": 33.0,
+   "sound_db": null
+  },
+  {
+   "src": "src/chair1.png",
+   "in": 0,
+   "from": 33.0,
+   "to": 34.5,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "px": 0.5,
+   "py": 0.5
+  },
+  {
+   "src": "src/chair1.png",
+   "in": 0,
+   "from": 34.5,
+   "to": 36.0833,
+   "sound_db": null,
+   "zoom": [
+    2.35,
+    2.1
+   ],
+   "px": 0.5,
+   "py": 0.55
+  },
+  {
+   "src": "nofloor.mp4",
+   "in": 0,
+   "from": 36.0833,
+   "to": 39.6666,
+   "sound_db": null
+  },
+  {
+   "src": "src/drift2.mp4",
+   "in": 0.8,
+   "from": 39.6666,
+   "to": 41.0833,
+   "sound_db": null,
+   "px": 0.22,
+   "py": 0.4,
+   "zoom": [
+    1.1,
+    1.16
+   ]
+  },
+  {
+   "src": "src/hot1.mp4",
+   "in": 0.0,
+   "from": 41.0833,
+   "to": 43.7083,
+   "sound_db": null,
+   "px": 0.2
+  },
+  {
+   "src": "heavy.mp4",
+   "in": 0,
+   "from": 43.7083,
+   "to": 45.5,
+   "sound_db": null
+  },
+  {
+   "src": "below.mp4",
+   "in": 0,
+   "from": 45.5,
+   "to": 47.0416,
+   "sound_db": null
+  },
+  {
+   "src": "src/burner.mp4",
+   "in": 0.9,
+   "from": 47.0416,
+   "to": 48.8333,
+   "sound_db": null,
+   "px": 0.62,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "src/lighter.mp4",
+   "in": 0.1,
+   "from": 48.8333,
+   "to": 50.7083,
+   "sound_db": null,
+   "speed": 0.62,
+   "px": 0.5,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "src/candle.mp4",
+   "in": 2.0,
+   "from": 50.7083,
+   "to": 52.4583,
+   "sound_db": null,
+   "px": 0.42,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "src": "reactor.mp4",
+   "in": 0,
+   "from": 52.4583,
+   "to": 55.0416,
+   "sound_db": null
+  },
+  {
+   "src": "src/chair2.png",
+   "in": 0,
+   "from": 55.0416,
+   "to": 56.5416,
+   "sound_db": null,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "px": 0.5,
+   "py": 0.2
+  },
+  {
+   "src": "wind.mp4",
+   "in": 0,
+   "from": 56.5416,
+   "to": 59.4583,
+   "sound_db": null
+  },
+  {
+   "src": "pho/4923123.jpg",
+   "in": 0,
+   "from": 59.4583,
+   "to": 61.7083,
+   "sound_db": null,
+   "zoom": [
+    1.25,
+    1.33
+   ],
+   "px": 0.3,
+   "py": 0.2
+  },
+  {
+   "src": "src/drift.mp4",
+   "in": 0.6,
+   "from": 61.7083,
+   "to": 63.375,
+   "sound_db": null,
+   "px": 0.5
+  },
+  {
+   "src": "nasa/PIA25691_orig.jpg",
+   "in": 0,
+   "from": 63.375,
+   "to": 64.8333,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "px": 0.45
+  },
+  {
+   "src": "pho/19667586.jpg",
+   "in": 0,
+   "from": 64.8333,
+   "to": 65.9583,
+   "sound_db": null,
+   "zoom": [
+    1.1,
+    1.75
+   ],
+   "px": 0.5,
+   "py": 0.44
+  },
+  {
+   "src": "dead.mp4",
+   "in": 0,
+   "from": 65.9583,
+   "to": 66.8333,
+   "sound_db": null
+  },
+  {
+   "src": "deeper.mp4",
+   "in": 0,
+   "from": 66.8333,
+   "to": 68.8333,
+   "sound_db": null
+  },
+  {
+   "src": "src/cookies.mp4",
+   "in": 2,
+   "from": 68.8333,
+   "to": 70.75,
+   "sound_db": null,
+   "speed": 5.6,
+   "px": 0.55
+  },
+  {
+   "src": "signal.mp4",
+   "in": 0,
+   "from": 70.75,
+   "to": 73.0833,
+   "sound_db": null
+  },
+  {
+   "src": "abyss.mp4",
+   "in": 0,
+   "from": 73.0833,
+   "to": 74.5,
+   "sound_db": null
+  },
+  {
+   "src": "melt.mp4",
+   "in": 0,
+   "from": 74.5,
+   "to": 75.875,
+   "sound_db": null
+  },
+  {
+   "src": "src/gold.mp4",
+   "in": 0.9,
+   "from": 75.875,
+   "to": 77.2083,
+   "sound_db": null
+  },
+  {
+   "src": "src/steel.mp4",
+   "in": 1.6,
+   "from": 77.2083,
+   "to": 78.6666,
+   "sound_db": null,
+   "px": 0.42
+  },
+  {
+   "src": "pho/12294063.jpg",
+   "in": 0,
+   "from": 78.6666,
+   "to": 82.0416,
+   "sound_db": null,
+   "zoom": [
+    1.35,
+    1.6
+   ],
+   "px": 0.5,
+   "py": [
+    0.35,
+    1.0
+   ]
+  },
+  {
+   "src": "src/honey.mp4",
+   "in": 5.5,
+   "from": 82.0416,
+   "to": 83.5833,
+   "sound_db": null,
+   "px": 0.85
+  },
+  {
+   "src": "nosurf.mp4",
+   "in": 0,
+   "from": 83.5833,
+   "to": 85.4166,
+   "sound_db": null
+  },
+  {
+   "src": "src/honey.mp4",
+   "in": 1.5,
+   "from": 85.4166,
+   "to": 87.2083,
+   "sound_db": null,
+   "px": 0.1,
+   "zoom": [
+    1.3,
+    1.5
+   ],
+   "flip": true,
+   "grade": [
+    {
+     "name": "deep",
+     "k": 0.9
+    }
+   ]
+  },
+  {
+   "src": "evening.mp4",
+   "in": 0,
+   "from": 87.2083,
+   "to": 89.2916,
+   "sound_db": null
+  },
+  {
+   "src": "dusk.mp4",
+   "in": 0,
+   "from": 89.2916,
+   "to": 91.8333,
+   "sound_db": null
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 1.75,
+   "l1": "11 EARTHS WIDE.",
+   "l2": "NO FLOOR.",
+   "color": "yellow",
+   "s1": 168,
+   "s2": 168,
+   "y": 326
+  },
+  {
+   "type": "tag",
+   "from": 0,
+   "to": 1.75,
+   "l1": "IMPOSSIBLE #15",
+   "x": 540,
+   "at": 545,
+   "s1": 50,
+   "color": "white"
+  },
+  {
+   "type": "stat",
+   "from": 6.9,
+   "to": 8.55,
+   "l1": "47 KM PER SECOND",
+   "l2": "106,000 mph",
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 8.75,
+   "to": 10.84,
+   "l1": "LONDON",
+   "x": 600,
+   "at": 312,
+   "s1": 72,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 9.2,
+   "to": 10.84,
+   "l1": "PARIS",
+   "x": 500,
+   "at": 1190,
+   "s1": 72,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 9.7,
+   "to": 10.84,
+   "l1": "344 km",
+   "x": 790,
+   "at": 700,
+   "s1": 110,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 13.0,
+   "to": 14.46,
+   "l1": "REAL NASA HEAT SHIELD TEST",
+   "x": 540,
+   "at": 285,
+   "s1": 60,
+   "color": "white"
+  },
+  {
+   "type": "stat",
+   "from": 15.9,
+   "to": 16.95,
+   "l1": "GAS ON ARRIVAL",
+   "l2": "16,000 \u00b0C",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 17.85,
+   "to": 19.14,
+   "l1": "SURFACE OF THE SUN",
+   "l2": "5,500 \u00b0C",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 20.3,
+   "to": 21.58,
+   "l1": "HEAT SHIELD",
+   "l2": "152 TO 70 kg",
+   "color": "yellow",
+   "s2": 170
+  },
+  {
+   "type": "stat",
+   "from": 21.85,
+   "to": 23.06,
+   "l1": "228 \u00d7 EARTH'S GRAVITY",
+   "l2": "80 kg",
+   "color": "yellow",
+   "s2": 170
+  },
+  {
+   "type": "stat",
+   "from": 23.9,
+   "to": 25.38,
+   "l1": "FEEL LIKE",
+   "l2": "18 TONNES",
+   "color": "yellow",
+   "s2": 170
+  },
+  {
+   "type": "tag",
+   "from": 25.6,
+   "to": 27.06,
+   "l1": "THE REAL GALILEO PROBE",
+   "x": 540,
+   "at": 250,
+   "s1": 66,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 27.3,
+   "to": 28.78,
+   "l1": "IT FELL IN HERE",
+   "x": 540,
+   "at": 300,
+   "s1": 84,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 28.95,
+   "to": 30.28,
+   "l1": "REAL VIEW: COMING HOME TO EARTH",
+   "x": 540,
+   "at": 285,
+   "s1": 58,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 11.05,
+   "to": 12.76,
+   "l1": "REAL PARACHUTE TEST",
+   "x": 540,
+   "at": 285,
+   "s1": 66,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 33.75,
+   "to": 35.95,
+   "l1": "20 \u00b0C = 68 \u00b0F",
+   "x": 540,
+   "at": 310,
+   "s1": 110,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 42.8,
+   "to": 43.68,
+   "l1": "86 % HYDROGEN",
+   "x": 540,
+   "at": 300,
+   "s1": 100,
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 44.0,
+   "to": 45.46,
+   "l1": "HELIUM",
+   "l2": "1.7 \u00d7 HEAVIER",
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 49.4,
+   "to": 52.4,
+   "l1": "OXYGEN: NONE",
+   "x": 540,
+   "at": 300,
+   "s1": 100,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 52.8,
+   "to": 55.0,
+   "l1": "REAL RESEARCH REACTOR",
+   "x": 540,
+   "at": 290,
+   "s1": 66,
+   "color": "white"
+  },
+  {
+   "type": "stat",
+   "from": 57.5,
+   "to": 59.4,
+   "l1": "WIND",
+   "l2": "500+ km/h",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 71.0,
+   "to": 73.04,
+   "l1": "LAST SIGNAL AFTER",
+   "l2": "58 MINUTES",
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 76.2,
+   "to": 78.64,
+   "l1": "OUR ESTIMATES",
+   "x": 540,
+   "at": 270,
+   "s1": 54,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 82.2,
+   "to": 83.56,
+   "l1": "LIQUID HYDROGEN",
+   "x": 540,
+   "at": 300,
+   "s1": 92,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 84.1,
+   "to": 85.39,
+   "l1": "NO SURFACE",
+   "x": 540,
+   "at": 300,
+   "s1": 110,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 90.5,
+   "to": 91.8333,
+   "l1": "TOMORROW: NUKING A HURRICANE",
+   "x": 540,
+   "at": 300,
+   "s1": 62,
+   "color": "white",
+   "hold": true
+  },
+  {
+   "type": "gauge",
+   "from": 30.42,
+   "to": 78.72,
+   "keys": [
+    [
+     30.42,
+     0,
+     -140
+    ],
+    [
+     31.0,
+     0,
+     -140
+    ],
+    [
+     33.5,
+     80,
+     20
+    ],
+    [
+     66.2,
+     80,
+     20
+    ],
+    [
+     69.6,
+     150,
+     150
+    ],
+    [
+     73.2,
+     150,
+     150
+    ],
+    [
+     74.9,
+     200,
+     255
+    ],
+    [
+     76.9,
+     640,
+     1060
+    ],
+    [
+     78.1,
+     850,
+     1430
+    ]
+   ],
+   "l1": "{0:,.0f} km DOWN   {1:,.0f} \u00b0C",
+   "step": [
+    1,
+    5
+   ],
+   "at": 190,
+   "s1": 64,
+   "scrim": 0,
+   "color": "white"
+  }
+ ],
+ "sfx": []
+}
