@@ -1,0 +1,289 @@
+[
+ {
+  "line": 17,
+  "shot": 1,
+  "file": "",
+  "why": "No free clip of a pump throwing water out of a pit was found. Pexels search shows only garden and hand pumps; Wikimedia search was refused as too busy.",
+  "second": "https://www.pexels.com/video/3696034/"
+ },
+ {
+  "line": 18,
+  "shot": 1,
+  "file": "src/18_a_tower.jpg",
+  "shows": "The steel tower of a mine with its big wheels above brick buildings.",
+  "fits": "similar",
+  "label": "A mine winding tower (not Mponeng)",
+  "moment": 0,
+  "source": "https://www.pexels.com/photo/11012225/",
+  "licence": "Pexels licence",
+  "credit": "Pexels",
+  "cmd": "curl -s -o /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/11012225.jpg https://images.pexels.com/photos/11012225/pexels-photo-11012225.jpeg; ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/11012225.jpg -vf \"crop=2560:1440:0:150\" -q:v 2 src/18_a_tower.jpg",
+  "second": "https://www.pexels.com/photo/14213937/",
+  "note": "Still photo where the shot asks for footage."
+ },
+ {
+  "line": 18,
+  "shot": 2,
+  "file": "src/18_b_tunnel.jpg",
+  "shows": "A lit tunnel with rails cut through dark rock, deep in a mine.",
+  "fits": "similar",
+  "label": "A mine tunnel (not Mponeng). No miners in the picture",
+  "moment": 0,
+  "source": "https://www.pexels.com/photo/14747539/",
+  "licence": "Pexels licence",
+  "credit": "Pexels",
+  "cmd": "curl -s -o /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/14747539.jpg https://images.pexels.com/photos/14747539/pexels-photo-14747539.jpeg; ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/14747539.jpg -vf \"crop=5157:2901:0:300,scale=3840:2160\" -q:v 2 src/18_b_tunnel.jpg",
+  "second": "https://www.pexels.com/photo/11802670/",
+  "note": "Still photo where the shot asks for footage."
+ },
+ {
+  "line": 19,
+  "shot": 1,
+  "file": "",
+  "why": "No free clip of ice pouring in an ice factory was found (only drinks and fish on ice).",
+  "second": "https://www.pexels.com/video/6595708/"
+ },
+ {
+  "line": 20,
+  "shot": 2,
+  "file": "src/20_b_pump.mp4",
+  "shows": "A person pushes a bicycle floor pump beside a wheel; the face is out of the picture.",
+  "fits": "exact",
+  "label": "",
+  "moment": 3.0,
+  "source": "https://www.pexels.com/video/8926994/",
+  "licence": "Pexels licence",
+  "credit": "Anastasia Shuraeva / Pexels",
+  "cmd": "../../.cache/venv/bin/python ../../tools/pexels.py cut 8926994 1 7.2 /tmp/claude-0/s/550954152888/scratchpad/dig_B/pump4k.mp4 && ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/pump4k.mp4 -vf \"crop=1920:1080:1500:860\" -c:v libx264 -crf 17 -an src/20_b_pump.mp4",
+  "second": "https://www.pexels.com/video/5272047/"
+ },
+ {
+  "line": 21,
+  "shot": 1,
+  "file": "src/21_a_dust.mp4",
+  "shows": "Fine dust drifts through a beam of light in the dark.",
+  "fits": "similar",
+  "label": "",
+  "moment": 2.0,
+  "source": "https://www.pexels.com/video/9665237/",
+  "licence": "Pexels licence",
+  "credit": "Pexels",
+  "cmd": "../../.cache/venv/bin/python ../../tools/pexels.py cut 9665237 54 4.4 src/21_a_dust.mp4",
+  "second": "https://www.pexels.com/video/5561385/"
+ },
+ {
+  "line": 22,
+  "shot": 1,
+  "file": "",
+  "why": "No free clip of a blast inside a tunnel at 1920 wide; the one quarry blast found is 1280x720 and in the open.",
+  "second": "https://www.pexels.com/video/1350924/"
+ },
+ {
+  "line": 22,
+  "shot": 2,
+  "file": "",
+  "why": "No free photograph of a tunnel after a rock burst; Wikimedia (NIOSH) search was refused as too busy.",
+  "second": ""
+ },
+ {
+  "line": 23,
+  "shot": 1,
+  "file": "src/23_a_water.mp4",
+  "shows": "Water drops splash on dark wet rock.",
+  "fits": "similar",
+  "label": "",
+  "moment": 3.5,
+  "source": "https://www.pexels.com/video/4441066/",
+  "licence": "Pexels licence",
+  "credit": "Pexels",
+  "cmd": "../../.cache/venv/bin/python ../../tools/pexels.py cut 4441066 0 7.3 /tmp/claude-0/s/550954152888/scratchpad/dig_B/drip.mp4 && ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/drip.mp4 -vf \"crop=1440:810:0:270,scale=1920:1080:flags=lanczos,eq=brightness=-0.04\" -c:v libx264 -crf 17 -an src/23_a_water.mp4",
+  "second": "https://www.pexels.com/video/9861594/"
+ },
+ {
+  "line": 23,
+  "shot": 2,
+  "file": "src/23_b_bacterium.jpg",
+  "shows": "Rod-shaped bacteria in a net of fibres, seen through an electron microscope.",
+  "fits": "exact",
+  "label": "Desulforudis audaxviator, electron microscope",
+  "moment": 0,
+  "source": "https://commons.wikimedia.org/wiki/File:Desulforudis_audaxviator.jpg",
+  "licence": "Public domain (as tagged on Wikimedia Commons; other sites credit G. Wanger and G. Southam, so name them)",
+  "credit": "Micrograph: Greg Wanger and Gordon Southam",
+  "cmd": "curl -s -A shorts-footage/1.0 -o /tmp/claude-0/s/550954152888/scratchpad/dig_B/cm/bact.jpg https://upload.wikimedia.org/wikipedia/commons/1/1e/Desulforudis_audaxviator.jpg; ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/cm/bact.jpg -vf \"crop=1000:562:12:12,scale=2000:1124:flags=lanczos\" -q:v 2 src/23_b_bacterium.jpg",
+  "second": "",
+  "note": "Small source (upscaled or set on a dark blurred ground), below the 2000 px rule."
+ },
+ {
+  "line": 24,
+  "shot": 1,
+  "file": "src/24_a_riou.jpg",
+  "shows": "An old engraving: two small travellers on a rock under giant mushrooms.",
+  "fits": "exact",
+  "label": "Engraving by Edouard Riou for the novel",
+  "moment": 0,
+  "source": "https://commons.wikimedia.org/wiki/File:%27Journey_to_the_Center_of_the_Earth%27_by_%C3%89douard_Riou_38.jpg",
+  "licence": "Public domain",
+  "credit": "Edouard Riou",
+  "cmd": "curl -s -A shorts-footage/1.0 -o /tmp/claude-0/s/550954152888/scratchpad/dig_B/cm/riou38.jpg \"https://upload.wikimedia.org/wikipedia/commons/b/b2/%27Journey_to_the_Center_of_the_Earth%27_by_%C3%89douard_Riou_38.jpg\" && ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/cm/riou38.jpg -vf \"split[a][b];[a]scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440,gblur=sigma=40,eq=brightness=-0.45[bg];[b]scale=-2:1360:flags=lanczos[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2\" -q:v 2 src/24_a_riou.jpg",
+  "second": "Scans of the 1867 edition on Commons: \"Voyage au centre de la Terre 1867 (140965136).jpg\"",
+  "note": "Small source (upscaled or set on a dark blurred ground), below the 2000 px rule."
+ },
+ {
+  "line": 25,
+  "shot": 1,
+  "file": "",
+  "why": "No free clip of drill pipe going down through a rig floor was found.",
+  "second": ""
+ },
+ {
+  "line": 25,
+  "shot": 2,
+  "file": "",
+  "why": "The good picture (USGS worn tricone bit, public domain, 1624x1312) could not be downloaded: Wikimedia answered 429 (too many requests). Try again later.",
+  "second": "https://commons.wikimedia.org/wiki/File:Drill_bit_tricone_worn.jpg"
+ },
+ {
+  "line": 26,
+  "shot": 1,
+  "file": "src/26_a_north.mp4",
+  "shows": "Bare, frosty, treeless hills under a pale sky, from a low flight.",
+  "fits": "similar",
+  "label": "Similar landscape in the far north (do not write that this is Kola)",
+  "moment": 3.0,
+  "source": "https://www.pexels.com/video/14977390/",
+  "licence": "Pexels licence",
+  "credit": "Pexels",
+  "cmd": "../../.cache/venv/bin/python ../../tools/pexels.py cut 14977390 4 6.0 src/26_a_north.mp4",
+  "second": "https://www.pexels.com/video/6887982/"
+ },
+ {
+  "line": 26,
+  "shot": 2,
+  "file": "",
+  "why": "No free photograph of a plate lying on bare ground; better as a drawing.",
+  "second": ""
+ },
+ {
+  "line": 26,
+  "shot": 3,
+  "file": "src/26_c_stamp.jpg",
+  "shows": "A Soviet stamp of 1987 with the Kola drilling tower and the borehole.",
+  "fits": "exact",
+  "label": "GOAL 15 KM",
+  "moment": 0,
+  "source": "https://commons.wikimedia.org/wiki/File:1987_CPA_5892.jpg",
+  "licence": "Public domain",
+  "credit": "USSR Post 1987, scan by Mariluna (Wikimedia Commons)",
+  "cmd": "curl -s -A shorts-footage/1.0 -o /tmp/claude-0/s/550954152888/scratchpad/dig_B/cm/stamp.jpg \"https://upload.wikimedia.org/wikipedia/commons/6/63/1987_CPA_5892.jpg\" && ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/cm/stamp.jpg -vf \"split[a][b];[a]scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440,gblur=sigma=40,eq=brightness=-0.45[bg];[b]scale=-2:1360:flags=lanczos[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2\" -q:v 2 src/26_c_stamp.jpg",
+  "second": "",
+  "note": "Small source (upscaled or set on a dark blurred ground), below the 2000 px rule."
+ },
+ {
+  "line": 27,
+  "shot": 2,
+  "file": "",
+  "why": "No free clip of drilling mud on a screen was found.",
+  "second": ""
+ },
+ {
+  "line": 28,
+  "shot": 2,
+  "file": "",
+  "why": "No free clip of a worn drill bit turned by a hand.",
+  "second": "https://commons.wikimedia.org/wiki/File:Drill_bit_tricone_worn.jpg"
+ },
+ {
+  "line": 29,
+  "shot": 1,
+  "file": "src/29_a_pipes.jpg",
+  "shows": "Long stacks of rusty steel pipe in a yard with a crane.",
+  "fits": "similar",
+  "label": "Steel pipe (not from Kola)",
+  "moment": 0,
+  "source": "https://www.pexels.com/photo/33996167/",
+  "licence": "Pexels licence",
+  "credit": "Pexels",
+  "cmd": "curl -s -o /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/33996167.jpg https://images.pexels.com/photos/33996167/pexels-photo-33996167.jpeg; ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/33996167.jpg -vf \"crop=4032:2268:0:500\" -q:v 2 src/29_a_pipes.jpg",
+  "second": "https://www.pexels.com/photo/39686932/",
+  "note": "Still photo where the shot asks for footage."
+ },
+ {
+  "line": 30,
+  "shot": 2,
+  "file": "",
+  "why": "No picture of the site from orbit: nothing in the NASA library, and the NASA/USGS map servers are blocked by the network settings (gibs.earthdata.nasa.gov).",
+  "second": ""
+ },
+ {
+  "line": 31,
+  "shot": 1,
+  "file": "",
+  "why": "No free clip of a turning drill pipe on a rig floor.",
+  "second": ""
+ },
+ {
+  "line": 32,
+  "shot": 1,
+  "file": "",
+  "why": "No free clip of a crane lowering pipe into a well.",
+  "second": ""
+ },
+ {
+  "line": 33,
+  "shot": 2,
+  "file": "",
+  "why": "No KTB tower photograph with an allowed licence: those found are CC BY-SA.",
+  "second": "https://commons.wikimedia.org/wiki/File:KTB_-_Windischeschenbach_010.jpg (CC BY-SA, not allowed)"
+ },
+ {
+  "line": 34,
+  "shot": 1,
+  "file": "src/34_a_desert.jpg",
+  "shows": "Sand and dry river fans at the foot of bare mountains, seen from orbit.",
+  "fits": "similar",
+  "label": "Western edge of the Taklamakan Desert (mountain foot, not dunes)",
+  "moment": 0,
+  "source": "https://images.nasa.gov/details/iss074e0316083",
+  "licence": "Public domain (NASA)",
+  "credit": "NASA",
+  "cmd": "../../.cache/venv/bin/python ../../tools/nasa.py get iss074e0316083 /tmp/claude-0/s/550954152888/scratchpad/dig_B/full; ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/iss074e0316083_orig.jpg -vf \"crop=3200:1800:900:968\" -q:v 2 src/34_a_desert.jpg",
+  "second": "https://images.nasa.gov/details/iss028e044444"
+ },
+ {
+  "line": 34,
+  "shot": 2,
+  "file": "src/34_b_rig.jpg",
+  "shows": "At night a person stands beside a lit drilling machine whose pipe goes into the ground; the face is turned away.",
+  "fits": "similar",
+  "label": "A smaller drilling rig (not the Chinese one)",
+  "moment": 0,
+  "source": "https://www.pexels.com/photo/21047659/",
+  "licence": "Pexels licence",
+  "credit": "Pexels",
+  "cmd": "curl -s -o /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/21047659.jpg https://images.pexels.com/photos/21047659/pexels-photo-21047659.jpeg; ffmpeg -y -v error -i /tmp/claude-0/s/550954152888/scratchpad/dig_B/full/21047659.jpg -vf \"crop=3000:1688:0:1650\" -q:v 2 src/34_b_rig.jpg",
+  "second": "https://www.pexels.com/photo/30475896/",
+  "note": "Still photo where the shot asks for footage."
+ },
+ {
+  "line": 35,
+  "shot": 1,
+  "file": "",
+  "why": "No free clip of a granite cylinder being cored.",
+  "second": ""
+ },
+ {
+  "line": 35,
+  "shot": 2,
+  "file": "",
+  "why": "No free clip of a press crushing a rock cylinder.",
+  "second": ""
+ },
+ {
+  "line": 36,
+  "shot": 1,
+  "file": "",
+  "why": "No free picture of a broken-out hole in granite (Utah FORGE pictures could not be reached); use the drawing of line 28 as a small hole in a stone.",
+  "second": ""
+ }
+]

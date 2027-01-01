@@ -18,7 +18,7 @@
    "from_short": "04",
    "folder": "L02-digging",
    "since": "2027-01-01T04:53Z",
-   "stage": "3 script reviewed: ready (1,328 words, script.txt is the reviewed version). Voice at speed 0.9 in work/L02-digging (voice text says \"Ing a Lehmann\"). Footage search running since 1 January 09:26 Warsaw: helpers A lines 1-16, B 17-37, C 38-56, still to start D 57-68; order in order_footage.md. Then the 36 drawings (one style), edit, review. Title still open: the reviewer suggests \"What Stops You From Digging Through the Earth\", thumbnail SOLID AIR. Slot: Sunday 10 January 16:05 Warsaw"
+   "stage": "4 pictures: footage lists src_A (lines 1-16), src_B (17-37), src_E (Adobe Stock, fills gaps of A and B), C (38-56) and D (57-68) still running, drawings running (order_drawings.md, 36 pieces, look approved), two generated pictures in gen/ (line 10 cracked floor, line 67 solid air, also the thumbnail). Still empty: 4.2, 4.3, 5.2, 6.1, 7.2, 14.2 and 30.2 (make from Landsat like projects/24-atlantic/sat.py), 19.1, 26.2, 33.2, 35.2, 36.1. Voice 8.8 minutes, seg.json. Then edit, review. Title still open: \"What Stops You From Digging Through the Earth\" is the reviewer's proposal. Slot: Sunday 10 January 16:05 Warsaw"
   },
   {
    "id": "L03",
