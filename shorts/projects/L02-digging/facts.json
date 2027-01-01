@@ -1,5 +1,5 @@
 {
- "about": "Facts for L02. sure: high = two good sources or a measured number, medium = one good source or differing numbers, low = only as an estimate. The pages were read through search results, not opened one by one. State: 1 January 2027. lines: where the script says it (script.txt without the # lines); an empty list means a reserve that is not in the film.",
+ "about": "Facts for L02. sure: high = two good sources or a measured number, medium = one good source or differing numbers, low = only as an estimate. The pages were read through search results, not opened one by one. State: 1 January 2027. lines: where the script says it (script.txt without the # lines); an empty list means a reserve that is not in the film. Since the review of 1 January 2027 the line numbers follow script_v2.txt.",
  "facts": [
   {
    "id": "well-depth",
@@ -133,7 +133,8 @@
    ],
    "note": "",
    "lines": [
-    18
+    18,
+    25
    ]
   },
   {
@@ -242,12 +243,14 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
     "https://www.nature.com/articles/s43247-026-03246-z",
-    "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+    "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+    "https://camjol.info/index.php/NEXO/article/download/12693/14709/46258"
    ],
-   "note": "some oil wells are longer, but they run sideways: say straight down",
+   "note": "some oil wells are longer, but they run sideways: say straight down; planned depth 15 km; 12,066 m on 27 September 1984 and 12,262 m in 1989 make 196 m in five years",
    "lines": [
     26,
-    27,
+    29,
+    30,
     31
    ]
   },
@@ -275,9 +278,9 @@
     "https://www.nature.com/articles/s43247-026-03246-z",
     "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
    ],
-   "note": "",
+   "note": "the film says at least 180, so it is also right with the 212 of the 2026 review",
    "lines": [
-    29
+    27
    ]
   },
   {
@@ -287,11 +290,12 @@
    "sure": "high",
    "sources": [
     "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
-    "https://polarjournal.net/the-deepest-hole-on-earth-is-in-the-arctic/"
+    "https://polarjournal.net/the-deepest-hole-on-earth-is-in-the-arctic/",
+    "https://weekend.rambler.ru/read/42298064/"
    ],
-   "note": "",
+   "note": "one English article says 5 metres; Russian reports say a string of about 5 km and 200 tonnes, and the new branch had to start at 7 km",
    "lines": [
-    27
+    29
    ]
   },
   {
@@ -304,10 +308,8 @@
     "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
     "https://science.howstuffworks.com/engineering/civil/kola-superdeep-borehole.htm"
    ],
-   "note": "popular sources quoting the Soviet reports; the basalt that had been predicted was missing",
-   "lines": [
-    28
-   ]
+   "note": "popular sources quoting the Soviet reports; the basalt that had been predicted was missing; cut from the film in the review: weakest sources, no part in the story; reserve",
+   "lines": []
   },
   {
    "id": "kola-closing",
@@ -321,7 +323,7 @@
    ],
    "note": "a geologist will object to soft rock at 180 C: the 2026 review in Nature speaks of walls under critical stress and cracks. Safe wording: the walls were crushed in, solid rock, never molten",
    "lines": [
-    30
+    28
    ]
   },
   {
@@ -467,14 +469,16 @@
   },
   {
    "id": "mohole-end",
-   "claim": "The estimate rose from about 5 to more than 100 million dollars; Congress stopped it in 1966",
-   "number": "5 to over 100 million dollars",
+   "claim": "The estimate climbed past 100 million dollars; Congress stopped it in 1966",
+   "number": "64, then 122 million dollars (WHOI)",
    "sure": "high",
    "sources": [
     "https://en.wikipedia.org/wiki/Project_Mohole",
-    "https://oac.cdlib.org/findaid/ark:/13030/c87s7wnj"
+    "https://oac.cdlib.org/findaid/ark:/13030/c87s7wnj",
+    "https://www.whoi.edu/oceanus/feature/the-quest-for-the-moho",
+    "https://www.nationalacademies.org/read/9702/chapter/13"
    ],
-   "note": "estimate of June 1966: 127.1 million",
+   "note": "estimate of June 1966: 127.1 million; the first price of 5 million dollars could not be confirmed in the review (a history of the NSF has 14 million); it is no longer in the film",
    "lines": [
     41
    ]
@@ -487,9 +491,10 @@
    "sources": [
     "https://www.marineinsight.com/chinas-deep-sea-drilling-ship-mengxiang-reaches-record-depth-in-south-china-sea/",
     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/02/chinese-deep-ocean-drilling-ship-brings-home-precious-south-china-sea-samples",
-    "http://en.chinagate.cn/2026-09/29/content_118716996.htm"
+    "http://en.chinagate.cn/2026-09/29/content_118716996.htm",
+    "https://www.chinadailyhk.com/hk/article/640252"
    ],
-   "note": "",
+   "note": "the 11 km count from the surface of the sea, the 865 m from the sea floor; sea trials were before, this was the first scientific trip",
    "lines": [
     42
    ]
@@ -576,9 +581,9 @@
    ],
    "note": "almost flat over the first 2,000 km: 80.1 kg at 12 km, 81.6 at 660 km; back to 80 at 3,265 km, 40 at 4,980 km, 0 at the centre",
    "lines": [
-    46,
     47,
-    48
+    48,
+    49
    ]
   },
   {
@@ -592,7 +597,8 @@
    ],
    "note": "the outer part is liquid",
    "lines": [
-    48
+    49,
+    55
    ]
   },
   {
@@ -606,13 +612,13 @@
     "https://www.scientificamerican.com/blog/guest-blog/too-hard-for-science-journey-to-the-core-of-the-earth/",
     "https://www.upi.com/Science_News/2003/05/25/Radical-plan-aims-to-probe-Earths-core/97561053873549/"
    ],
-   "note": "a proposal, never tried; he himself called it probably impractical; the crack would need the energy of a few megatons",
+   "note": "a proposal, never tried; he himself called it probably impractical; the crack would need the energy of a few megatons; 100,000 t is the lower end: the film says at least",
    "lines": [
-    49,
     50,
     51,
     52,
-    53
+    53,
+    54
    ]
   },
   {
@@ -626,7 +632,7 @@
    ],
    "note": "",
    "lines": [
-    54
+    55
    ]
   },
   {
@@ -641,8 +647,8 @@
    ],
    "note": "the temperature is an estimate from lab experiments",
    "lines": [
-    54,
-    55
+    55,
+    56
    ]
   },
   {
@@ -656,7 +662,7 @@
    ],
    "note": "",
    "lines": [
-    58
+    59
    ]
   },
   {
@@ -670,7 +676,7 @@
    ],
    "note": "",
    "lines": [
-    58
+    59
    ]
   },
   {
@@ -689,18 +695,19 @@
   },
   {
    "id": "solid-nitrogen",
-   "claim": "At room temperature nitrogen becomes a solid crystal under enough pressure, made in laboratories between diamonds; up to 20 percent oxygen does not change that",
+   "claim": "At room temperature nitrogen becomes a solid crystal under enough pressure, made in laboratories between diamonds; the same was measured for nitrogen with up to 20 percent oxygen",
    "number": "2.54 GPa = 25,400 atm (others: 2 to 2.4 GPa)",
    "sure": "high",
    "sources": [
     "https://www.csec.ed.ac.uk/research-highlights/structure-determination-%CE%B6-nitrogen",
     "https://arxiv.org/pdf/cond-mat/0111482",
-    "https://ui.adsabs.harvard.edu/abs/2004PhRvB..70m4105S"
+    "https://ui.adsabs.harvard.edu/abs/2004PhRvB..70m4105S",
+    "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.70.134105"
    ],
-   "note": "for air itself no measured freezing point was found; the published formula for air (Lemmon 2000) extrapolates to 3.0 GPa",
+   "note": "for air itself no measured freezing point was found; the published formula for air (Lemmon 2000) extrapolates to 3.0 GPa; nitrogen with up to 20 percent oxygen was frozen in the same crystal forms at 22 C (Sihachakr and Loubeyre 2004)",
    "lines": [
-    63,
-    64
+    65,
+    66
    ]
   },
   {
@@ -711,17 +718,32 @@
    "sources": [
     "calc.py (real equation of state of air, Lemmon 2000)"
    ],
-   "note": "ESTIMATE of a thought experiment. With walls as hot as the rock the air never freezes, but it is as heavy as water at about 570 km",
+   "note": "ESTIMATE of a thought experiment. With walls as hot as the rock the air never freezes, but it is as heavy as water at about 570 km; recalculated in the review with an own program: as heavy as water at 112.6 km, pressure doubles every 5.9 km down to 45 km, later slower, 2.34 GPa (pure nitrogen freezes) at 263 km, air as an ideal mixture freezes at 2.7 to 3.0 GPa = 289 to 307 km; hot walls: as heavy as water at about 600 km",
    "lines": [
     2,
     3,
-    57,
-    59,
+    58,
     60,
     61,
     62,
     63,
-    65
+    65,
+    67
+   ]
+  },
+  {
+   "id": "own-ice",
+   "claim": "OWN CALCULATION: in the same cooled shaft the pressure turns water to ice at about 150 km, at room temperature",
+   "number": "0.89 GPa = 8,800 atm at 20 C; 148.5 km",
+   "sure": "high",
+   "sources": [
+    "https://water.lsbu.ac.uk/water/ice_vi.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093461",
+    "review: melting pressure of ice VI (IAPWS) in the air column of calc.py"
+   ],
+   "note": "ice VI, measured in many laboratories at 0.9 to 0.96 GPa",
+   "lines": [
+    64
    ]
   },
   {

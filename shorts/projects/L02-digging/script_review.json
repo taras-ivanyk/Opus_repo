@@ -1,0 +1,622 @@
+{
+ "verdict": "ready",
+ "verdict_for": "script_v2.txt (1,328 words, 68 lines, about 8.6 minutes with the voice of L01 at speed 0.9). The old script.txt: needs repair, nothing false in its main story.",
+ "open_points": [
+  "Decide the title before the thumbnail is made.",
+  "Put the spelling for Inge into the text that the voice reads.",
+  "Kola pictures: check the licence of the stamp, otherwise use the plate and the satellite picture."
+ ],
+ "story": {
+  "thread": "Clear: what closes the hole. Water (line 16), rock (37), air (68). Chapters 3, 5 and 6 lie between; they now touch the thread in lines 21, 41 and 54.",
+  "bored": "Old line 28 (fossils) and the row of years from old line 26 to 42. Chapter 4 is still the longest, but now every line of it belongs to the question what closes the hole.",
+  "lost": "Old lines 13, 31, 42, 54 and the jump to 2,900 km before old line 46.",
+  "leave": "Three places where a viewer may go: line 7 (a date), line 32 (steel pipes), line 39 (breakfast). Put the strongest picture there.",
+  "promise": "The opening asks whether you come out and says you land on what you breathe; lines 64 to 67 keep that. The last sentence answers the title, the old and the new one.",
+  "copy_of_L01": "No. Other beginning, other order (by depth), other ending. Shared habits: \"we calculated\", years at the start of sentences (eight, now four)."
+ },
+ "problems": [
+  {
+   "line": 4,
+   "level": "major",
+   "what": "It tells the viewer that the best part is at the end: an invitation to jump there. And nothing says yet what connects the holes.",
+   "old": "That is our own calculation, and it comes at the end. First, the real holes.",
+   "new": "That last part is our own calculation. But first come the real holes, and in every one, the Earth fought back.",
+   "line_v2": 4
+  },
+  {
+   "line": 13,
+   "level": "minor",
+   "what": "\"The other way round\": of what? Has to be heard twice.",
+   "old": "It also works the other way round. In nineteen eighty, an oil rig was drilling on a lake in Louisiana, and broke into a salt mine below.",
+   "new": "Water can also come from above. In nineteen eighty, an oil rig was drilling on a lake in Louisiana, and broke into a salt mine below.",
+   "line_v2": 13
+  },
+  {
+   "line": 19,
+   "level": "minor",
+   "what": "It does not say what the ice is for. \"So\" stood at the start of ten sentences; three of them are gone (lines 8, 19 and 51).",
+   "old": "The rock down there is about sixty degrees Celsius, too hot to touch. So every day, about six thousand tonnes of ice go down the mine.",
+   "new": "The rock down there is about sixty degrees Celsius, too hot to touch. Every day, about six thousand tonnes of ice go down to cool the mine.",
+   "line_v2": 19
+  },
+  {
+   "line": 23,
+   "level": "major",
+   "what": "The voice reads \"something lives\" like \"nine lives\" (checked with the phonemes the voice gets).",
+   "old": "And still, something lives down there. Almost three kilometres deep, scientists found a bacterium that lives completely alone, on the energy of radioactive rock.",
+   "new": "And still, there is life down there. Almost three kilometres deep, scientists found a bacterium that lives completely alone, on the energy of radioactive rock.",
+   "line_v2": 23
+  },
+  {
+   "line": 24,
+   "level": "minor",
+   "what": "Not exact: the name is taken from a Latin line in the book. The bacterium also had no part in the rest of the story; line 62 now calls the viewer \"bold traveller\".",
+   "old": "They named it after Jules Verne's Journey to the Centre of the Earth: the bold traveller.",
+   "new": "Its name comes from Jules Verne's Journey to the Centre of the Earth: the bold traveller.",
+   "line_v2": 24
+  },
+  {
+   "line": 26,
+   "level": "major",
+   "what": "Misleading: it was not \"just to see how far\". The plan was 15 km. The goal also gives the later limit of 15 to 20 km a meaning. The name Kola was missing.",
+   "old": "In nineteen seventy, in the far north of Russia, Soviet scientists began a hole as wide as a dinner plate, just to see how far they would get.",
+   "new": "In nineteen seventy, on the Kola Peninsula in the far north of Russia, Soviet scientists began a hole as wide as a dinner plate. The goal was fifteen kilometres.",
+   "line_v2": 26
+  },
+  {
+   "line": 28,
+   "level": "major",
+   "what": "Cut. The Kola part was the longest one and jumped back in time here. Fossils and water have the weakest sources (popular texts) and no role in the question what closes the hole. Kept as a reserve in facts.json.",
+   "old": "On the way, they found water where there should have been none, and tiny fossils, six kilometres down.",
+   "new": "(cut)",
+   "line_v2": null
+  },
+  {
+   "line": 29,
+   "level": "minor",
+   "what": "180 degrees is the low number: a review of 2026 gives 212 at the bottom. \"At least\" is right with both.",
+   "old": "And they found heat. They had expected a hundred degrees Celsius. It was a hundred and eighty.",
+   "new": "Then came the heat. They had expected a hundred degrees Celsius. It was at least a hundred and eighty.",
+   "line_v2": 27
+  },
+  {
+   "line": 27,
+   "level": "major",
+   "what": "The strongest fact of Kola was missing: after the pipe broke they started again at 7 km, and five years later they were only 196 m deeper. Now the story runs in the order of time.",
+   "old": "After fourteen years, they were twelve kilometres down. Then the pipe broke, and five kilometres of it stayed in the ground.",
+   "new": "After fourteen years, they were twelve kilometres down. Then the pipe broke. Five kilometres of it stayed in the ground, and they had to start again from seven. / Five years later, they were only two hundred metres deeper: twelve thousand two hundred and sixty-two. It is still the deepest hole on Earth.",
+   "line_v2": [
+    29,
+    30
+   ]
+  },
+  {
+   "line": 31,
+   "level": "minor",
+   "what": "\"At that speed\" had no speed before it.",
+   "old": "In nineteen eighty-nine, they reached twelve thousand two hundred and sixty-two metres. No hole is deeper. At that speed, the centre of the Earth is ten thousand years away.",
+   "new": "Five years later, they were only two hundred metres deeper: twelve thousand two hundred and sixty-two. It is still the deepest hole on Earth. / Nineteen years of drilling. At that speed, the centre of the Earth is ten thousand years away.",
+   "line_v2": [
+    30,
+    31
+   ]
+  },
+  {
+   "line": 33,
+   "level": "minor",
+   "what": "Changed so that the steel leads to the Chinese hole.",
+   "old": "That is how it is done today. But every new pipe has to fit through the last one, so the hole gets narrower and narrower, like a telescope. / In twenty twenty-five, a Chinese team finished a hole of almost eleven kilometres. The first ten took nine months. The last nine hundred metres took longer.",
+   "new": "That helps. But every new pipe has to fit through the last one, so the hole gets narrower and narrower, like a telescope. / This is how a Chinese team got almost eleven kilometres down, in twenty twenty-five. The first ten took nine months. The last nine hundred metres took longer.",
+   "line_v2": [
+    33,
+    34
+   ]
+  },
+  {
+   "line": 39,
+   "level": "minor",
+   "what": "Eight sentences began with \"In\" and a year: that sounds like a school book. Four are left, one of them in the middle of a line.",
+   "old": "In nineteen fifty-seven, American scientists agreed on that, over breakfast. They called themselves the American Miscellaneous Society, and it was half a joke.",
+   "new": "American scientists agreed on that in nineteen fifty-seven, over breakfast. They called themselves the American Miscellaneous Society, and it was half a joke.",
+   "line_v2": 39
+  },
+  {
+   "line": 41,
+   "level": "major",
+   "what": "Five million dollars as the first price: no source found for it (a history of the NSF has 14 million). More than a hundred million is right. The joke now says clearly that it is one: this time it was Congress.",
+   "old": "They got a hundred and eighty-three metres into the sea floor. Then the price went from five million dollars to more than a hundred million, and Congress closed the hole.",
+   "new": "They got a hundred and eighty-three metres into the sea floor. Then the price climbed past a hundred million dollars, and this time, it was Congress that closed the hole.",
+   "line_v2": 41
+  },
+  {
+   "line": 42,
+   "level": "major",
+   "what": "Two different measures side by side: the 11 km count from the surface of the sea, the 865 m from the sea floor. And it was not the first test (sea trials in 2023 and 2024) but the first scientific trip.",
+   "old": "In September twenty twenty-six, a new Chinese ship, built for eleven kilometres, finished its first test. Eight hundred and sixty-five metres.",
+   "new": "The latest try is a new Chinese ship, built to reach eleven kilometres below the waves. In September twenty twenty-six, it finished its first scientific trip. Eight hundred and sixty-five metres into the sea floor.",
+   "line_v2": 42
+  },
+  {
+   "line": 45,
+   "level": "minor",
+   "what": "A piece of what?",
+   "old": "Now and then, a piece comes up on its own. In a brown diamond from Brazil, bought for about twenty dollars, there was a crystal from more than four hundred kilometres down. With water locked inside.",
+   "new": "Now and then, a piece of it comes up on its own. In a brown diamond from Brazil, bought for about twenty dollars, there was a crystal from more than four hundred kilometres down. With water locked inside.",
+   "line_v2": 45
+  },
+  {
+   "line": 46,
+   "level": "major",
+   "what": "From a hole of 183 m and a crust of 40 km straight to 2,900 km, without a word. One line added.",
+   "old": "You would think you get lighter on the way down. At first, you get heavier.",
+   "new": "No drill takes us any further. Let's go down anyway. / You would think you get lighter on the way. At first, you get heavier.",
+   "line_v2": [
+    46,
+    47
+   ]
+  },
+  {
+   "line": 48,
+   "level": "minor",
+   "what": "Wrong as it stood: on Jupiter you are heavier.",
+   "old": "You are heavier here than anywhere else, because the densest part of the planet is still below you: a ball of iron, bigger than Mars.",
+   "new": "You are heavier here than anywhere else on Earth, because the densest part of the planet is still below you: a ball of iron, bigger than Mars.",
+   "line_v2": 49
+  },
+  {
+   "line": 49,
+   "level": "minor",
+   "what": "Year at the start, see line 39.",
+   "old": "In two thousand three, a professor at Caltech published a plan to get down there, in the journal Nature.",
+   "new": "There is even a plan to get down there. A professor at Caltech published it in two thousand three, in the journal Nature.",
+   "line_v2": 50
+  },
+  {
+   "line": 50,
+   "level": "minor",
+   "what": "100,000 tonnes is the lower end of the plan (up to 10 million).",
+   "old": "Crack the ground open, and pour in a hundred thousand tonnes of molten iron.",
+   "new": "Crack the ground open, and pour in at least a hundred thousand tonnes of molten iron.",
+   "line_v2": 51
+  },
+  {
+   "line": 51,
+   "level": "major",
+   "what": "The voice reads \"close\" here like the word for near.",
+   "old": "Iron is heavier than rock. So it sinks, splits the rock below, and lets it close again above.",
+   "new": "Iron is heavier than rock. It sinks, splits the rock below, and the crack closes again behind it.",
+   "line_v2": 52
+  },
+  {
+   "line": 53,
+   "level": "major",
+   "what": "Same wrong reading, in the sentence that carries the idea of the chapter. The new one answers line 6: the hard part is keeping the hole open.",
+   "old": "Nobody has tried it. But it does not fight the rock. It lets the hole close.",
+   "new": "Nobody has tried it. But it does not fight the rock. It does not need the hole to stay open.",
+   "line_v2": 54
+  },
+  {
+   "line": 54,
+   "level": "major",
+   "what": "\"Found it\": the iron, the heat? Nobody knows who Inge Lehmann is. And the voice reads Inge as \"in-JEE\" (see pronunciation).",
+   "old": "In the very middle, the iron is solid, and probably as hot as the surface of the Sun. Inge Lehmann found it in nineteen thirty-six, from earthquakes, with her notes in oatmeal boxes.",
+   "new": "That core is liquid. Inside it is a solid one, probably as hot as the surface of the Sun. Inge Lehmann, a Danish scientist, found it in nineteen thirty-six, from earthquakes, with her notes in oatmeal boxes.",
+   "line_v2": 55
+  },
+  {
+   "line": 57,
+   "level": "minor",
+   "what": "An honest word about the size of the cheat; it also explains the picture with the glowing rock.",
+   "old": "And we cheat. The walls never move, and they stay at room temperature, all the way through.",
+   "new": "And we cheat. The walls never move, and they stay at room temperature, all the way through. In reality, they would glow.",
+   "line_v2": 58
+  },
+  {
+   "line": 58,
+   "level": "minor",
+   "what": "The first question was \"do you ever come out on the other side\": now the same words come back.",
+   "old": "Without air, you would fall to the other side in thirty-eight minutes. From most of the United States, that is the Indian Ocean.",
+   "new": "Without air, you would come out on the other side after thirty-eight minutes. From most of the United States, that is the bottom of the Indian Ocean.",
+   "line_v2": 59
+  },
+  {
+   "line": 60,
+   "level": "minor",
+   "what": "Misleading: the pressure doubles every 6 km only down to about 45 km, at 70 km it takes 15 km.",
+   "old": "And just like in the mine, it is squeezed by the air above it. Every six kilometres, the pressure doubles.",
+   "new": "Just like in the mine, it is squeezed by the air above it. Near the top, the pressure doubles every six kilometres.",
+   "line_v2": 61
+  },
+  {
+   "line": 61,
+   "level": "minor",
+   "what": "The fall began without a start.",
+   "old": "At first, you fall at two hundred kilometres an hour. Forty kilometres down, the air is so thick that it carries you like a parachute.",
+   "new": "Now jump, bold traveller. At first, you fall at two hundred kilometres an hour. Forty kilometres down, the air is so thick that it carries you like a parachute.",
+   "line_v2": 62
+  },
+  {
+   "line": 63,
+   "level": "major",
+   "what": "\"Air turns solid at room temperature\" is the hardest sentence to believe and came without a step before it. New line: in the same shaft water turns to ice at about 150 km, from pressure alone. Measured in laboratories, depth calculated by me (148.5 km).",
+   "old": "And at about three hundred, the air turns solid.",
+   "new": "At a hundred and fifty, the water in your bottle turns to ice. Not from cold. From pressure. / And at about three hundred, the air itself turns solid.",
+   "line_v2": [
+    64,
+    65
+   ]
+  },
+  {
+   "line": "meta.json title",
+   "level": "major",
+   "what": "Almost the same words as \"What If You Just Keep Digging?\" by Cleo Abram (about 12 million views, also begins with Kola). It looks like a copy. I left the title as it is, because the decision is not mine, and put a better one first in other_titles.",
+   "old": "What Happens If You Keep Digging Down",
+   "new": "What Stops You From Digging Through the Earth",
+   "line_v2": null
+  },
+  {
+   "line": "meta.json objections",
+   "level": "minor",
+   "what": "Wrong: cool walls are not \"the best case for the digger\"; with hot walls the air is thinner. And solid air is not without a measurement: nitrogen with up to 20 percent oxygen has been frozen at 22 degrees. Both answers and the description changed, two objections added (the ocean at the far end, 5 km or 5 m of pipe).",
+   "old": "It is the best case for the digger / For air itself we found no measured value",
+   "new": "(see meta.json)",
+   "line_v2": null
+  },
+  {
+   "line": "shots.json 26, 31",
+   "level": "major",
+   "what": "The well known photographs of the Kola tower and its steel lid are CC BY-SA: the rules of the channel do not allow them. Changed to a real plate on the ground, a Soviet stamp of 1987 and the place seen from orbit.",
+   "old": "The steel lid on the hole with a dinner plate / The rusty lid in the ruins",
+   "new": "(see shots.json 26 and 30)",
+   "line_v2": null
+  },
+  {
+   "line": "shots.json 14, 22, 53",
+   "level": "minor",
+   "what": "Pictures that stand for something else had no label: another whirlpool, a blast instead of a rock burst, lava instead of iron. Labels added.",
+   "old": "",
+   "new": "(see shots.json 14, 22, 54)",
+   "line_v2": null
+  },
+  {
+   "line": "shots.json 1, 15, 57, 62",
+   "level": "minor",
+   "what": "First picture: a spade says nothing about \"down\"; now a man digs at the bottom of a deep shaft, then the Earth turns to its other side. The barges now really come up. The last chapter starts with the shaft of the beginning. A falling stone for \"you are only sinking\" is now a freediver.",
+   "old": "",
+   "new": "(see shots.json 1, 15, 58, 63)",
+   "line_v2": null
+  }
+ ],
+ "facts_checked": [
+  {
+   "claim": "Well near Brighton begun in 1858, water expected at 120 m, four years, by candlelight",
+   "result": "true",
+   "source": "https://www.thepostmagazine.co.uk/brightonhistory/journey-centre-earth-well-nearly , https://brightonmuseums.org.uk/?p=4984 (begun 25 March 1858, plan 400 ft)"
+  },
+  {
+   "claim": "Deepest well dug by hand, deeper than the Empire State Building is tall",
+   "result": "true",
+   "source": "https://www.guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well (391.6 m); building 381 m to the roof, 443 m with the antenna: keep the label \"to the roof\""
+  },
+  {
+   "claim": "Sunday evening, the floor rose, 45 minutes on ladders in the dark",
+   "result": "true",
+   "source": "16 March 1862 was a Sunday (calculated); piston, ladders and 45 minutes: local history by Roy Grant, copy at https://git.captnemo.in/nemo/hn-classics/src/branch/master/_stories/2006/15677299.md"
+  },
+  {
+   "claim": "1980: an oil rig on a lake in Louisiana broke into a salt mine; the lake ran down with the rig and eleven barges; nobody died; nine barges came back days later",
+   "result": "true",
+   "source": "https://en.wikipedia.org/wiki/Lake_Peigneur , https://64parishes.org/entry/lake-peigneur-drilling-accident ; the official report left the exact cause open, that stands in the objections"
+  },
+  {
+   "claim": "Mponeng is the deepest mine, almost 4 km, rock about 60 degrees, about 6,000 tonnes of ice a day",
+   "result": "true",
+   "source": "https://dailyinvestor.com/mining/161780/south-african-gold-mine-has-more-tunnels-than-the-entire-new-york-subway-system/ ; a maker of the cooling plant gives 54.5 degrees at 3.5 km, others 66 at the bottom"
+  },
+  {
+   "claim": "Air gets hot in a shaft because it is squeezed",
+   "result": "true",
+   "source": "own calculation: gravity divided by heat capacity = 9.8 degrees per km"
+  },
+  {
+   "claim": "Bacterium almost 3 km down, alone, lives on radioactive rock, name from Jules Verne",
+   "result": "true",
+   "source": "https://newscenter.lbl.gov/2008/10/09/bold-traveler/ , https://astrobiology.nasa.gov/news/life-without-the-sun/ (the script gives no age)"
+  },
+  {
+   "claim": "Kola: begun \"just to see how far they would get\"",
+   "result": "misleading",
+   "source": "planned depth 15 km: https://camjol.info/index.php/NEXO/article/download/12693/14709/46258 , https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+  },
+  {
+   "claim": "Kola: five kilometres of pipe stayed in the ground",
+   "result": "true",
+   "source": "https://weekend.rambler.ru/read/42298064/ (string of five kilometres, 200 tonnes); some English pages say 5 metres, which cannot be: 12,066 m in 1984, new start at 7,000 m"
+  },
+  {
+   "claim": "Kola: 196 m more in five years (new)",
+   "result": "true",
+   "source": "12,262 m in 1989 minus 12,066 m on 27 September 1984: https://www.wikipedia.com/wiki/Kola_Borehole"
+  },
+  {
+   "claim": "Kola: 100 degrees expected, 180 found",
+   "result": "true",
+   "source": "180 in most sources, 212 in the review of 2026 (https://scienceblog.com/kola-superdeep-borehole-deepest-vertical-hole/); now \"at least 180\""
+  },
+  {
+   "claim": "Kola: water and fossils at 6 km",
+   "result": "true",
+   "source": "https://www.earthdate.org/files/000/002/374/EarthDate_216_C.pdf (24 species, 6.7 km); only popular sources found; cut"
+  },
+  {
+   "claim": "Kola: the walls closed when the drill came out",
+   "result": "true",
+   "source": "popular sources (damninteresting.com/the-deepest-hole, scientificamerican.com); a specialist says breaking walls, not soft rock: the wording survives both"
+  },
+  {
+   "claim": "Nothing is deeper than 12,262 m, state January 2027",
+   "result": "true",
+   "source": "no deeper hole found; a Chinese plan for 15 km is only a plan"
+  },
+  {
+   "claim": "Ten thousand years to the centre at the speed of Kola",
+   "result": "true",
+   "source": "own calculation: 6,371 / 12.262 x 19 = 9,870 years"
+  },
+  {
+   "claim": "Chinese hole 2025: almost 11 km, first ten in nine months, last 900 m longer",
+   "result": "true",
+   "source": "10,910 m; 279 days from 30 May 2023 to 4 March 2024, then more than 300: https://www.scmp.com/economy/china-economy/article/3299663/china-drills-ultra-deep-oil-well-help-shore-energy-needs"
+  },
+  {
+   "claim": "Limit in granite 15 km, maybe 20 in cold ground",
+   "result": "not provable",
+   "source": "the calculation is right (15.0 km at 25 degrees per km, 20.2 km at 15), but the formula of the paper (doi.org/10.1016/j.jrmge.2017.05.006) could not be read from here; the film says \"we estimate\""
+  },
+  {
+   "claim": "Crust 40 km, under the ocean 6 to 7; breakfast 1957; American Miscellaneous Society; ship off Mexico 1961 with Steinbeck; 183 m",
+   "result": "true",
+   "source": "https://www.nationalacademies.org/docs/D819EBB8CE0F1C77F22E1959535866E718161881DB9B , https://en.wikipedia.org/wiki/Project_Mohole"
+  },
+  {
+   "claim": "Price from five million to more than a hundred million dollars",
+   "result": "not provable",
+   "source": "first number not found (14 million in https://www.nationalacademies.org/read/9702/chapter/13); 64, then 122 million: https://www.whoi.edu/oceanus/feature/the-quest-for-the-moho"
+  },
+  {
+   "claim": "New Chinese ship: September 2026, 865 m, built for 11 km, first test",
+   "result": "misleading",
+   "source": "864.77 m below the sea floor on the first scientific trip: https://www.chinadailyhk.com/hk/article/640252 ; 11 km from the surface of the sea: https://www.chinadaily.com.cn/a/202411/18/WS673a9360a310f1265a1cdf23.html"
+  },
+  {
+   "claim": "Nobody has drilled through the crust",
+   "result": "true",
+   "source": "no report until December 2026 found"
+  },
+  {
+   "claim": "Brown diamond from Brazil, about 20 dollars, crystal from more than 400 km, water inside",
+   "result": "true",
+   "source": "https://www.ualberta.ca/en/folio/2014/03/rare-mineral-points-to-vast-oceans-beneath-the-earth.html , https://www.doi.org/10.1038/NATURE13080 ; the price only in press reports"
+  },
+  {
+   "claim": "80 kilos at home are 87 at 2,900 km, nowhere on Earth more",
+   "result": "true",
+   "source": "own calculation with the standard model of the Earth: 86.9 to 87.1, strongest pull 10.69 m/s2 at 2,891 km"
+  },
+  {
+   "claim": "\"Heavier here than anywhere else\"",
+   "result": "wrong",
+   "source": "only on Earth; corrected"
+  },
+  {
+   "claim": "Caltech plan 2003: 100,000 tonnes of iron, probe like a grapefruit, a week",
+   "result": "misleading",
+   "source": "100,000 t is the smallest amount (up to 10 million): https://resolver.caltech.edu/CaltechAUTHORS:20130703-134206149"
+  },
+  {
+   "claim": "Inner core as hot as the Sun, Inge Lehmann 1936, oatmeal boxes",
+   "result": "true",
+   "source": "https://www.amnh.org/learn-teach/curriculum-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core"
+  },
+  {
+   "claim": "38 minutes to the other side without air",
+   "result": "true",
+   "source": "own calculation: 38.2 minutes"
+  },
+  {
+   "claim": "Most of the United States has the Indian Ocean on the other side",
+   "result": "true",
+   "source": "own calculation: the 48 states lie opposite 24 to 49 south, 55 to 113 east; they are 82 percent of the land of the country"
+  },
+  {
+   "claim": "Pressure doubles every six kilometres",
+   "result": "misleading",
+   "source": "own calculation: every 5.9 km down to 45 km, 9.5 km at 60 km, 15 km at 70 km"
+  },
+  {
+   "claim": "40 km down like a parachute, past 100 km as heavy as water",
+   "result": "true",
+   "source": "own calculation: 110 atmospheres, 134 kg/m3, 4.9 m/s at 40 km; 1,000 kg/m3 at 112.6 km"
+  },
+  {
+   "claim": "Water turns to ice at 150 km in the same shaft (new)",
+   "result": "true",
+   "source": "melting pressure 0.891 GPa at 20 degrees = 148.5 km; https://water.lsbu.ac.uk/water/ice_vi.html , https://pmc.ncbi.nlm.nih.gov/articles/PMC3093461"
+  },
+  {
+   "claim": "Air solid at about 300 km",
+   "result": "true",
+   "source": "as a calculation. Pure nitrogen freezes at 2.34 GPa (20 degrees) = 263 km; air as an ideal mixture of nitrogen and oxygen at 2.7 to 3.0 GPa = 289 to 307 km; equation of state made for up to 2 GPa"
+  },
+  {
+   "claim": "Nitrogen is a crystal under 25,000 atmospheres at room temperature",
+   "result": "true",
+   "source": "23,100 to 25,000 atmospheres; with up to 20 percent oxygen the same crystals at 22 degrees: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.70.134105"
+  },
+  {
+   "claim": "The body stays heavier than the air and lands after days",
+   "result": "true",
+   "source": "own calculation: average body 5 to 6 days, range 2.5 to 7. The margin is thin: 3 percent at 240 km, and only because the water in the body is ice below 150 km; with 30 percent fat it would stop at 245 km"
+  }
+ ],
+ "lines_hard_to_show": [
+  {
+   "line": 10,
+   "why": "Nobody photographed the rising floor; the one generated picture is right here, if it carries the label \"generated\"."
+  },
+  {
+   "line": 14,
+   "why": "A free clip shows another whirlpool. With the label it is honest; the news film of 1980 belongs to somebody, as far as I know."
+  },
+  {
+   "line": 18,
+   "why": "Probably another mine (I did not look for a free picture of Mponeng). Then no label with the name."
+  },
+  {
+   "line": 23,
+   "why": "The known micrograph was used \"with permission\", its licence is unclear. Without it better water in a rock crack alone than another bacterium."
+  },
+  {
+   "line": 26,
+   "why": "Kola tower: free photographs are CC BY-SA. Stamp of 1987: licence on Wikimedia Commons still to check."
+  },
+  {
+   "line": 30,
+   "why": "Lid of the hole: same problem. A satellite picture of the real place, or the drawing alone."
+  },
+  {
+   "line": 33,
+   "why": "The tower in Bavaria: licence to check, otherwise the drawing of the pipes carries the line."
+  },
+  {
+   "line": 36,
+   "why": "A granite block with a cracked small hole: the picture of the study is not free; the test data of Utah FORGE (openei.org) may be."
+  },
+  {
+   "line": 42,
+   "why": "Pictures of the Chinese ship belong to news agencies, as far as I know: another drill ship with the label \"drill ship\"."
+  },
+  {
+   "line": 54,
+   "why": "Nothing to film: lava is not iron. Label and the drawing of line 52."
+  },
+  {
+   "line": 64,
+   "why": "Ice under pressure looks like ordinary ice; without the label \"at 20 degrees, from pressure alone\" the picture says \"cold\", the opposite of the sentence."
+  },
+  {
+   "line": 65,
+   "why": "Only a drawing is possible; the words CALCULATION or ESTIMATE must stay visible."
+  }
+ ],
+ "pronunciation": [
+  {
+   "word": "Inge Lehmann",
+   "write": "Ing a Lehmann",
+   "why": "as written the voice says \"in-JEE LAY-man\"; this spelling gives \"ING-uh LAY-man\" (checked as phonemes, not by ear)"
+  },
+  {
+   "word": "Mponeng",
+   "write": "Mponeng",
+   "why": "is read \"EM-po-NENG\", good"
+  },
+  {
+   "word": "lives (verb) after a noun or pronoun",
+   "write": "there is life",
+   "why": "\"something lives\" is read like \"nine lives\"; \"that lives\" in line 23 is right"
+  },
+  {
+   "word": "close (verb) after lets",
+   "write": "closes",
+   "why": "\"lets it close\" is read like \"near\"; closes, closed, closing are right"
+  },
+  {
+   "word": "Kola, Caltech, Steinbeck, Jules Verne, Louisiana, Celsius, tonnes, twenty twenty-six",
+   "write": "as they are",
+   "why": "all right in the phonemes"
+  }
+ ],
+ "best_title": "What Stops You From Digging Through the Earth",
+ "best_thumbnail": "Straight down into a black round shaft, where one person with a long shadow stands on a bright, ice-white floor, and the only words are SOLID AIR.",
+ "line_map_old_to_new": {
+  "1": 1,
+  "2": 2,
+  "3": 3,
+  "4": 4,
+  "5": 5,
+  "6": 6,
+  "7": 7,
+  "8": 8,
+  "9": 9,
+  "10": 10,
+  "11": 11,
+  "12": 12,
+  "13": 13,
+  "14": 14,
+  "15": 15,
+  "16": 16,
+  "17": 17,
+  "18": 18,
+  "19": 19,
+  "20": 20,
+  "21": 21,
+  "22": 22,
+  "23": 23,
+  "24": 24,
+  "25": 25,
+  "26": 26,
+  "27": 29,
+  "29": 27,
+  "30": 28,
+  "31": [
+   30,
+   31
+  ],
+  "32": 32,
+  "33": 33,
+  "34": 34,
+  "35": 35,
+  "36": 36,
+  "37": 37,
+  "38": 38,
+  "39": 39,
+  "40": 40,
+  "41": 41,
+  "42": 42,
+  "43": 43,
+  "44": 44,
+  "45": 45,
+  "46": 47,
+  "47": 48,
+  "48": 49,
+  "49": 50,
+  "50": 51,
+  "51": 52,
+  "52": 53,
+  "53": 54,
+  "54": 55,
+  "55": 56,
+  "56": 57,
+  "57": 58,
+  "58": 59,
+  "59": 60,
+  "60": 61,
+  "61": 62,
+  "62": 63,
+  "63": 65,
+  "64": 66,
+  "65": 67,
+  "66": 68,
+  "28": null,
+  "new": [
+   46,
+   64
+  ]
+ },
+ "files_changed": [
+  "script_v2.txt (new)",
+  "shots.json (texts, numbers and pictures follow script_v2.txt; real pictures 68 percent of the time)",
+  "meta.json (other titles, thumbnails, own, description, objections, facts; the title is unchanged)",
+  "facts.json (line numbers, notes, one new fact)"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "about": "Shot list of L02. kind: footage (Pexels, Adobe Stock free collection, Wikimedia), photo (public domain, CC0 or CC BY only), NASA, drawing (own, clean, true to scale, one style), generated (rare exception). mute: what a viewer must understand without sound. sec: estimate from the number of words, the voice decides.",
+ "about": "Shot list of L02. kind: footage (Pexels, Adobe Stock free collection, Wikimedia), photo (public domain, CC0 or CC BY only), NASA, drawing (own, clean, true to scale, one style), generated (rare exception). mute: what a viewer must understand without sound. sec: estimate from the number of words, the voice decides. Line numbers and texts follow script_v2.txt (review of 1 January 2027).",
  "lines": [
   {
    "line": 1,
@@ -8,24 +8,25 @@
    "seconds": 6.0,
    "shots": [
     {
-     "see": "A spade cuts a narrow hole straight down into dark earth, close, no face",
+     "see": "From the rim of a deep round shaft: far below, a man digs with a spade, no face. If no such clip exists: a spade cuts a narrow hole straight down into dark earth",
      "kind": "footage",
      "search": [
-      "digging hole shovel soil",
+      "digging well by hand top view",
+      "well digger inside deep well from above",
       "spade earth close up"
      ],
-     "mute": "Someone digs a deep hole",
-     "sec": 3.0
+     "mute": "Someone digs straight down",
+     "sec": 3.4
     },
     {
-     "see": "Straight down into a very old, very deep well, the bottom cannot be seen",
-     "kind": "footage",
+     "see": "The whole Earth from space, turning slowly to its other side",
+     "kind": "NASA",
      "search": [
-      "deep well looking down",
-      "old stone well inside"
+      "Earth rotation DSCOVR EPIC",
+      "Earth full disk rotating"
      ],
-     "mute": "How deep does it go",
-     "sec": 3.0
+     "mute": "The other side of the Earth",
+     "sec": 2.6
     }
    ]
   },
@@ -78,9 +79,19 @@
   {
    "line": 4,
    "chapter": 1,
-   "text": "That is our own calculation, and it comes at the end. First, the real holes.",
-   "seconds": 6.0,
+   "text": "That last part is our own calculation. But first come the real holes, and in every one, the Earth fought back.",
+   "seconds": 8.2,
    "shots": [
+    {
+     "see": "Straight down into a very old, very deep well, the bottom cannot be seen",
+     "kind": "footage",
+     "search": [
+      "deep well looking down",
+      "old stone well inside"
+     ],
+     "mute": "A real hole, very deep",
+     "sec": 3.1
+    },
     {
      "see": "Historic photograph of miners deep underground",
      "kind": "photo",
@@ -89,17 +100,18 @@
       "Ferreira gold mine stope"
      ],
      "mute": "Real people in real holes",
-     "sec": 3.0
+     "sec": 2.6
     },
     {
-     "see": "A drill turns in the ground, real machine, mud around it",
+     "see": "The edge of a pit breaks off and earth slides down into it",
      "kind": "footage",
      "search": [
-      "drilling rig pipe rotating",
-      "drill ground close up"
+      "excavation wall collapse soil",
+      "landslide into pit",
+      "trench wall cave in"
      ],
-     "mute": "A real hole is drilled",
-     "sec": 3.0
+     "mute": "The ground falls back in",
+     "sec": 2.6
     }
    ]
   },
@@ -163,7 +175,7 @@
    "line": 7,
    "chapter": 2,
    "text": "In eighteen fifty-eight, near Brighton in England, workers began to dig a well. They expected water at a hundred and twenty metres.",
-   "seconds": 8.9,
+   "seconds": 8.6,
    "shots": [
     {
      "see": "Chalk cliffs and green hills on the coast near Brighton, from the air",
@@ -173,7 +185,7 @@
       "Brighton South Downs"
      ],
      "mute": "Chalk hills in England",
-     "sec": 2.7
+     "sec": 2.6
     },
     {
      "see": "Well diggers of the 19th century with winch and bucket, photograph or engraving",
@@ -183,7 +195,7 @@
       "windlass bucket engraving"
      ],
      "mute": "A well dug by hand",
-     "sec": 2.7
+     "sec": 2.6
     },
     {
      "see": "Shaft in the chalk, true to scale. A mark at 120 m: WATER EXPECTED HERE",
@@ -193,15 +205,15 @@
       "well in chalk"
      ],
      "mute": "Water expected at this depth",
-     "sec": 3.4
+     "sec": 3.3
     }
    ]
   },
   {
    "line": 8,
    "chapter": 2,
-   "text": "There was none. So they kept digging. Four years in all, by candlelight.",
-   "seconds": 5.2,
+   "text": "There was none. They kept digging. Four years in all, by candlelight.",
+   "seconds": 4.8,
    "shots": [
     {
      "see": "One candle burns in front of a rough brick wall",
@@ -211,7 +223,7 @@
       "candle flame darkness"
      ],
      "mute": "Work in candlelight",
-     "sec": 2.3
+     "sec": 2.1
     },
     {
      "see": "The same shaft goes past the mark, still dry, the years 1858 to 1862 run along",
@@ -221,7 +233,7 @@
       "well in chalk"
      ],
      "mute": "Deeper and still no water",
-     "sec": 2.9
+     "sec": 2.7
     }
    ]
   },
@@ -313,7 +325,7 @@
    "line": 12,
    "chapter": 2,
    "text": "The men climbed ladders in the dark, for forty-five minutes. Behind them, the shaft filled with water.",
-   "seconds": 7.2,
+   "seconds": 6.9,
    "shots": [
     {
      "see": "Hands and boots on a vertical ladder in a dark shaft",
@@ -323,7 +335,7 @@
       "ladder manhole dark"
      ],
      "mute": "Climbing out, fast",
-     "sec": 3.6
+     "sec": 3.5
     },
     {
      "see": "Black water rises along old bricks",
@@ -333,15 +345,15 @@
       "dark water brick wall"
      ],
      "mute": "The shaft fills up",
-     "sec": 3.6
+     "sec": 3.5
     }
    ]
   },
   {
    "line": 13,
    "chapter": 2,
-   "text": "It also works the other way round. In nineteen eighty, an oil rig was drilling on a lake in Louisiana, and broke into a salt mine below.",
-   "seconds": 10.5,
+   "text": "Water can also come from above. In nineteen eighty, an oil rig was drilling on a lake in Louisiana, and broke into a salt mine below.",
+   "seconds": 10.1,
    "shots": [
     {
      "see": "A shallow lake with cypress trees in Louisiana, from the air",
@@ -351,7 +363,7 @@
       "cypress swamp drone"
      ],
      "mute": "A quiet southern lake",
-     "sec": 2.5
+     "sec": 2.4
     },
     {
      "see": "A drilling rig stands in shallow water",
@@ -361,7 +373,7 @@
       "drilling barge"
      ],
      "mute": "A rig drills in it",
-     "sec": 2.5
+     "sec": 2.4
     },
     {
      "see": "The huge halls of a salt mine",
@@ -371,7 +383,7 @@
       "salt mine tunnel"
      ],
      "mute": "Salt mine under the lake",
-     "sec": 2.5
+     "sec": 2.4
     },
     {
      "see": "Cut through the place, true to scale: lake 3 m deep, drill, mine about 400 m below. The drill breaks through the roof",
@@ -381,7 +393,7 @@
       "lake and mine"
      ],
      "mute": "The drill opens the mine",
-     "sec": 3.1
+     "sec": 3.0
     }
    ]
   },
@@ -392,7 +404,7 @@
    "seconds": 6.4,
    "shots": [
     {
-     "see": "A wide whirlpool in brown water, seen from above",
+     "see": "A wide whirlpool in brown water, seen from above. Label: A WHIRLPOOL LIKE THIS, because it is not the real one",
      "kind": "footage",
      "search": [
       "whirlpool river aerial",
@@ -420,6 +432,16 @@
    "seconds": 4.5,
    "shots": [
     {
+     "see": "The cut through the place from line 13 again: mine and lake are full of water, nine barges float up, two stay below",
+     "kind": "drawing",
+     "search": [
+      "cross-section to scale",
+      "lake and mine"
+     ],
+     "mute": "Nine of eleven come back",
+     "sec": 2.3
+    },
+    {
      "see": "A flat river barge on brown water, empty",
      "kind": "footage",
      "search": [
@@ -427,7 +449,7 @@
       "cargo barge aerial"
      ],
      "mute": "Barges float again",
-     "sec": 4.5
+     "sec": 2.2
     }
    ]
   },
@@ -442,7 +464,7 @@
      "kind": "drawing",
      "search": [
       "sign 1 of 3",
-      "same style as line 37 and 66"
+      "same style as line 37 and 68"
      ],
      "mute": "Closed by water",
      "sec": 4.5
@@ -498,8 +520,8 @@
   {
    "line": 19,
    "chapter": 3,
-   "text": "The rock down there is about sixty degrees Celsius, too hot to touch. So every day, about six thousand tonnes of ice go down the mine.",
-   "seconds": 10.1,
+   "text": "The rock down there is about sixty degrees Celsius, too hot to touch. Every day, about six thousand tonnes of ice go down to cool the mine.",
+   "seconds": 10.5,
    "shots": [
     {
      "see": "Broken ice pours out of a machine in an ice factory",
@@ -509,7 +531,7 @@
       "ice machine pouring"
      ],
      "mute": "Tonnes of ice",
-     "sec": 4.5
+     "sec": 4.7
     },
     {
      "see": "The shaft true to scale, 4 km: ice goes down in a pipe, rock at the bottom 60 to 66 degrees",
@@ -519,7 +541,7 @@
       "mine cooling"
      ],
      "mute": "Ice cools hot rock",
-     "sec": 5.6
+     "sec": 5.8
     }
    ]
   },
@@ -576,7 +598,7 @@
    "seconds": 7.6,
    "shots": [
     {
-     "see": "Rock breaks and dust shoots through a tunnel",
+     "see": "Rock breaks and dust shoots through a tunnel. Label: BLAST IN A TUNNEL, because nobody films a rock burst",
      "kind": "footage",
      "search": [
       "tunnel blasting rock",
@@ -600,8 +622,8 @@
   {
    "line": 23,
    "chapter": 3,
-   "text": "And still, something lives down there. Almost three kilometres deep, scientists found a bacterium that lives completely alone, on the energy of radioactive rock.",
-   "seconds": 9.3,
+   "text": "And still, there is life down there. Almost three kilometres deep, scientists found a bacterium that lives completely alone, on the energy of radioactive rock.",
+   "seconds": 9.7,
    "shots": [
     {
      "see": "Water drips out of a crack in dark rock",
@@ -611,7 +633,7 @@
       "wet rock crack"
      ],
      "mute": "Water in a deep crack",
-     "sec": 4.7
+     "sec": 4.8
     },
     {
      "see": "The rod-shaped bacterium under the electron microscope, real picture",
@@ -621,14 +643,14 @@
       "bacteria electron microscope"
      ],
      "mute": "Something alive down there",
-     "sec": 4.7
+     "sec": 4.8
     }
    ]
   },
   {
    "line": 24,
    "chapter": 3,
-   "text": "They named it after Jules Verne's Journey to the Centre of the Earth: the bold traveller.",
+   "text": "Its name comes from Jules Verne's Journey to the Centre of the Earth: the bold traveller.",
    "seconds": 6.7,
    "shots": [
     {
@@ -674,111 +696,55 @@
   {
    "line": 26,
    "chapter": 4,
-   "text": "In nineteen seventy, in the far north of Russia, Soviet scientists began a hole as wide as a dinner plate, just to see how far they would get.",
-   "seconds": 10.8,
+   "text": "In nineteen seventy, on the Kola Peninsula in the far north of Russia, Soviet scientists began a hole as wide as a dinner plate. The goal was fifteen kilometres.",
+   "seconds": 11.2,
    "shots": [
     {
-     "see": "Snow and bare hills in the far north of Russia, from the air",
+     "see": "Snow and bare hills in the far north of Russia, from the air. Label: KOLA PENINSULA",
      "kind": "footage",
      "search": [
       "Kola Peninsula winter drone",
       "Murmansk tundra snow"
      ],
      "mute": "Empty far north",
-     "sec": 3.6
+     "sec": 3.5
     },
     {
-     "see": "The drilling tower of Kola when it still stood",
+     "see": "A white dinner plate lies on bare ground, seen straight from above, with a thin ring around it. Label: THE WHOLE HOLE, 23 CM",
      "kind": "photo",
      "search": [
-      "Kola Superdeep Borehole tower",
-      "SG-3 drilling rig"
-     ],
-     "mute": "The real drilling tower",
-     "sec": 3.6
-    },
-    {
-     "see": "The steel lid on the hole with a dinner plate drawn around it to scale: 23 cm",
-     "kind": "photo",
-     "search": [
-      "Kola Superdeep Borehole lid",
-      "borehole cap rusty"
+      "white plate on soil top view",
+      "empty plate ground from above"
      ],
      "mute": "Only as wide as a plate",
-     "sec": 3.6
+     "sec": 3.7
+    },
+    {
+     "see": "The real drilling tower of Kola: on a Soviet postage stamp of 1987, or a photograph with a free licence. Label: GOAL 15 KM",
+     "kind": "photo",
+     "search": [
+      "USSR stamp 1987 Kola superdeep borehole",
+      "Kola Superdeep Borehole tower"
+     ],
+     "mute": "The Soviet Union was proud of it",
+     "sec": 4.0
     }
    ]
   },
   {
    "line": 27,
    "chapter": 4,
-   "text": "After fourteen years, they were twelve kilometres down. Then the pipe broke, and five kilometres of it stayed in the ground.",
-   "seconds": 8.2,
+   "text": "Then came the heat. They had expected a hundred degrees Celsius. It was at least a hundred and eighty.",
+   "seconds": 7.5,
    "shots": [
     {
-     "see": "Long rows of steel drill pipe",
-     "kind": "footage",
-     "search": [
-      "drill pipes stacked",
-      "oilfield pipe rack"
-     ],
-     "mute": "Kilometres of pipe",
-     "sec": 3.6
-    },
-    {
-     "see": "Depth line to scale: the pipe breaks at 7 km, the lower five stay behind",
-     "kind": "drawing",
-     "search": [
-      "depth line to scale",
-      "broken pipe"
-     ],
-     "mute": "The lower part is lost",
-     "sec": 4.6
-    }
-   ]
-  },
-  {
-   "line": 28,
-   "chapter": 4,
-   "text": "On the way, they found water where there should have been none, and tiny fossils, six kilometres down.",
-   "seconds": 7.0,
-   "shots": [
-    {
-     "see": "Long round rock samples lie in boxes, a hand turns one",
-     "kind": "footage",
-     "search": [
-      "drill core boxes",
-      "geologist core samples"
-     ],
-     "mute": "Rock from the deep",
-     "sec": 3.5
-    },
-    {
-     "see": "Microscopic fossils of plankton, real picture, labelled as an example",
-     "kind": "photo",
-     "search": [
-      "acritarch microfossil",
-      "Proterozoic microfossil"
-     ],
-     "mute": "Fossils where none should be",
-     "sec": 3.5
-    }
-   ]
-  },
-  {
-   "line": 29,
-   "chapter": 4,
-   "text": "And they found heat. They had expected a hundred degrees Celsius. It was a hundred and eighty.",
-   "seconds": 6.8,
-   "shots": [
-    {
-     "see": "Thermometer along the hole, true to scale: 100 expected, 180 found",
+     "see": "Thermometer along the hole, true to scale: 100 expected, 180 OR MORE found",
      "kind": "drawing",
      "search": [
       "temperature by depth"
      ],
      "mute": "Almost twice as hot",
-     "sec": 3.8
+     "sec": 4.2
     },
     {
      "see": "Drilling mud, warm and steaming, runs over a screen",
@@ -788,12 +754,12 @@
       "mud pit drilling"
      ],
      "mute": "Hot mud comes up",
-     "sec": 3.0
+     "sec": 3.3
     }
    ]
   },
   {
-   "line": 30,
+   "line": 28,
    "chapter": 4,
    "text": "The rock did not melt. But with that heat, and that weight, the walls kept closing in whenever the drill came out.",
    "seconds": 8.7,
@@ -821,30 +787,86 @@
    ]
   },
   {
-   "line": 31,
+   "line": 29,
    "chapter": 4,
-   "text": "In nineteen eighty-nine, they reached twelve thousand two hundred and sixty-two metres. No hole is deeper. At that speed, the centre of the Earth is ten thousand years away.",
-   "seconds": 12.2,
+   "text": "After fourteen years, they were twelve kilometres down. Then the pipe broke. Five kilometres of it stayed in the ground, and they had to start again from seven.",
+   "seconds": 10.9,
    "shots": [
     {
-     "see": "The rusty lid in the ruins of the station",
-     "kind": "photo",
+     "see": "Long rows of steel drill pipe",
+     "kind": "footage",
      "search": [
-      "Kola borehole ruins",
-      "Kola Superdeep Borehole cap"
+      "drill pipes stacked",
+      "oilfield pipe rack"
      ],
-     "mute": "Deepest hole, closed",
-     "sec": 5.4
+     "mute": "Kilometres of pipe",
+     "sec": 5.2
     },
     {
-     "see": "The Earth cut open, true to scale: 12 km against 6,371 km, the line is hardly visible",
+     "see": "Depth line to scale: the pipe breaks at 7 km, the lower five stay behind. A new branch starts beside them at 7 km",
+     "kind": "drawing",
+     "search": [
+      "depth line to scale",
+      "broken pipe, new branch"
+     ],
+     "mute": "Lost, and begun again",
+     "sec": 5.7
+    }
+   ]
+  },
+  {
+   "line": 30,
+   "chapter": 4,
+   "text": "Five years later, they were only two hundred metres deeper: twelve thousand two hundred and sixty-two. It is still the deepest hole on Earth.",
+   "seconds": 9.5,
+   "shots": [
+    {
+     "see": "Close to the lower end of the depth line: 1984 at 12,066 M, 1989 at 12,262 M. The small gap between them: 196 M IN FIVE YEARS",
+     "kind": "drawing",
+     "search": [
+      "depth line to scale",
+      "two marks"
+     ],
+     "mute": "Five years for so little",
+     "sec": 4.3
+    },
+    {
+     "see": "The real place from orbit, with a small ring around it (69.4 north, 30.6 east). The well known photographs of the steel lid are CC BY-SA and not allowed by the rules of the channel",
+     "kind": "NASA",
+     "search": [
+      "Sentinel-2 Kola Superdeep Borehole",
+      "Landsat Zapolyarny Nikel"
+     ],
+     "mute": "The deepest hole is here",
+     "sec": 5.2
+    }
+   ]
+  },
+  {
+   "line": 31,
+   "chapter": 4,
+   "text": "Nineteen years of drilling. At that speed, the centre of the Earth is ten thousand years away.",
+   "seconds": 7.0,
+   "shots": [
+    {
+     "see": "A drill pipe turns and turns in the floor of a rig, from above",
+     "kind": "footage",
+     "search": [
+      "drill pipe rotating rig floor",
+      "rotary table drilling"
+     ],
+     "mute": "Drilling, year after year",
+     "sec": 2.6
+    },
+    {
+     "see": "The Earth cut open, true to scale: 12 km against 6,371 km, the line is hardly visible. Label: 19 YEARS, and at the centre: 10,000 YEARS",
      "kind": "drawing",
      "search": [
       "cross-section to scale",
       "12 km"
      ],
      "mute": "Hardly a scratch",
-     "sec": 6.8
+     "sec": 4.4
     }
    ]
   },
@@ -869,8 +891,8 @@
   {
    "line": 33,
    "chapter": 4,
-   "text": "That is how it is done today. But every new pipe has to fit through the last one, so the hole gets narrower and narrower, like a telescope.",
-   "seconds": 10.8,
+   "text": "That helps. But every new pipe has to fit through the last one, so the hole gets narrower and narrower, like a telescope.",
+   "seconds": 9.0,
    "shots": [
     {
      "see": "Cut through a real deep hole (KTB, Bavaria): pipe in pipe in pipe, 71 cm at the top, 17 cm at the bottom",
@@ -880,7 +902,7 @@
       "telescoping pipes"
      ],
      "mute": "Each pipe is narrower",
-     "sec": 6.0
+     "sec": 5.0
     },
     {
      "see": "The drilling tower of KTB in Bavaria, where this hole is",
@@ -890,14 +912,14 @@
       "Kontinentale Tiefbohrung"
      ],
      "mute": "This hole is real",
-     "sec": 4.8
+     "sec": 4.0
     }
    ]
   },
   {
    "line": 34,
    "chapter": 4,
-   "text": "In twenty twenty-five, a Chinese team finished a hole of almost eleven kilometres. The first ten took nine months. The last nine hundred metres took longer.",
+   "text": "This is how a Chinese team got almost eleven kilometres down, in twenty twenty-five. The first ten took nine months. The last nine hundred metres took longer.",
    "seconds": 10.5,
    "shots": [
     {
@@ -964,17 +986,17 @@
    "line": 36,
    "chapter": 4,
    "text": "From their numbers, we estimate fifteen kilometres, maybe twenty in cold ground. The centre is at six thousand three hundred and seventy-one.",
-   "seconds": 9.0,
+   "seconds": 8.7,
    "shots": [
     {
-     "see": "A rock cylinder with a hole after such a test, cracked",
+     "see": "A block of granite with a small round hole that has cracked and closed in such a test (the data of Utah FORGE are free with credit; the pictures of the 2017 study are not). Without a free picture: the drawing of line 28, now as a small hole in a stone",
      "kind": "photo",
      "search": [
-      "borehole breakout laboratory",
-      "cracked rock core hole"
+      "Utah FORGE wellbore breakout test granite",
+      "borehole breakout laboratory"
      ],
      "mute": "The small hole gave up",
-     "sec": 4.0
+     "sec": 3.9
     },
     {
      "see": "Depth line: 12 km reached, 15 to 20 km dashed and marked ESTIMATE, then the line goes on to the centre",
@@ -984,7 +1006,7 @@
       "estimate dashed"
      ],
      "mute": "Limit near, centre far",
-     "sec": 5.0
+     "sec": 4.8
     }
    ]
   },
@@ -999,7 +1021,7 @@
      "kind": "drawing",
      "search": [
       "sign 2 of 3",
-      "same style as line 16 and 66"
+      "same style as line 16 and 68"
      ],
      "mute": "Closed by rock",
      "sec": 4.5
@@ -1036,8 +1058,8 @@
   {
    "line": 39,
    "chapter": 5,
-   "text": "In nineteen fifty-seven, American scientists agreed on that, over breakfast. They called themselves the American Miscellaneous Society, and it was half a joke.",
-   "seconds": 9.3,
+   "text": "American scientists agreed on that in nineteen fifty-seven, over breakfast. They called themselves the American Miscellaneous Society, and it was half a joke.",
+   "seconds": 9.0,
    "shots": [
     {
      "see": "The coast of La Jolla in California, where the breakfast was",
@@ -1047,7 +1069,7 @@
       "La Jolla California cliffs"
      ],
      "mute": "A house by the sea",
-     "sec": 4.7
+     "sec": 4.5
     },
     {
      "see": "Breakfast table from above, hands draw on paper between the cups",
@@ -1057,7 +1079,7 @@
       "coffee sketch paper"
      ],
      "mute": "A plan over breakfast",
-     "sec": 4.7
+     "sec": 4.5
     }
    ]
   },
@@ -1092,8 +1114,8 @@
   {
    "line": 41,
    "chapter": 5,
-   "text": "They got a hundred and eighty-three metres into the sea floor. Then the price went from five million dollars to more than a hundred million, and Congress closed the hole.",
-   "seconds": 12.1,
+   "text": "They got a hundred and eighty-three metres into the sea floor. Then the price climbed past a hundred million dollars, and this time, it was Congress that closed the hole.",
+   "seconds": 11.7,
    "shots": [
     {
      "see": "True to scale: 3.5 km of water, 183 m into the floor, the lower edge of the crust far below",
@@ -1103,25 +1125,25 @@
       "sea floor"
      ],
      "mute": "A pinprick in the floor",
-     "sec": 6.7
+     "sec": 6.5
     },
     {
-     "see": "The Capitol in Washington; label: 5 MILLION, then OVER 100 MILLION DOLLARS",
+     "see": "The Capitol in Washington; label: OVER 100 MILLION DOLLARS",
      "kind": "footage",
      "search": [
       "US Capitol building",
       "Washington Capitol dome"
      ],
      "mute": "Too expensive, stopped",
-     "sec": 5.4
+     "sec": 5.2
     }
    ]
   },
   {
    "line": 42,
    "chapter": 5,
-   "text": "In September twenty twenty-six, a new Chinese ship, built for eleven kilometres, finished its first test. Eight hundred and sixty-five metres.",
-   "seconds": 9.0,
+   "text": "The latest try is a new Chinese ship, built to reach eleven kilometres below the waves. In September twenty twenty-six, it finished its first scientific trip. Eight hundred and sixty-five metres into the sea floor.",
+   "seconds": 13.5,
    "shots": [
     {
      "see": "A modern drill ship with its tower at sea, labelled DRILL SHIP because it is not the Chinese one",
@@ -1131,17 +1153,27 @@
       "drilling vessel sea"
      ],
      "mute": "New ship, new try",
-     "sec": 4.0
+     "sec": 4.4
     },
     {
-     "see": "The same scale drawing: 865 m beside 183 m, and a mark at 11 km: BUILT FOR THIS",
+     "see": "The same scale drawing: 865 m beside 183 m, and a mark at 11 km below the surface of the sea: BUILT FOR THIS",
      "kind": "drawing",
      "search": [
       "cross-section to scale",
       "sea floor"
      ],
      "mute": "Deeper, but not through",
-     "sec": 5.0
+     "sec": 5.2
+    },
+    {
+     "see": "A long core of rock and mud from the sea floor is carried across the deck of a research ship",
+     "kind": "footage",
+     "search": [
+      "ocean drilling core on deck",
+      "sediment core ship laboratory"
+     ],
+     "mute": "Rock from under the sea",
+     "sec": 3.9
     }
    ]
   },
@@ -1204,8 +1236,8 @@
   {
    "line": 45,
    "chapter": 5,
-   "text": "Now and then, a piece comes up on its own. In a brown diamond from Brazil, bought for about twenty dollars, there was a crystal from more than four hundred kilometres down. With water locked inside.",
-   "seconds": 14.2,
+   "text": "Now and then, a piece of it comes up on its own. In a brown diamond from Brazil, bought for about twenty dollars, there was a crystal from more than four hundred kilometres down. With water locked inside.",
+   "seconds": 14.9,
    "shots": [
     {
      "see": "Men wash gravel for diamonds in a river, no faces",
@@ -1215,7 +1247,7 @@
       "washing gravel pan"
      ],
      "mute": "Searching in river gravel",
-     "sec": 4.7
+     "sec": 5.0
     },
     {
      "see": "A small brown uncut diamond",
@@ -1225,7 +1257,7 @@
       "uncut diamond crystal"
      ],
      "mute": "A cheap brown diamond",
-     "sec": 4.7
+     "sec": 5.0
     },
     {
      "see": "The blue mineral ringwoodite under the microscope, labelled as made in a laboratory if so",
@@ -1235,15 +1267,33 @@
       "ringwoodite"
      ],
      "mute": "Blue crystal, water inside",
-     "sec": 4.7
+     "sec": 5.0
     }
    ]
   },
   {
    "line": 46,
    "chapter": 6,
-   "text": "You would think you get lighter on the way down. At first, you get heavier.",
-   "seconds": 6.0,
+   "text": "No drill takes us any further. Let's go down anyway.",
+   "seconds": 4.1,
+   "shots": [
+    {
+     "see": "The Earth cut open again: at 12 km the drill stops, a small dot leaves it and goes on down alone, towards 2,900 km",
+     "kind": "drawing",
+     "search": [
+      "cross-section to scale",
+      "depth line to scale"
+     ],
+     "mute": "On, deeper than any drill",
+     "sec": 4.1
+    }
+   ]
+  },
+  {
+   "line": 47,
+   "chapter": 6,
+   "text": "You would think you get lighter on the way. At first, you get heavier.",
+   "seconds": 5.6,
    "shots": [
     {
      "see": "Feet step on a bathroom scale",
@@ -1253,15 +1303,15 @@
       "stepping on scale"
      ],
      "mute": "How heavy are you",
-     "sec": 6.0
+     "sec": 5.6
     }
    ]
   },
   {
-   "line": 47,
+   "line": 48,
    "chapter": 6,
    "text": "At two thousand nine hundred kilometres, the rock ends, and the iron begins. If your scale says eighty kilos at home, here it would say eighty-seven.",
-   "seconds": 10.5,
+   "seconds": 10.2,
    "shots": [
     {
      "see": "The Earth cut open to scale with the border at 2,900 km. A scale shows 80 at the top and 87 here",
@@ -1271,7 +1321,7 @@
       "weight by depth"
      ],
      "mute": "Heavier at the border",
-     "sec": 5.8
+     "sec": 5.6
     },
     {
      "see": "A cut and etched iron meteorite, labelled PIECE OF A BROKEN SMALL PLANET",
@@ -1281,15 +1331,15 @@
       "etched meteorite slice"
      ],
      "mute": "Iron like in the core",
-     "sec": 4.7
+     "sec": 4.6
     }
    ]
   },
   {
-   "line": 48,
+   "line": 49,
    "chapter": 6,
-   "text": "You are heavier here than anywhere else, because the densest part of the planet is still below you: a ball of iron, bigger than Mars.",
-   "seconds": 9.8,
+   "text": "You are heavier here than anywhere else on Earth, because the densest part of the planet is still below you: a ball of iron, bigger than Mars.",
+   "seconds": 10.6,
    "shots": [
     {
      "see": "A person at the border: a little light rock above, all the iron below, arrows to scale",
@@ -1299,7 +1349,7 @@
       "mass below the feet"
      ],
      "mute": "All the iron below you",
-     "sec": 5.4
+     "sec": 5.8
     },
     {
      "see": "Mars, real picture, beside the iron core, true to scale",
@@ -1309,15 +1359,15 @@
       "Mars globe Viking"
      ],
      "mute": "Core bigger than Mars",
-     "sec": 4.4
+     "sec": 4.8
     }
    ]
   },
   {
-   "line": 49,
+   "line": 50,
    "chapter": 6,
-   "text": "In two thousand three, a professor at Caltech published a plan to get down there, in the journal Nature.",
-   "seconds": 7.4,
+   "text": "There is even a plan to get down there. A professor at Caltech published it in two thousand three, in the journal Nature.",
+   "seconds": 8.9,
    "shots": [
     {
      "see": "The campus of Caltech in Pasadena",
@@ -1327,7 +1377,7 @@
       "Caltech building"
      ],
      "mute": "A plan from this university",
-     "sec": 3.7
+     "sec": 4.5
     },
     {
      "see": "A scientific journal is opened in a library, hands only; label: NATURE, 15 MAY 2003",
@@ -1337,15 +1387,15 @@
       "turning pages journal"
      ],
      "mute": "A plan in print",
-     "sec": 3.7
+     "sec": 4.5
     }
    ]
   },
   {
-   "line": 50,
+   "line": 51,
    "chapter": 6,
-   "text": "Crack the ground open, and pour in a hundred thousand tonnes of molten iron.",
-   "seconds": 5.5,
+   "text": "Crack the ground open, and pour in at least a hundred thousand tonnes of molten iron.",
+   "seconds": 6.3,
    "shots": [
     {
      "see": "A long deep crack in the ground, from above",
@@ -1355,7 +1405,7 @@
       "rift crack drone"
      ],
      "mute": "Open a crack",
-     "sec": 2.8
+     "sec": 3.1
     },
     {
      "see": "Liquid iron pours from a ladle in a steel works",
@@ -1365,14 +1415,14 @@
       "steel ladle foundry"
      ],
      "mute": "Pour in liquid iron",
-     "sec": 2.8
+     "sec": 3.1
     }
    ]
   },
   {
-   "line": 51,
+   "line": 52,
    "chapter": 6,
-   "text": "Iron is heavier than rock. So it sinks, splits the rock below, and lets it close again above.",
+   "text": "Iron is heavier than rock. It sinks, splits the rock below, and the crack closes again behind it.",
    "seconds": 7.0,
    "shots": [
     {
@@ -1388,7 +1438,7 @@
    ]
   },
   {
-   "line": 52,
+   "line": 53,
    "chapter": 6,
    "text": "A probe as big as a grapefruit rides along. After about a week, it would reach the core.",
    "seconds": 7.1,
@@ -1416,28 +1466,38 @@
    ]
   },
   {
-   "line": 53,
+   "line": 54,
    "chapter": 6,
-   "text": "Nobody has tried it. But it does not fight the rock. It lets the hole close.",
-   "seconds": 6.5,
+   "text": "Nobody has tried it. But it does not fight the rock. It does not need the hole to stay open.",
+   "seconds": 8.0,
    "shots": [
     {
-     "see": "The crust closes over glowing lava",
+     "see": "The crust closes over glowing lava. Label: LAVA, CLOSING BY ITSELF",
      "kind": "footage",
      "search": [
       "lava crust cooling closing",
       "lava crack glowing"
      ],
      "mute": "The crack closes again",
-     "sec": 6.5
+     "sec": 4.6
+    },
+    {
+     "see": "The cut of line 52 again: the rock above the iron is whole, and the iron still sinks. No open hole anywhere",
+     "kind": "drawing",
+     "search": [
+      "cross-section",
+      "sinking melt"
+     ],
+     "mute": "It needs no open hole",
+     "sec": 3.4
     }
    ]
   },
   {
-   "line": 54,
+   "line": 55,
    "chapter": 6,
-   "text": "In the very middle, the iron is solid, and probably as hot as the surface of the Sun. Inge Lehmann found it in nineteen thirty-six, from earthquakes, with her notes in oatmeal boxes.",
-   "seconds": 13.1,
+   "text": "That core is liquid. Inside it is a solid one, probably as hot as the surface of the Sun. Inge Lehmann, a Danish scientist, found it in nineteen thirty-six, from earthquakes, with her notes in oatmeal boxes.",
+   "seconds": 14.2,
    "shots": [
     {
      "see": "The surface of the Sun, close",
@@ -1447,7 +1507,7 @@
       "solar granulation"
      ],
      "mute": "As hot as the Sun",
-     "sec": 4.4
+     "sec": 4.3
     },
     {
      "see": "Inge Lehmann, portrait from 1932",
@@ -1457,7 +1517,7 @@
       "Inge Lehmann seismologist"
      ],
      "mute": "She found it",
-     "sec": 4.4
+     "sec": 3.9
     },
     {
      "see": "The needle of a seismograph draws an earthquake",
@@ -1467,12 +1527,22 @@
       "earthquake recording paper"
      ],
      "mute": "Read from earthquakes",
-     "sec": 4.4
+     "sec": 3.2
+    },
+    {
+     "see": "Hands go through paper cards in a plain cardboard box",
+     "kind": "footage",
+     "search": [
+      "index cards box hands",
+      "card file cardboard box"
+     ],
+     "mute": "Her notes, in boxes",
+     "sec": 2.8
     }
    ]
   },
   {
-   "line": 55,
+   "line": 56,
    "chapter": 6,
    "text": "At the centre, you would weigh nothing at all. Every direction is up.",
    "seconds": 5.6,
@@ -1490,11 +1560,21 @@
    ]
   },
   {
-   "line": 56,
+   "line": 57,
    "chapter": 7,
    "text": "Back to the hole from the beginning. From here on, this is a calculation.",
    "seconds": 5.6,
    "shots": [
+    {
+     "see": "The long dark shaft of line 2 again, another piece of the same clip",
+     "kind": "footage",
+     "search": [
+      "mine shaft descent",
+      "elevator shaft going down"
+     ],
+     "mute": "Back to the first hole",
+     "sec": 2.6
+    },
     {
      "see": "The first drawing again: the Earth with the hole right through it, now marked CALCULATION",
      "kind": "drawing",
@@ -1502,16 +1582,16 @@
       "cross-section to scale",
       "falling dot"
      ],
-     "mute": "Back to the first hole",
-     "sec": 5.6
+     "mute": "From here on we calculate",
+     "sec": 3.0
     }
    ]
   },
   {
-   "line": 57,
+   "line": 58,
    "chapter": 7,
-   "text": "And we cheat. The walls never move, and they stay at room temperature, all the way through.",
-   "seconds": 6.7,
+   "text": "And we cheat. The walls never move, and they stay at room temperature, all the way through. In reality, they would glow.",
+   "seconds": 8.6,
    "shots": [
     {
      "see": "Down a smooth round concrete shaft",
@@ -1521,7 +1601,7 @@
       "tunnel smooth walls"
      ],
      "mute": "Walls that never move",
-     "sec": 3.0
+     "sec": 3.9
     },
     {
      "see": "Cut through the wall: 20 degrees inside, glowing rock outside",
@@ -1531,15 +1611,15 @@
       "cooled shaft"
      ],
      "mute": "Cool inside, hot outside",
-     "sec": 3.7
+     "sec": 4.7
     }
    ]
   },
   {
-   "line": 58,
+   "line": 59,
    "chapter": 7,
-   "text": "Without air, you would fall to the other side in thirty-eight minutes. From most of the United States, that is the Indian Ocean.",
-   "seconds": 9.4,
+   "text": "Without air, you would come out on the other side after thirty-eight minutes. From most of the United States, that is the bottom of the Indian Ocean.",
+   "seconds": 10.5,
    "shots": [
     {
      "see": "The dot falls from the United States right through the Earth, a clock runs to 38 minutes",
@@ -1549,7 +1629,7 @@
       "38 minutes"
      ],
      "mute": "Through in 38 minutes",
-     "sec": 5.2
+     "sec": 5.8
     },
     {
      "see": "Nothing but the Indian Ocean, from orbit",
@@ -1559,12 +1639,12 @@
       "ISS Indian Ocean clouds"
      ],
      "mute": "Only sea comes out",
-     "sec": 4.2
+     "sec": 4.7
     }
    ]
   },
   {
-   "line": 59,
+   "line": 60,
    "chapter": 7,
    "text": "But a hole is open at the top. So the air falls in, too.",
    "seconds": 5.6,
@@ -1582,10 +1662,10 @@
    ]
   },
   {
-   "line": 60,
+   "line": 61,
    "chapter": 7,
-   "text": "And just like in the mine, it is squeezed by the air above it. Every six kilometres, the pressure doubles.",
-   "seconds": 7.8,
+   "text": "Just like in the mine, it is squeezed by the air above it. Near the top, the pressure doubles every six kilometres.",
+   "seconds": 8.6,
    "shots": [
     {
      "see": "The air column again, now with marks: 6 km x2, 12 km x4, 18 km x8, 24 km x16",
@@ -1595,7 +1675,7 @@
       "pressure doubles"
      ],
      "mute": "Pressure doubles every time",
-     "sec": 4.3
+     "sec": 4.7
     },
     {
      "see": "The needle of a pressure gauge climbs",
@@ -1605,25 +1685,35 @@
       "manometer close up"
      ],
      "mute": "The pressure climbs",
-     "sec": 3.5
+     "sec": 3.9
     }
    ]
   },
   {
-   "line": 61,
+   "line": 62,
    "chapter": 7,
-   "text": "At first, you fall at two hundred kilometres an hour. Forty kilometres down, the air is so thick that it carries you like a parachute.",
-   "seconds": 9.7,
+   "text": "Now jump, bold traveller. At first, you fall at two hundred kilometres an hour. Forty kilometres down, the air is so thick that it carries you like a parachute.",
+   "seconds": 11.2,
    "shots": [
     {
-     "see": "A skydiver falls, seen from above",
+     "see": "A skydiver lets go of the plane and drops, from above",
+     "kind": "footage",
+     "search": [
+      "skydiver jumping out of plane",
+      "skydive exit"
+     ],
+     "mute": "The jump",
+     "sec": 2.9
+    },
+    {
+     "see": "The same skydiver falls, seen from above",
      "kind": "footage",
      "search": [
       "skydiver free fall",
       "skydiving from above"
      ],
      "mute": "Falling at full speed",
-     "sec": 4.8
+     "sec": 3.9
     },
     {
      "see": "The parachute opens and the fall becomes slow",
@@ -1633,22 +1723,22 @@
       "parachute landing slow"
      ],
      "mute": "Now much slower",
-     "sec": 4.8
+     "sec": 4.4
     }
    ]
   },
   {
-   "line": 62,
+   "line": 63,
    "chapter": 7,
    "text": "Past a hundred kilometres, it is as heavy as water. Now you are only sinking.",
    "seconds": 6.0,
    "shots": [
     {
-     "see": "A heavy stone sinks slowly through deep water; label: AIR AS HEAVY AS WATER",
+     "see": "A freediver sinks into dark blue water without moving, from behind. Label: AIR AS HEAVY AS WATER",
      "kind": "footage",
      "search": [
-      "stone sinking underwater",
-      "object sinking deep water"
+      "freediver sinking free fall deep blue",
+      "freediving descent from above"
      ],
      "mute": "No fall, only sinking",
      "sec": 6.0
@@ -1656,10 +1746,38 @@
    ]
   },
   {
-   "line": 63,
+   "line": 64,
    "chapter": 7,
-   "text": "And at about three hundred, the air turns solid.",
-   "seconds": 3.7,
+   "text": "At a hundred and fifty, the water in your bottle turns to ice. Not from cold. From pressure.",
+   "seconds": 7.2,
+   "shots": [
+    {
+     "see": "A clear bottle of water in a hand",
+     "kind": "footage",
+     "search": [
+      "water bottle hand close up",
+      "clear bottle water"
+     ],
+     "mute": "Water in a bottle",
+     "sec": 2.8
+    },
+    {
+     "see": "Ice crystals grow through clear water, close. Label: AT 20 DEGREES, FROM PRESSURE ALONE",
+     "kind": "footage",
+     "search": [
+      "ice crystals forming water macro",
+      "water freezing time lapse"
+     ],
+     "mute": "The water turns to ice",
+     "sec": 4.4
+    }
+   ]
+  },
+  {
+   "line": 65,
+   "chapter": 7,
+   "text": "And at about three hundred, the air itself turns solid.",
+   "seconds": 4.1,
    "shots": [
     {
      "see": "The lowest part of the air column turns white and hard at about 300 km, marked ESTIMATE",
@@ -1669,15 +1787,15 @@
       "solid bottom"
      ],
      "mute": "Air becomes a floor",
-     "sec": 3.7
+     "sec": 4.1
     }
    ]
   },
   {
-   "line": 64,
+   "line": 66,
    "chapter": 7,
    "text": "Laboratories have done this with nitrogen, the main part of air. Under twenty-five thousand atmospheres, it is a crystal, at room temperature.",
-   "seconds": 9.0,
+   "seconds": 8.7,
    "shots": [
     {
      "see": "A diamond anvil cell in a hand, the tool that does this",
@@ -1687,7 +1805,7 @@
       "high pressure laboratory diamonds"
      ],
      "mute": "A tool that squeezes gas",
-     "sec": 4.5
+     "sec": 4.3
     },
     {
      "see": "The laboratory where it is used, laser on a small metal cell",
@@ -1697,12 +1815,12 @@
       "physics laboratory laser"
      ],
      "mute": "Done in a laboratory",
-     "sec": 4.5
+     "sec": 4.3
     }
    ]
   },
   {
-   "line": 65,
+   "line": 67,
    "chapter": 7,
    "text": "So, days after you jumped, you land. On air.",
    "seconds": 4.1,
@@ -1720,7 +1838,7 @@
    ]
   },
   {
-   "line": 66,
+   "line": 68,
    "chapter": 7,
    "text": "If you keep digging down, the Earth closes the hole: first with water, then with rock, and in the end with the sky itself.",
    "seconds": 10.2,

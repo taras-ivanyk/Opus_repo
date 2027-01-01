@@ -1,19 +1,19 @@
 {
  "title": "What Happens If You Keep Digging Down",
  "other_titles": [
-  "How Deep Can You Dig Before the Hole Closes?",
-  "What Stops You From Digging to the Centre of the Earth"
+  "What Stops You From Digging Through the Earth",
+  "How Deep Can You Dig Before the Hole Closes?"
  ],
  "why_the_title_is_true": "The first sentence asks it, the last sentence answers it: the Earth closes the hole, with water, rock and air.",
  "thumbnails": [
   {
    "text": "SOLID AIR",
-   "picture": "A dark round shaft seen from above. Far down a small white floor with one tiny person on it.",
-   "contradiction": "air you can stand on; it is our calculation, so the film says it in the first 15 seconds"
+   "picture": "Straight down into a black round shaft. On a bright, ice-white floor stands one person with a long shadow, big enough to be seen at 160 pixels.",
+   "contradiction": "air you can stand on; it is our calculation, so the film says it in the first 25 seconds"
   },
   {
    "text": "12 KM DEEP",
-   "picture": "The rusty steel lid of the Kola hole, a white dinner plate lies on it and covers it completely.",
+   "picture": "A white dinner plate on dark ground with a thin ring around it, or on the rusty steel lid of the Kola hole if a photograph with a free licence exists (the well known ones are CC BY-SA).",
    "contradiction": "the deepest hole on Earth is as small as a plate"
   },
   {
@@ -22,8 +22,8 @@
    "contradiction": "deeper down you weigh more"
   }
  ],
- "own": "How far an open hole with perfect, cooled walls really goes: the air in it is as heavy as water at about 113 km and solid at about 300 km (calc.py). Also the weight at every depth and the limit for a real hole.",
- "description": "If you dig straight down, you do not come out on the other side: every deep hole gets closed again, by water, by rock, and in the end by the air that falls into it. This film goes down depth by depth, from a well dug by hand in England to the iron core, and ends with our own calculation of a hole that nobody can dig.\n\n[CHAPTERS from chapters.txt]\n\nWhat is measured and what is estimated\n- Real holes: the Woodingdean well (391.6 m), Lake Peigneur (1980), the Mponeng mine (almost 4 km), the Kola borehole (12,262 m), the Chinese well Shenditake-1 (10,910 m), Project Mohole (1961), the drill ship Meng Xiang (865 m below the sea floor, September 2026).\n- Estimate: the limit of 15 to 20 km for a hole. We put the usual heat of the ground (25 and 15 degrees per km) into the formula of a laboratory study on granite (Zhao and others, 2017).\n- Estimate: the temperature of the core. Nobody has been there; it comes from earthquakes and from experiments with iron.\n- Calculation: your weight at every depth, from the standard model of the Earth (PREM).\n- Calculation, a thought experiment: the open shaft. Walls that never move and stay at 20 degrees Celsius, real air, no rotation of the Earth. The air is as heavy as water at about 113 km and solid somewhere between 260 and 310 km. That solid nitrogen exists at room temperature has been measured; for air we had to extend a published formula. If the walls were as hot as the rock, the air would stay a hot, thick fluid, as heavy as water at about 570 km. You would still not come out.\n\nSources\nWell: guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well, mybrightonandhove.org.uk\nLake Peigneur: 64parishes.org/entry/lake-peigneur-drilling-accident, clui.org/ludb/site/lake-peigneur-sinkhole\nMponeng: engineeringnews.co.za/article/worlds-deepest-mines-2026-06-26; ice and heat: NPR, excerpt from Matthew Hart, Gold\nThe bold traveller: newscenter.lbl.gov/2008/10/09/bold-traveler\nKola: nature.com/articles/s43247-026-03246-z (2026), scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world\nShenditake-1: scmp.com/economy/china-economy/article/3299663, english.news.cn (20 February 2025)\nLimit in granite: doi.org/10.1016/j.jrmge.2017.05.006\nCrust: pubs.usgs.gov/publication/70242044; mantle: usgs.gov/faqs/are-tectonic-plates-floating-magma\nProject Mohole: joidesresolution.org, psu.pb.unizin.org/sciod/chapter/project-mohole\nMeng Xiang: marineinsight.com, thestar.com.my (2 October 2026)\nDiamond with ringwoodite: nature.com/articles/nature13080, chemistryworld.com\nPlan for the core: D. Stevenson, Mission to Earth's core, a modest proposal, nature.com/articles/423239a\nInge Lehmann: amnh.org, aps.org; temperature of the core: esrf.fr/news/general/Earth-Center-Hotter\nFall through the Earth: A. Klotz, arxiv.org/abs/1308.1342; with air: Concannon and Giordano, arxiv.org/abs/1606.01852\nSolid nitrogen at room temperature: csec.ed.ac.uk, arxiv.org/abs/cond-mat/0111482\n\n[PICTURES: credits of all CC BY photographs; one picture in the brick shaft is generated, the diagrams are our own, the voice is synthetic]\n[MUSIC: credits from music.json, word for word]\n\nWhat should we try to build next? The best idea becomes a video.",
+ "own": "How far an open hole with perfect, cooled walls really goes: the air in it is as heavy as water at about 113 km, presses water to ice at about 150 km and is solid at about 300 km (calc.py and the review). Also the weight at every depth and the limit for a real hole.",
+ "description": "If you dig straight down, you do not come out on the other side: the Earth closes the hole again, with water, with rock, and in the end with the air that falls into it. This film goes down depth by depth, from a well dug by hand in England to the iron core, and ends with our own calculation of a hole that nobody can dig.\n\n[CHAPTERS from chapters.txt]\n\nWhat is measured and what is estimated\n- Real holes: the Woodingdean well (391.6 m), Lake Peigneur (1980), the Mponeng mine (almost 4 km), the Kola borehole (12,262 m), the Chinese well Shenditake-1 (10,910 m), Project Mohole (1961), the drill ship Meng Xiang (865 m below the sea floor, September 2026).\n- Estimate: the limit of 15 to 20 km for a hole. We put the usual heat of the ground (25 and 15 degrees per km) into the formula of a laboratory study on granite (Zhao and others, 2017).\n- Estimate: the temperature of the core. Nobody has been there; it comes from earthquakes and from experiments with iron.\n- Calculation: your weight at every depth, from the standard model of the Earth (PREM).\n- Calculation, a thought experiment: the open shaft. Walls that never move and stay at 20 degrees Celsius, real air, a dry far end, no rotation of the Earth. The air is as heavy as water at about 113 km, presses water to ice at about 150 km and is solid somewhere between 260 and 310 km. Solid nitrogen at room temperature has been measured, also with up to 20 percent oxygen in it; for the exact pressure of air we had to extend a published formula. If the walls were as hot as the rock, the air would stay a hot, thick fluid, as heavy as water at about 600 km. You would still not come out.\n\nSources\nWell: guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well, mybrightonandhove.org.uk\nLake Peigneur: 64parishes.org/entry/lake-peigneur-drilling-accident, clui.org/ludb/site/lake-peigneur-sinkhole\nMponeng: engineeringnews.co.za/article/worlds-deepest-mines-2026-06-26; ice and heat: NPR, excerpt from Matthew Hart, Gold\nThe bold traveller: newscenter.lbl.gov/2008/10/09/bold-traveler\nKola: nature.com/articles/s43247-026-03246-z (2026), scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world\nShenditake-1: scmp.com/economy/china-economy/article/3299663, english.news.cn (20 February 2025)\nLimit in granite: doi.org/10.1016/j.jrmge.2017.05.006\nCrust: pubs.usgs.gov/publication/70242044; mantle: usgs.gov/faqs/are-tectonic-plates-floating-magma\nProject Mohole: joidesresolution.org, psu.pb.unizin.org/sciod/chapter/project-mohole; price: whoi.edu/oceanus/feature/the-quest-for-the-moho\nMeng Xiang: marineinsight.com, thestar.com.my (2 October 2026)\nDiamond with ringwoodite: nature.com/articles/nature13080, chemistryworld.com\nPlan for the core: D. Stevenson, Mission to Earth's core, a modest proposal, nature.com/articles/423239a\nInge Lehmann: amnh.org, aps.org; temperature of the core: esrf.fr/news/general/Earth-Center-Hotter\nFall through the Earth: A. Klotz, arxiv.org/abs/1308.1342; with air: Concannon and Giordano, arxiv.org/abs/1606.01852\nSolid nitrogen at room temperature: csec.ed.ac.uk, arxiv.org/abs/cond-mat/0111482; with oxygen: doi.org/10.1103/PhysRevB.70.134105\nIce at room temperature: water.lsbu.ac.uk/water/ice_vi.html\n\n[PICTURES: credits of all CC BY photographs; one picture in the brick shaft is generated, the diagrams are our own, the voice is synthetic]\n[MUSIC: credits from music.json, word for word]\n\nWhat should we try to build next? The best idea becomes a video.",
  "tags": [
   "deepest hole",
   "Kola borehole",
@@ -42,11 +42,11 @@
  "objections": [
   {
    "objection": "Air cannot be solid at room temperature.",
-   "answer": "Not at normal pressure. Under about 25,000 atmospheres nitrogen, four fifths of our air, is a crystal at room temperature: measured in laboratories. For air itself we found no measured value, so the film says about 300 km; our range is 260 to 310."
+   "answer": "Not at normal pressure. Under about 25,000 atmospheres nitrogen, four fifths of our air, is a crystal at room temperature: measured in laboratories, also with up to 20 percent oxygen in it. For the exact pressure of air we found no measured value, so the film says about 300 km; our range is 260 to 310."
   },
   {
    "objection": "At 300 km the rock has some 1,500 degrees. Cooled walls are nonsense.",
-   "answer": "Right, and the film says: we cheat. It is the best case for the digger, and even that hole closes. With hot walls the air stays fluid, but it is as heavy as water at about 570 km, and you still do not come out."
+   "answer": "Right, and the film says: we cheat, real walls would glow. With hot walls the air stays fluid, but it is as heavy as water at about 600 km, and its drag ends the fall long before the other side. You still do not come out."
   },
   {
    "objection": "Gravity gets weaker on the way down.",
@@ -66,7 +66,7 @@
   },
   {
    "objection": "In air as heavy as water a person would float.",
-   "answer": "The body is squeezed as well, about like water, and stays a little heavier than the air. That is why it only sinks: about four to six and a half days to the bottom."
+   "answer": "The body is squeezed as well, and at about 150 km its water turns to ice, which is heavier. So it stays a little heavier than the air, at the closest point (about 240 km) only by 3 percent, and sinks: about three to seven days to the bottom. A body with a lot of fat could stop just above."
   },
   {
    "objection": "The Earth turns, you would hit the wall.",
@@ -75,6 +75,14 @@
   {
    "objection": "Nobody proved that the drill emptied Lake Peigneur.",
    "answer": "The federal report left the exact cause open, because everything was under water. Engineers of both companies placed the hole in the mine, at about 400 m."
+  },
+  {
+   "objection": "The Indian Ocean would pour in from the other end.",
+   "answer": "Yes, a real hole would be closed there by water first. For the calculation the far end stays dry."
+  },
+  {
+   "objection": "Kola lost five metres of pipe, not five kilometres.",
+   "answer": "One English article says metres. Russian reports speak of a string of about five kilometres and 200 tonnes, and the new branch had to start at 7 km: 12 minus 5."
   }
  ],
  "facts": [
@@ -152,7 +160,8 @@
    "source": "https://engineeringnews.co.za/article/worlds-deepest-mines-2026-06-26; https://dailyinvestor.com/mining/161780/south-african-gold-mine-has-more-tunnels-than-the-entire-new-york-subway-system/; https://en.wikipedia.org/wiki/Mponeng_Gold_Mine",
    "sure": "high",
    "lines": [
-    18
+    18,
+    25
    ]
   },
   {
@@ -198,11 +207,12 @@
   },
   {
    "claim": "Kola Superdeep Borehole SG-3: begun 24 May 1970, final depth 1989; a review of 2026 still calls it the deepest vertical hole [12,262 m, 19 years]",
-   "source": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole; https://www.nature.com/articles/s43247-026-03246-z; https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
+   "source": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole; https://www.nature.com/articles/s43247-026-03246-z; https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/; https://camjol.info/index.php/NEXO/article/download/12693/14709/46258",
    "sure": "high",
    "lines": [
     26,
-    27,
+    29,
+    30,
     31
    ]
   },
@@ -219,23 +229,15 @@
    "source": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole; https://www.nature.com/articles/s43247-026-03246-z; https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
    "sure": "high",
    "lines": [
-    29
-   ]
-  },
-  {
-   "claim": "27 September 1984: about five kilometres of pipe broke off and stayed in the hole; they drilled again from 7 km [5 km of pipe]",
-   "source": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole; https://polarjournal.net/the-deepest-hole-on-earth-is-in-the-arctic/",
-   "sure": "high",
-   "lines": [
     27
    ]
   },
   {
-   "claim": "Water in cracks where nobody expected any, mud coming up full of hydrogen, and shells of about 24 kinds of microscopic plankton from 6 km down [6 km, 24 kinds]",
-   "source": "https://www.earthdate.org/episodes/kola-superdeep/; https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole; https://science.howstuffworks.com/engineering/civil/kola-superdeep-borehole.htm",
-   "sure": "medium",
+   "claim": "27 September 1984: about five kilometres of pipe broke off and stayed in the hole; they drilled again from 7 km [5 km of pipe]",
+   "source": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole; https://polarjournal.net/the-deepest-hole-on-earth-is-in-the-arctic/; https://weekend.rambler.ru/read/42298064/",
+   "sure": "high",
    "lines": [
-    28
+    29
    ]
   },
   {
@@ -243,7 +245,7 @@
    "source": "https://www.damninteresting.com/the-deepest-hole/; https://www.earthdate.org/episodes/kola-superdeep/; https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/",
    "sure": "medium",
    "lines": [
-    30
+    28
    ]
   },
   {
@@ -305,8 +307,8 @@
    ]
   },
   {
-   "claim": "The estimate rose from about 5 to more than 100 million dollars; Congress stopped it in 1966 [5 to over 100 million dollars]",
-   "source": "https://en.wikipedia.org/wiki/Project_Mohole; https://oac.cdlib.org/findaid/ark:/13030/c87s7wnj",
+   "claim": "The estimate climbed past 100 million dollars; Congress stopped it in 1966 [64, then 122 million dollars (WHOI)]",
+   "source": "https://en.wikipedia.org/wiki/Project_Mohole; https://oac.cdlib.org/findaid/ark:/13030/c87s7wnj; https://www.whoi.edu/oceanus/feature/the-quest-for-the-moho; https://www.nationalacademies.org/read/9702/chapter/13",
    "sure": "high",
    "lines": [
     41
@@ -314,7 +316,7 @@
   },
   {
    "claim": "The Chinese ship Meng Xiang, in service since November 2024 and built to drill 11 km, ended its first scientific trial in late September 2026: 865 m into the floor, 4.27 m of basalt [865 m]",
-   "source": "https://www.marineinsight.com/chinas-deep-sea-drilling-ship-mengxiang-reaches-record-depth-in-south-china-sea/; https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/02/chinese-deep-ocean-drilling-ship-brings-home-precious-south-china-sea-samples; http://en.chinagate.cn/2026-09/29/content_118716996.htm",
+   "source": "https://www.marineinsight.com/chinas-deep-sea-drilling-ship-mengxiang-reaches-record-depth-in-south-china-sea/; https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/02/chinese-deep-ocean-drilling-ship-brings-home-precious-south-china-sea-samples; http://en.chinagate.cn/2026-09/29/content_118716996.htm; https://www.chinadailyhk.com/hk/article/640252",
    "sure": "high",
    "lines": [
     42
@@ -349,9 +351,9 @@
    "source": "https://www.scienceabc.com/nature/why-earths-gravity-is-strongest-deep-underground-core-mantle-boundary; https://arxiv.org/pdf/1308.1342; calc.py (PREM, Dziewonski and Anderson 1981)",
    "sure": "high",
    "lines": [
-    46,
     47,
-    48
+    48,
+    49
    ]
   },
   {
@@ -359,7 +361,8 @@
    "source": "https://www.nhm.uio.no/english/about/organization/research-collections/people/emeriti/rtronnes/1/epmd/short/pepi22-li-h-outer-core.pdf; https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
    "sure": "high",
    "lines": [
-    48
+    49,
+    55
    ]
   },
   {
@@ -367,11 +370,11 @@
    "source": "https://www.nature.com/articles/423239a; https://www.caltech.edu/about/news/caltech-planetary-scientist-has-modest-proposal-sending-probe-earths-core-710; https://www.scientificamerican.com/blog/guest-blog/too-hard-for-science-journey-to-the-core-of-the-earth/; https://www.upi.com/Science_News/2003/05/25/Radical-plan-aims-to-probe-Earths-core/97561053873549/",
    "sure": "high",
    "lines": [
-    49,
     50,
     51,
     52,
-    53
+    53,
+    54
    ]
   },
   {
@@ -379,7 +382,7 @@
    "source": "https://www.amnh.org/learn-teach/curriculum-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core; https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core",
    "sure": "high",
    "lines": [
-    54
+    55
    ]
   },
   {
@@ -387,8 +390,8 @@
    "source": "https://www.esrf.fr/news/general/Earth-Center-Hotter; https://www.eurekalert.org/news-releases/620134; calc.py",
    "sure": "high",
    "lines": [
-    54,
-    55
+    55,
+    56
    ]
   },
   {
@@ -396,7 +399,7 @@
    "source": "https://pubs.aip.org/aapt/ajp/article-abstract/83/3/231/1057885; https://arxiv.org/pdf/1308.1342",
    "sure": "high",
    "lines": [
-    58
+    59
    ]
   },
   {
@@ -404,7 +407,7 @@
    "source": "https://en.wikipedia.org/wiki/Antipodes_on_Earth; https://www.geographyrealm.com/whats-on-the-other-side-of-the-world/",
    "sure": "high",
    "lines": [
-    58
+    59
    ]
   },
   {
@@ -416,12 +419,12 @@
    ]
   },
   {
-   "claim": "At room temperature nitrogen becomes a solid crystal under enough pressure, made in laboratories between diamonds; up to 20 percent oxygen does not change that [2.54 GPa = 25,400 atm (others: 2 to 2.4 GPa)]",
-   "source": "https://www.csec.ed.ac.uk/research-highlights/structure-determination-%CE%B6-nitrogen; https://arxiv.org/pdf/cond-mat/0111482; https://ui.adsabs.harvard.edu/abs/2004PhRvB..70m4105S",
+   "claim": "At room temperature nitrogen becomes a solid crystal under enough pressure, made in laboratories between diamonds; the same was measured for nitrogen with up to 20 percent oxygen [2.54 GPa = 25,400 atm (others: 2 to 2.4 GPa)]",
+   "source": "https://www.csec.ed.ac.uk/research-highlights/structure-determination-%CE%B6-nitrogen; https://arxiv.org/pdf/cond-mat/0111482; https://ui.adsabs.harvard.edu/abs/2004PhRvB..70m4105S; https://journals.aps.org/prb/abstract/10.1103/PhysRevB.70.134105",
    "sure": "high",
    "lines": [
-    63,
-    64
+    65,
+    66
    ]
   },
   {
@@ -431,13 +434,21 @@
    "lines": [
     2,
     3,
-    57,
-    59,
+    58,
     60,
     61,
     62,
     63,
-    65
+    65,
+    67
+   ]
+  },
+  {
+   "claim": "OWN CALCULATION: in the same cooled shaft the pressure turns water to ice at about 150 km, at room temperature [0.89 GPa = 8,800 atm at 20 C; 148.5 km]",
+   "source": "https://water.lsbu.ac.uk/water/ice_vi.html; https://pmc.ncbi.nlm.nih.gov/articles/PMC3093461; review: melting pressure of ice VI (IAPWS) in the air column of calc.py",
+   "sure": "high",
+   "lines": [
+    64
    ]
   },
   {
@@ -448,5 +459,6 @@
     31
    ]
   }
- ]
+ ],
+ "title_note": "Review: nearly the same words as 'What If You Just Keep Digging?' by Cleo Abram (about 12 million views). Recommended instead: the first of other_titles."
 }
