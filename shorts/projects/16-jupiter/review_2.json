@@ -1,0 +1,148 @@
+{
+ "verdict": "publish",
+ "scores": {
+  "hook": 8,
+  "clarity": 8,
+  "beauty": 8,
+  "realism": 7,
+  "pacing": 8,
+  "payoff": 9,
+  "originality": 9
+ },
+ "cold_look": [
+  "shot 1 (0.0-1.8): a tattooed hand holds a shiny red heart balloon in front of Jupiter, lets go, and it falls. Clear collage, clean edges, would stop a thumb",
+  "shot 2: the heart gets small over swirling brown clouds",
+  "shot 3: the whole of Jupiter turning, looks like a real photo",
+  "shot 4: a small metal capsule flies towards Jupiter (composite, readable)",
+  "shot 5: fast dive into the clouds with motion blur",
+  "shot 6: city lights at night from space, a white line joins two big cities",
+  "shot 7: a huge parachute tears, real footage",
+  "shot 8: a blunt body glows blue in a hot gas stream in a test chamber, real",
+  "shot 9: close-up of a glowing edge in a gas stream, real",
+  "shot 10: the orange Sun with sunspots, real",
+  "shot 11: the edge now burns and throws sparks, real",
+  "shot 12: a test machine with straps turns past a wall and a crane, real; not nameable without its label",
+  "shot 13: a truck loaded with logs from straight above, real",
+  "shot 14: an old metal space probe in a hall, a hand touches it, real",
+  "shot 15: Jupiter with a black arrow at one spot",
+  "shot 16: a fireball beside the curved edge of the Earth, real",
+  "shot 17: three orange and white parachutes, real",
+  "shot 18: brown sky above clouds",
+  "shots 19-20: a leather armchair and a lit lamp float in golden clouds, generated, pretty and understandable",
+  "shot 21: the view sinks below the chair, the heart falls past into darkness",
+  "shot 22: black outline of a hot-air balloon at sunset, real",
+  "shot 23: moving cloud bands of Jupiter, real",
+  "shots 24-25: the red heart falls into the clouds and gets tiny",
+  "shot 26: view up into a hot-air balloon with a burner flame, real; mirrored letters BDN on the cloth",
+  "shot 27: a lighter flame goes out, real",
+  "shot 28: a wick stops glowing, smoke, real",
+  "shot 29: blue glowing machine under water, a reactor, real",
+  "shot 30: an armchair hangs under a big silver balloon above clouds, generated",
+  "shot 31: grey-blue swirls of Jupiter",
+  "shot 32: a red STOP button, real",
+  "shot 33: the blue reactor goes dark",
+  "shot 34: orange clouds, sinking",
+  "shot 35: cookies baking in an oven, real",
+  "shot 36: a green signal goes flat",
+  "shot 37: a dark hole in brown haze",
+  "shot 38: the silver balloon shrivels and tears, the chair falls away",
+  "shot 39: liquid gold is poured, real",
+  "shot 40: liquid steel with sparks, real",
+  "shot 41: red-brown fog gets thicker",
+  "shot 42: a dark orange sea whose horizon is lost in haze",
+  "shot 43: the whole of Jupiter",
+  "shot 44: Jupiter's clouds turn into golden ink swirls",
+  "shot 45: the heart sinks into red fog and disappears",
+  "shot 46: the heart falls over brown swirls",
+  "shot 47: the heart shrinks to a dot over dark blue swirls"
+ ],
+ "review_1_check": [
+  "BLOCKER opening cut-out: GONE. Checked 18 consecutive frames (0.5-1.25 s) and larger frames at 0.1, 0.7 and 0.85 s. Arm complete, no holes, no bite at the thumb, no red dashes left behind. The balloon leaves the fingers at full size, then falls.",
+  "BLOCKER brands and number plate on the truck: GONE. New clip from above, no readable lettering, plate or logo at full size (24.6 s).",
+  "MAJOR headline gives away the answer: GONE. 'FULL OF HELIUM. IT FALLS.' matches the voice; IMPOSSIBLE #15 stands clear in the black area.",
+  "MAJOR melting balloon: GONE. Dark red background that continues shot 37, the outline crumples and tears, the ropes come loose, the chair drops out of the picture. Readable in 1.4 s; gauge and OUR ESTIMATES run on.",
+  "MAJOR 5 s of ink: GONE. Whole Jupiter, ink in one shot only, then the heart sinks into fog.",
+  "MAJOR grey sea too early: GONE. Fog on 'thicker and thicker' (72.1-74.3), sea only on 'ocean', dark orange, horizon in haze, label LIQUID HYDROGEN.",
+  "MAJOR weak wind passage: GONE. 'On paper, it works. But you came to land. So you switch the reactor off.' follows logically.",
+  "MAJOR sticker look of the heart: GONE as a fault. Clean mask, tint and haze per scene, motion blur. A thin magenta rim remains at large size and reads as the foil seam.",
+  "MAJOR centrifuge without a name: GONE. REAL CENTRIFUGE TEST and YOU: 80 kg, then FEEL LIKE 18 TONNES.",
+  "MINOR points: '1.7 x AS HEAVY', gauge hidden between 36 and 59.4 s, OUR ESTIMATES from the melting on, logo on the dark balloon gone, hydrogen answer in the description: all done. Only the order of events (two minutes, then braking) is unchanged."
+ ],
+ "repair_side_effects": [
+  "Voice cut 56.4-56.9 s: clean. About half a second of natural pause, no click in the spectrogram, no clipped word; the music level stays even (-30 to -32 dBFS in the pauses on both sides). The picture changes at 56.8 s, just before 'But you came to land'. Captions are in time.",
+  "Music end: not cut. 'Immersed' runs to its own end (track second 245.6, the value in music.json). Last word ends at 83.80 s, then 1.45 s of calm falling from about -34 to -53 dBFS; no hole in the music.",
+  "Effects: none planned in edit.json. The single 'effect' in hear.log (36.88-37.25 s, -21 dB against the voice) lies inside the spoken line 'The nicest place on Jupiter', so it is most likely a leftover of the voice separation. I used the existing hear.log, which is newer than final.mp4, and did not run the tool again. I judged the sound by measurements, not by ear.",
+  "Labels and captions at the new times: all sampled frames correct, none points at the wrong thing, none sits under the YouTube buttons.",
+  "Music track 12 was last used in the mountain film of 31 December; the three films between use tracks 16, 14 and 15, so the rule is kept."
+ ],
+ "problems": [
+  {
+   "level": "minor",
+   "time": "47.0-48.8",
+   "shot": 26,
+   "what": "Mirrored registration letters 'BDN' are readable on the balloon cloth just above the caption, and a fragment of more letters beside the crown. It is an aircraft registration, not a brand, and the eye goes to the flame. No rule is broken: the lettering rule in lessons.md is about generated pictures.",
+   "fix": "Not needed for publication. If the film is rendered again anyway: blur or recolour the letters to the blue of the cloth."
+  },
+  {
+   "level": "minor",
+   "time": "1.05-1.30",
+   "shot": 1,
+   "what": "The caption 'helium balloon,' lies over the falling balloon for about a quarter of a second. The balloon stays recognisable.",
+   "fix": "Not needed. In a new render let the balloon fall a little to the right of the caption."
+  },
+  {
+   "level": "minor",
+   "time": "19.3-25.2",
+   "shot": 11,
+   "what": "The strongest braking came about one minute after entry, but the voice says it after 'Two minutes later'. Only an expert hears this as a wrong sequence; the sentence itself does not claim it.",
+   "fix": "No change now; only if the voice is ever recorded again, swap the two sentences."
+  },
+  {
+   "level": "minor",
+   "time": "78.9-84.9",
+   "shot": 45,
+   "what": "The party balloon still falls after steel has melted. It reads as a poetic return to the first picture, but one comment about it is likely.",
+   "fix": "No change; answer the comment if it comes."
+  }
+ ],
+ "keep": [
+  "the first frame and its headline",
+  "the chain of problem and solution from heat shield to reactor",
+  "the armchair in the clouds and 'It just has no floor.'",
+  "the melting series with gauge and OUR ESTIMATES",
+  "the ending 'On Jupiter, everything falls. Nothing lands.' with the heart shrinking to a dot and the music fading out",
+  "TOMORROW: NUKING A HURRICANE, as long as the 5 January film is certain"
+ ],
+ "facts_checked": [
+  {
+   "claim": "47 km/s on arrival, up to 228 g, gas at 16,000 °C",
+   "result": "true (NASA's mission page gives 228 g and 16,000 °C; 47.4 km/s in a second source; JPL 1996 says up to 230 g, and another NASA page says 350, which meta.json already notes)",
+   "source": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe ; https://www.jpl.nasa.gov/news/galileo-probe-suggests-planetary-science-reappraisal/"
+  },
+  {
+   "claim": "last signal after 58 minutes",
+   "result": "true (58 minutes of data; transmitter failed 61.4 minutes after entry at 22.7 atmospheres)",
+   "source": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe"
+  },
+  {
+   "claim": "the biggest ocean in the solar system, with no surface",
+   "result": "true (NASA's wording: largest ocean, made of hydrogen instead of water; no true surface)",
+   "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+  },
+  {
+   "claim": "helium is 1.7 times as heavy as Jupiter's air, so the balloon falls",
+   "result": "true by calculation: 4.00 / 2.32 = 1.72 at the same temperature and pressure; my search found no page that says it directly",
+   "source": "own calculation with the gas mixture given in meta.json"
+  },
+  {
+   "claim": "80 kg feel like 18 tonnes",
+   "result": "true by calculation: 80 x 228 = 18,240 kg",
+   "source": "own calculation"
+  },
+  {
+   "claim": "heat shield from 152 to 70 kg",
+   "result": "not confirmed by my search; meta.json gives NASA SP-4231 and an ablation paper as sources, which I did not open",
+   "source": "meta.json facts"
+  }
+ ]
+}

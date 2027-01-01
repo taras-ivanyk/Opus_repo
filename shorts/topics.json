@@ -146,13 +146,14 @@
   {
    "id": "16",
    "title": "What If You Tried to Land on Jupiter?",
-   "status": "todo",
+   "status": "scheduled",
    "folder": "16-jupiter",
-   "note": "facts, script and shot list are ready in the folder; producer: keep the corrected sentences (office on the ground floor; by NASA's numbers) | order for a second session, see parallel.md, slot 4 January",
    "number": 15,
    "format": "chain",
    "date": "2027-01-04 09:20",
-   "stage": "script in the chain form written on 1 January (script.txt, meta.json, shots.json, state.md); next: voice am_michael 1.08, pictures, edit, one review"
+   "video_id": "k_NZ6uwr_7g",
+   "published_with": "vidIQ",
+   "length": 85.3
   },
   {
    "id": "17",
