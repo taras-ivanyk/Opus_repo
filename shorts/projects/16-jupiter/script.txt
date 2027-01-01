@@ -17,9 +17,7 @@ That's why yours fell.|.35
 So you fill it with hot sky.|.2
 But there's no oxygen here. You can't even light a candle.|.35
 A nuclear reactor, then. A small one.|.35
-On paper, it works.|.2
-The wind blows at more than five hundred kilometres an hour, and your hair doesn't move.|.2
-You're flying along with it.|.35
+On paper, it works.|.5
 But you came to land. So you switch the reactor off.|.4
 A hundred and fifty kilometres down, it's as hot as an oven.|.2
 This is where NASA's probe went silent.|.35

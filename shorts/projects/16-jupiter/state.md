@@ -20,3 +20,8 @@ Finished: `script.txt`, `meta.json` (title, description, facts, objections, link
 # Film finished, 1 January 2027
 `final.mp4` 91.8 s. Order: `scenes.py NAME` (own scenes), `mk.py` (writes edit.json; it splits seg.json, so copy seg_raw.json over seg.json first), `compose.py`, `shrink.sh` (file below 95 MB). gen/jobs.json = the two generated pictures.
 The heart balloon replaces the plain red one (the best real clip with a hand). Instead of a slipper the heart falls past the chair; instead of a glass balance it sinks through the clouds.
+
+# After review 1 (1 January 2027): 85.25 s, this replaces what stands above
+Order of rebuilding: `voice_cut.py` (voice_raw.wav -> voice.wav, the two wind sentences out), `cut16.py` (clean cut-outs of hand, heart, silver balloon, chair; BiRefNet, 7 GB, masks kept in .matte), `scenes.py NAME,NAME`, `mk.py` (reads seg_raw.json, writes seg.json and edit.json; its seconds are those of voice_raw.wav and are moved by itself), `compose.py`, `shrink.sh`.
+New scenes: opener, melt, deeper, fog, sea, whole, splash. New clip: loaded log truck from above (Pexels 2711305, turned by 90 degrees). Shadows of drift2 darkened (logo gone).
+Open: TOMORROW: NUKING A HURRICANE only if film 23 really comes the next day, otherwise NEXT:. The registration letters inside the hot-air balloon (47 to 49 s) are faintly readable, mirrored.

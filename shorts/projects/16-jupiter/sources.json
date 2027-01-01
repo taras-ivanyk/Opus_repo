@@ -4,11 +4,6 @@
   "url": "https://www.pexels.com/video/5720950/",
   "cmd": "tools/pexels.py cut 5720950 0 5 src/hand.mp4"
  },
- "src/truck.mp4": {
-  "licence": "Pexels licence",
-  "url": "https://www.pexels.com/video/17899033/",
-  "cmd": "tools/pexels.py cut 17899033 3.4 3.4 src/truck.mp4"
- },
  "src/burner.mp4": {
   "licence": "Pexels licence",
   "url": "https://www.pexels.com/video/6407165/",
@@ -23,11 +18,6 @@
   "licence": "Pexels licence",
   "url": "https://www.pexels.com/video/7034152/",
   "cmd": "tools/pexels.py cut 7034152 0 6 src/candle.mp4"
- },
- "src/drift.mp4": {
-  "licence": "Pexels licence",
-  "url": "https://www.pexels.com/video/8233979/",
-  "cmd": "tools/pexels.py cut 8233979 5 4 src/drift.mp4"
  },
  "src/smoke.mp4": {
   "licence": "Pexels licence",
@@ -94,20 +84,10 @@
   "url": "https://images.nasa.gov/details/GSFC_20130314_Jupiter_m11204_HotSpots",
   "cmd": "tools/nasa.py cut \"GSFC_20130314_Jupiter_m11204_HotSpots\" 10.5 4 src/hot1.mp4"
  },
- "src/hot2.mp4": {
-  "licence": "public domain (NASA)",
-  "url": "https://images.nasa.gov/details/GSFC_20130314_Jupiter_m11204_HotSpots",
-  "cmd": "tools/nasa.py cut \"GSFC_20130314_Jupiter_m11204_HotSpots\" 65 5 src/hot2.mp4"
- },
  "src/sun.mp4": {
   "licence": "public domain (NASA)",
   "url": "https://images.nasa.gov/details/GSFC_20170804_SDO_m12105_SunSpot",
   "cmd": "tools/nasa.py cut \"GSFC_20170804_SDO_m12105_SunSpot\" 3 4 src/sun.mp4"
- },
- "pho/4923123.jpg": {
-  "licence": "Pexels licence",
-  "url": "https://www.pexels.com/photo/4923123/",
-  "cmd": "https://images.pexels.com/photos/4923123/pexels-photo-4923123.jpeg?w=2200"
  },
  "pho/19667586.jpg": {
   "licence": "Pexels licence",
@@ -193,18 +173,13 @@
  },
  "deeper.mp4": {
   "licence": "own composition of the files named",
-  "from": "smoke2.mp4, coloured",
+  "from": "above.mp4, coloured",
   "cmd": "python scenes.py deeper"
  },
  "abyss.mp4": {
   "licence": "own composition of the files named",
   "from": "smoke.mp4, coloured",
   "cmd": "python scenes.py abyss"
- },
- "wind.mp4": {
-  "licence": "own composition of the files named",
-  "from": "hot2.mp4, coloured: real cloud motion seen by Cassini",
-  "cmd": "python scenes.py wind"
  },
  "reactor.mp4": {
   "licence": "own composition of the files named",
@@ -223,7 +198,7 @@
  },
  "melt.mp4": {
   "licence": "own composition of the files named",
-  "from": "chair2.png (generated), holes drawn",
+  "from": "chair2.png (generated), 36540558.jpg (real foil), smoke.mp4",
   "cmd": "python scenes.py melt"
  },
  "nosurf.mp4": {
@@ -245,11 +220,6 @@
   "licence": "Pexels licence",
   "url": "https://www.pexels.com/video/6277472/",
   "cmd": "tools/pexels.py cut 6277472 2 4 src/drift2.mp4"
- },
- "src/smoke2.mp4": {
-  "licence": "Pexels licence",
-  "url": "https://www.pexels.com/video/3996046/",
-  "cmd": "tools/pexels.py cut 3996046 20 6 src/smoke2.mp4"
  },
  "src/fire.mp4": {
   "licence": "public domain (NASA)",
@@ -300,5 +270,40 @@
   "licence": "public domain (NASA): descent module and heat shield of the Galileo probe",
   "url": "https://images.nasa.gov/details/ARC-1984-AC84-0228-3",
   "cmd": "crop without the people of nasa/ARC-1984-AC84-0228-3_orig.jpg"
+ },
+ "src/drift2d.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/6277472/",
+  "cmd": "drift2.mp4, shadows darkened (ffmpeg curves)"
+ },
+ "src/truck_up.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/2711305/",
+  "cmd": "tools/pexels.py cut 2711305 18.2 3.0 src/truck2.mp4; cropped and turned by 90 degrees"
+ },
+ "pho/36540558.jpg": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/36540558/",
+  "cmd": "https://images.pexels.com/photos/36540558/pexels-photo-36540558.jpeg?w=1600"
+ },
+ "fog.mp4": {
+  "licence": "own composition of the files named",
+  "from": "above.mp4, coloured, fog drawn",
+  "cmd": "python scenes.py fog"
+ },
+ "sea.mp4": {
+  "licence": "own composition of the files named",
+  "from": "12294063.jpg, coloured, fog drawn",
+  "cmd": "python scenes.py sea"
+ },
+ "whole.mp4": {
+  "licence": "own composition of the files named",
+  "from": "PIA07782 on a sphere",
+  "cmd": "python scenes.py whole"
+ },
+ "splash.mp4": {
+  "licence": "own composition of the files named",
+  "from": "above.mp4, hand.mp4",
+  "cmd": "python scenes.py splash"
  }
 }
