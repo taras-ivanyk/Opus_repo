@@ -1,0 +1,199 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 8,
+  "clarity": 7,
+  "beauty": 7,
+  "realism": 5,
+  "pacing": 7,
+  "payoff": 8,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1 (0.0-2.4): skydiver in a red suit drops into a giant round black hole. Looks like a good composite, stops the thumb.",
+  "shot 2 (2.4-4.1): somebody in jeans and tan boots walks on frosty ground. Real. A different person from shot 1.",
+  "shot 3: the Earth cut in half, glowing core, thin black line from top to bottom. Drawn, clear.",
+  "shot 4: lava glowing under black rock. Real.",
+  "shot 5: cut through yellow-orange rock, a black gap pinches shut. Drawn, clear.",
+  "shot 6: blue-grey pipe between orange rock, the rock turns grey. Drawn, clear with the voice.",
+  "shot 7: the red jumper in a stone tube.",
+  "shots 8-9: cut Earth, a white spark falls through and comes out at the bottom. Drawn, very clear.",
+  "shot 10: mist around a mountain with pines. Real. No idea why it is here.",
+  "shot 11: white vapour pours over the edge into the big hole. Clear.",
+  "shots 12-13: blue column with many white horizontal rings in brown rock under a sunset. A spring? A water tank? From 23 s on, the numbers explain it.",
+  "shot 14: a skydiver's own view of his feet above clouds. Real, but a black slab and green smears lie over the harness.",
+  "shot 15: the red jumper in the tube.",
+  "shot 16: skydiver with a small round chute above a town. Real photo.",
+  "shot 17: blue and black parachute in a grey sky. Real.",
+  "shot 18: tandem paraglider floats low over a field, people on the grass. Real.",
+  "shot 19: the red jumper in the tube, haze thickens.",
+  "shot 20: diver under water. Real, good.",
+  "shot 21: the red jumper in blue haze.",
+  "shot 22: legs walking in black and white skate shoes with the well-known side stripe. Real.",
+  "shot 23: hand shakes a water bottle. Real.",
+  "shot 24: standing bottle turns to ice. Clear.",
+  "shot 25: ice crystals. Real.",
+  "shot 26: pressure gauge, needle near 3 bar. Real.",
+  "shot 27: blue column in rock, a white frozen block rises into view. Clear.",
+  "shots 28-29: small red man on a bright white floor in a cave. Close up he is broken: grey shoulder, red starts at a ruler-straight line, head like a glass ball.",
+  "shot 30: hand writes formulas on a board. Real.",
+  "shot 31: black and white photo of a metal press. Real.",
+  "shot 32: blue laser on an optical bench. Real.",
+  "shot 33: thick white vapour. Real.",
+  "shot 34: shovel in snow. Real.",
+  "shot 35: vapour comes down on the red man. Clear.",
+  "shot 36: a dark ball in a dim brown pipe with a lamp. Cannot be named, soft.",
+  "shot 37: cut Earth with a short yellow mark and a long dashed one. Clear.",
+  "shot 38: the red man on white, camera pulls back.",
+  "shot 39: blue sky seen from the bottom of a stone well. Beautiful, clear."
+ ],
+ "problems": [
+  {
+   "level": "blocker",
+   "time": "54.5-55.8, also 53.0-54.5, 65.5-67.4, 71.3-73.4",
+   "shot": 29,
+   "what": "The man on the solid air is visibly broken at the most important moment. The red of the suit begins and ends at ruler-straight horizontal lines: the left shoulder and collar are grey, both legs change from red to grey at the same height. The head looks like a glass ball. Cause: in scenes.py, land() recolours only between the fixed rows 1508 and 1672.",
+   "fix": "In land(), replace the two straight row limits by a hand-drawn mask: red includes the left shoulder up to the neck, trousers end in a slanted soft edge at each boot, helmet evenly white without the dark spots (or take the helmet of man_gen.png). Render onair, onair2, refill and bottom again. If the close-up still looks wrong, drop onair2 and let onair run from 53.0 to 55.8."
+  },
+  {
+   "level": "blocker",
+   "time": "39.8-41.9",
+   "shot": 22,
+   "what": "Brand in the frame: the shoes fill the picture and carry the unmistakable white side stripe of Vans. Broken rule (logo or brand in the frame).",
+   "fix": "Take another walking clip with plain shoes, same length, labels unchanged. Painting the stripe black with the method of nologo.py is the second choice."
+  },
+  {
+   "level": "major",
+   "time": "48.0-49.5",
+   "shot": 26,
+   "what": "The label says 9,000 x NORMAL, and the gauge below it clearly reads about 3 bar on a scale that ends at 10. The picture contradicts the number. The maker's logo is only half smeared and still visible.",
+   "fix": "Remove the gauge. Let src/ice.mp4 run from 46.6 to 49.5 (the 4 s clip is long enough from in 0.3) and keep both labels one after the other. Delete the gauge sentence from the description."
+  },
+  {
+   "level": "major",
+   "time": "67.4-68.8",
+   "shot": 36,
+   "what": "On 'And the centre of the Earth' a stranger sees a dark ball in a brown pipe with a lamp. Nobody can name it. It also shows something falling on after we were told that you have landed. Soft picture, and this NASA shaft is missing from the REAL list in the description.",
+   "fix": "Cut it. Start togo.mp4 at 67.4 and run it to 71.3 (3.9 s; the file has 4.2 s). Check that the label DONE / TO GO still comes after the zoom out."
+  },
+  {
+   "level": "major",
+   "time": "16.9-18.1",
+   "shot": 10,
+   "what": "On 'But if you can fall in' there is a misty mountain. Nobody falls and there is no hole: the clip only stands for the word air, and it breaks the turning point of the story.",
+   "fix": "Cut the clouds. Run airin.mp4 from 16.9 to 19.3 at speed 0.8 (1.92 s becomes 2.4 s). Take 'the clouds' out of the description."
+  },
+  {
+   "level": "major",
+   "time": "19.3-23.0",
+   "shot": 12,
+   "what": "A blue column with white rings and no label for almost four seconds: a spring, a pipe or a water tank. This is the 'what are these lines' mistake, and with shot 13 it is 5.5 s of the same drawing, the most likely place to leave.",
+   "fix": "Put a tag AIR at 19.4-22.9 above or inside the shaft, for example 'AIR, PRESSED BY THE AIR ABOVE', and let the labels 6 km x2 to 24 km x16 begin at about 22.0 instead of 23.0."
+  },
+  {
+   "level": "major",
+   "time": "24.8-26.5",
+   "shot": 14,
+   "what": "Lettering on the harness was hidden with a hard black rectangle and green smears. They cover the lower third of the picture and look like a censored or damaged video.",
+   "fix": "Another free-fall clip without lettering, or start the shaft shot rush.mp4 at 24.75 (render it 3.25 s long)."
+  },
+  {
+   "level": "minor",
+   "time": "2.4-4.1",
+   "shot": 2,
+   "what": "You jump in a red suit and 'land' in jeans and tan boots, walking. Feet on the ground are understood, but it is a different person.",
+   "fix": "Optional: use the repaired onair.mp4 here (wide, without the label CALCULATION), so that the first and last pictures match."
+  },
+  {
+   "level": "minor",
+   "time": "4.2-6.0",
+   "shot": 3,
+   "what": "'HOLE WIDER THAN TO SCALE' is not normal English.",
+   "fix": "Change to 'HOLE NOT TO SCALE'."
+  },
+  {
+   "level": "minor",
+   "time": "12.2-13.0",
+   "shot": 7,
+   "what": "The label AND SO DO YOU and the caption 'So do you.' say the same thing at the same moment.",
+   "fix": "Delete the label."
+  },
+  {
+   "level": "minor",
+   "time": "32.9-34.1",
+   "shot": 18,
+   "what": "Bystanders on the field; one woman sits facing the camera (small).",
+   "fix": "Blur her face, or move the crop to the right."
+  },
+  {
+   "level": "minor",
+   "time": "59.4-60.7",
+   "shot": 32,
+   "what": "Small maker's plates and the words BEAM SPLITTER are readable on the laser bench.",
+   "fix": "Darken the plates, or let shot 31 run longer and shorten this one."
+  }
+ ],
+ "keep": [
+  "The first picture with 12,742 km STRAIGHT DOWN and the first sentence: clear, impossible, moving from the first frame.",
+  "The spark through the Earth with the running minutes (13.0-16.9).",
+  "The running depth and speed, and the red jumper as the thread of the film.",
+  "The bottle that freezes, and 'At room temperature'.",
+  "The honest labels AN ESTIMATE, CALCULATION, SOLID FROM 260 TO 310 km.",
+  "The last two lines with the well and the sky: a real ending that takes back the first sentence. 1.2 s of calm follows.",
+  "The chain: every link follows from the one before.",
+  "The sound: no effects planned (sfx is empty). Speech recognition understood all 227 words; its one 'extra' word at 26.1 s was not there when I transcribed that passage again. Music is 14.4 LU below the voice without holes, and it dies away at the end instead of being cut. -14.4 LUFS, true peak -1.9. hear.py lists 8 quiet sounds, 14 to 19 dB below the voice (25.4, 32.3, 39.9, 45.9, 47.3, 51.5, 58.3, 69.5 s). It names them with very low confidence; breaths or piano notes are my guess, and I cannot listen. No frozen or black frames. The track is not the one of the recent films.",
+  "Length 75.8 s and the title fit format_chain.md. About 22 % of the time is AI-generated, about 29 % drawn. The ai flag is true and the description says what is real, drawn and generated."
+ ],
+ "facts_checked": [
+  {
+   "claim": "38 minutes to the other side without air",
+   "result": "true",
+   "source": "Klotz, arXiv 1308.1342 / Am. J. Phys. 83, 231: 38 min 11 s with PREM (search result text)"
+  },
+  {
+   "claim": "Water turns to ice at room temperature at about 9,000 times normal pressure, at about 150 km",
+   "result": "true",
+   "source": "water.lsbu.ac.uk/water/ice_vi.html: the melting formula gives 0.885 GPa at 20 C; another paper gives 0.96 GPa at room temperature. calc.py and my own integration both give about 149 km"
+  },
+  {
+   "claim": "Laboratories made solid nitrogen at room temperature, about 25,000 times normal",
+   "result": "true",
+   "source": "esrf.fr spotlight327: beta nitrogen at 2.4 GPa at ambient temperature; University of Bayreuth: about 2.5 GPa"
+  },
+  {
+   "claim": "The air is solid at about 300 km",
+   "result": "not confirmed as a measurement, correct as a labelled estimate",
+   "source": "calc.py run again: 2.34 GPa at 262 km, 3.02 GPa at 310 km. My own integration for air: 2.4 GPa at 268 km. The equation of state is extrapolated above 2 GPa; the film and the description say that it is a calculation"
+  },
+  {
+   "claim": "Past 100 km the air is as heavy as water",
+   "result": "true under the stated assumption (walls at 20 C)",
+   "source": "calc.py: 113 km. My own integration: 113.4 km for air, 137 km for pure nitrogen"
+  },
+  {
+   "claim": "Pressure doubles every six kilometres near the top",
+   "result": "true",
+   "source": "calc.py and my own integration: 2 atm at 6.0 km"
+  },
+  {
+   "claim": "200 km/h at first, 18 km/h at 40 km, 3 km/h after 16 hours",
+   "result": "true as a calculation",
+   "source": "calc.py: 199.7 km/h, 17.8 km/h, 3.1 km/h at 113 km after 16.0 h. My own estimate for 40 km: 17.9 km/h"
+  },
+  {
+   "claim": "Days later you land",
+   "result": "true as a calculation",
+   "source": "calc.py: 250 km after 74 to 92 h, 300 km after 102 to 157 h, so three to seven days"
+  },
+  {
+   "claim": "With air you never come out on the other side",
+   "result": "true",
+   "source": "Concannon and Giordano, arXiv 1606.01852: a practical impossibility even with very small drag (search result text)"
+  },
+  {
+   "claim": "The centre is still 6,000 km down",
+   "result": "true",
+   "source": "6,371 - 300 = 6,071 km"
+  }
+ ]
+}
