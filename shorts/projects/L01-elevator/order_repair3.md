@@ -12,6 +12,7 @@ Read `review_2.json` (17 problems with time, reason and tested repairs), then `s
 7. All other minor points as written there.
 8. Thumbnail: thumbs/final2.jpg with the rope about twice as thick and brighter; this one will be used. Under 2 MB, 1280x720.
 
-If the producer has put clips into ai_clips/ named canva_*.mp4, look at them once: a good shot of the climbing cabin may replace a drawing or a still, never a real picture.
+**New generated clips, excellent, use them:** ai_clips/canva_climb_1.mp4 (1344x768, 24 fps, no sound), three shots: 0.0-4.6 s the cabin climbs the rope above the clouds (this is the first picture of the film, with `A SPACE ELEVATOR`; upscale with tools/upscale.py only if it is visibly soft), 4.8-9.9 s the cabin's roof with the rollers on the rope, from close by, 10.0-15.0 s straight down along the rope to the platform in the ocean. They replace our own climb (d_climb.mp4, d_climbfar.mp4) and every other generated still of cabin, cable from outside and platform, so that the film shows ONE cabin. The passenger at 5:30 needs an interior that fits (dark window frames, white metal). If there is canva_2.mp4, it holds more of the same kind (see the note beside it).
+The film then contains realistic generated video: the description says so, the label is set at publication.
 
 Everything in "keep" of the review stays. Generated pictures at most 12 %. No synthetic effects. Finish: stills of all changed places, one full build (background, log, a look every 3 minutes), `tools/long.py work/L01-elevator check` without errors, hear.py on the changed parts only, listen.py on the new sentences, new preview.mp4 (720p, under 50 MB), share.py, text files to projects/L01-elevator, state.md.
