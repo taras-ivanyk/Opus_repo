@@ -59,6 +59,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - A person who pushes or pulls rocks with the whole body: hands and feet stay fixed, back and hips move a few pixels (`projects/03-balloon/push.py`).
 - One strip of texture tiled side by side shows its seams. Draw strands, bricks or scales from a formula, or blend the tiles.
 - Never black out or smear a face: it looks censored or like a picture error. Crop so that the face is outside the frame, enlarge the rest with `tools/upscale.py` (not for photos shown as evidence) and put the label on the part that stays free.
+- A picture that stands for "nothing on it", "empty" or "thicker" is read literally: the thing itself must have this property in the frame, and a change of shape is shown happening from a plain start (a thread that swells), not by an object that only shares the word.
 
 **Hook**
 - First comparison of two published videos (a hint, not proof): the one with 2.2 s per shot, a disaster in the first second and a second one at 12 s kept clearly more viewers than the one with 3 s per shot, two shots of 5 s and a title that repeated the voice. It ends on a hard line without a question and is watched again.

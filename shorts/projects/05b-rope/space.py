@@ -47,17 +47,18 @@ def cable(f,X,w,scroll,light=(-.66,-.16,.73,2.3,.42,.50,1.25),q=2,dark=None):
         R=np.array([a[0] for a in WI])[:,None]*rs;A=np.array([a[1] for a in WI])[:,None];ps=-2*np.pi*s[None]/LW+A+ph;x=cx+R*np.cos(ps);z=cz+R*np.sin(ps)
         rad=np.hypot(x,z)/(d/2);loc=np.array([a[0] for a in WI])[:,None];ao=np.clip((rad-.50)/.40,.06,1)**1.1*np.clip((loc-.35)/.5,.1,1)
         L.append(segs(X*q+x,np.broadcast_to(y,x.shape),z,np.array([a[3] for a in WI])[:,None]*rs,ao,k*31+np.arange(len(WI)),s[None]))
-    L=np.concatenate(L);keep=np.minimum(L[:,2],L[:,6])<d*.12;o=small(draw(L[keep],W*q,H*q,light),q);u=np.clip((xx-X)/(w/2),-1,1);lam=np.clip(.30+.85*np.clip(np.cos(np.arcsin(u)+.55),0,1),0,1.1)[...,None]                       # the whole cable is round: bright on the left, dark on the right
+    L=np.concatenate(L);keep=np.minimum(L[:,2],L[:,6])<d*.3;o=small(draw(L[keep],W*q,H*q,light),q);u=np.clip((xx-X)/(w/2),-1,1);lam=np.clip(.30+.85*np.clip(np.cos(np.arcsin(u)+.55),0,1),0,1.1)[...,None]                       # the whole cable is round: bright on the left, dark on the right
     f[:]=f*(1-o[...,3:])+o[...,:3]*255*lam*(1 if dark is None else dark)
 def ring(f,X,Y,a,til,col,w,al=1.):
     l=np.zeros((H,W),'f4');cv2.ellipse(l,(int(X*16),int(Y*16)),(int(a*16),int(a*til*16)),0,0,360,1.,w,cv2.LINE_AA,4);f+=(l*al)[...,None]*np.array(col,'f4')+cv2.GaussianBlur(l,(0,0),6)[...,None]*np.array(col,'f4')*.55*al
 # ------------------------------------------------------------------ scenes
 def s_down(t):
-    px=.0330;X=640.;top=1412.;D=12742*px;y0=top-35786*px;f=stars(t,.9);earth(f,X,top+D/2,D,90);u=ez((t-.12)/1.55);y=y0+36+(top-y0-34)*u;line(f,X,y0+30,X,y,5);spot(f,X,y,7,(255,235,200));satellite(f,X,y0,.92)
+    px=.0330;X=640.;top=1412.;D=12742*px;y0=top-35786*px;f=stars(t,.9);earth(f,X,top+D/2,D,90);u=.5*min(1,max(0,(t-.06)/2.45))+.5*ez((t-.06)/2.45);y=y0+36+(top-y0-34)*u;line(f,X,y0+30,X,y,5);spot(f,X,y,7,(255,235,200));satellite(f,X,y0,.92)
     a=ez((t-.05)/.25);x=X-205
     for v in(y0+8,top-2):cv2.line(f,(int(x-22),int(v)),(int(x+22),int(v)),tuple(float(c)*a for c in YEL[::-1]),4,cv2.LINE_AA)
-    cv2.line(f,(int(x),int(y0+8)),(int(x),int(top-2)),tuple(float(c)*a for c in YEL[::-1]),3,cv2.LINE_AA);txt(f,'36,000 km',x-178,770,104,YEL,a,330);txt(f,'TRUE SCALE',x-178,858,58,WHI,a,330,600);return f
-SNAP=1.86
+    cv2.line(f,(int(x),int(y0+8)),(int(x),int(top-2)),tuple(float(c)*a for c in YEL[::-1]),3,cv2.LINE_AA);b=ez((t-.60)/.2);txt(f,'36,000 km',x-178,770,104,YEL,b,330);txt(f,'TRUE SCALE',x-178,858,58,WHI,b,330,600);return f
+SNAP=2.527                                                                   # 12.11 s in the film, the shot begins at 9.583
+PK=772.
 def s_wire(t):
     px=15.4;G=1240.;top=G-65*px;f=stars(t*.5,.9);h=(G-yy)/px
     f+=(np.exp(-np.clip(h,0,None)/6.5)*(h>-1))[...,None]*np.array([214,158,96],'f4')+(np.exp(-np.clip(h,0,None)/17.)*(h>-1))[...,None]*np.array([104,44,10],'f4')
@@ -67,10 +68,10 @@ def s_wire(t):
     for base,hg,sd,c0 in((0,4.6,11,(128,104,80)),(0,0,2,(92,78,66))):
         z=ridge(sd,hg)+1.2
         if not hg:
-            pk=850;z=ridge(4,2.6)+2.2;q=np.clip(1-np.abs(x-pk)/np.where(x<pk,205,235),0,1);z=np.maximum(z,0)+q**1.25*6.2+ridge(21,.9,9)*q**.5;z*=8.849/z.max()
+            pk=PK;z=ridge(4,2.6)+2.2;q=np.clip(1-np.abs(x-pk)/np.where(x<pk,205,235),0,1);z=np.maximum(z,0)+q**1.25*6.2+ridge(21,.9,9)*q**.5;z*=8.849/z.max()
         P=np.concatenate([np.stack([x,G-z*px],1),[[W,H+9],[0,H+9]]]);m=np.zeros((H,W),'f4');cv2.fillPoly(m,[np.int32(P*16)],1.,cv2.LINE_AA,4);c=np.ones((H,W,1),'f4')*np.array(c0,'f4');zz=np.interp(xx[0],x,z)
         if not hg:
-            sl=np.gradient(np.convolve(np.pad(zz,12,mode='edge'),np.hanning(25)/np.hanning(25).sum(),'same')[12:-12])*px;q2=np.sin((xx-850)*.10*np.sign(850-xx)+(yy-G)*.16+1.7*np.sin(yy*.045+xx*.02));lit=np.clip(.62+sl*.5,.35,1.15)[None,:,None];lit=lit+(.62-lit)*np.clip((3.2-h)/2.6,0,1)[...,None];tex=cv2.GaussianBlur(np.random.default_rng(3).random((H,W)).astype('f4'),(0,0),1.6);tex=(tex-tex.mean())/tex.std();snow=np.clip((h-5.1+.16*cv2.GaussianBlur(tex,(0,0),1.2)*3+.45*q2)/.5,0,1)[...,None]
+            sl=np.gradient(np.convolve(np.pad(zz,12,mode='edge'),np.hanning(25)/np.hanning(25).sum(),'same')[12:-12])*px;q2=np.sin((xx-PK)*.10*np.sign(PK-xx)+(yy-G)*.16+1.7*np.sin(yy*.045+xx*.02));lit=np.clip(.62+sl*.5,.35,1.15)[None,:,None];lit=lit+(.62-lit)*np.clip((3.2-h)/2.6,0,1)[...,None];tex=cv2.GaussianBlur(np.random.default_rng(3).random((H,W)).astype('f4'),(0,0),1.6);tex=(tex-tex.mean())/tex.std();snow=np.clip((h-5.1+.16*cv2.GaussianBlur(tex,(0,0),1.2)*3+.45*q2)/.5,0,1)[...,None]
             dep=np.clip((zz[None]-h)/7,0,1)[...,None];c=c*lit*(1+.07*tex[...,None]+.10*q2[...,None]*np.clip((h-3.)/3,0,1)[...,None]);c=c*(1-snow)+snow*np.array([252,246,238],'f4')*np.clip(.62+sl*.55,.46,1.08)[None,:,None];c=c*(1-.25*dep);hz=np.exp(-np.clip(h,0,None)/1.6)[...,None]*.45;c=c*(1-hz)+hz*np.array([196,150,104],'f4')
         g=np.clip((yy-G)/260,0,1)[...,None];c=c*(1-g)+g*np.array([34,26,20],'f4');f=f*(1-m[...,None])+c*m[...,None]
     for i,(yb,hg,sd) in enumerate(((1330,70,31),(1420,90,33),(1530,110,35),(1660,130,38))):                    # dark hills in front, one layer behind the other
@@ -82,7 +83,7 @@ def s_wire(t):
         q=np.linspace(y0,y1,140);wob=(26*min(1,fall*7)*np.sin((q-y0)/58+fall*16)*np.clip(1-(q-y0)/620,0,1)) if fall else 0*q;l=np.zeros((H,W),'f4');cv2.polylines(l,[np.int32(np.stack([X+wob,q],1)*16)],False,1.,6,cv2.LINE_AA,4);f=f*(1-l[...,None])+l[...,None]*np.array((240,240,240),'f4');f+=cv2.GaussianBlur(l,(0,0),8)[...,None]*np.array([150,120,80],'f4')*1.2
     if fall and fall<.4:spot(f,X,top+16,30*(1-fall*1.9)+3,(130,190,255))
     col=RED if fall else YEL;k=1+.16*max(0,1-fall/.18) if fall else 1;yt=min(G-190,max(top+110,top+km*px-30));C0.paste(f,C0.text_layer(((f'{int(round(km))} km',col),),190 if fall else 150,800,480),290,yt,k)
-    txt(f,'MOUNT EVEREST',850,G-8.85*px-62,58,WHI,ez((t-.1)/.25),420);txt(f,'STEEL WIRE',745,top+128,58,WHI,ez((t-.1)/.25)*(1-ez(fall/.1)),330);return f
+    [txt(f,w,PK+6,G-8.85*px-q,58,WHI,ez((t-.1)/.25),420) for w,q in(('MOUNT',112),('EVEREST',58))];txt(f,'STEEL WIRE',745,top+128,58,WHI,ez((t-.1)/.25)*(1-ez(fall/.1)),330);return f
 NEP=2*30.07*1.495979e11
 def s_grow(t):
     h=4520+1160*(lambda v:v**.92)(ez((t-.02)/(LEN-.72)) if t<LEN-.72 else 1);r=calc.widen(h*1e3)*.002/1.2742e7;D=620.;w=D*r;f=stars(t*.5,1.);X,Y=540.,905.;cable(f,X,w,t*300+w*.9);sh=np.exp(-np.clip(np.hypot(xx-X-26,yy-Y-34)-D/2,0,None)/46)[...,None];f*=1-.62*sh;earth(f,X,Y,D,0,.9,1.16)
@@ -94,9 +95,9 @@ def _gw():
         if calc.widen(h*1e3)*.002>1.2742e7:return t+.06
     return 9
 AUS=(('#',.387,(170,170,175),2.4),('#',.723,(150,205,235),3.0),('#',1.,(235,170,110),3.1),('#',1.524,(90,120,225),2.7),('#',5.203,(150,190,225),6.4),('#',9.537,(150,205,232),5.6),('#',19.19,(226,214,160),4.4),('#',30.07,(232,140,80),4.4))
-def s_solar(t):
-    u=ez((t-.38)/1.30);h=18800+(35786-18800)*u;r=calc.widen(h*1e3)*.002/NEP;w=660+300*ez((t-.34)/1.2);N=w/r;X,Y=540.,905.;f=stars(t*.5,1.);sun=np.hypot(xx-X,yy-Y);dark=(.74+.70*np.exp(-(sun/max(90,N*.55))**1.3))[...,None]*np.array([.94,.97,1.0],'f4')
-    cable(f,X,w,t*420+u*1500,dark=dark);g=1-(.45*ez((N-300)/500)+.55*(1-ez((N-110)/260)))*np.exp(-np.clip(np.hypot(xx-X,(yy-Y)/.55)-N/2,0,None)/(28+.03*N));f*=g[...,None];k=N/2/30.07;til=.40
+def s_solar(t):                                                                  # the cable passes the orbit of Neptune at t = 1.78, on the word "solar"
+    u=min(1,.045*min(1,t/1.78)+.955*min(1,t/2.65)**9);h=18800+(35786-18800)*u;r=calc.widen(h*1e3)*.002/NEP;w=660+300*ez((t-1.45)/1.1);N=w/r;X,Y=540.,905.;f=stars(t*.5,1.);sun=np.hypot(xx-X,yy-Y);dark=(.74+.70*np.exp(-(sun/max(90,N*.55))**1.3))[...,None]*np.array([.94,.97,1.0],'f4')
+    cable(f,X,w,t*420+u*700,dark=dark);g=1-(.45*ez((N-300)/500)+.55*(1-ez((N-110)/260)))*np.exp(-np.clip(np.hypot(xx-X,(yy-Y)/.55)-N/2,0,None)/(28+.03*N));f*=g[...,None];k=N/2/30.07;til=.40
     for i,(_,a,c,s) in enumerate(AUS):
         if a*k>3.2:ring(f,X,Y,a*k,til,(235,205,170) if i<7 else (255,190,120),3 if i==7 or N>500 else 2,.62 if i<7 else 1.)
     for i,(_,a,c,s) in enumerate(AUS):

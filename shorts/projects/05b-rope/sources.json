@@ -19,19 +19,19 @@
  },
  "dive.mp4": {
   "licence": "public domain (NOAA)",
-  "from": "GOES-16 full disc, 2 September 2019, 17:00 UTC, the camera goes down to the point below the satellite",
+  "from": "GOES-16 full disc, 2 September 2019, 17:00 UTC, the camera goes down along the white cable (own drawing) to the point below the satellite",
   "url": "https://registry.opendata.aws/noaa-goes",
   "cmd": "goesfilm.py dive 2.667"
  },
  "down.mp4": {
   "licence": "own",
   "from": "own drawing true to scale (Earth and distance) on the real GOES-16 picture (NOAA, public domain)",
-  "cmd": "space.py down 2.208"
+  "cmd": "space.py down 2.833"
  },
  "wire.mp4": {
   "licence": "own",
   "from": "own drawing, true heights: 65 km of steel wire and Mount Everest",
-  "cmd": "space.py wire 2.625"
+  "cmd": "space.py wire 3.292"
  },
  "grow.mp4": {
   "licence": "own",
@@ -55,23 +55,23 @@
   "url": "https://www.pexels.com/photo/35551118/",
   "cmd": "curl -o src/p35551118.jpg https://images.pexels.com/photos/35551118/pexels-photo-35551118.jpeg, height 2880 pixels -> src/coil.jpg, tools/depth.py"
  },
- "src/hook.mp4": {
+ "free.mp4": {
   "licence": "Pexels",
-  "from": "pexels 6160043: empty crane hook on its cable, 3.5-7.5 s",
+  "from": "pexels 6160043: only the sky of this clip, 3.7-5.2 s, the crane hook is outside the frame; the bare steel cable in front of it is an own drawing, wire by wire",
   "url": "https://www.pexels.com/video/6160043/",
-  "cmd": "tools/pexels.py cut 6160043 3.5 4 src/hook.mp4"
+  "cmd": "tools/pexels.py cut 6160043 3.5 4 src/hook.mp4; python taper.py free 1.5"
  },
  "src/coils.jpg": {
   "licence": "Pexels",
-  "from": "pexels 36397791: coils of steel wire in a storage yard, a worker between them",
+  "from": "pexels 36397791: coils of steel wire in a storage yard, left part of the photo",
   "url": "https://www.pexels.com/photo/36397791/",
   "cmd": "curl -o src/p36397791.jpg https://images.pexels.com/photos/36397791/pexels-photo-36397791.jpeg, height 2600 pixels -> src/coils.jpg, tools/depth.py"
  },
- "src/bridge.mp4": {
-  "licence": "Pexels",
-  "from": "pexels 5828495: main cables and tower of the Brooklyn Bridge, 0.5-4.5 s",
-  "url": "https://www.pexels.com/video/5828495/",
-  "cmd": "tools/pexels.py cut 5828495 0.5 4 src/bridge.mp4"
+ "taper.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition, 304-308 s, turned by 180 degrees; the steel cable that gets thicker upwards is an own drawing, not to scale",
+  "url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+  "cmd": "tools/nasa.py cut jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition 304 4 src/e67b.mp4; python taper.py taper 1.667"
  },
  "src/lead.jpg": {
   "licence": "Pexels",
@@ -97,12 +97,6 @@
   "from": "Wikimedia Commons, CSIRO ScienceImage 1074: carbon nanotubes being spun to form a yarn, electron microscope, 2005; three black scan lines removed",
   "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1074_Carbon_nanotubes_being_spun_to_form_a_yarn.jpg",
   "cmd": "copy of work/L01-elevator/cnt.jpg; tools/depth.py"
- },
- "src/tailor.mp4": {
-  "licence": "Pexels",
-  "from": "pexels 6767020: a tailor lays his tape along a whole arm, 4.2-8.2 s; the frame begins below the faces",
-  "url": "https://www.pexels.com/video/6767020/",
-  "cmd": "tools/pexels.py cut 6767020 4.2 4 src/tailor.mp4"
  },
  "man.mp4": {
   "licence": "Pexels",
