@@ -13,7 +13,7 @@
  },
  "bomb.mp4": {
   "licence": "own composition of the files named",
-  "from": "iss040e045634 (eye of Typhoon Neoguri, 2014, from the space station), bomb and flash drawn",
+  "from": "iss040e045634 (eye of Typhoon Neoguri, 2014, from the space station), flash drawn",
   "cmd": "python scenes.py bomb"
  },
  "scale.mp4": {
@@ -26,11 +26,6 @@
   "from": "sts043-073-099 (Hurricane Fefa, 1991), flashes drawn",
   "cmd": "python scenes.py many"
  },
- "cut.mp4": {
-  "licence": "own composition of the files named",
-  "from": "iss040e045634 as cloud texture, rest drawn",
-  "cmd": "python scenes.py cut"
- },
  "fallout.mp4": {
   "licence": "own composition of the files named",
   "from": "GSFC_20171208_Archive_e001043 (Arthur, 2014), fallout drawn",
@@ -40,11 +35,6 @@
   "licence": "own composition of the files named",
   "from": "GSFC_20171208_Archive_e001043, colours of the sea drawn",
   "cmd": "python scenes.py cool"
- },
- "cover.mp4": {
-  "licence": "own composition of the files named",
-  "from": "Pexels 1570919 and Adobe Stock 363510101",
-  "cmd": "python scenes.py cover"
  },
  "src/maysak.jpg": {
   "licence": "public domain (NASA)",
@@ -80,12 +70,6 @@
   "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001972",
   "cmd": "nasa.py get; brighter"
  },
- "nasa/GSFC_20171208_Archive_e001043_orig.jpg": {
-  "licence": "public domain (NASA)",
-  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001043",
-  "cmd": "nasa.py get",
-  "note": "Arthur, 2014"
- },
  "src/florida.jpg": {
   "licence": "public domain (NASA)",
   "url": "https://images.nasa.gov/details/iss025e010716",
@@ -103,29 +87,11 @@
   "cmd": "asset_license_and_download_stock; tools/cut.py",
   "note": "satellite picture, its rotation probably animated by the author"
  },
- "src/film.mp4": {
-  "licence": "Adobe Stock (free collection)",
-  "url": "https://stock.adobe.com/363510101",
-  "cmd": "asset_license_and_download_stock; tools/cut.py",
-  "note": "soap film"
- },
  "src/palm.mp4": {
   "licence": "Adobe Stock (free collection)",
   "url": "https://stock.adobe.com/230027044",
   "cmd": "asset_license_and_download_stock; tools/cut.py",
   "note": "tropical storm"
- },
- "src/gauge.mp4": {
-  "licence": "Adobe Stock (free collection)",
-  "url": "https://stock.adobe.com/682801897",
-  "cmd": "asset_license_and_download_stock; tools/cut.py",
-  "note": "pressure gauge of a compressor, not a barometer"
- },
- "src/plane.mp4": {
-  "licence": "Adobe Stock (free collection)",
-  "url": "https://stock.adobe.com/1335174794",
-  "cmd": "asset_license_and_download_stock; tools/cut.py",
-  "note": "modern transport aircraft"
  },
  "src/wave.mp4": {
   "licence": "Adobe Stock (free collection)",
@@ -143,16 +109,6 @@
   "url": "https://www.pexels.com/video/1879456/",
   "cmd": "pexels.py cut"
  },
- "src/empty.mp4": {
-  "licence": "Pexels",
-  "url": "https://www.pexels.com/video/1570919/",
-  "cmd": "pexels.py cut"
- },
- "src/road.mp4": {
-  "licence": "Pexels",
-  "url": "https://www.pexels.com/video/18087915/",
-  "cmd": "pexels.py cut"
- },
  "src/lab.mp4": {
   "licence": "Pexels",
   "url": "https://www.pexels.com/video/8486033/",
@@ -161,16 +117,6 @@
  "src/sunsea.mp4": {
   "licence": "Pexels",
   "url": "https://www.pexels.com/video/5542386/",
-  "cmd": "pexels.py cut"
- },
- "src/pipe.mp4": {
-  "licence": "Pexels",
-  "url": "https://www.pexels.com/video/5535467/",
-  "cmd": "pexels.py cut"
- },
- "src/calm.mp4": {
-  "licence": "Pexels",
-  "url": "https://www.pexels.com/video/9209847/",
   "cmd": "pexels.py cut"
  },
  "src/clouds.mp4": {
@@ -189,18 +135,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Hurricane_Kiko’s_Stunning,_Spinning_Eye_(CIRA_2025-09-06_-_portrait).webm",
   "cmd": "get4.py; ffmpeg",
   "note": "NOAA/CIRA, GOES satellite"
- },
- "wm/inside.mp4": {
-  "licence": "public domain (US government)",
-  "url": "https://commons.wikimedia.org/wiki/File:Flying_into_the_eye_of_Hurricane_Irma.webm",
-  "cmd": "ffmpeg -ss 184 -t 9",
-  "note": "NOAA (Rob Mitchell), 5 September 2017"
- },
- "wm/engine.mp4": {
-  "licence": "public domain (US government)",
-  "url": "https://commons.wikimedia.org/wiki/File:Flying_into_the_eye_of_Hurricane_Irma.webm",
-  "cmd": "ffmpeg -ss 130 -t 8",
-  "note": "NOAA (Nick Underwood)"
  },
  "wm/debbie.jpg": {
   "licence": "public domain (US government)",
@@ -250,10 +184,38 @@
   "cmd": "ffmpeg",
   "note": "US Department of Energy"
  },
- "wm/blast.mp4": {
+ "wm/inside2.mp4": {
   "licence": "public domain (US government)",
-  "url": "https://commons.wikimedia.org/wiki/File:AtomicBlastsOperationsGreenhouseThroughUphotKnothole.webm",
-  "cmd": "ffmpeg",
-  "note": "US Department of Energy"
+  "url": "https://commons.wikimedia.org/wiki/File:Flying_into_the_eye_of_Hurricane_Irma.webm",
+  "cmd": "ffmpeg -ss 186.5 -t 5; more colour in the blue",
+  "note": "NOAA (Rob Mitchell), 5 September 2017"
+ },
+ "inflow.mp4": {
+  "licence": "own composition of the files named",
+  "cmd": "python scenes.py inflow",
+  "from": "GSFC_20171208_Archive_e002118 (Tropical Cyclone Ului, 2010, NASA), turning, darker middle, arrows and words drawn"
+ },
+ "house.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:Damage_and_Destruction_of_nuclear_tests.ogv",
+  "cmd": "get4.py; python scenes.py house",
+  "note": "US Department of Energy, test house in Nevada, 1953; half speed; only 322x240 available"
+ },
+ "sheen.mp4": {
+  "licence": "public domain (NASA/JPL-Caltech)",
+  "url": "https://images.nasa.gov/details/PIA23699",
+  "cmd": "nasa.py get; python scenes.py sheen (movement)",
+  "note": "natural oil seep off Santa Barbara, 2021, photographed from a boat"
+ },
+ "src/paul.jpg": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002095",
+  "cmd": "nasa.py get; 2400 px",
+  "note": "Tropical Cyclone Paul over northern Australia, 29 March 2010"
+ },
+ "src/topsea.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/3858860/",
+  "cmd": "pexels.py cut 30 3; ffmpeg colour: bluer"
  }
 }

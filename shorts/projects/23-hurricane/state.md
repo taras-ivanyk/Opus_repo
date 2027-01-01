@@ -22,3 +22,11 @@ Finished: `script.txt`, `meta.json` (title, description, facts, objections, link
 `final.mp4` 84.8 s. Order: `scenes.py NAME` (own scenes), `mk.py` (edit.json; splits seg_raw.json into seg.json), `compose.py`, `shrink.sh` (file below 95 MB, true peak below -1 dB). gen/jobs.json = the two generated pictures (first and last shot).
 Wikimedia: originals were refused for 10 minutes at a time, ready-made sizes (thumb 1280 px, transcoded 480p/720p webm) came through with patience.
 The clip from inside the eye is Hurricane Irma, 2017 (NOAA): named in sources.json, not on the screen and not in the description.
+
+# Repair after review 1, 1 January 2027
+Order now: `s/voice2.py` (two lines spoken again into `s/voice1.wav`, writes voice.wav and seg_raw.json) → `scenes.py NAME` → `mk.py` (seconds are those of the first recording, `m()` moves them) → `s/final.sh` (compose, shrink, qa, listen, hear).
+`scenes.py inflow` takes about two minutes: run it in the background.
+Internet Archive and noaa.gov are closed here, Commons search answered 429. The house film exists here only in 322x240.
+Not in the film any more: cut, cover, engine, blast, gauge, pipe, plane, road, film, calm, empty. `src/foam.mp4` has no known source: do not use it.
+Repaired film: 85.0 s, 62.9 MB, qa 0 errors, -14.3 LUFS, peak -1.7 dB, listen 0 wrong words, music 13.4 LU below the voice. Sheet of the changed shots: sheets/repair1.jpg.
+`hear.py` beside another render: start it with T=2 OMP_NUM_THREADS=2 OMP_WAIT_POLICY=PASSIVE, otherwise its threads wait for each other for 20 minutes.

@@ -1,0 +1,2 @@
+cd /home/user/Opus_repo/shorts; PY=.cache/venv/bin/python; AI=.cache/ai/bin/python; P=work/23-hurricane
+OMP_NUM_THREADS=2 taskset -c 2,3 nice -n 5 $PY tools/compose.py $P && (cd $P; taskset -c 2,3 sh shrink.sh) && taskset -c 2,3 $PY tools/qa.py $P > $P/qa.log 2>&1; T=2 OMP_NUM_THREADS=2 OMP_WAIT_POLICY=PASSIVE $AI tools/listen.py $P > $P/listen.log 2>&1; T=2 OMP_NUM_THREADS=2 OMP_WAIT_POLICY=PASSIVE $AI tools/hear.py $P > $P/hear.log 2>&1; echo DONE

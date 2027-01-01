@@ -35,13 +35,14 @@ def fefa(t,s,turn=0,X=540,Y=960,w=.30):
 def deep(t,s,X=540,Y=960):                                 # the eye of Typhoon Neoguri from the space station
     im=_p.setdefault('iss040',rd('iss040e045634').astype('f4'));o=storm('iss040',.535*im.shape[1],.40*im.shape[0],s*im.shape[1]/1080,t,.30,0,X,Y)/255
     return (255*o.clip(0,1)**1.35*np.array([1.0,.93,.88],'f4')).clip(0,255)
-def bomb(t,D):                                              # a dark dot falls into the eye, a flash lights the clouds from inside
-    s=.36-.10*ease(t/D);o=deep(t*.8,s);th=1.05
-    if t<th:
-        k=t/th;y=430+(900-430)*k*k;z=62*(1-k)+9;cv2.ellipse(o,(540,int(y)),(int(z*.40+2),int(z+2)),0,0,360,(22,20,18),-1,cv2.LINE_AA)
-    else:
-        u=t-th;k=np.exp(-u*1.1)*min(1,u/.05+.4);o=glow(o,540,900,20+40*ease(u/.5),2.6*k,soft=8);d=np.sqrt((xx-540)**2+(yy-900)**2);m=np.clip((14+44*ease(u/.5)-d)/6+.5,0,1)[...,None];o=o*(1-m)+np.array([215,246,255],'f4')*m
-    return o
+def bomb(t,D):                                              # a flash lights the clouds of the eye from inside; no bomb drawn
+    s=.34-.08*ease(t/D);o=deep(t*.8,s);th=.33
+    if t>=th:
+        u=t-th;k=np.exp(-u*.75)*min(1,u/.05+.4);R=90+75*ease(u/.7);d=np.sqrt((xx-540)**2+(yy-900)**2);lit=.45+.55*o.mean(2)/255
+        o=o+(np.array([190,232,255],'f4')*1.5*k*(np.exp(-d/(R*3.6))*lit)[...,None])                          # light on the walls of cloud
+        q=np.exp(-(d/R)**2*1.1)*min(1,u/.05+.4)*(.35+.65*k);o=o*(1-.9*q[...,None])+np.array([60,160,255],'f4')*(q*(1-q))[...,None]*1.3+np.array([225,248,255],'f4')*1.12*(q*q)[...,None]
+        o=255*(1-np.exp(-o/255*1.25))/(1-np.exp(-1.25))
+    return o.clip(0,255)
 def scale(t,D):                                             # 6 km against 40 km, true to scale to each other
     o=deep(t*.8,.33,540,800);R=420;k=ease(t/.5)
     q=np.sqrt((xx-540)**2+(yy-800)**2);o=glow(o,540,800,R*6/40*ease(t/.35),1.9,soft=.35)
@@ -80,7 +81,9 @@ def cool(t,D):                                              # the sea as a heat 
     dx,dy=(xx-X),(yy-Y);sea=np.clip((b-np.maximum(r,g*.96)-3)/10,0,1)*np.clip((150-L)/50,0,1);sea=cv2.GaussianBlur(sea.astype('f4'),(0,0),2.5)
     east=1/(1+np.exp(-(xx-(300+.15*yy))/40));sea=np.clip(sea*1.3,0,1)*east
     warm=np.stack([36+20*_n,62+74*_n,222+20*_n],-1);k=ease((t-.45)/.9);d=np.sqrt(((xx-830)/350)**2+((yy-960)/470)**2)+(_n-.5)*.35;c=np.clip((1-d)/.22,0,1)*k;cold=np.array([225,140,30],'f4')
-    col=warm*(1-c[...,None])+cold*c[...,None];return o*(1-.8*sea[...,None])+col*.8*sea[...,None]+c[...,None]*.22*np.array([120,50,0],'f4')
+    col=warm*(1-c[...,None])+cold*c[...,None];o=o*(1-.8*sea[...,None])+col*.8*sea[...,None]+c[...,None]*.22*np.array([120,50,0],'f4')
+    o=text(o,'WARM',850,430,84)
+    return o if k<.03 else o*(1-k)+text(o,'COOLED',830,1000,84)*k
 def opener(t,D):                                            # the generated view from the eye: the boat heaves, the ring of clouds turns, the sea moves
     im=_p.setdefault('eye',cv2.resize(cv2.imread('src/eye.png'),(1080,1890),interpolation=cv2.INTER_AREA).astype('f4'));h=1890;hz=1376.;heave=9*np.sin(t*2.1);roll=.010*np.sin(t*1.5+.5);z=1.05+.055*ease(t/D)
     u=(xx-540)/z+540;v=(yy-900)/z+905;u,v=540+(u-540)*np.cos(roll)-(v-1000)*np.sin(roll),1000+(u-540)*np.sin(roll)+(v-1000)*np.cos(roll);v=v+heave
@@ -93,24 +96,34 @@ def ending(t,D):                                            # generated: the sky
     u=(xx-540)/1.05+540;v=(yy-960)/1.05+945+7*np.sin(t*1.9);up=v<hz-4;g=np.where(up,k,1.);su=np.where(up,540+(u-540)/k,u);sv=np.where(up,hz-(hz-v)/k,v)
     dep=np.clip((v-hz)/500,0,1);q=np.clip((v-hz)/60,0,1);su=su+q*dep*(10*np.sin(v*.045-t*5+u*.006)+6*np.sin(u*.03+t*3.3));sv=sv+q*(2+9*dep)*np.sin(u*.017+v*.05-t*4.2)
     return cv2.remap(im,su.astype('f4'),sv.astype('f4'),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT_101)
-# ---- cut through the storm: textures of real cloud (sts043, iss040) and sea
-def cut(t,D):
-    h0=1560;im=_p.setdefault('iss040',rd('iss040e045634').astype('f4'));o=np.zeros((H,W,3),'f4');v=(yy/h0).clip(0,1)[...,None];o[:]=np.array([150,92,40],'f4')*(1-v)+np.array([214,178,140],'f4')*v
-    X=540;ex=np.abs(xx-X);top=560+190*np.exp(-(ex/190)**2)                             # the top of the air sinks over the eye
-    f2=cv2.resize(np.random.default_rng(5).random((60,34)).astype('f4'),(W,H),interpolation=cv2.INTER_CUBIC);f3=cv2.resize(np.random.default_rng(6).random((150,85)).astype('f4'),(W,H),interpolation=cv2.INTER_CUBIC);puff=(_n-.5)*150+(f2-.5)*80+(f3-.5)*36;lean=165+.16*(h0-yy).clip(0,1000)+puff;wall=1/(1+np.exp(-(ex-lean)/14));fl=(xx*.9+np.where(xx<X,1,-1)*t*26)
-    base=cv2.remap(im,(900+fl*1.1+300*(xx>X)).astype('f4')%(im.shape[1]-2),((yy-500)*1.0+300-t*30).astype('f4')%(im.shape[0]-2),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT_101)
-    ragged=740+puff*.8-50*np.exp(-((ex-330)/160)**2)+ex*.06;cl=wall*1/(1+np.exp(-(yy-ragged)/9))*(yy<h0);shade=(.62+.55*np.exp(-((ex-lean)/170).clip(0,None)))*(1-.25*((yy-700)/860).clip(0,1))
-    o=o*(1-cl[...,None])+(base*.75+80+(f3-.5)[...,None]*34+(f2-.5)[...,None]*46)*(shade*.25+.82)[...,None]*cl[...,None]
-    sea=(yy>=h0)[...,None];w=(yy-h0);ws=np.sin(xx*.05+w*.35+t*3)*9+np.sin(xx*.021-w*.2+t*2)*8+_n*26;o=np.where(sea,np.stack([118+ws-w*.16,82+ws-w*.13,36+ws*.8-w*.07],-1),o)
-    k=ease(t/.7);pts=np.array([[x,560+190*k*np.exp(-((x-X)/190)**2)] for x in range(0,W+1,8)]);P=(pts*8).astype('i4');o=o.clip(0,255).astype('u1').copy()
-    fill=o.copy();cv2.fillPoly(fill,[np.vstack([P,[[W*8,560*8],[0,560*8]]]).astype('i4')],(40,200,255),cv2.LINE_AA,3);o=cv2.addWeighted(fill,.85,o,.15,0) if k>.02 else o
-    for c,z in (((20,22,28),13),((255,255,255),6)):cv2.polylines(o,[P],False,c,z,cv2.LINE_AA,3)
-    o=o.astype('f4')
-    if t>.5:
-        for sg in (-1,1):
-            for j,y in enumerate((1215,1100)):
-                u=((t*.75+j*.4)%1);a=X+sg*(520-250*u);o=arrow(o,(a+sg*120,y),(a,y),(255,255,255),9,30)
+def inflow(t,D):                                            # one real storm from above (Ului, 2010), the air runs in from all sides, MISSING AIR stands in the eye
+    if 'ului' not in _p:_p['ului']=rd('e002118').astype('f4')
+    im=_p['ului']
+    X,Y=540,900;o=storm('ului',.478*im.shape[1],.496*im.shape[0],(.44-.07*ease(t/D))*im.shape[1]/1080,-t*1.5,.16,0,X,Y)
+    d=np.sqrt(((xx-X)/1.1)**2+(yy-Y)**2);m=.62*ease(t/.7)*np.exp(-(d/250)**2);o=o*(1-m[...,None]*np.array([.72,.92,1.],'f4'))
+    k=ease((t-.25)/.5)
+    if k>0:
+        N=10;ov=o.copy()
+        for j in range(N):
+            a=j*2*np.pi/N+.31;c,q=np.cos(a),np.sin(a);edge=min(600/abs(c)*1.0 if abs(c)>.01 else 9e9,900/abs(q) if abs(q)>.01 else 9e9);u=(t*.42+(j*.37)%1)%1;r0=min(edge,900);r=r0-(r0-335)*u;L=150;vis=np.sin(np.pi*u)**.6
+            ya,yb=sorted((Y+q*(r+L),Y+q*r));vis*=np.clip((ya-400)/40,0,1)*(1-np.clip((yb-1225)/30,0,1)*np.clip((1440-ya)/30,0,1))  # never over the words
+            if vis*k<.05:continue
+            z=arrow(ov,(X+c*(r+L),Y+q*(r+L)),(X+c*r,Y+q*r),(255,255,255),14,44);ov=ov*(1-.95*vis*k)+z*.95*vis*k
+        o=ov
+        I=text(text(o,'MISSING',X,Y-62,150,(64,214,255)),'AIR',X,Y+72,150,(64,214,255));o=o*(1-k)+I*k
     return o
+def house(t,D):                                             # the test house of 1953: the whole film picture, its blurred copy fills the tall frame
+    A=frames('wm/house0.mp4',99);p=t*30*.5+.01;i=min(len(A)-2,int(p));f=p-i;im=A[i].astype('f4')*(1-f)+A[i+1].astype('f4')*f
+    im=im[13:229,8:314];h,w=im.shape[:2];z=1.04+.05*t/D;k=W/w*z*1.45;ph=int(h*W/w*1.45)
+    bg=cv2.resize(cv2.GaussianBlur(im,(0,0),9)[:,w//2-62:w//2+62],(W,H),interpolation=cv2.INTER_CUBIC)*.62
+    X0,Y0=.36*w,.5*h;y0=900-ph//2;fg=cv2.remap(im,(X0+(xx-540)/k).clip(0,w-1),(Y0+(yy-900)/k).clip(0,h-1),cv2.INTER_LANCZOS4);a=np.clip((yy-y0)/46,0,1)*np.clip((y0+ph-yy)/46,0,1);a=a*a*(3-2*a)
+    return bg*(1-a[...,None])+fg*a[...,None]
+def sheen(t,D):                                             # a real film of oil on the sea (Santa Barbara, 2021), the swell moves it
+    im=_p.get('oil')
+    if im is None:im=_p['oil']=rd('PIA23699').astype('f4')
+    z=(1.52-.10*t/D);u=1690+(xx-540)*z;v=1400+(yy-960)*z*.985-26*t
+    du=15*np.sin(v*.0042-t*2.0)+8*np.sin(v*.0083+u*.0026+t*1.5);dv=20*np.sin(u*.0029+v*.0038-t*1.8)+8*np.sin(u*.0068-t*1.3);o=cv2.remap(cv2.GaussianBlur(im,(0,0),.5) if 0 else im,(u+du).astype('f4'),(v+dv).astype('f4'),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT_101)
+    return ((o-20)*1.12*(1+.05*np.sin(u*.0029+v*.0038-t*1.8))[...,None]).clip(0,255)
 def frames(f,n,step=1,_c={}):
     if f not in _c:
         v=cv2.VideoCapture(f);_c[f]=[]
@@ -119,13 +132,7 @@ def frames(f,n,step=1,_c={}):
             if not ok:break
             _c[f].append(i)
     return _c[f]
-def cover(t,D):                                             # the shiny film runs out over the sea (both filmed), the waves under it lie down
-    A=frames('src/empty.mp4',90);im=A[min(len(A)-1,int(t*30))];h,w=im.shape[:2];k=H/h;o=cv2.resize(im[:,w//2-304:w//2+304],(W,H),interpolation=cv2.INTER_CUBIC).astype('f4')
-    B=frames('src/film.mp4',80);f=cv2.resize(B[min(len(B)-1,int(t*20))],(1080,570)).astype('f4');y0=H*.335
-    z=(yy-y0).clip(1,None);u=((xx-540)*420/(z+160)+540).astype('f4')%1079;v=(560-170000/(z+300)).astype('f4')%569;F2=cv2.remap(f,u,v,cv2.INTER_LINEAR)
-    d=np.sqrt(((xx-540)/1.5)**2+((yy-1500)/1.05)**2)+(_n-.5)*240;m=np.clip((1500*ease(t/D*.95)-d)/60,0,1)*np.clip((yy-y0)/130,0,1);flat=cv2.GaussianBlur(o,(0,0),14);g=F2.mean(2,keepdims=True);c=g+(F2-g)*.62
-    return o*(1-m[...,None])+(flat*.62+c*.42)*m[...,None]
-S=dict(ending=(ending,3.5),opener=(opener,2.1),bomb=(bomb,2.0),scale=(scale,2.6),many=(many,2.6),fallout=(fallout,2.3),cool=(cool,2.5),cut=(cut,3.4),cover=(cover,2.2))
+S=dict(ending=(ending,3.9),opener=(opener,2.1),bomb=(bomb,2.0),scale=(scale,2.6),many=(many,2.6),fallout=(fallout,2.3),cool=(cool,2.5),inflow=(inflow,4.9),house=(house,3.1),sheen=(sheen,3.7))
 if __name__=='__main__':
     n=sys.argv[1];f,D=S[n]
     if len(sys.argv)>2:cv2.imwrite(f'sheets/s_{n}.jpg',np.hstack([cv2.resize(f(float(t),D).clip(0,255).astype('u1'),(360,640),interpolation=cv2.INTER_AREA) for t in sys.argv[2].split(',')]));raise SystemExit

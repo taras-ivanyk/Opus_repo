@@ -2,9 +2,9 @@ You are standing in a hurricane, and the sky is blue.|.35
 This is the eye. So this is where you put the bomb.|.4
 Ten megatons.|.3
 The fireball is six kilometres wide. The eye is about forty.|.3
-And the hurricane? It gives off that much heat every twenty minutes.|.3
+And the hurricane? It gives off the heat of your bomb every twenty minutes.|.3
 So you bring more bombs. Seventy-two a day, just to keep up.|.2
-After eighteen hours, that's more than all nuclear tests in history.|.3
+After one day, that's more than all nuclear tests in history.|.3
 Forget the heat, then. Go for the wind.|.2
 It blows because air is missing in the middle, more than half a billion tonnes of it.|.25
 A bomb pushes air away. It doesn't bring any.|.25
