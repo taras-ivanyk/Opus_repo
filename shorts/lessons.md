@@ -102,3 +102,4 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - YouTube upload quotas of Metricool and Buffer reset at 09:00 Warsaw time. Publish at 09:20, not late at night.
 - A cut-out by colour leaves holes in skin and crumbs at the edge. Use `tools/matte.py`, fill the holes, pull the edge in by 3 pixels, recolour the rim, and look at it at full size in front of a dark and a bright background.
 - Small channels in our field break out with a chain (problem, fix, next problem) of 65 to 120 seconds and a question as title, not with a list of reasons in 40 seconds under a title that gives the answer away. Form and numbers: `format_chain.md`.
+- Recolouring clothes only between two picture rows leaves ruler-straight colour edges that show in a close-up. Trace the garment by hand on a 4x enlargement, soft edge, times the dark outline, and look at the close-up first.

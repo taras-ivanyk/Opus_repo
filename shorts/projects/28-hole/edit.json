@@ -141,21 +141,9 @@
    "sound_db": null
   },
   {
-   "src": "src/clouds.mp4",
-   "in": 0.3,
-   "from": 16.9166,
-   "to": 18.0833,
-   "sound_db": null,
-   "zoom": [
-    1.0,
-    1.06
-   ],
-   "speed": 2
-  },
-  {
    "src": "airin.mp4",
    "in": 0,
-   "from": 18.0833,
+   "from": 16.9166,
    "to": 19.2916,
    "sound_db": null
   },
@@ -174,21 +162,9 @@
    "sound_db": null
   },
   {
-   "src": "src/62_b_freefall.mp4",
-   "in": 0.4,
-   "from": 24.75,
-   "to": 26.5,
-   "sound_db": null,
-   "px": 0.5,
-   "zoom": [
-    1.0,
-    1.06
-   ]
-  },
-  {
    "src": "rush.mp4",
    "in": 0,
-   "from": 26.5,
+   "from": 24.75,
    "to": 28.0,
    "sound_db": null
   },
@@ -228,7 +204,7 @@
    ]
   },
   {
-   "src": "src/softland.mp4",
+   "src": "src/softland2.mp4",
    "in": 1.75,
    "from": 32.125,
    "to": 34.4583,
@@ -275,13 +251,17 @@
    "sound_db": null
   },
   {
-   "src": "src/walk.mp4",
-   "in": 0.3,
+   "src": "src/walk2.mp4",
+   "in": 0.55,
    "from": 39.75,
    "to": 41.875,
    "sound_db": null,
-   "px": 0.6,
-   "zoom": 1.0
+   "px": 0.35,
+   "py": 1.0,
+   "zoom": [
+    1.28,
+    1.32
+   ]
   },
   {
    "src": "src/bottle.mp4",
@@ -302,29 +282,13 @@
    "src": "src/ice.mp4",
    "in": 0.3,
    "from": 46.625,
-   "to": 48.0,
+   "to": 49.5416,
    "sound_db": null,
    "px": 0.55,
    "py": 0.7,
    "zoom": [
     1.2,
     1.3
-   ]
-  },
-  {
-   "src": "src/61_b_gauge.jpg",
-   "in": 0,
-   "from": 48.0,
-   "to": 49.5416,
-   "sound_db": null,
-   "px": [
-    0.455,
-    0.47
-   ],
-   "py": 0.5,
-   "zoom": [
-    1.15,
-    1.5
    ]
   },
   {
@@ -374,7 +338,7 @@
    ]
   },
   {
-   "src": "src/66_b_laser.jpg",
+   "src": "src/laser2.jpg",
    "in": 0,
    "from": 59.4166,
    "to": 60.7083,
@@ -417,22 +381,9 @@
    "sound_db": null
   },
   {
-   "src": "src/02_b_shaft.mp4",
-   "in": 0.8,
-   "from": 67.4166,
-   "to": 68.75,
-   "sound_db": null,
-   "px": 0.47,
-   "py": 0.5,
-   "zoom": [
-    1.15,
-    1.35
-   ]
-  },
-  {
    "src": "togo.mp4",
    "in": 0,
-   "from": 68.75,
+   "from": 67.4166,
    "to": 71.3333,
    "sound_db": null
   },
@@ -477,7 +428,7 @@
    "type": "tag",
    "from": 4.155,
    "to": 5.96,
-   "l1": "HOLE WIDER THAN TO SCALE",
+   "l1": "HOLE NOT TO SCALE",
    "x": 540,
    "at": 290,
    "s1": 48,
@@ -491,16 +442,6 @@
    "l2": "20 °C",
    "color": "yellow",
    "y": 400
-  },
-  {
-   "type": "tag",
-   "from": 12.15,
-   "to": 13.001600000000002,
-   "l1": "AND SO DO YOU",
-   "x": 540,
-   "at": 330,
-   "s1": 92,
-   "color": "yellow"
   },
   {
    "type": "tag",
@@ -537,7 +478,41 @@
   },
   {
    "type": "tag",
-   "from": 23.0,
+   "from": 19.4,
+   "to": 24.71,
+   "l1": "THE AIR IN THE HOLE",
+   "x": 540,
+   "at": 215,
+   "s1": 84,
+   "color": "white",
+   "point": [
+    540,
+    395
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 20.15,
+   "to": 21.95,
+   "l1": "EACH LAYER CARRIES",
+   "x": 540,
+   "at": 610,
+   "s1": 92,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 20.15,
+   "to": 21.95,
+   "l1": "ALL THE AIR ABOVE",
+   "x": 540,
+   "at": 706,
+   "s1": 92,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 22.0,
    "to": 24.71,
    "l1": "PRESSURE",
    "x": 870,
@@ -588,7 +563,7 @@
   {
    "type": "stat",
    "from": 46.85,
-   "to": 47.96,
+   "to": 48.1,
    "l1": "NOT COLD AT ALL",
    "l2": "20 °C = 68 °F",
    "color": "yellow",
@@ -598,7 +573,7 @@
   {
    "type": "stat",
    "from": 48.2,
-   "to": 49.5016,
+   "to": 49.5,
    "l1": "PRESSURE",
    "l2": "9,000 × NORMAL",
    "color": "yellow",
@@ -608,7 +583,7 @@
   {
    "type": "tag",
    "from": 50.9,
-   "to": 52.9183,
+   "to": 52.918,
    "l1": "AN ESTIMATE",
    "x": 540,
    "at": 320,
@@ -617,8 +592,8 @@
   },
   {
    "type": "tag",
-   "from": 52.9883,
-   "to": 55.7933,
+   "from": 52.988,
+   "to": 55.793,
    "l1": "CALCULATION",
    "x": 540,
    "at": 310,
@@ -628,7 +603,7 @@
   {
    "type": "stat",
    "from": 56.2,
-   "to": 57.6266,
+   "to": 57.627,
    "l1": "SOLID FROM",
    "l2": "260 TO 310 km",
    "color": "yellow",
@@ -637,8 +612,8 @@
   },
   {
    "type": "stat",
-   "from": 57.89660000000001,
-   "to": 59.3766,
+   "from": 57.897,
+   "to": 59.377,
    "l1": "REAL LAB PRESS",
    "l2": "25,000 × NORMAL",
    "color": "yellow",
@@ -648,7 +623,7 @@
   {
    "type": "stat",
    "from": 60.95,
-   "to": 62.3766,
+   "to": 62.377,
    "l1": "NITROGEN",
    "l2": "78 % OF THE AIR",
    "color": "yellow",
@@ -658,7 +633,7 @@
   {
    "type": "stat",
    "from": 69.3,
-   "to": 71.29329999999999,
+   "to": 71.293,
    "l1": "DONE: 300 km",
    "l2": "TO GO: 6,071 km",
    "color": "yellow",

@@ -66,8 +66,8 @@ def fall_scene(t,v,thick,h=520,col=(.95,.82,.66),m=.25,veil=0.,y=930,tilt=0.):
     f=place(f,jumper(),540+14*math.sin(t*1.7),y+10*math.sin(t*2.3+1),h*(1+.02*math.sin(t*1.3)),tilt+5*math.sin(t*1.1),.95);return f*(1-min(.5,thick*.25)*.35)+np.array(col,F4)*min(.5,thick*.25)*.18
 @scene(1.9)
 def so_you(t,T):return fall_scene(t,.55,.0,h=620-40*t)
-@scene(1.8)
-def rush(t,T):return fall_scene(t,.95,.03,h=560-20*t)
+@scene(3.5)
+def rush(t,T):return fall_scene(t,.95,.03,h=470+330*math.exp(-t*.9))
 @scene(2.2)
 def thicker(t,T):return fall_scene(t,.16-.03*t,.10+.55*ez(t/1.9),h=560,veil=.10+.25*ez(t/1.9))
 @scene(2.3)
@@ -114,16 +114,25 @@ def squeeze(t,T):return airs(t,105.,.0473*2,ez2(t/1.9),0)
 def doubles(t,T):
     p=36.;f=airs(t,p,.0473*2,1.,1)
     for i in range(4):
-        b=ez((t-1.35-.36*i)/.3);y=AY+6*(i+1)*p;f=line(f,(CX-AW/2-30,y),(CX-AW/2,y),WHI,4,b);f=text(f,f'{6*(i+1)} km',CX-AW/2-46-width(f'{6*(i+1)} km',74),y,74,WHI,b);f=line(f,(CX+AW/2+4,y),(CX+AW/2+34,y),YEL,5,b);f=text(f,f'×{2**(i+1)}',CX+AW/2+40,y,104,YEL,b)
+        b=ez((t-.72-.42*i)/.3);y=AY+6*(i+1)*p;f=line(f,(CX-AW/2-30,y),(CX-AW/2,y),WHI,4,b);f=text(f,f'{6*(i+1)} km',CX-AW/2-46-width(f'{6*(i+1)} km',74),y,74,WHI,b);f=line(f,(CX+AW/2+4,y),(CX+AW/2+34,y),YEL,5,b);f=text(f,f'×{2**(i+1)}',CX+AW/2+40,y,104,YEL,b)
     return f
 @scene(3.7)
 def solid(t,T):
     places.CX=540;CX=540;g=ez((t-1.55)/1.5);ys=mix(H+120,1120,g);f=air(t*2.5,-2400,w=640,dens=lambda Y:.72+.20*np.clip((Y-200)/900,0,1),solid=ys,grow=ez((t-2.4)/.9),sl=min(1,g*6));f=f*(1+.45*gauss(CX,250,420,800)[...,None]);places.CX=626.4;return finish(f)
 # ------------------------------------------------ the landing (generated picture, the suit coloured like the jumper's)
+RED=[(200,330),(215,285),(262,262),(330,258),(372,256),(345,285),(330,305),(345,335),(400,352),(455,350),(492,330),(497,306),(552,335),(556,372),(610,400),(640,450),(660,560),(694,690),(690,718),(655,722),(618,744),(604,758),(620,790),(620,960),(600,985),(590,1100),(574,1104),(560,1150),(520,1172),(470,1168),(440,1150),(452,960),(466,905),(430,830),(400,830),(385,900),(373,946),(388,968),(370,998),(325,1022),(285,1016),(252,992),(235,950),(265,780),(284,720),(280,640),(272,590),(262,562),(228,560),(160,470),(165,430)]   # the suit, traced on a 4x enlargement of land2.png from (1790,1430) on
+DARK=[[(225,566),(262,558),(290,600),(268,628),(215,615)]]                                # left glove
+HELM=[(360,225),(352,180),(366,130),(400,98),(445,86),(495,96),(530,130),(542,165),(532,205),(505,240),(478,258),(430,262),(392,248)]
+def _poly(shape,P,sig,ox=1790,oy=1430):
+    q=np.zeros((1440,960),np.uint8);cv2.fillPoly(q,[np.array(P,np.int32)],255,cv2.LINE_AA);q=cv2.resize(cv2.GaussianBlur(q.astype(F4)/255,(0,0),sig*4),(240,360),interpolation=cv2.INTER_AREA);o=np.zeros(shape,F4);o[oy:oy+360,ox:ox+240]=q;return o
 def land():
     def mk():
-        b=load(S+'/land2.png');m=load(S+'/man_land.png',-1)[...,3];m=cv2.resize(m,(b.shape[1],b.shape[0]));q=np.zeros_like(m);q[1440:1756,1810:1980]=1;l=b.mean(2);m=m*q*ss(.50,.34,l)
-        k=m.copy();k[:1508]=0;k[1672:]=0;k=cv2.GaussianBlur(k,(0,0),1.2)[...,None];red=np.stack([l*.35,l*.38,np.clip(l*2.5+.08,0,1)],-1);b=b*(1-k)+red*k;k=m.copy();k[1504:]=0;k=cv2.GaussianBlur(k,(0,0),1.5)[...,None];b=b*(1-k)+np.clip(l[...,None]*1.5+.38,0,1)*k;e=ss(2304,2190,np.arange(b.shape[0],dtype=F4))[:,None,None];return (b*e+np.array([.035,.028,.024],F4)*(1-e)).astype(F4)
+        b=load(S+'/land2.png');l=b.mean(2);sil=ss(.66,.42,l);sil=np.maximum(sil,0)
+        k=_poly(l.shape,RED,.9)*sil
+        for P in DARK:k=k*(1-_poly(l.shape,P,.9))
+        k=k[...,None];v=np.clip(l,0,.46);red=np.stack([v*.36+.03,v*.30+.015,np.clip(v*2.1+.12,0,.90)],-1);b=b*(1-k)+red*k
+        h=_poly(l.shape,HELM,.7);Y,X=np.mgrid[0:l.shape[0],0:l.shape[1]].astype(F4);r=np.hypot((X-1906)/30.,(Y-1464)/31.);sh=.95-.33*ss(.35,1.45,r);h=(h*np.maximum(ss(.93,.70,l),_poly(l.shape,HELM,2.2)>.9))[...,None];b=b*(1-h)+(sh[...,None]*np.array([1.,.985,.97],F4))*h
+        e=ss(2304,2190,np.arange(b.shape[0],dtype=F4))[:,None,None];return (b*e+np.array([.035,.028,.024],F4)*(1-e)).astype(F4)
     return memo('land',mk)
 def landv(z,x,y,sy=960,sx=540):                                                             # z: output pixels per pixel of the big picture, (x,y) lies at the screen point (sx,sy)
     return cv2.warpAffine(land(),np.array([[z,0,sx-x*z],[0,z,sy-y*z]],F4),(W,H),flags=cv2.INTER_AREA if z<1 else cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
@@ -145,9 +154,9 @@ def refill(t,T):
     f=landv(1.02+.05*t,1896,1620,1060)*.92;a=_fog(t*1.5+1);b=cv2.resize(np.vstack([a,a[::-1]*0]),(W,H*2))[:H];sh=int((1-ez(t/1.5))*900);b=np.roll(b,-sh,0);b[H-sh:]=0;m=np.clip(b*1.15,0,1)*ss(1750,900,yy);g=m[...,None]*.88;return f*(1-g)+np.array([.97,.94,.91],F4)*g*(.45+.6*b[...,None])
 @scene(2.4)
 def bottom(t,T):z=1.5-.66*ez2(t/2.1);return landv(z,1896,1620,1010+60*(1.5-z))
-@scene(1.9)
+@scene(2.6)
 def airin(t,T):                                                                              # real vapour of liquid nitrogen, bent round, runs over the rim into the hole
-    z=1.02+.05*t;cx,cy=540,960;f=hole_view(z,cx,cy,2*t);dx,dy=xx-cx,yy-cy;r=np.sqrt(dx*dx+dy*dy);th=np.arctan2(dy,dx)/np.pi;q=0
+    t=t*.8;z=1.02+.05*t;cx,cy=540,960;f=hole_view(z,cx,cy,2*t);dx,dy=xx-cx,yy-cy;r=np.sqrt(dx*dx+dy*dy);th=np.arctan2(dy,dx)/np.pi;q=0
     for sh in(0.,1.):
         a=_fog(t*1.6+1+sh*4,False);u=(np.abs(((th+sh*.5+1)%2)-1)*539).astype(F4);v=((r/760)*700+150).astype(F4);q=np.maximum(q,cv2.remap(a,u,v,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101))
     m=np.clip(q*1.9-1.45*ss(560,110,r),0,1)*ss(790,600,r)*ss(30,210,r);m=(m*(.35+.65*ez(t/.9)))[...,None]*.9;return f*(1-m)+np.array([.99,.96,.93],F4)*m*(.5+.55*q[...,None])
