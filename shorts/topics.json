@@ -49,14 +49,16 @@
   },
   {
    "id": "05",
-   "title": "You Can't Hang a Rope From Space",
-   "status": "rework",
-   "length": 42.4,
+   "title": "You Can't Hang a Cable From Space",
+   "status": "making",
+   "length": 37.8,
    "hook": "disaster",
-   "tagline": false,
-   "note": "next: new version from the footage of the long film, for Sunday 3 January 09:20, the day of the film; taken out of the queue on 31 December 2026 (mostly generated pictures, jazz); the finished old file is a draft in the scheduler; make it again with real footage and give it a new number",
+   "tagline": true,
+   "note": "new version with real pictures and own drawings, in review; slot 3 January 09:20, the day of the long film",
    "old_date": "2027-01-02 09:20",
-   "number": 14
+   "number": 14,
+   "folder": "05b-rope",
+   "since": "2027-01-01T03:03Z"
   },
   {
    "id": "06",

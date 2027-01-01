@@ -1,0 +1,69 @@
+{
+ "title": "You Can't Hang a Cable From Space",
+ "description": "Hang a steel cable from a satellite, ride it up like an elevator, no rocket needed. It sounds so simple. Here is why the cable cannot even carry itself.\nThe whole story in eight minutes: \"Why We Still Can't Build a Space Elevator\", today at 16:05 CET on this channel.\n\nHOW IT WAS CALCULATED (the same numbers as in the long film)\nSteel: 5 GPa, one of the strongest wires you can buy, 7,900 kg per cubic metre. Hung up here on Earth, it snaps at about 65 km. Let down from the satellite itself it would last longer, because things weigh less up there: about 8,000 km. That is still more than 27,000 km short.\nThicker towards the top: every piece is made just strong enough for what hangs below it, no safety margin, the rotation of the Earth included. Start with 2 mm, a normal pencil lead. About 1,000 km up the cable is as thick as a person is tall, at 5,500 km it is wider than the Earth, and at 36,000 km it is nine times as wide as the orbit of Neptune. \"Solar system\" means the planets, out to Neptune.\nCarbon nanotubes: strong enough on paper. The longest ones ever grown are about 55 cm (2013) and up to 65 cm (2019). A real cable would have to be spun from countless short tubes, and nobody can do that yet without losing most of the strength. The complete cable would also need a second half beyond the satellite, as a counterweight.\n\nWHAT IS REAL AND WHAT IS NOT\nReal: the satellite over the Earth is Syncom IV, photographed from the Space Shuttle in 1984 (NASA). The Earth from 36,000 km was made from the raw data of the weather satellite GOES-16 (NOAA), 2 September 2019, with hurricane Dorian off Florida. The Earth under the snapping cable was filmed from the International Space Station (NASA). The grey microscope picture shows real nanotubes being pulled into a thread. The bridge (Brooklyn Bridge), the hook, the steel, the pencil, the microscope, the tailor and the man at sunset are stock pictures from Pexels.\nThe station on its cables is NASA concept art from 2000 (artist: Pat Rawlings); we put it in front of the real Earth of GOES-16.\nDrawn by us, true to scale: the cable in all its sizes, the satellite, the wire beside Mount Everest and the orbits of the planets. Only thin cables, the satellite and the dots of the planets are drawn larger than they are. No AI-generated pictures. The voice is synthetic.\n\nSOURCES\nTaper of a steel cable, about 10^33 in area: N. Pugno 2006, arxiv.org/abs/cond-mat/0601668\nLongest nanotubes: Tsinghua University, chemistryworld.com (6365.article, 2013) and tsinghua.edu.cn/en/info/1245/5206.htm (2019)\nHeight of the stationary orbit, 35,786 km: en.wikipedia.org/wiki/Geostationary_orbit\nGOES-16 data: registry.opendata.aws/noaa-goes\n\nPICTURE CREDIT\nCSIRO ScienceImage 1074, \"Carbon nanotubes being spun to form a yarn\", CC BY 3.0 (creativecommons.org/licenses/by/3.0), black scan lines removed\n\nMUSIC\n\"Space 1990\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nWhat next: a landing on Jupiter, or stopping a hurricane with a bomb?\n\n#shorts #space #science #spaceelevator #engineering",
+ "tags": [
+  "space elevator",
+  "steel cable",
+  "satellite",
+  "carbon nanotubes",
+  "geostationary orbit",
+  "physics",
+  "engineering",
+  "space",
+  "science",
+  "science explained",
+  "solar system"
+ ],
+ "category": "EDUCATION",
+ "ai": false,
+ "facts": [
+  {
+   "claim": "A satellite that stays above one spot is about 36,000 km up",
+   "source": "en.wikipedia.org/wiki/Geostationary_orbit: 35,786 km; own calculation (calc.py) 35,786 km"
+  },
+  {
+   "claim": "65 km of the best steel you can buy snap under their own weight",
+   "source": "own calculation as in the long film: 5 GPa / (7,900 kg/m3 x 9.81) = 64.5 km, 65.2 km with fading gravity; Scifer wire 5 GPa, Bhadeshia and Harada; laboratory record 7 GPa: pubmed.ncbi.nlm.nih.gov/25238372; en.wikipedia.org/wiki/Specific_strength"
+  },
+  {
+   "claim": "65 km of 2 mm wire weigh 1.6 tonnes",
+   "source": "own calculation: 3.14 mm2 x 65 km x 7,900 kg/m3 = 1,613 kg"
+  },
+  {
+   "claim": "Hook text: nothing on it, it snaps anyway",
+   "source": "the same calculation; also a cable of constant thickness let down from the satellite snaps, after about 8,300 km (calc.py)"
+  },
+  {
+   "claim": "A pencil lead is 2 mm thin",
+   "source": "staples.com: Staedtler Norica 2 mm, usual 2 to 2.2 mm; penciltalk.org: 2.0 mm in a standard pencil"
+  },
+  {
+   "claim": "By the top the cable is wider than the solar system (orbit of Neptune)",
+   "source": "area ratio about 1.7 x 10^33 for steel: N. Pugno, arxiv.org/abs/cond-mat/0601668 and pugno.dicam.unitn.it/NP_PDF/124-AA09.pdf; own calculation with the steel of the long film 1.69 x 10^33, so 4.1 x 10^16 in width: 2 mm become 8.2 x 10^13 m = 549 AU, the orbit of Neptune is 60 AU across (30.07 AU from the Sun, nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html)"
+  },
+  {
+   "claim": "Wider than the Earth from 5,470 km up",
+   "source": "calc.py, the same calculation; 12,742 km"
+  },
+  {
+   "claim": "On paper carbon nanotubes are strong enough",
+   "source": "100 GPa, 1,300 kg/m3: area ratio 1.9 in Pugno 2006, arxiv.org/abs/cond-mat/0601668; an elevator needs at least about 50 GPa: techradar.com 1323426"
+  },
+  {
+   "claim": "The longest nanotube is about as long as an arm",
+   "source": "chemistryworld.com/news/nanotubes-grow-to-record-lengths/6365.article: 550 mm, 2013; tsinghua.edu.cn/en/info/1245/5206.htm: up to 650 mm, 2019; searched again on 1 January 2027, nothing longer found. Arm of a man of 1.80 m from shoulder to finger tip: 0.44 of the height = 79 cm (Drillis and Contini 1966, en.wikipedia.org/wiki/Anthropometry)"
+  },
+  {
+   "claim": "The view from 36,000 km",
+   "source": "NOAA GOES-16, 75.2 W, 2 September 2019, 13:00 to 18:50 UTC, bands 1, 2 and 3 of ABI-L2-MCMIPF: registry.opendata.aws/noaa-goes"
+  },
+  {
+   "claim": "The satellite is Syncom IV, which went to the stationary orbit",
+   "source": "images.nasa.gov/details/41d-32-0067 (STS-41-D, 31 August 1984); en.wikipedia.org/wiki/Syncom"
+  },
+  {
+   "claim": "NASA concept, 2000",
+   "source": "images.nasa.gov/details/0302060, artist Pat Rawlings"
+  }
+ ]
+}

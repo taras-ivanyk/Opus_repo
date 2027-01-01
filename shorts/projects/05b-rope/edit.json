@@ -1,0 +1,466 @@
+{
+ "title": "You Can't Hang a Cable From Space",
+ "highlight": [
+  "can't",
+  "cable",
+  "36,000",
+  "sixty-five",
+  "snaps",
+  "nothing",
+  "weight",
+  "thicker",
+  "pencil",
+  "heavier",
+  "wider",
+  "solar",
+  "system",
+  "nanotubes",
+  "longest",
+  "arm"
+ ],
+ "music": {
+  "file": "../../.cache/music/15.mp3",
+  "start": 222.18,
+  "db": -10
+ },
+ "shots": [
+  {
+   "src": "opener.mp4",
+   "in": 0,
+   "from": 0.0,
+   "to": 2.0416,
+   "sound_db": null
+  },
+  {
+   "src": "src/sat.jpg",
+   "in": 0,
+   "from": 2.0416,
+   "to": 3.2083,
+   "sound_db": null,
+   "dolly": [
+    0.02,
+    0.16
+   ],
+   "pan": [
+    [
+     -26,
+     10
+    ],
+    [
+     26,
+     -10
+    ]
+   ],
+   "zoom": [
+    1.16,
+    1.22
+   ],
+   "px": 0.62,
+   "py": 0.5
+  },
+  {
+   "src": "view.mp4",
+   "in": 0,
+   "from": 3.2083,
+   "to": 5.125,
+   "sound_db": null
+  },
+  {
+   "src": "down.mp4",
+   "in": 0,
+   "from": 5.125,
+   "to": 7.3333,
+   "sound_db": null
+  },
+  {
+   "src": "src/concept.jpg",
+   "in": 0,
+   "from": 7.3333,
+   "to": 8.625,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.2
+   ],
+   "pan": [
+    [
+     -16,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "px": 0.5,
+   "py": 0.5
+  },
+  {
+   "src": "src/coil.jpg",
+   "in": 0,
+   "from": 8.625,
+   "to": 10.375,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.14
+   ],
+   "pan": [
+    [
+     -14,
+     0
+    ],
+    [
+     14,
+     0
+    ]
+   ],
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "px": 0.5,
+   "py": 0.62,
+   "grade": [
+    {
+     "name": "cold",
+     "k": 0.35
+    }
+   ]
+  },
+  {
+   "src": "wire.mp4",
+   "in": 0.125,
+   "from": 10.375,
+   "to": 12.875,
+   "sound_db": null
+  },
+  {
+   "src": "src/hook.mp4",
+   "in": 1.5,
+   "from": 12.875,
+   "to": 14.375,
+   "sound_db": null,
+   "px": 0.18,
+   "py": 0.5,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "src/coils.jpg",
+   "in": 0,
+   "from": 14.375,
+   "to": 16.0416,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.12
+   ],
+   "pan": [
+    [
+     -12,
+     0
+    ],
+    [
+     12,
+     0
+    ]
+   ],
+   "zoom": [
+    1.4,
+    1.5
+   ],
+   "px": 0.487,
+   "py": 1.0
+  },
+  {
+   "src": "src/bridge.mp4",
+   "in": 0.3,
+   "from": 16.0416,
+   "to": 17.7083,
+   "sound_db": null,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "px": 0.5,
+   "py": 0
+  },
+  {
+   "src": "src/lead.jpg",
+   "in": 0,
+   "from": 17.7083,
+   "to": 19.8333,
+   "sound_db": null,
+   "zoom": [
+    1.72,
+    2.26
+   ],
+   "px": [
+    0.536,
+    0.528
+   ],
+   "py": [
+    0.975,
+    0.871
+   ]
+  },
+  {
+   "src": "src/thick.jpg",
+   "in": 0,
+   "from": 19.8333,
+   "to": 21.375,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.14
+   ],
+   "pan": [
+    [
+     16,
+     0
+    ],
+    [
+     -16,
+     0
+    ]
+   ],
+   "zoom": [
+    1.05,
+    1.16
+   ],
+   "px": 0.35,
+   "py": 0.5,
+   "grade": [
+    {
+     "name": "cold",
+     "k": 0.35
+    }
+   ]
+  },
+  {
+   "src": "grow.mp4",
+   "in": 0,
+   "from": 21.375,
+   "to": 23.4166,
+   "sound_db": null
+  },
+  {
+   "src": "solar.mp4",
+   "in": 0,
+   "from": 23.4166,
+   "to": 26.2083,
+   "sound_db": null
+  },
+  {
+   "src": "src/micro.mp4",
+   "in": 0.3,
+   "from": 26.2083,
+   "to": 28.75,
+   "sound_db": null,
+   "px": 0.3,
+   "py": 0.5,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "src/sem.jpg",
+   "in": 0,
+   "from": 28.75,
+   "to": 30.2916,
+   "sound_db": null,
+   "dolly": [
+    0,
+    0.1
+   ],
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "px": [
+    0.52,
+    0.4
+   ],
+   "py": 0.5
+  },
+  {
+   "src": "dive.mp4",
+   "in": 0,
+   "from": 30.2916,
+   "to": 32.9583,
+   "sound_db": null
+  },
+  {
+   "src": "src/tailor.mp4",
+   "in": 2.05,
+   "from": 32.9583,
+   "to": 34.875,
+   "sound_db": null,
+   "zoom": [
+    1.72,
+    1.8
+   ],
+   "px": 1.0,
+   "py": 0.87
+  },
+  {
+   "src": "man.mp4",
+   "in": 0,
+   "from": 34.875,
+   "to": 37.8333,
+   "sound_db": null
+  }
+ ],
+ "hud": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 2.0,
+   "l1": "NOTHING ON IT.",
+   "l2": "IT SNAPS ANYWAY.",
+   "color": "yellow",
+   "s1": 168,
+   "s2": 168,
+   "y": 326
+  },
+  {
+   "type": "tag",
+   "from": 0,
+   "to": 2.0,
+   "l1": "IMPOSSIBLE #14",
+   "x": 540,
+   "at": 562,
+   "s1": 50,
+   "color": "white"
+  },
+  {
+   "type": "tag",
+   "from": 3.3,
+   "to": 5.06,
+   "l1": "THE REAL VIEW FROM UP THERE",
+   "x": 540,
+   "at": 220,
+   "s1": 78,
+   "color": "yellow"
+  },
+  {
+   "type": "tag",
+   "from": 7.42,
+   "to": 8.6,
+   "l1": "NASA CONCEPT, 2000",
+   "x": 690,
+   "at": 236,
+   "s1": 66,
+   "color": "white"
+  },
+  {
+   "type": "stat",
+   "from": 14.52,
+   "to": 16.0,
+   "l1": "65 km OF 2 mm WIRE",
+   "l2": "1.6 TONNES",
+   "color": "yellow",
+   "s2": 170
+  },
+  {
+   "type": "tag",
+   "from": 18.42,
+   "to": 19.8,
+   "l1": "2 mm",
+   "x": 262,
+   "at": 880,
+   "s1": 150,
+   "color": "yellow",
+   "point": [
+    478,
+    1062
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 24.95,
+   "to": 26.17,
+   "l1": "SOLAR SYSTEM, OUT TO NEPTUNE",
+   "x": 540,
+   "at": 640,
+   "s1": 66,
+   "color": "white",
+   "point": [
+    540,
+    868
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 26.6,
+   "to": 28.2,
+   "l1": "A NEW IMPOSSIBLE THING EVERY DAY",
+   "x": 540,
+   "at": 230,
+   "s1": 56,
+   "color": "yellow",
+   "scrim": 0.3
+  },
+  {
+   "type": "tag",
+   "from": 28.95,
+   "to": 30.25,
+   "l1": "REAL NANOTUBES",
+   "x": 540,
+   "at": 236,
+   "s1": 84,
+   "color": "white",
+   "scrim": 0.3
+  },
+  {
+   "type": "stat",
+   "from": 30.98,
+   "to": 32.9,
+   "l1": "NEEDED",
+   "l2": "36,000 km",
+   "color": "yellow"
+  },
+  {
+   "type": "stat",
+   "from": 35.3,
+   "to": 37.8333,
+   "l1": "LONGEST NANOTUBE SO FAR",
+   "l2": "65 cm",
+   "color": "yellow",
+   "s2": 200,
+   "hold": true,
+   "y": 330
+  }
+ ],
+ "sfx": [],
+ "cap_y": {
+  "Lower a steel cable": 1255,
+  "to the ground.": 1255
+ },
+ "cap_off": [
+  [
+   30.97,
+   32.95
+  ]
+ ],
+ "shake": [
+  {
+   "at": 0.64,
+   "k": 20,
+   "len": 0.7
+  },
+  {
+   "at": 12.11,
+   "k": 9,
+   "len": 0.45
+  }
+ ]
+}
