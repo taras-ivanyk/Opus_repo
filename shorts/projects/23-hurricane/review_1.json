@@ -1,0 +1,211 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 7,
+  "clarity": 6,
+  "beauty": 6,
+  "realism": 6,
+  "pacing": 6,
+  "payoff": 9,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1 (0.0-1.8): bow of a small boat on a calm sea, round blue hole in heavy clouds. Striking, but the edge of the hole looks cut out with scissors: generated",
+  "shot 2 (1.8-3.4): bank of mauve cloud under a pale blue sky, a ribbed hose in the corner. Real, soft, dull",
+  "shot 3 (3.4-4.7): eye of a storm from space. Real, very good",
+  "shot 4 (4.7-6.6): storm eye with a small flat black oval above it, like a hole or a seed; then a flash and a hard-edged cream disc. Oval and disc look drawn",
+  "shot 5 (6.6-7.8): orange dome growing over a horizon. Real, like a sunrise, then clearly an explosion",
+  "shot 6 (7.8-10.0): huge mushroom cloud. Real, excellent",
+  "shot 7 (10.0-12.0): white ball in the storm eye, labels 6 km and 40 km. Clear at once",
+  "shot 8 (12.0-13.5): turning hurricane from above, black and white. Real, good",
+  "shot 9 (13.5-16.2): white clouds growing in a blue sky. Real, pleasant, harmless",
+  "shot 10 (16.2-17.8): four silver bombs on a rack. Real, strong",
+  "shot 11 (17.8-20.0): hurricane with many flashes. Drawn, clear",
+  "shots 12-14 (20.0-24.0): three nuclear explosions. Real, old, strong",
+  "shot 15 (24.0-26.5): palm bent by a storm. Real, good",
+  "shot 16 (26.5-29.2): flat diagram: sea, two grey noise columns, a yellow bowl on top, small arrows. Does not look real; I cannot say what the yellow is",
+  "shot 17 (29.2-31.2): compressor pressure gauge, needle still. Real, no idea why it is here",
+  "shot 18 (31.2-34.2): brown puff, scratches, then a white blob with a dark scrap flying through. Real, cannot be named",
+  "shot 19 (34.2-35.5): hurricane from space. Good",
+  "shot 20 (35.5-37.8): hurricane off Florida with yellow dye spreading. Drawn, understandable",
+  "shot 21 (37.8-39.3): the storm eye with the disc and the black oval again, backwards",
+  "shot 22 (39.3-41.8): old propeller plane, UNITED STATES WEATHER BUREAU. Real, lovely",
+  "shot 23 (41.8-44.7): blurred shiny grey lump against cloud. Real, cannot be named",
+  "shot 24 (44.7-46.8): old satellite photo of a hurricane. Real",
+  "shot 25 (46.8-47.8): modern grey transport plane with its wheels down, blue sky. Real, generic",
+  "shot 26 (47.8-50.8): hurricane from the space station, soft and blocky. Real",
+  "shot 27 (50.8-52.3): sunset over the sea. Stock",
+  "shot 28 (52.3-53.6): another sunset over the sea. Stock",
+  "shot 29 (53.6-55.7): calm sea, a purple scrap appears and becomes coloured stripes on the water. Looks pasted on",
+  "shot 30 (55.7-57.1): magenta, yellow and cyan swirls. Abstract, screensaver",
+  "shot 31 (57.1-58.6): brown liquid poured into a glass dish. Real lab",
+  "shot 32 (58.6-60.3): big breaking wave with spray. Real, beautiful",
+  "shot 33 (60.3-62.4): hurricane off Florida, the sea orange like a desert, a blue patch grows. Drawn",
+  "shot 34 (62.4-64.5): the Great Lakes from space. Real, clear",
+  "shot 35 (64.5-66.0): pipes spilling foamy dirty water on rocks: sewage. Real",
+  "shots 36-37 (66.0-69.9): glowing blue swirls beside a white land. Simulation, pretty",
+  "shot 38 (69.9-71.3): hurricane from the space station. Real, good",
+  "shot 39 (71.3-72.5): grey rough sea. Real",
+  "shot 40 (72.5-73.3): yellow dust between two coasts. Animation",
+  "shot 41 (73.3-74.5): the same hurricane off Florida. Real",
+  "shot 42 (74.5-76.3): empty calm sea. Stock",
+  "shot 43 (76.3-78.2): city lights at night from orbit. Real, good",
+  "shot 44 (78.2-80.1): sign EVACUATION ROUTE with arrow. Real, perfect",
+  "shot 45 (80.1-81.6): almost empty motorway, truck with OOCL on the container",
+  "shot 46 (81.6-84.8): wall of cloud over a dark blue sea under a blue sky. Generated, calm, good last picture",
+  "first frame at full size: THE BOMB GOES HERE in the round hole stops a thumb. The text does the work, the picture alone is calm"
+ ],
+ "problems": [
+  {
+   "level": "blocker",
+   "time": "4.7-6.6",
+   "shot": 4,
+   "what": "The bomb the whole film is about is a flat black oval without fins or light. It looks like a hole in the picture. After the flash the fireball becomes a hard-edged cream disc, like a paper moon. This stands at second 5, where the channel loses most viewers, and comes back at 37.8-39.3.",
+   "fix": "Remove the oval. Show wm/bombs.jpg for about 0.9 s on 'So this is where you', then the eye with only the flash on 'put the bomb'. Give the fireball a soft glowing edge. At 37.8-39.3 play only the flash backwards into the empty eye."
+  },
+  {
+   "level": "blocker",
+   "time": "31.2-34.2",
+   "shot": 18,
+   "what": "Three seconds of brown smudge, film scratches and a white blob. Nobody can say what happens. It is a 640x480 clip enlarged 4 times, it is ugly, and it carries the key argument 'A bomb pushes air away'.",
+   "fix": "Replace it with a test clip where a shock wave visibly hits a house or trees, seen from the side and wide enough to recognise (US Department of Energy, 1953). If none is at hand, use one of the readable explosions of shots 12-14 with two arrows pointing outwards."
+  },
+  {
+   "level": "blocker",
+   "time": "41.8-44.7",
+   "shot": 23,
+   "what": "'American planes sprinkled a hurricane with silver iodide' is spoken over a blurred grey lump. Even with the label HURRICANE HUNTERS TODAY a stranger does not see an aircraft engine, and nothing is sprinkled.",
+   "fix": "Keep the Weather Bureau plane (shot 22) until about 43.2, then show a readable picture of a seeding flight or flares under a wing. If there is none, cut to the 1969 picture of Debbie at 43.2. Keep the label SILVER IODIDE: ICE FOR THE CLOUDS."
+  },
+  {
+   "level": "blocker",
+   "time": "64.5-66.0",
+   "shot": 35,
+   "what": "On 'two degrees colder' pipes spill foamy dirty water on rocks. It reads as sewage and pollution and stands for no part of the sentence.",
+   "fix": "Delete the shot. Hold the Great Lakes (shot 34) until 66.0 with a slow push, and change the label there from 21,000 km3 to -2 °C = -3.6 °F at 64.5."
+  },
+  {
+   "level": "blocker",
+   "time": "80.1-81.6",
+   "shot": 45,
+   "what": "The container shows the readable brand OOCL (rights rule: no logo or brand in the frame). It also shows an ordinary motorway, not people leaving a storm.",
+   "fix": "Hold the evacuation sign over 'Don't stand there.' with a slow push, or crop or blur the truck. A full evacuation road without brands would be best."
+  },
+  {
+   "level": "major",
+   "time": "26.5-31.2",
+   "shot": 16,
+   "what": "This is where I would leave. A flat diagram with grey noise columns and a yellow bowl above the clouds is followed by a compressor gauge with a still needle that shows high pressure, while the voice speaks of missing air. The voice says the air is missing in the middle, but the picture puts it on top.",
+   "fix": "Drop the gauge. Use one picture for 26.5-31.2: the real storm eye from above, a yellow glow in the eye with MISSING AIR, arrows running in from all sides, and the number 500,000,000+ TONNES appearing at 29.3."
+  },
+  {
+   "level": "major",
+   "time": "20.0-24.0",
+   "shot": 12,
+   "what": "'After eighteen hours, that's more than all nuclear tests in history' rests on 540 against 530 megatons. Published totals run from about 510 to 541, and adding Wikipedia's 545 atmospheric and 90 underground gives 635. Its table total of about 541 already makes the sentence false. The label ALL TESTS EVER: 530 MEGATONS is too exact.",
+   "fix": "Record 'After one day, that's more than all nuclear tests in history.' (72 bombs = 720 megatons, above every figure found). Label: ALL TESTS EVER: ABOUT 530 MEGATONS. Change the eighteen hours in the description and the highlight list too."
+  },
+  {
+   "level": "major",
+   "time": "12.2-16.0",
+   "shot": 9,
+   "what": "'It gives off that much heat' points to nothing: heat has not been mentioned, and the sentence before is about forty kilometres. The strongest number of the film is clear only to someone who reads the small label.",
+   "fix": "Record 'It gives off the heat of your bomb every twenty minutes.' in the same session as the line above."
+  },
+  {
+   "level": "major",
+   "time": "5.8-6.3, 18.0-19.9, 57.4-58.9",
+   "shot": 4,
+   "what": "The wind counter drops when the bombs explode (to 238, and to 246-242) and when the film is poured in the lab (to 250). No source gives these numbers, and the film itself says the bomb changes nothing.",
+   "fix": "Keep the counter at 260 in these three places. Let it move only for Debbie, the natural weakening, the 15 percent and the dying storm."
+  },
+  {
+   "level": "major",
+   "time": "50.8-57.1",
+   "shot": 27,
+   "what": "Two sunsets in a row show the same thing, then comes a third empty sea. The film on the water starts as a torn purple scrap and turns into painted stripes, then a magenta screensaver. Six calm seconds in the middle of the film under a label of 260 km/h.",
+   "fix": "Keep one warm sea for 50.8-53.6. Replace shots 29 and 30 with one real aerial shot of an oil sheen spreading on water for 53.6-57.1."
+  },
+  {
+   "level": "major",
+   "time": "35.5-37.8, 60.3-62.4, 73.3-74.5",
+   "shot": 41,
+   "what": "The same photo of the hurricane off Florida is used three times, the same storm eye three times (4.7, 10.0, 37.8) and the same empty sea twice (53.6, 74.5). The report's 2 percent of reused footage does not count this.",
+   "fix": "Use another storm for 'or over land' (73.3), one already over a coast, and another sea for 74.5."
+  },
+  {
+   "level": "minor",
+   "time": "46.8-47.8",
+   "shot": 25,
+   "what": "'A triumph.' over a modern transport plane with its wheels down, labelled MODERN AIRCRAFT, is a stand-in for nothing.",
+   "fix": "Hold the Debbie photo until 47.8 so that the counter rests at 126."
+  },
+  {
+   "level": "minor",
+   "time": "60.3-62.4",
+   "shot": 33,
+   "what": "The orange sea looks like a desert, and nothing says what orange and blue mean.",
+   "fix": "Put the small words WARM on the orange and COOLED on the blue."
+  },
+  {
+   "level": "minor",
+   "time": "1.8-3.4",
+   "shot": 2,
+   "what": "On 'the sky is blue' two thirds of the frame is grey-mauve cloud with a hose in the corner. It is weaker than the picture before it.",
+   "fix": "Shift the crop up and to the left so that blue sky fills at least half the frame and the hose is gone; lift the blue slightly."
+  },
+  {
+   "level": "minor",
+   "time": "82.9-84.8",
+   "shot": 46,
+   "what": "The line TOMORROW: A HOLE THROUGH THE EARTH appears during the last word and takes the eye off 'blue'. That film is still 'todo' in topics.json for 6 January.",
+   "fix": "Let it appear at 83.45 and extend the calm end by about 0.5 s. Publish with this line only when film 28 is finished."
+  }
+ ],
+ "keep": [
+  "The words THE BOMB GOES HERE in the hole of the first frame",
+  "The ending: evacuation sign, 'Don't stand there. Not even when the sky is blue.' It closes the first sentence and the question of the title",
+  "Shot 6 (mushroom cloud), shot 7 (6 km against 40 km), shots 10 and 11 (bomb rack, 72 flashes)",
+  "The turn 'The storm goes on. Only now, it's radioactive.' and the turn 'on their own' with the label NO AIRCRAFT NEAR IT",
+  "The chain itself: each new plan follows from the failure of the one before. The only weak joint is 'that much heat'",
+  "The tone: no victims, no destroyed homes, the bomb is not celebrated",
+  "Sound: no planned effects. The five residues hear.py names are 14 to 18 dB below the voice, have no visible cause and look like leftovers of voice and music, not effects. No holes in the music. Music 14.3 LU below the voice (on a phone also 14.3, slightly under the wanted 15). -14.4 LUFS, peak -1.8. The music dies away in the 1.4 s after the last word and is not cut off. Track 13 is not used in the other recent films. I measured the sound, I did not listen to it"
+ ],
+ "facts_checked": [
+  {
+   "claim": "A hurricane gives off the heat of ten megatons every twenty minutes; 72 bombs a day",
+   "result": "true",
+   "source": "NOAA AOML FAQ C5c, seen in search excerpts only, the page is blocked here: https://www.aoml.noaa.gov/hrd/tcfaq/C5c.html . Own calculation: 3 an hour = 72 a day. NOAA's lower figure as quoted in meta.json (5 x 10^13 W) would even give one every 14 minutes"
+  },
+  {
+   "claim": "After eighteen hours more than all nuclear tests in history (540 against 530 megatons)",
+   "result": "not confirmed",
+   "source": "About 510: https://atomicarchive.com/almanac/test-sites/testing-yields.html ; table total about 541, and 545 atmospheric plus 90 underground: https://www.wikipedia.org/wiki/List_of_nuclear_tests . I did not find the 530 in the search and could not open the IAEA paper named in meta.json"
+  },
+  {
+   "claim": "More than half a billion tonnes of air are missing",
+   "result": "true",
+   "source": "NOAA AOML FAQ C5c (excerpt): half a ton per square metre, a bit more than half a billion tons for an eye of 20 km radius, to get from category 5 to 2. Own calculation: 628 million tonnes"
+  },
+  {
+   "claim": "1969: silver iodide, wind fell by thirty per cent, and hurricanes do that on their own",
+   "result": "true",
+   "source": "https://www.aoml.noaa.gov/hurricane_blog/50th-anniversary-of-hurricane-debbie-seeding : 98 to 68 knots = 31 percent. Results almost indistinguishable from natural changes: https://vlab.noaa.gov/web/nws-heritage/-/almost-science-fiction-hurricane-modification-and-project-stormfury"
+  },
+  {
+   "claim": "Almost the water of the Great Lakes, two degrees colder, fifteen per cent weaker",
+   "result": "true",
+   "source": "https://www.eurekalert.org/news-releases/964349 : 21,000 km3, up to 2 °C, 15 percent. Against the 22,684 km3 given in meta.json for the Great Lakes this is 93 percent"
+  },
+  {
+   "claim": "The film on the water works in the lab up to a strong breeze",
+   "result": "not confirmed",
+   "source": "Not found in the search; the patent page named in meta.json is blocked here. meta.json itself rates it 'medium'. The wording is cautious enough to keep"
+  },
+  {
+   "claim": "The fireball of ten megatons is about six kilometres wide",
+   "result": "not confirmed",
+   "source": "Not looked up in this round; meta.json gives 5.8 to 6.6 km for Ivy Mike, which agrees with what I know"
+  }
+ ]
+}
