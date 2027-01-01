@@ -193,13 +193,14 @@
   {
    "id": "23",
    "title": "What If We Nuked a Hurricane?",
-   "status": "todo",
+   "status": "scheduled",
    "folder": "23-hurricane",
    "note": "facts, script and shot list are ready in the folder; producer: the voice says 'It had already begun to turn' (two sources), never 'because' about 1998 (the hurricane center calls the cold water a possible cause); a replacement for 1947 is in objections.md | order for a second session, see parallel.md, slot 5 January",
    "number": 16,
    "format": "chain",
    "date": "2027-01-05 09:20",
-   "stage": "passed the final check on 2 January (review_2.json: publish); the file lies in the vidIQ library; upload to YouTube for its slot after 2 January 09:00"
+   "stage": "passed the final check on 2 January; on YouTube since 2 January 00:12 (private, opens by itself), uploaded with the owner's connector",
+   "video_id": "8fpo_JHuk54"
   },
   {
    "id": "24",
@@ -250,7 +251,7 @@
    "format": "chain",
    "date": "2027-01-06 09:20",
    "note": "facts, numbers and drawings of the long film L02 (last chapter: air turns solid at about 300 km), leads to the film of 10 January",
-   "stage": "cut on 1 January, first review running"
+   "stage": "first review 2 January: fix (review_1.json); repair running"
   },
   {
    "id": "29",
