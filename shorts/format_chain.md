@@ -19,12 +19,13 @@ This is a comparison of winners only, no proof. It is tested, see the end.
 
 ## The form
 1. **0 to 3 s: one concrete picture that contradicts itself, with "you" in it.** ("Your balcony door will not open, and it is not locked.") It opens a loop that only the last line closes. Not the title again, no "have you ever wondered".
-2. **Then we build it.** Every 6 to 10 seconds a link: "But now ..." (what breaks), "So you ..." (what you do about it). The fix causes the next problem. Six to nine links, each with one number and one everyday thing (a kettle, a bottle of milk, burnt toast). Everything in the present tense, short sentences, no lecture words.
-3. **The thing grows before the eyes.** One object or one journey from beginning to end, always recognisable, one running figure (height, depth, people, pressure). Real footage for every step that can be filmed, our photographic cuts (real textures, clean lines) for the rest.
-4. **The last link has no fix.** That is our difference to all others: the one thing that will not hold, and why. Then the last line closes the loop of the first sentence.
-5. Length 65 to 100 seconds, 200 to 290 words.
-6. **Title: a true question in normal English**, at most 50 characters: "What If You ...", "Could We ...", "How to ...".
-7. In the calm second after the last word a small line names the next film: `TOMORROW: ...`. That is the reason to subscribe. No begging, no question in the voice. The label IMPOSSIBLE #N stays.
+2. **The first problem comes at second 4 or 5.** The retention curve of our first film: four of ten viewers leave in the first ten seconds, seconds 4 to 9 are the weakest place, and it was a background fact that stood there. Facts and explanations come after the first problem, never between hook and problem.
+3. **Then we build it.** Every 6 to 10 seconds a link: "But now ..." (what breaks), "So you ..." (what you do about it). The fix causes the next problem. Six to nine links, each with one number and one everyday thing (a kettle, a bottle of milk, burnt toast). Everything in the present tense, short sentences, no lecture words.
+4. **The thing grows before the eyes.** One object or one journey from beginning to end, always recognisable, one running figure (height, depth, people, pressure). Real footage for every step that can be filmed, our photographic cuts (real textures, clean lines) for the rest.
+5. **The last link has no fix.** That is our difference to all others: the one thing that will not hold, and why. Then the last line closes the loop of the first sentence.
+6. Length 65 to 100 seconds, 200 to 290 words.
+7. **Title: a true question in normal English**, at most 50 characters: "What If You ...", "Could We ...", "How to ...".
+8. In the calm second after the last word a small line names the next film: `TOMORROW: ...`. That is the reason to subscribe. No begging, no question in the voice. The label IMPOSSIBLE #N stays.
 Everything else stays as it was: checked facts, estimates named as such, no generated inserts nobody understands, no synthetic effects at cuts, fitting music with its own last note, independent reviewer.
 
 Learn the construction from others, never their words, jokes, pictures or order of ideas.
