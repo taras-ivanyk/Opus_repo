@@ -1,0 +1,220 @@
+{
+ "src/boots.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/978787073",
+  "cmd": "asset_license_and_download_stock 978787073 2160; tools/cut.py @0+6"
+ },
+ "src/clouds.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/732998146",
+  "cmd": "asset_license_and_download_stock 732998146 2160; tools/cut.py @0+5"
+ },
+ "src/bottle.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/1526450502",
+  "cmd": "asset_license_and_download_stock 1526450502 2160; tools/cut.py @0+5"
+ },
+ "src/shovel.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/129965525",
+  "cmd": "asset_license_and_download_stock 129965525 2160; tools/cut.py @0.6+5"
+ },
+ "src/canopy.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/19320146/",
+  "cmd": "tools/pexels.py cut 19320146 0 9"
+ },
+ "src/softland.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/15403944/",
+  "cmd": "tools/pexels.py cut 15403944 0 5"
+ },
+ "src/walk.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/4613367/",
+  "cmd": "tools/pexels.py cut 4613367 4.5 3.4"
+ },
+ "src/ice.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/6916673/",
+  "cmd": "tools/pexels.py cut 6916673 12 4"
+ },
+ "src/write.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/6219854/",
+  "cmd": "tools/pexels.py cut 6219854 2 6"
+ },
+ "src/fog.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/9694229/",
+  "cmd": "tools/pexels.py cut 9694229 0 11.8",
+  "note": "liquid nitrogen vapour; also bent into airin.mp4 and refill.mp4"
+ },
+ "src/54_a_lavacrust.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/7923692/",
+  "cmd": ".cache/venv/bin/python tools/pexels.py cut 7923692 3 7.1 work/L02-digging/src/54_a_lavacrust.mp4",
+  "note": "from work/L02-digging"
+ },
+ "src/62_b_freefall.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/7997309/",
+  "cmd": "tools/pexels.py cut 7997309 6.4 6.4 work/L02-digging/src/62_b_freefall.mp4; .cache/venv/bin/python work/L02-digging/D_blur.py; cp ff.mp4 work/L02-digging/src/62_b_freefall.mp4",
+  "note": "from work/L02-digging"
+ },
+ "src/62_c_parachute.jpg": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/34649082/",
+  "cmd": "curl -o 34649082.jpg https://images.pexels.com/photos/34649082/pexels-photo-34649082.jpeg; .cache/venv/bin/python work/L02-digging/D_crop.py 34649082.jpg work/L02-digging/src/62_c_parachute.jpg 0.6",
+  "note": "from work/L02-digging"
+ },
+ "src/63_a_diver.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/13949338/",
+  "cmd": "tools/pexels.py cut 13949338 3.0 8.5 work/L02-digging/src/63_a_diver.mp4",
+  "note": "from work/L02-digging"
+ },
+ "src/61_b_gauge.jpg": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/39317578/",
+  "cmd": "curl -o 39317578.jpg https://images.pexels.com/photos/39317578/pexels-photo-39317578.jpeg; .cache/venv/bin/python work/L02-digging/D_crop.py 39317578.jpg work/L02-digging/src/61_b_gauge.jpg 0.48; .cache/venv/bin/python work/L02-digging/D_paint.py",
+  "note": "from work/L02-digging"
+ },
+ "src/66_a_anvil.jpg": {
+  "licence": "public domain (NIST)",
+  "url": "https://commons.wikimedia.org/wiki/File:DiamondAnvilCell_003.jpg",
+  "cmd": "curl -sL -A \"shorts-footage/1.0 (generic client)\" -o dac.jpg \"https://commons.wikimedia.org/wiki/Special:FilePath/DiamondAnvilCell_003.jpg?width=3840\"; crop to 3840x2160, vertical centre (PIL)",
+  "note": "from work/L02-digging"
+ },
+ "src/66_b_laser.jpg": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/9808887",
+  "cmd": "curl -o nasa_laser.jpg \"https://images-assets.nasa.gov/image/9808887/9808887~orig.jpg\"; PIL crop box (100,1000,2254,2212)",
+  "note": "from work/L02-digging"
+ },
+ "src/02_b_shaft.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GRC-2024-CM-0121.1",
+  "cmd": "tools/nasa.py cut GRC-2024-CM-0121.1 135.45 4.3 X.mp4; ffmpeg -i X.mp4 -vf \"crop=iw*0.9:ih*0.9:iw*0.05:ih*0.08,scale=1920:1080\" -c:v libx264 -crf 15 src/02_b_shaft.mp4",
+  "note": "from work/L02-digging"
+ },
+ "src/64_a_bottle.jpg": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/1000084/",
+  "cmd": "curl -o 1000084.jpg https://images.pexels.com/photos/1000084/pexels-photo-1000084.jpeg; .cache/venv/bin/python work/L02-digging/D_crop.py 1000084.jpg work/L02-digging/src/64_a_bottle.jpg 0.5",
+  "note": "from work/L02-digging"
+ },
+ "src/68_b_well.jpg": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/17054321/",
+  "cmd": "curl -o 17054321.jpg https://images.pexels.com/photos/17054321/pexels-photo-17054321.jpeg; .cache/venv/bin/python work/L02-digging/D_crop.py 17054321.jpg work/L02-digging/src/68_b_well.jpg 0.4",
+  "note": "from work/L02-digging"
+ },
+ "gen/hole.webp": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0; Hugging Face space mcp-tools/Z-Image-Turbo, seed 739962, 1152x2048)",
+  "used_in": "opener.mp4, airin.mp4; the jumper cut out of it with tools/matte.py is the falling figure in so_you, rush, thicker, heavy",
+  "note": "enlarged with tools/upscale.py"
+ },
+ "land2.png": {
+  "licence": "AI: generated for the long film (generator not noted there, form and size as from Z-Image Turbo), work/L02-digging/gen/67_solid_air.webp, enlarged with tools/upscale.py; suit coloured red by scenes.py",
+  "used_in": "onair, onair2, refill, bottom"
+ },
+ "music": {
+  "file": ".cache/music/20.mp3",
+  "title": "Eternal Hope",
+  "licence": "CC BY 4.0",
+  "artist": "Kevin MacLeod"
+ },
+ "through.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "fast.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "out.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "closing.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "cool.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "squeeze.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "doubles.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "solid.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "togo.mp4": {
+  "licence": "own work (scenes.py)",
+  "note": "drawn with the functions and textures of work/L02-digging/d, sources in drawings_sources.json there"
+ },
+ "opener.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "gen/hole.webp"
+ },
+ "so_you.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "jumper from gen/hole.webp in our own stone shaft"
+ },
+ "rush.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "as so_you"
+ },
+ "thicker.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "as so_you"
+ },
+ "heavy.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "as so_you"
+ },
+ "onair.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "67_solid_air.webp of the long film"
+ },
+ "onair2.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "as onair"
+ },
+ "bottom.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "as onair"
+ },
+ "airin.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "gen/hole.webp with the real vapour of src/fog.mp4 (Pexels 9694229)"
+ },
+ "refill.mp4": {
+  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video, own animation (scenes.py)",
+  "note": "as onair, with the real vapour of src/fog.mp4"
+ },
+ "freeze.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/1000084/",
+  "note": "real photo, the ice in it drawn (scenes.py)"
+ },
+ "sky_.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/photo/17054321/",
+  "note": "real photo of a well, sky from Pexels video 6581386 put in (scenes.py)"
+ },
+ "src/canopy2.mp4": {
+  "licence": "Pexels licence",
+  "url": "https://www.pexels.com/video/19320146/",
+  "cmd": "tools/pexels.py cut 19320146 0 9",
+  "note": "lettering on the canopy removed (nologo.py)"
+ }
+}

@@ -1,18 +1,14 @@
-# 28 Hole through the Earth in the chain form: state on 1 January 2027
+# 28 Hole through the Earth, chain form: finished film, 1 January 2027
+`final.mp4` 75.75 s, 39 shots. Order: `scenes.py film NAME` (own pictures; needs S = folder with the enlarged generated pictures, cut-outs and sky.mp4, see below), `nologo.py` (lettering off the parachute), `mk.py` (edit.json, splits seg_raw.json into seg.json), `sh work/28-hole/finish.sh` (render, file below 95 MB, true peak, checks).
+S is made by: tools/upscale.py on gen/hole.webp (hole2.png) and on L02 gen/67_solid_air.webp (land2.png); tools/matte.py on both (man_gen.png, man_land.png) and on L02 src/64_a_bottle.jpg (bottle.png); pexels.py cut 6581386 2 8 sky.mp4.
 
-Finished: `script.txt`, `meta.json` (title, description, facts, objections, links, first sentences), `shots.json`. No voice, no picture yet. All numbers come from `projects/L02-digging/calc.py` and are the same as in the long film of 10 January.
+- Hero: the jumper in red (cut out of the generated first picture) falls through our own stone shaft; the man of the landing picture got the same red suit and a light helmet.
+- Running depth from 24.9 s to 55.8 s with the speed until 41.8 s: numbers of calc.py (L02).
+- Music: Eternal Hope (20), laid backwards: its last sound ends with the film.
 
-## Uncertain
-1. **"At about three hundred, it does the same to the air"** is a calculation (range 260 to 310 km). Solid nitrogen at room temperature is measured, solid air is not. The voice says "about" and "our own calculation". It carries the first and the last sentence.
-2. **"Days later"**: three to seven days, depending on the body. The voice gives no number, the clock on the screen must not give one either.
-3. **Cool walls**: the whole story needs them. The voice says it twice ("stay cool" in line 4, "at room temperature" in line 16), the label in line 4 says it again. Never cut that label.
-4. **New against the long film**: Madrid and Weber in New Zealand, "more slowly than you walk" (3.1 km/h at 113 km), "you can dig". If the long film changes a number before Sunday, change it here, too.
-5. The Earth's rotation is left out (description, objections). Madrid is not a pole, so this comment will come.
-6. The pages were read through search results, not opened one by one.
-
-## For the editor
-- It must not look like a trailer of the long film: other clips, or other seconds of the same clips. The drawings are the same on purpose.
-- The bottle in line 15 must be seen freezing. If there is no clip of supercooled water, film-like photo steps are not enough: take the growing needles of ice for the whole time.
-- The second hook is line 7 against line 1 (38 minutes, and yet days), the turn is line 17, the quiet place is line 18.
-- The slowest part is lines 5 to 9: the fall itself begins only after about 31 seconds. Cut fast there, and let the depth line already run.
-- Do not show the white floor before line 17. The boots in line 1 stand on something pale, more is not said.
+Uncertain
+1. "About three hundred" is a calculation (260 to 310 km): labels AN ESTIMATE, CALCULATION, SOLID FROM 260 TO 310 km.
+2. Real footage is 43 % of the time (order: 60 %): the pictures of the last chapter of the long film are mostly drawings.
+3. "Days later": three to seven days, no number in the film.
+4. The clips stand in: ice from cold, an ordinary gauge (10 bar), a paraglider for the soft landing; the description says so for ice, gauge and board.
+5. If the long film changes a number before Sunday, change it here, too.

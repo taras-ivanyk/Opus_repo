@@ -35,9 +35,14 @@
   "end": 24.601
  },
  {
-  "text": "At first, you fall at two hundred kilometres an hour.",
+  "text": "At first, you fall at",
   "start": 24.901,
-  "end": 27.891
+  "end": 26.12
+ },
+ {
+  "text": "200 kilometres an hour.",
+  "start": 26.12,
+  "end": 27.8
  },
  {
   "text": "Forty kilometres down, the air is so thick that it is your parachute.",
@@ -50,9 +55,14 @@
   "end": 35.881
  },
  {
-  "text": "Past a hundred kilometres, the air is as heavy as water.",
+  "text": "Past 100 kilometres,",
   "start": 36.181,
-  "end": 39.672
+  "end": 37.54
+ },
+ {
+  "text": "the air is as heavy as water.",
+  "start": 37.89,
+  "end": 39.62
  },
  {
   "text": "You sink more slowly than you walk.",
@@ -60,9 +70,19 @@
   "end": 41.752
  },
  {
-  "text": "You want a drink. But at a hundred and fifty, the water in your bottle is ice.",
-  "start": 42.052,
-  "end": 46.51
+  "text": "You want a drink.",
+  "start": 42.07,
+  "end": 42.84
+ },
+ {
+  "text": "But at 150,",
+  "start": 43.29,
+  "end": 44.57
+ },
+ {
+  "text": "the water in your bottle is ice.",
+  "start": 44.73,
+  "end": 46.46
  },
  {
   "text": "At room temperature. That's what pressure does.",
@@ -70,9 +90,14 @@
   "end": 49.372
  },
  {
-  "text": "And at about three hundred, it does the same to the air.",
-  "start": 49.722,
-  "end": 52.772
+  "text": "And at about 300,",
+  "start": 49.74,
+  "end": 51.04
+ },
+ {
+  "text": "it does the same to the air.",
+  "start": 51.35,
+  "end": 52.72
  },
  {
   "text": "So this is where you land. On solid air.",
@@ -95,9 +120,14 @@
   "end": 67.277
  },
  {
-  "text": "And the centre of the Earth is still six thousand kilometres down.",
-  "start": 67.577,
-  "end": 71.177
+  "text": "And the centre of the Earth",
+  "start": 67.59,
+  "end": 68.67
+ },
+ {
+  "text": "is still 6,000 kilometres down.",
+  "start": 68.85,
+  "end": 71.13
  },
  {
   "text": "So the hole does have a bottom.",
