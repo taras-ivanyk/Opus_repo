@@ -1,0 +1,145 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 8,
+  "clarity": 8,
+  "beauty": 7,
+  "realism": 7,
+  "pacing": 8,
+  "payoff": 7,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1 (0.0-2.2 s): thick steel rope hanging from the top of the frame over the Earth; strands burst, lower part breaks off, frayed stump stays. Computer rope on a real photo of Earth. Readable at once.",
+  "shot 2 (2.6 s): dark-red drum-shaped satellite over clouds. Real photo, still.",
+  "shot 3 (3.5-4.3 s): whole Earth in black space, the night edge slides off. Real satellite picture. Nothing else happens.",
+  "shot 4 (5.1-6.9 s): DIAGRAM: flat clip-art satellite with blue panels lets a white line down to a small Earth, yellow bracket \"36,000 km TRUE SCALE\". Clear. Drawing, not footage.",
+  "shot 5 (7.6-8.4 s): drawn white tower/tube with tanks running down to the Earth, small capsule on it. Old computer illustration. A stranger says \"space station\" or \"space elevator\", not sure.",
+  "shot 6 (9.1 s): grey blurred ribs with one sharp cord across: steel cable on a drum, hard to name, 80 % out of focus. Photo.",
+  "shot 7 (10.2-12.4 s): DIAGRAM: thin white line from a grey plate at night above drawn hills with a small \"MOUNT EVEREST\"; 23 km -> 65 km, line snaps at top with a small glow. Flat drawing.",
+  "shot 8 (13.2-14.2 s): cut end of a steel rope in front of a blue sky. Nothing happens between the two frames. Looks pasted on.",
+  "shot 9 (14.7-15.8 s): big coils of steel wire stacked in a yard. Real.",
+  "shot 10 (16.4-17.5 s): rope over the Earth that swells into a cone at the top, thin at the bottom. Computer rope on real photo. Cloud texture breaks up into a mesh pattern in the lower half at 17.5.",
+  "shot 11 (18.1-19.5 s): tip of a wooden pencil pointing down, grey background. Real. No idea why it is in this film.",
+  "shot 12 (20.1-21.1 s): macro of steel rope, black and white. Real, sharp, handsome.",
+  "shot 13 (21.8-23.1 s): Earth in front of a rope, the rope grows wider than the Earth; \"4,760 km UP\", \"5,680 km UP WIDER THAN THE EARTH\". Computer picture. Clear that rope gets huge.",
+  "shot 14 (24.0-25.9 s): small glowing rings (orbits round a sun?) in front of the rope, rings shrink; \"19,100 km UP\", \"27,800 km UP\". No name on the rings.",
+  "shot 15 (26.6-27.6 s): laboratory microscope lens over a glass slide. Real. Generic.",
+  "shot 16 (28.3-29.9 s): grey electron-microscope picture: a fan of fine fibres pulled from a wall. Real. Stranger: \"hair? threads?\"",
+  "shot 17 (30.8-32.5 s): Earth, a white ruler line with ticks stands on South America, camera dives to the ground. No idea what is measured.",
+  "shot 18 (33.3-34.6 s): grey electron-microscope picture again: a ledge with one thread whose end comes into view. Real. Similar to shot 16.",
+  "shot 19 (35.5-37.4 s): man from behind, arms spread, orange sunset in a field; a yellow measure bar grows from his fingertips towards the body. Real photo. Beautiful.",
+  "First frame: steel rope over the Earth, NOTHING ON IT. / IT SNAPS ANYWAY. / IMPOSSIBLE #14. Strong contrast, readable, rope a bit computer-like at the bottom (zip / braid look)."
+ ],
+ "problems": [
+  {
+   "level": "blocker",
+   "time": "26.5-30.1",
+   "shot": 15,
+   "what": "The voice says 'On paper, one material could do it. Carbon nanotubes.' Read word for word the sentence can be defended, but most people will hear 'only one', and that is false. The space elevator researchers themselves (ISEC, Acta Astronautica 211, 2023) name three candidates, graphene, nanotubes and boron nitride, put graphene first, and say that graphene is already made in lengths of one kilometre, though not yet in the quality a cable needs. The whole ending ('the longest one is as long as your arm') hangs on this word. meta.json has a source for 'nanotubes are strong enough', none for 'one', and objections.md does not mention graphene. The long film of the same afternoon is careful: 'one more material'.",
+   "fix": "Speak this one line again: 'On paper, there is a material that could do it. Carbon nanotubes.' The pictures and labels of shots 15 and 16 stay, the cuts move with the voice. Then lay the music again, because its last note sits on the last word. Add to the description: 'Graphene is strong enough on paper too, but nobody can make it yet in the quality a cable needs.'"
+  },
+  {
+   "level": "major",
+   "time": "35.3-37.8",
+   "shot": 19,
+   "what": "The punchline. The yellow line marked 65 cm stops in the air above the sleeve while the voice says 'as long as your arm': a stranger sees three quarters of an arm. The line is also wrong. Measured against the man himself (1,180 photo pixels from hat to shoe, taken as 1.88 m) it is 47 cm long, and 43 to 49 cm for any man between 1.65 and 1.90 m. man.py shortens it because the arm points away from us, but his arm span in the picture is about 1.81 m, so there is hardly any shortening.",
+   "fix": "man.py: draw the line from the finger tip at x 400 to about x 785-809 instead of 694 (385 to 409 photo pixels are 65 cm at his scale). Tried on the photo: it then ends at his shoulder, and picture, label and voice say the same thing. Nothing else in the shot changes."
+  },
+  {
+   "level": "major",
+   "time": "12.1-12.9",
+   "shot": 7,
+   "what": "The second disaster, exactly where viewers start to leave, is the smallest thing in the frame: a thin line and a glow of about 70 pixels under the plate at the top, while the eye is some 800 pixels lower on the '65 km' that turns red. Many will see a wavy line, not a cable that tears.",
+   "fix": "space.py wire: at 12.1 push the camera in on the plate (about 3x within 0.25 s) so that the torn end and the flash fill the upper half, then pull back while the wire falls. Keep the red '65 km'."
+  },
+  {
+   "level": "minor",
+   "time": "26.1-26.3",
+   "shot": 14,
+   "what": "The strongest picture of the film, '36,000 km UP' with the solar system as a tiny ring, stands for a quarter of a second: the counter arrives at 26.08, the cut comes at 26.33. The label 'SOLAR SYSTEM, OUT TO NEPTUNE' is already fading while its arrow stays and points from nothing.",
+   "fix": "space.py solar: reach 36,000 at about 25.6 and hold it until the cut; edit.json, this label: 'to' 26.3 -> 26.5, so that it leaves with the shot."
+  },
+  {
+   "level": "minor",
+   "time": "10.6-11.4",
+   "shot": 7,
+   "what": "'The best steel' is too strong a word for 5 GPa. Wire of up to 5.5 GPa is produced (71 km), laboratory steel reaches 7 GPa (90 km), and with 5.5 GPa the top would be only 0.3 times as wide as the orbit of Neptune. The long film says 'one of the best steel wires you can buy'.",
+   "fix": "In the same voice session: 'But hang up sixty-five kilometres of top steel wire, and it snaps.' The 5 GPa stay in the description."
+  },
+  {
+   "level": "minor",
+   "time": "9.6-12.9",
+   "shot": 7,
+   "what": "The crudest picture of the film: Everest is a small drawn hill with vertical stripes and a snow edge that looks like treetops, between a real cable and a real-looking one. Pure drawings already fill 11 of 38 seconds, with the drawn cable on real pictures it is 19 of 38, so this one should not look cheap.",
+   "fix": "space.py wire: put a cut-out of a real photo of the Everest ridge at the same height in place of the drawn mountain, darkened to the same night light."
+  },
+  {
+   "level": "minor",
+   "time": "4.5-7.3 and 30.3-30.7",
+   "shot": 4,
+   "what": "About one second after the real satellite the film shows a flat clip-art icon with blue wings. It is not the satellite the viewer has just met and the only toy-like object in the film.",
+   "fix": "Cut the real Syncom IV out of src/sat.jpg and use it at the top of the line in space.py (down) and goesfilm.py (dive)."
+  },
+  {
+   "level": "minor",
+   "time": "18.4-19.8",
+   "shot": 11,
+   "what": "The arrow of '2 mm' ends in the empty grey about 30 pixels beside and below the corner of the lead for most of the time.",
+   "fix": "edit.json, tag '2 mm': 'point' [478, 1062] -> [488, 1000]; there it touches the left edge of the lead during the whole label."
+  },
+  {
+   "level": "minor",
+   "time": "26.4-27.7",
+   "shot": 15,
+   "what": "'A NEW IMPOSSIBLE THING EVERY DAY' stands over the microscope like its caption, at the very sentence that turns the story. The viewer reads one thing and hears another.",
+   "fix": "Move the tag to 19.95-21.35 (shot 12): no other label there, and the sentence 'But thicker is heavier' needs no help."
+  }
+ ],
+ "keep": [
+  "0.0-2.0: the cable bursts within the first 0.7 s over the real Earth, with a text that says something else than the voice. Do not touch.",
+  "16.0-17.7: the cable visibly swells from a thread into a cone, exactly with the words 'thicker higher up'. At full size the clouds are clean; the mesh in my cold note came only from the small contact sheet.",
+  "21.4-26.3: cable against the Earth, then against the orbits. Widths recalculated, the drawing is true to scale at every height checked.",
+  "30.3-36.5: dive along the 36,000 km, then the loose end of a real thread, then the man at sunset. The order and the last sentence work.",
+  "Sound: tools/hear.py run again. No effects heard, none planned, so nothing sits on a cut; no holes; music 12.3 LU below the voice, 16.0 on a phone; -14.3 LUFS, true peak -1.2. The music dies away by itself, 1.3 s of calm after the last word. 'Space 1990' was not used in the last three Shorts.",
+  "Technical check repeated on a copy, because meta.json was changed after the report: no errors, no warnings. Licences, CC BY credit and music credit are complete; no face, no logo.",
+  "The description names the 5 GPa, the 8,000 km from the satellite and what is drawn. That answers the first objection of every engineer."
+ ],
+ "facts_checked": [
+  {
+   "claim": "On paper, one material could do it",
+   "result": "false",
+   "source": "ISEC study, Acta Astronautica 211 (2023) 631-649, isec.org/s/ISEC-2023-Acta-Astronautica-Space-Elevator-Tether-Climber-Interface.pdf: three candidates, graphene first, graphene already made in lengths of 1 km, none at tether quality yet (read as search excerpts, the page could not be opened from here)"
+  },
+  {
+   "claim": "The longest nanotube so far is 65 cm",
+   "result": "true",
+   "source": "Nature Communications 2019, nature.com/articles/s41467-019-12519-5: 'the longest CNT can be 650 mm'. Nothing longer found up to January 2027. Better source for meta.json than the press release (read as search excerpt)"
+  },
+  {
+   "claim": "By the top the cable is wider than the solar system, out to Neptune",
+   "result": "true",
+   "source": "Pugno 2006, arxiv.org/abs/cond-mat/0601668: 10^33 in area for steel (search excerpt). Own recalculation with 5 GPa: 1.69 x 10^33, 2 mm become 549 AU, 9.1 times the orbit of Neptune. True only for this steel: at 5.3 GPa it is just as wide, at 5.5 GPa 0.3 times"
+  },
+  {
+   "claim": "65 km of the best steel snap under their own weight",
+   "result": "true",
+   "source": "Recalculated: 64.5 km, 65.3 km with fading gravity, for 5 GPa, hung up near the ground (from the satellite itself 8,260 km, as the description says). 'Best' is too strong: fwmetals.com reports production wire of up to 5.5 GPa (search excerpt)"
+  },
+  {
+   "claim": "Wider than the Earth from 5,470 km up",
+   "result": "true",
+   "source": "Recalculated: 1.01 Earth diameters at 5,470 km, 1.59 at 5,680 km"
+  },
+  {
+   "claim": "65 km of 2 mm wire weigh 1.6 tonnes",
+   "result": "true",
+   "source": "Recalculated: 1,613 kg"
+  },
+  {
+   "claim": "The satellite is parked 36,000 km up",
+   "result": "true",
+   "source": "Recalculated from the rotation of the Earth: 35,786 km"
+  }
+ ]
+}
