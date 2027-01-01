@@ -20,7 +20,7 @@
  ],
  "music": {
   "file": "../../.cache/music/15.mp3",
-  "start": 222.18,
+  "start": 220.95,
   "db": -10
  },
  "shots": [
@@ -136,21 +136,21 @@
    "src": "wire.mp4",
    "in": 0,
    "from": 9.5833,
-   "to": 12.875,
+   "to": 13.75,
    "sound_db": null
   },
   {
    "src": "free.mp4",
    "in": 0,
-   "from": 12.875,
-   "to": 14.375,
+   "from": 13.75,
+   "to": 15.25,
    "sound_db": null
   },
   {
    "src": "src/coils.jpg",
    "in": 0,
-   "from": 14.375,
-   "to": 16.0416,
+   "from": 15.25,
+   "to": 16.9166,
    "sound_db": null,
    "dolly": [
     0,
@@ -176,15 +176,15 @@
   {
    "src": "taper.mp4",
    "in": 0,
-   "from": 16.0416,
-   "to": 17.7083,
+   "from": 16.9166,
+   "to": 18.5833,
    "sound_db": null
   },
   {
    "src": "src/lead.jpg",
    "in": 0,
-   "from": 17.7083,
-   "to": 19.8333,
+   "from": 18.5833,
+   "to": 20.7083,
    "sound_db": null,
    "zoom": [
     1.72,
@@ -202,8 +202,8 @@
   {
    "src": "src/thick.jpg",
    "in": 0,
-   "from": 19.8333,
-   "to": 21.375,
+   "from": 20.7083,
+   "to": 22.25,
    "sound_db": null,
    "dolly": [
     0,
@@ -235,22 +235,22 @@
   {
    "src": "grow.mp4",
    "in": 0,
-   "from": 21.375,
-   "to": 23.4166,
+   "from": 22.25,
+   "to": 24.2916,
    "sound_db": null
   },
   {
    "src": "solar.mp4",
    "in": 0,
-   "from": 23.4166,
-   "to": 26.3333,
+   "from": 24.2916,
+   "to": 27.2083,
    "sound_db": null
   },
   {
    "src": "src/micro.mp4",
    "in": 0.3,
-   "from": 26.3333,
-   "to": 27.7916,
+   "from": 27.2083,
+   "to": 28.75,
    "sound_db": null,
    "px": 0.3,
    "py": 0.5,
@@ -262,8 +262,8 @@
   {
    "src": "src/sem.jpg",
    "in": 0,
-   "from": 27.7916,
-   "to": 30.2916,
+   "from": 28.75,
+   "to": 31.5416,
    "sound_db": null,
    "dolly": [
     0,
@@ -282,15 +282,15 @@
   {
    "src": "dive.mp4",
    "in": 0,
-   "from": 30.2916,
-   "to": 32.9583,
+   "from": 31.5416,
+   "to": 34.2083,
    "sound_db": null
   },
   {
    "src": "src/sem.jpg",
    "in": 0,
-   "from": 32.9583,
-   "to": 34.875,
+   "from": 34.2083,
+   "to": 36.125,
    "sound_db": null,
    "zoom": [
     2.0,
@@ -308,8 +308,8 @@
   {
    "src": "man.mp4",
    "in": 0,
-   "from": 34.875,
-   "to": 37.8333,
+   "from": 36.125,
+   "to": 39.0833,
    "sound_db": null
   }
  ],
@@ -357,8 +357,8 @@
   },
   {
    "type": "stat",
-   "from": 14.52,
-   "to": 16.0,
+   "from": 15.38,
+   "to": 16.86,
    "l1": "65 km OF 2 mm WIRE",
    "l2": "1.6 TONNES",
    "color": "yellow",
@@ -366,36 +366,22 @@
   },
   {
    "type": "tag",
-   "from": 18.42,
-   "to": 19.8,
+   "from": 19.28,
+   "to": 20.66,
    "l1": "2 mm",
    "x": 262,
    "at": 880,
    "s1": 150,
    "color": "yellow",
    "point": [
-    478,
-    1062
+    488,
+    1000
    ]
   },
   {
    "type": "tag",
-   "from": 24.95,
-   "to": 26.3,
-   "l1": "SOLAR SYSTEM, OUT TO NEPTUNE",
-   "x": 540,
-   "at": 640,
-   "s1": 66,
-   "color": "white",
-   "point": [
-    540,
-    868
-   ]
-  },
-  {
-   "type": "tag",
-   "from": 26.37,
-   "to": 27.75,
+   "from": 20.82,
+   "to": 22.2,
    "l1": "A NEW IMPOSSIBLE THING EVERY DAY",
    "x": 540,
    "at": 230,
@@ -405,8 +391,23 @@
   },
   {
    "type": "tag",
-   "from": 28.95,
-   "to": 30.25,
+   "from": 25.81,
+   "to": 27.2083,
+   "l1": "SOLAR SYSTEM, OUT TO NEPTUNE",
+   "x": 540,
+   "at": 640,
+   "s1": 66,
+   "color": "white",
+   "hold": true,
+   "point": [
+    540,
+    868
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 30.19,
+   "to": 31.49,
    "l1": "REAL NANOTUBES",
    "x": 540,
    "at": 236,
@@ -416,8 +417,8 @@
   },
   {
    "type": "stat",
-   "from": 30.98,
-   "to": 32.9,
+   "from": 32.22,
+   "to": 34.14,
    "l1": "NEEDED",
    "l2": "36,000 km",
    "color": "yellow",
@@ -425,8 +426,8 @@
   },
   {
    "type": "stat",
-   "from": 35.3,
-   "to": 37.8333,
+   "from": 36.55,
+   "to": 39.0833,
    "l1": "LONGEST NANOTUBE SO FAR",
    "l2": "65 cm",
    "color": "yellow",
@@ -442,8 +443,8 @@
  },
  "cap_off": [
   [
-   30.97,
-   32.95
+   32.21,
+   34.19
   ]
  ],
  "shake": [
@@ -453,7 +454,7 @@
    "len": 0.7
   },
   {
-   "at": 12.11,
+   "at": 12.97,
    "k": 9,
    "len": 0.45
   }

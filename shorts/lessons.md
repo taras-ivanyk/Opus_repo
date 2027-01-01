@@ -87,6 +87,7 @@ General rules learned from reviews and from the owner. Read before every Short, 
 - If a number comes from computer models, the description says so.
 - A label is a claim too. 'THE ONLY HOPE' or 'REAL PHOTO' need a source like any number in the voice. Full-disc satellite pictures are often composites: write 'satellite view'.
 - After shots were swapped, read the description again: it names as real footage only what is still in the film.
+- Words like "one", "only" or "best" in the narration are claims too: check each like a number, or say "a", "very". A measuring line drawn on a photo is measured against something of known size in the same photo.
 - Two sources that agree can both be old: before a record goes on the screen, search for "beats the record" with the current year. And the drawing beside a calculated number shows exactly the case that was calculated.
 
 **Sound and rights**

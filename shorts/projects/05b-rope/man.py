@@ -6,12 +6,12 @@ LEN,TL=float(sys.argv[1]),float(sys.argv[2]);PRE=[float(x) for x in sys.argv[3:]
 B=cv2.imread('src/man.jpg');D=C.calm(cv2.imread('src/man.depth.png',0)) if hasattr(C,'calm') else cv2.imread('src/man.depth.png',0)
 h,w=B.shape[:2];ez=C.ease
 TIP,SHO=(400.,1442.),(758.,1432.)                                                      # finger tip and shoulder on the left of the picture, photo pixels
-ARM=.44*1.80                                                                             # shoulder to finger tip of a man of 1.80 m: 79 cm; the arm points a little away from us, the line lies along it and is shortened like the arm
+LONG=.65*1180/1.88                                                                       # 65 cm at his own scale: 1,180 photo pixels from hat to shoe are 1.88 m; the line ends at his shoulder
 def cam(z,x0,y0):s=max(W/w,H/h)*z;return z,x0/(w-W/s),y0/(h-H/s)
 def frame(t):
     im=B.copy();u=ez((t-TL)/.40)
     if u>0:
-        k=.65/ARM;n=(SHO[0]-TIP[0],SHO[1]-TIP[1]);P=lambda q,o:(int((TIP[0]+n[0]*k*q)*16),int((TIP[1]+n[1]*k*q+o)*16));g=-58
+        k=LONG/np.hypot(SHO[0]-TIP[0],SHO[1]-TIP[1]);n=(SHO[0]-TIP[0],SHO[1]-TIP[1]);P=lambda q,o:(int((TIP[0]+n[0]*k*q)*16),int((TIP[1]+n[1]*k*q+o)*16));g=-58
         for c,d in (((14,16,20),14),((64,214,255),7)):
             cv2.line(im,P(0,g),P(u,g),c,d,cv2.LINE_AA,4);cv2.line(im,P(0,g-24),P(0,g+24),c,d,cv2.LINE_AA,4)
             if u>.97:cv2.line(im,P(1,g-24),P(1,g+24),c,d,cv2.LINE_AA,4)

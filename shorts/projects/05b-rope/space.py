@@ -26,15 +26,10 @@ def line(f,x0,y0,x1,y1,w=5,col=(238,238,238),glow=1.3):
     l=np.zeros((H,W),'f4');cv2.line(l,(int(x0*16),int(y0*16)),(int(x1*16),int(y1*16)),1.,w,cv2.LINE_AA,4);f[:]=f*(1-l[...,None])+l[...,None]*np.array(col,'f4');f+=cv2.GaussianBlur(l,(0,0),9)[...,None]*np.array([150,120,80],'f4')*glow
 def spot(f,x,y,s,c):f+=(np.exp(-((xx-x)**2+(yy-y)**2)/(2*s*s))*1.3)[...,None]*np.array(c,'f4')
 def satellite(f,x,y,k=1.):
-    """a small satellite: gold body, two blue wings, a dish that looks at the Earth"""
-    q=4;n=int(340*k);w,h=n*q,int(n*.62)*q;im=np.zeros((h,w,4),'f4');u=w/340.;cx,cy=w/2,h*.42
-    def box(x0,y0,x1,y1,c,t=-1):cv2.rectangle(im,(int(cx+x0*u),int(cy+y0*u)),(int(cx+x1*u),int(cy+y1*u)),(*map(float,c),255.),t if t<0 else max(1,int(t*u)),cv2.LINE_AA)
-    for s in(-1,1):
-        a,b=sorted((s*38,s*156));box(min(s*22,s*38),-3,max(s*22,s*38),3,(190,196,200));box(a,-27,b,27,(150,84,30));box(a,-27,b,-4,(176,104,42))
-        for i in range(1,6):xg=a+(b-a)*i/6;box(xg-1,-27,xg+1,27,(214,190,160))
-        box(a,-1,b,1,(214,190,160));box(a,-27,b,27,(220,214,206),2)
-    box(-23,-36,23,36,(70,170,226));box(-23,-36,-6,36,(120,208,250));box(8,-36,23,36,(40,118,176));box(-23,-36,23,36,(150,214,240),1.5);cv2.ellipse(im,(int(cx),int(cy+46*u)),(int(26*u),int(11*u)),0,180,360,(228.,232.,236.,255.),-1,cv2.LINE_AA);box(-2,36,2,58,(220,224,228))
-    im[...,:3]*=im[...,3:]/255;s=cv2.resize(im,(w//q,h//q),interpolation=cv2.INTER_AREA);X,Y=int(x-s.shape[1]/2),int(y-s.shape[0]*.42);r=f[Y:Y+s.shape[0],X:X+s.shape[1]];r[:]=r*(1-s[...,3:]/255)+s[...,:3]
+    """the real Syncom IV (src/syncom.png, cutout.py); the middle of its drum at y, the end of its mast at x; gives back where the mast ends"""
+    im=cv2.imread('src/syncom.png',-1).astype('f4');h,w=im.shape[:2];q=290*k/h;X,Y=x-310*q,y-.24*h*q;A=im[...,3:]/255;im=np.concatenate([im[...,:3]*A,A],2)
+    if q<.5:im=cv2.GaussianBlur(im,(0,0),.42/q)
+    o=cv2.warpAffine(im,np.float32([[q,0,X],[0,q,Y]]),(f.shape[1],f.shape[0]),flags=cv2.INTER_LINEAR);f[:]=f*(1-o[...,3:])+o[...,:3];return Y+h*q-3
 # ------------------------------------------------------------------ one cable, width w, seen from the side
 WI=[]
 for ring,nn in((0,1),(2,6),(4,12),(6,18)):WI+=[(ring/7,a*2*np.pi/nn,(0 if nn==1 else 1+.0*ring),.985/7) for a in range(nn)]
@@ -53,37 +48,64 @@ def ring(f,X,Y,a,til,col,w,al=1.):
     l=np.zeros((H,W),'f4');cv2.ellipse(l,(int(X*16),int(Y*16)),(int(a*16),int(a*til*16)),0,0,360,1.,w,cv2.LINE_AA,4);f+=(l*al)[...,None]*np.array(col,'f4')+cv2.GaussianBlur(l,(0,0),6)[...,None]*np.array(col,'f4')*.55*al
 # ------------------------------------------------------------------ scenes
 def s_down(t):
-    px=.0330;X=640.;top=1412.;D=12742*px;y0=top-35786*px;f=stars(t,.9);earth(f,X,top+D/2,D,90);u=.5*min(1,max(0,(t-.06)/2.45))+.5*ez((t-.06)/2.45);y=y0+36+(top-y0-34)*u;line(f,X,y0+30,X,y,5);spot(f,X,y,7,(255,235,200));satellite(f,X,y0,.92)
+    px=.0330;X=640.;top=1412.;D=12742*px;y0=top-35786*px;f=stars(t,.9);earth(f,X,top+D/2,D,90);u=.5*min(1,max(0,(t-.06)/2.45))+.5*ez((t-.06)/2.45);ym=satellite(f,X,y0,.92);y=ym+(top+2-ym)*u;line(f,X,ym-72,X,y,5);spot(f,X,y,7,(255,235,200))
     a=ez((t-.05)/.25);x=X-205
     for v in(y0+8,top-2):cv2.line(f,(int(x-22),int(v)),(int(x+22),int(v)),tuple(float(c)*a for c in YEL[::-1]),4,cv2.LINE_AA)
     cv2.line(f,(int(x),int(y0+8)),(int(x),int(top-2)),tuple(float(c)*a for c in YEL[::-1]),3,cv2.LINE_AA);b=ez((t-.60)/.2);txt(f,'36,000 km',x-178,770,104,YEL,b,330);txt(f,'TRUE SCALE',x-178,858,58,WHI,b,330,600);return f
-SNAP=2.527                                                                   # 12.11 s in the film, the shot begins at 9.583
-PK=772.
-def s_wire(t):
-    px=15.4;G=1240.;top=G-65*px;f=stars(t*.5,.9);h=(G-yy)/px
-    f+=(np.exp(-np.clip(h,0,None)/6.5)*(h>-1))[...,None]*np.array([214,158,96],'f4')+(np.exp(-np.clip(h,0,None)/17.)*(h>-1))[...,None]*np.array([104,44,10],'f4')
-    x=np.arange(W+1);n=len(x)
+SNAP=3.387                                                                   # 12.97 s in the film, on "snaps"; the shot begins at 9.583
+PK=772.;PX,GR=15.4,1240.;TOP=GR-65*PX;XW=560.
+def _land():
+    """everything but the stars, premultiplied, and how much of the sky it covers: mountains at true height, drawn once"""
+    x=np.arange(W+1)
     def ridge(sd,hg,o0=3,rough=.56):
         q=np.random.default_rng(sd);z=sum(np.interp(x,np.linspace(0,W,o0*2**o+2),q.random(o0*2**o+2))*rough**o for o in range(8));z=(z-z.min())/(z.max()-z.min());return z*hg
-    for base,hg,sd,c0 in((0,4.6,11,(128,104,80)),(0,0,2,(92,78,66))):
-        z=ridge(sd,hg)+1.2
-        if not hg:
-            pk=PK;z=ridge(4,2.6)+2.2;q=np.clip(1-np.abs(x-pk)/np.where(x<pk,205,235),0,1);z=np.maximum(z,0)+q**1.25*6.2+ridge(21,.9,9)*q**.5;z*=8.849/z.max()
-        P=np.concatenate([np.stack([x,G-z*px],1),[[W,H+9],[0,H+9]]]);m=np.zeros((H,W),'f4');cv2.fillPoly(m,[np.int32(P*16)],1.,cv2.LINE_AA,4);c=np.ones((H,W,1),'f4')*np.array(c0,'f4');zz=np.interp(xx[0],x,z)
-        if not hg:
-            sl=np.gradient(np.convolve(np.pad(zz,12,mode='edge'),np.hanning(25)/np.hanning(25).sum(),'same')[12:-12])*px;q2=np.sin((xx-PK)*.10*np.sign(PK-xx)+(yy-G)*.16+1.7*np.sin(yy*.045+xx*.02));lit=np.clip(.62+sl*.5,.35,1.15)[None,:,None];lit=lit+(.62-lit)*np.clip((3.2-h)/2.6,0,1)[...,None];tex=cv2.GaussianBlur(np.random.default_rng(3).random((H,W)).astype('f4'),(0,0),1.6);tex=(tex-tex.mean())/tex.std();snow=np.clip((h-5.1+.16*cv2.GaussianBlur(tex,(0,0),1.2)*3+.45*q2)/.5,0,1)[...,None]
-            dep=np.clip((zz[None]-h)/7,0,1)[...,None];c=c*lit*(1+.07*tex[...,None]+.10*q2[...,None]*np.clip((h-3.)/3,0,1)[...,None]);c=c*(1-snow)+snow*np.array([252,246,238],'f4')*np.clip(.62+sl*.55,.46,1.08)[None,:,None];c=c*(1-.25*dep);hz=np.exp(-np.clip(h,0,None)/1.6)[...,None]*.45;c=c*(1-hz)+hz*np.array([196,150,104],'f4')
-        g=np.clip((yy-G)/260,0,1)[...,None];c=c*(1-g)+g*np.array([34,26,20],'f4');f=f*(1-m[...,None])+c*m[...,None]
+    h=(GR-yy)/PX;C=np.zeros((H,W,3),'f4');A=np.zeros((H,W,1),'f4')
+    def over(c,m):nonlocal C,A;C=C*(1-m)+c*m;A=A*(1-m)+m
+    def hill(top):P=np.concatenate([np.stack([x,top],1),[[W,H+9],[0,H+9]]]);m=np.zeros((H,W),'f4');cv2.fillPoly(m,[np.int32(P*16)],1.,cv2.LINE_AA,4);return m[...,None]
+    fog=np.array([112,84,58],'f4')
+    b=cv2.imread('src/peak.png',-1).astype('f4');k=.0123*PX;m=b[...,3:]/255;e=np.clip(np.minimum(np.arange(1600)-60,1585-np.arange(1600))/260.,0,1);m=m*(e*e*(3-2*e))[None,:,None]                       # Mount Everest: 0.0123 km a pixel (west shoulder 7,268 m, summit 8,849 m)
+    g=b[...,:3]@np.array([.114,.587,.299],'f4');g=(np.clip(g-36,0,None)/120)[...,None]**1.12*120;c=(g*np.array([1.22,1.06,.90],'f4')*.74+np.clip(b[...,:3]-36,0,None)*.26)*1.8+np.array([44,29,17],'f4');v=np.clip((np.arange(b.shape[0])-325)/95.,0,1)[:,None,None];c=c*(1-v)+fog*v
+    o=cv2.warpAffine(cv2.GaussianBlur(np.concatenate([c*m,m],2),(0,0),.40/k),np.float32([[k,0,PK-937*k],[0,k,GR-8.849*PX-65*k]]),(W,H),flags=cv2.INTER_LINEAR);a=o[...,3:];C=C*(1-a)+o[...,:3];A=A*(1-a)+a
+    z=ridge(11,1.5,4,.6)+3.7;a=np.exp(-((x-PK+14)/215.)**4);z=z*(1-a)+a*(4.95+ridge(7,.55,6))+.95*np.exp(-((x-PK+158)/52.)**2)+.85*np.exp(-((x-PK-118)/46.)**2);yr=np.interp(xx[0],x,GR-z*PX)[None];over(fog*(.50+.50*np.clip((yy-yr)/60,0,1))[...,None],hill(GR-z*PX))                                                          # the plateau in front of it
+    g=np.clip((yy-GR)/260,0,1)[...,None]*A;C=C*(1-g)+g*np.array([34,26,20],'f4')
     for i,(yb,hg,sd) in enumerate(((1330,70,31),(1420,90,33),(1530,110,35),(1660,130,38))):                    # dark hills in front, one layer behind the other
-        z=ridge(sd,hg,2,.5);P=np.concatenate([np.stack([x,yb-z],1),[[W,H+9],[0,H+9]]]);m=np.zeros((H,W),'f4');cv2.fillPoly(m,[np.int32(P*16)],1.,cv2.LINE_AA,4);k=1-i*.24;yr=np.interp(xx[0],x,yb-z)[None];c=np.array([92,66,44],'f4')*k*(.62+.55*np.clip((yy-yr)/190,0,1))[...,None];f=f*(1-m[...,None])+c*m[...,None]
-    a=SNAP;u=min(1,max(0,(t-.02)/(a-.10)));u=u*(2-u)*.45+u*.55;km=65*u;X=560.;fall=max(0,t-a);d=px*(6*fall+36*fall**2);y0=top+d;y1=min(G,top+km*px+d)
-    B=(206,210,214);cv2.rectangle(f,(int(X-62),int(top-22)),(int(X+62),int(top-2)),tuple(map(float,B)),-1,cv2.LINE_AA);cv2.rectangle(f,(int(X-62),int(top-9)),(int(X+62),int(top-2)),(150.,154.,158.),-1)
-    if fall:line(f,X,top-2,X,top+17,6)
-    if y0<G:
-        q=np.linspace(y0,y1,140);wob=(26*min(1,fall*7)*np.sin((q-y0)/58+fall*16)*np.clip(1-(q-y0)/620,0,1)) if fall else 0*q;l=np.zeros((H,W),'f4');cv2.polylines(l,[np.int32(np.stack([X+wob,q],1)*16)],False,1.,6,cv2.LINE_AA,4);f=f*(1-l[...,None])+l[...,None]*np.array((240,240,240),'f4');f+=cv2.GaussianBlur(l,(0,0),8)[...,None]*np.array([150,120,80],'f4')*1.2
-    if fall and fall<.4:spot(f,X,top+16,30*(1-fall*1.9)+3,(130,190,255))
-    col=RED if fall else YEL;k=1+.16*max(0,1-fall/.18) if fall else 1;yt=min(G-190,max(top+110,top+km*px-30));C0.paste(f,C0.text_layer(((f'{int(round(km))} km',col),),190 if fall else 150,800,480),290,yt,k)
-    [txt(f,w,PK+6,G-8.85*px-q,58,WHI,ez((t-.1)/.25),420) for w,q in(('MOUNT',112),('EVEREST',58))];txt(f,'STEEL WIRE',745,top+128,58,WHI,ez((t-.1)/.25)*(1-ez(fall/.1)),330);return f
+        z=ridge(sd,hg,2,.5);yr=np.interp(xx[0],x,yb-z)[None];over(np.array([92,66,44],'f4')*(1-i*.24)*(.62+.55*np.clip((yy-yr)/190,0,1))[...,None],hill(yb-z))
+    G=(np.exp(-np.clip(h,0,None)/6.5)*(h>-1))[...,None]*np.array([214,158,96],'f4')+(np.exp(-np.clip(h,0,None)/17.)*(h>-1))[...,None]*np.array([104,44,10],'f4');return G*(1-A)+C,A
+_lw=None;_rs=np.random.default_rng(12);SPK=[(_rs.uniform(-1,1),_rs.uniform(-.45,1),_rs.uniform(.25,1)**1.3,_rs.uniform(.16,.42)) for _ in range(64)]
+def s_wire(t):
+    """the wire grows to 65 km, the camera goes up to the plate, the wire tears there, the camera goes back while the wire falls"""
+    global _lw
+    if _lw is None:_lw=_land()
+    a=SNAP;fall=max(0.,t-a);q=ez((t-a+.24)/.27)*(1-ez((t-a-.34)/.38));z=3.6**q;cx,cy=XW+66*q,TOP+(480-TOP)*q;SX=lambda v:(v-XW)*z+cx;SY=lambda v:(v-TOP)*z+cy                        # one move in, one move out
+    f=np.zeros((H,W,3),'f4')
+    for x,y,b,s in ST:cv2.circle(f,(int(SX(x-t*2.5)*16),int(SY(y)*16)),int(s*z**.5*16),(b*1.35,b*1.35,b*1.28),-1,cv2.LINE_AA,4)
+    f=cv2.GaussianBlur(f,(0,0),.7);C,A=_lw
+    if z>1.001:M=np.float32([[z,0,SX(0)],[0,z,SY(0)]]);C,A=[cv2.warpAffine(v,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).reshape(H,W,-1) for v in(C,A)]
+    f=f*(1-A)+C;u=min(1,max(0,(t-.02)/(a-.46)));u=u*(2-u)*.45+u*.55;km=65*u;d=PX*(5*fall+36*fall**2);y0=TOP+d;y1=min(GR,TOP+km*PX+d)
+    def rod(px_,py_,hw):                                                                               # a round wire: points in the scene, half width; bright in the middle, dark at the sides
+        p=np.stack([SX(np.asarray(px_)),SY(np.asarray(py_))],1);n=np.gradient(p,axis=0);n=n/np.maximum(1e-6,np.linalg.norm(n,axis=1))[:,None];n=np.stack([-n[:,1],n[:,0]],1);L=np.zeros((H,W),'f4')
+        for o,r,c in((0,1,(84,80,78)),(-.08,.86,(128,123,120)),(-.15,.68,(172,168,165)),(-.22,.48,(214,211,208)),(-.27,.24,(252,252,252))) if z>1.15 else ((0,1,(240,240,240)),):
+            l=np.zeros((H,W),'f4');w=np.asarray(hw)[:,None]*z;cv2.fillPoly(l,[np.int32(np.concatenate([p+n*w*(o+r),(p+n*w*(o-r))[::-1]])*16)],1.,cv2.LINE_AA,4);L=np.maximum(L,l);f[:]=f*(1-l[...,None])+l[...,None]*np.array(c,'f4')
+        f[:]+=cv2.GaussianBlur(L,(0,0),8)[...,None]*np.array([150,120,80],'f4')*(1.2-1.02*q)
+    if fall:
+        s=np.linspace(0,1,24);rod(XW+2.2*s**2*min(1,fall*9),TOP-2+17*s,3*np.where(s<.55,1,1-.72*(np.clip(s-.55,0,1)/.45)**1.4))
+        if y0<GR:y=np.linspace(y0+15,y1+15,220);e=y-y[0];rod(XW+26*(1-.5*q)*min(1,fall*7)*np.sin(e/58+fall*16)*np.clip(1-e/620,0,1),y,3*np.clip(.28+e/9,0,1)**.8)
+    else:y=np.linspace(TOP-2,y1,60);rod(XW+0*y,y,3+0*y)
+    def box(x0,y0_,x1,y1_,c):cv2.rectangle(f,(int(SX(x0)*16),int(SY(y0_)*16)),(int(SX(x1)*16),int(SY(y1_)*16)),tuple(map(float,c)),-1,cv2.LINE_AA,4)
+    for i in range(10):v=214-i*6.5;box(XW-62,TOP-22+2*i,XW+62,TOP-20+2*i,(v*.99,v,v*1.01))                          # the plate that holds the wire
+    box(XW-62,TOP-22,XW+62,TOP-20.6,(240,240,238));box(XW-9,TOP-4,XW+9,TOP+1,(120,122,126));box(XW-9,TOP-4,XW+9,TOP-3,(196,198,200))
+    for v in(-46,-28,28,46):
+        for r,c in((3.4,(96,98,102)),(2.6,(186,188,190))):cv2.circle(f,(int(SX(XW+v)*16),int(SY(TOP-12)*16)),int(r*z*16),tuple(map(float,c)),-1,cv2.LINE_AA,4)
+    if fall or t>a-.03:
+        b=math.exp(-fall/.16);X,Y=SX(XW),SY(TOP+15);r=np.hypot(xx-X,yy-Y);z2=1+1.5*(z-1)
+        f+=(np.exp(-(r/(15*z2))**2)*420*b+np.exp(-r/(38*z2))*190*b)[...,None]*np.array([.62,.84,1.],'f4')
+        l=np.zeros((H,W),'f4')
+        for vx,vy,v,life in SPK:
+            if fall<life:
+                P=[(SX(XW+vx*v*620*g*(1-.9*g)),SY(TOP+15+vy*v*430*g*(1-.9*g)+420*g*g)) for g in(max(0,fall-.03),fall+.01)];cv2.line(l,*[(int(p*16),int(o*16)) for p,o in P],float(1-fall/life)**.6,max(2,round(1.5*z**.8)),cv2.LINE_AA,4)
+        f+=l[...,None]*np.array([150,215,255],'f4')+cv2.GaussianBlur(l,(0,0),5)[...,None]*np.array([40,120,230],'f4')*1.6
+    col=RED if fall else YEL;k=1+.16*max(0,1-fall/.18) if fall else 1;yt=min(GR-190,max(TOP+110,TOP+km*PX-30));C0.paste(f,C0.text_layer(((f'{int(round(km))} km',col),),190 if fall else 150,800,480),290,yt,k)             # the number stays where it is
+    al=ez((t-.1)/.25);[txt(f,w,PK+6,GR-8.85*PX-v,58,WHI,al*max(0,1-4*q),420) for w,v in(('MOUNT',112),('EVEREST',58))];txt(f,'STEEL WIRE',745,TOP+128,58,WHI,al*(1-ez((t-a+.34)/.12)),330);return f
 NEP=2*30.07*1.495979e11
 def s_grow(t):
     h=4520+1160*(lambda v:v**.92)(ez((t-.02)/(LEN-.72)) if t<LEN-.72 else 1);r=calc.widen(h*1e3)*.002/1.2742e7;D=620.;w=D*r;f=stars(t*.5,1.);X,Y=540.,905.;cable(f,X,w,t*300+w*.9);sh=np.exp(-np.clip(np.hypot(xx-X-26,yy-Y-34)-D/2,0,None)/46)[...,None];f*=1-.62*sh;earth(f,X,Y,D,0,.9,1.16)
@@ -95,8 +117,12 @@ def _gw():
         if calc.widen(h*1e3)*.002>1.2742e7:return t+.06
     return 9
 AUS=(('#',.387,(170,170,175),2.4),('#',.723,(150,205,235),3.0),('#',1.,(235,170,110),3.1),('#',1.524,(90,120,225),2.7),('#',5.203,(150,190,225),6.4),('#',9.537,(150,205,232),5.6),('#',19.19,(226,214,160),4.4),('#',30.07,(232,140,80),4.4))
+def _climb(t):                                                                   # 36,000 km are reached 0.7 s before the cut and held
+    g=lambda t:.045*t/1.78+.955*(t/2.65)**9
+    if t<=1.78:return g(t)
+    u0=g(1.78);L=.42;v=min(1,(t-1.78)/L);m=(g(1.78)-g(1.77))/.01*L;return u0*(2*v**3-3*v**2+1)+m*(v**3-2*v**2+v)+(3*v**2-2*v**3)
 def s_solar(t):                                                                  # the cable passes the orbit of Neptune at t = 1.78, on the word "solar"
-    u=min(1,.045*min(1,t/1.78)+.955*min(1,t/2.65)**9);h=18800+(35786-18800)*u;r=calc.widen(h*1e3)*.002/NEP;w=660+300*ez((t-1.45)/1.1);N=w/r;X,Y=540.,905.;f=stars(t*.5,1.);sun=np.hypot(xx-X,yy-Y);dark=(.74+.70*np.exp(-(sun/max(90,N*.55))**1.3))[...,None]*np.array([.94,.97,1.0],'f4')
+    u=_climb(t);h=18800+(35786-18800)*u;r=calc.widen(h*1e3)*.002/NEP;w=660+300*ez((t-1.45)/1.1);N=w/r;X,Y=540.,905.;f=stars(t*.5,1.);sun=np.hypot(xx-X,yy-Y);dark=(.74+.70*np.exp(-(sun/max(90,N*.55))**1.3))[...,None]*np.array([.94,.97,1.0],'f4')
     cable(f,X,w,t*420+u*700,dark=dark);g=1-(.45*ez((N-300)/500)+.55*(1-ez((N-110)/260)))*np.exp(-np.clip(np.hypot(xx-X,(yy-Y)/.55)-N/2,0,None)/(28+.03*N));f*=g[...,None];k=N/2/30.07;til=.40
     for i,(_,a,c,s) in enumerate(AUS):
         if a*k>3.2:ring(f,X,Y,a*k,til,(235,205,170) if i<7 else (255,190,120),3 if i==7 or N>500 else 2,.62 if i<7 else 1.)

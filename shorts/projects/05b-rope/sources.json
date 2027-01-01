@@ -19,19 +19,20 @@
  },
  "dive.mp4": {
   "licence": "public domain (NOAA)",
-  "from": "GOES-16 full disc, 2 September 2019, 17:00 UTC, the camera goes down along the white cable (own drawing) to the point below the satellite",
+  "from": "GOES-16 full disc, 2 September 2019, 17:00 UTC, the camera goes down along the white cable (own drawing) to the point below the satellite; the satellite is the real Syncom IV, cut out of src/sat.jpg (NASA, public domain)",
   "url": "https://registry.opendata.aws/noaa-goes",
   "cmd": "goesfilm.py dive 2.667"
  },
  "down.mp4": {
   "licence": "own",
-  "from": "own drawing true to scale (Earth and distance) on the real GOES-16 picture (NOAA, public domain)",
-  "cmd": "space.py down 2.833"
+  "from": "own drawing true to scale (Earth and distance) on the real GOES-16 picture (NOAA, public domain); the satellite is the real Syncom IV, cut out of src/sat.jpg (NASA, public domain)",
+  "cmd": "tools/matte.py src/sat.jpg SATCUT.png; cutout.py SATCUT.png; space.py down 2.833"
  },
  "wire.mp4": {
-  "licence": "own",
-  "from": "own drawing, true heights: 65 km of steel wire and Mount Everest",
-  "cmd": "space.py wire 3.292"
+  "licence": "own; Pexels",
+  "from": "own drawing, true heights: 65 km of steel wire; Mount Everest from the north is a real photo, pexels 31410274, sky cut away, darkened to night light",
+  "cmd": "curl -o src/everest.jpg https://images.pexels.com/photos/31410274/pexels-photo-31410274.jpeg; cutout.py SATCUT.png; space.py wire 4.167",
+  "url": "https://www.pexels.com/photo/31410274/"
  },
  "grow.mp4": {
   "licence": "own",
@@ -100,7 +101,7 @@
  },
  "man.mp4": {
   "licence": "Pexels",
-  "from": "pexels 10994883: man with outstretched arms at sunset, from behind; the camera moves in, the grass moves, own line of 65 cm along the arm",
+  "from": "pexels 10994883: man with outstretched arms at sunset, from behind; the camera moves in, the grass moves, own line of 65 cm along the arm, in the scale of the man",
   "url": "https://www.pexels.com/photo/10994883/",
   "cmd": "curl -o src/p10994883.jpg https://images.pexels.com/photos/10994883/pexels-photo-10994883.jpeg, height 3199 pixels -> src/man.jpg, tools/depth.py; man.py 3.125 .55"
  }

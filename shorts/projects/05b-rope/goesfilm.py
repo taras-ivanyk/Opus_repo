@@ -28,10 +28,10 @@ def cable(f,yb,D):
     cv2.circle(l,(540*16,int(yb*16)),int(8.5*16),1.,-1,cv2.LINE_AA,4);sh=cv2.GaussianBlur(l,(0,0),7)[...,None];f=f*(1-np.clip(sh*1.1,0,.6));f=f*(1-l[...,None])+l[...,None]*np.array((240,240,240),'f4')
     if top==35786.:
         y=pr(top);k=.92*min(2.2,5214/(hc-top))
-        if y>-150:f=satellite(f,540,y,k)
+        if y>-420:f=satellite(f,540,y,k)
     return f
 def satellite(f,x,y,k):                                            # the same one as in down.mp4
-    import ast;s=open('space.py').read();n=[q for q in ast.parse(s).body if getattr(q,'name','')=='satellite'][0];d=dict(cv2=cv2,np=np);exec(ast.get_source_segment(s,n),d);P=400;g=np.zeros((H+2*P,W+2*P,3),'f4');g[P:-P,P:-P]=f;d['satellite'](g,x+P,y+P,k);return g[P:-P,P:-P]
+    import ast;s=open('space.py').read();n=[q for q in ast.parse(s).body if getattr(q,'name','')=='satellite'][0];d=dict(cv2=cv2,np=np);exec(ast.get_source_segment(s,n),d);P=500;g=np.zeros((H+2*P,W+2*P,3),'f4');g[P:-P,P:-P]=f;d['satellite'](g,x+P,y+P,k);return g[P:-P,P:-P]
 V=(1-.20*(((xx-W/2)/W)**2+((yy-H/2)/H)**2))[...,None]
 def fin(t):return np.clip(frame(t)*V+gr.normal(0,2.,(H//2,W//2)).repeat(2,0).repeat(2,1)[...,None],0,255).astype('u1')
 if PRE:cv2.imwrite(f't_{SC}.jpg',np.hstack([cv2.resize(fin(t),(405,720),interpolation=cv2.INTER_AREA) for t in PRE]),[1,88])
