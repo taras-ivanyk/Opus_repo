@@ -1,12 +1,14 @@
 {
  "about": "status: todo, ready (final.mp4 passed the review), scheduled, published, idea (facts not checked yet)",
  "advice": {
-  "hook": "judge a hook by the share of people who do not swipe away. 'disaster' is well ahead of 'repeat' so far, one video each: a sign, no proof. Never go back to 'repeat'. Keep the even test of the other three: use the kind that was used least",
+  "hook": "judge a hook by the share of people who do not swipe away. 'disaster' made the best start and the weakest one, so the kind of hook does not decide alone. Never go back to 'repeat'",
   "length": "65-100 s in the chain format (the short form had 36-46 s)",
   "words": "show the exact term next to the plain word (BREATHING HOLES / SPIRACLES): the first viewers corrected an everyday word",
   "updated": "2027-01-01",
   "format": "format_chain.md: 65-100 s, a chain of problem and fix, question title, last link without a fix, TOMORROW line at the end; test over four films from 4 January",
-  "title": "a true question, not \"You Can't ...\": small channels break out with questions"
+  "title": "a true question, not \"You Can't ...\": small channels break out with questions",
+  "curve": "retention curve of the first film (repeat): four of ten plays end in the first ten seconds, then only two more until the end. Against films of the same length seconds 4 to 9 are the weakest place (a fact and a number after the hook), the second half is among the best. So the next problem must come at second 4 or 5, not at 12 to 15; background facts come after it",
+  "topics": "first four films: a machine and a building started better than a tree and a mountain. A sign, no proof; the mountain came out in the afternoon as a replacement"
  },
  "topics": [
   {

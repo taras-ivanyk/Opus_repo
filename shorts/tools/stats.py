@@ -1,17 +1,17 @@
 """What works? Keeps the numbers of every published Short and compares them at the same age.
 python3 tools/stats.py stats.json rows.json [YYYY-MM-DD]     adds one line per video and prints the table and the advice
-rows.json: [{"title": "...", "views": 1000, "likes": 20, "comments": 0, "seconds": 30, "shares": 0, "engaged": 700, "stayed": 72.5, "url": "..."}, ...]
-seconds = average view duration; engaged = engaged_views of YouTube Analytics (watched past the first seconds); stayed = the share in % that did not swipe away, only in YouTube Studio
-("viewed / swiped away"), it measures the hook. Everything but title and views may be missing. Never put "engaged" into "stayed": they are different measures. Views and engaged must come from the same service at the same moment
+rows.json: [{"title": "...", "views": 1000, "likes": 20, "comments": 0, "seconds": 30, "shares": 0, "engaged": 46.5, "stayed": 72.5, "url": "..."}, ...]
+seconds = average view duration; engaged = 100 * engaged_views / views of YouTube Analytics (watched past the first seconds), both from one request; stayed = the share in % that did not swipe away, only in YouTube Studio
+("viewed / swiped away"), it measures the hook. Everything but title and views may be missing. Never put "engaged" into "stayed": they are different measures.
 stats.json: {"updated": date, "videos": [{"id", "title", "published", "length", "hook", "snaps": [[date, views, likes, comments, seconds, shares, engaged, stayed], ...]}]}, private: it is not kept in this repo
 Take the numbers every day from the same service at the same hour: the services lag behind YouTube Studio by some hours.
-topics.json gives the id, the day of publication and the kind of hook: disaster (it breaks in the first second), contradiction (two facts that do not fit), number (one striking figure), repeat (the title says what the voice says)"""
+topics.json gives the id, the day of publication and the kind of hook: disaster (it breaks in the first second), contradiction (two facts that do not fit), number (one striking figure), repeat (the title says what the voice says), chain (every film of 60 seconds or more: a chain of problem and fix, see format_chain.md)"""
 import sys, json, os, datetime as dt
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); f, rows = sys.argv[1], json.load(open(sys.argv[2])); day = sys.argv[3] if len(sys.argv) > 3 else dt.date.today().isoformat()
 S = json.load(open(f)) if os.path.exists(f) else dict(videos=[]); T = json.load(open(R + '/topics.json')); T = T if isinstance(T, list) else T['topics']; V = {v['title']: v for v in S['videos']}
 for t in T:                                                  # every published or scheduled topic has its line
     if t.get('status') in ('scheduled', 'published'):
-        v = V.get(t['title']) or next((x for x in S['videos'] if x.get('id') == t['id'] and not x['snaps']), None) or dict(snaps=[]); V[t['title']] = v; v.update({k: t[k] for k in ('id', 'title', 'hook', 'length') if t.get(k)}); v['published'] = (t.get('date') or v.get('published') or '')[:10]
+        v = V.get(t['title']) or next((x for x in S['videos'] if x.get('id') == t['id'] and not x['snaps']), None) or dict(snaps=[]); V[t['title']] = v; v.update({k: t[k] for k in ('id', 'title', 'hook', 'length') if t.get(k)}); v['published'] = (t.get('date') or v.get('published') or '')[:10]; v['at'] = (t.get('date') or '')[11:16] or v.get('at', ''); v['hook'] = 'chain' if (v.get('length') or 0) >= 60 else v.get('hook', '?')
         if v not in S['videos']: S['videos'].append(v)
 live = {t['title'] for t in T if t.get('status') in ('scheduled', 'published')}; S['videos'] = [v for v in S['videos'] if v['snaps'] or v['title'] in live]      # a video taken out of the queue leaves the table
 for r in rows:
@@ -26,7 +26,7 @@ last = lambda v, i: next((q[i] for q in reversed(v['snaps']) if len(q) > i and q
 for v in S['videos']:
     if not v['snaps']: continue
     d, n, l, c = v['snaps'][-1][:4]; sec, eng, st = last(v, 4), last(v, 6), last(v, 7); seen = 100 * sec / v['length'] if sec and v.get('length') else None; e = [q[1] for q in v['snaps'] if age(v, q[0]) == 0]
-    print(f"{v['title'][:44]:44} {v.get('hook', '?'):13} {age(v, d):3} {e[0] if e else '-':>6} {n:6} {100 * l / n if n else 0:6.1f} {c:4} {num(st):>6} {num(100 * eng / n if eng and n else None):>6} {num(seen):>6}")
+    print(f"{v['title'][:44]:44} {v.get('hook', '?'):13} {age(v, d):3} {e[0] if e else '-':>6} {n:6} {100 * l / n if n else 0:6.1f} {c:4} {num(st):>6} {num(eng):>6} {num(seen):>6}")
     two = next((q[1] for q in v['snaps'] if age(v, q[0]) >= 2), None); G.setdefault(v.get('hook', '?'), []).append((two, seen, st))      # views: the same age for everybody, the first count at two days or later
 mid = lambda a: sorted(a)[len(a) // 2] if a else None
 print('\nby hook (middle values; stay% shows the hook itself, views also depend on the topic and on the feed):')
