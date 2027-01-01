@@ -572,7 +572,7 @@ def main():
     ln = 'loudnorm=I=-14:TP=-1.5:LRA=9'
     r = subprocess.run(['ffmpeg', '-hide_banner', '-i', mix, '-af', ln + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
     ln += f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mix, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mix, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', ln, '-ar', '48000', '-c:a', 'aac', '-aac_pns', '0', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'fps=1/6,scale=320:-2,tile=8x13' if WIDE else 'fps=1,scale=216:-2,tile=10x6', '-frames:v', '1', '-q:v', '3', os.path.join(P, 'sheet.jpg')], check=True)
     for p in [lst, mix] + [os.path.join(P, '.shots', f) for f in os.listdir(os.path.join(P, '.shots')) if os.path.join(P, '.shots', f) not in parts]:
         os.remove(p)

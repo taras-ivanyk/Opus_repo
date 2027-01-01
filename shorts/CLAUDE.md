@@ -4,6 +4,8 @@ If you are a helper agent, do only the task you were given; this page is for the
 
 ## Budget: use the limits, do not burn them
 
+This repository is public. Nothing about the owner (name, mail, other work, plans, money) goes into any file or commit.
+
 Standing wish of the owner (30 December 2026): the token limits are used every day, nothing is lost at a reset. The highest effort is allowed where it makes the video better.
 
 - See the state first: `list_events` of this session, kinds `["rate_limit_event"]`, newest entry, `unifiedWindows`: `five_hour` and `seven_day`, each with `utilization` and `resetsAt`. The numbers cover the whole account, also the owner's own chats and other scheduled tasks.
@@ -14,7 +16,7 @@ Standing wish of the owner (30 December 2026): the token limits are used every d
 - When a window is nearly used: stop the helpers (TaskStop, their work is kept), note their ids and the order in `long.json` or in a reminder, continue them with SendMessage after the reset.
 - The night belongs to the channel, but other scheduled tasks of the account run between 6:30 and 9:00 Warsaw and live on the same limits: that is what the reserve is for.
 - A helper reads its whole context again at every step. Above about 300,000 tokens do not continue it: let it write `state.md` (done, half finished, next) and start a fresh one with an `order.md` in the work folder.
-- Until Monday 4 January 2027, 01:00 Warsaw, usage counts only half (holiday promotion of the plan): heavy work belongs before that hour. The owner's job-search routines pause until 7 January, so the mornings are freer than usual.
+- Until Monday 4 January 2027, 01:00 Warsaw, usage counts only half (holiday promotion of the plan): heavy work belongs before that hour.
 - **No single wait above 4 minutes.** The memory of a helper is kept cheap for 5 minutes only; after a longer command its whole context is billed again, twelve times the price of a normal step. Measured on 31 December over 29 helpers: 53 of 236 dollars (list price) went into such waits, mostly 6 to 10 minute renders. Full renders, `long.py build`, `listen.py`, `hear.py` of long files: in the background with a log, a look every 3 to 4 minutes. Write this into every order.
 - **One call instead of ten.** The most frequent actions have tools: `look.py` (any contact sheet), `cut.py` (any cuts), `commons.py`, `pexels.py`, `nasa.py`. No own scripts for these. An action done three times by hand becomes a tool. The language does not matter: 70 % of a render is the encoder, under 5 % is Python.
 - A helper above 300,000 tokens stops with `state.md`, a fresh one goes on (the Atlantic helper reached 580,000: its last steps cost six times those of a fresh one).

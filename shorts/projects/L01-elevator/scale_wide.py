@@ -51,7 +51,7 @@ def frame(t):
         sh=np.clip(1-np.abs(yy-Y)/(1e-3+np.interp(xx[0],xs,w))[None],0,1)**.5;f[:]=f*(1-l[...,None])+(l*(70+165*sh))[...,None]*np.array([1.,.97,.93],'f4')+cv2.GaussianBlur(l,(0,0),9)[...,None]*np.array([60,45,28],'f4');sat(f,S,Y)
     elif SC=='wrap':
         L=15.7;ph=ez((t-.1)/(LEN*.95))*L;n=900;q=np.linspace(0,L,n);th=np.minimum(q,ph);fr=np.maximum(q-ph,0);an=-1.2+th;rr=1.02+.012*th/6.28
-        X3=rr*np.cos(an)-fr*np.sin(an);Z3=rr*np.sin(an)+fr*np.cos(an);x=X+R*X3;y=Y+R*Z3*.34+(th/6.28-1)*13;hid=(Z3<0)&(np.hypot(x-X,y-Y)<R*.995);l=np.zeros((H,W),'f4')
+        X3=rr*np.cos(an)-fr*np.sin(an);Z3=rr*np.sin(an)+fr*np.cos(an);x=X-R*X3;y=Y+R*Z3*.34+(th/6.28-1)*13;hid=(Z3<0)&(np.hypot(x-X,y-Y)<R*.995);l=np.zeros((H,W),'f4')
         for i in range(n-1):
             if not(hid[i] or hid[i+1]) and max(abs(x[i]),abs(y[i]))<9000:cv2.line(l,(int(x[i]*16),int(y[i]*16)),(int(x[i+1]*16),int(y[i+1]*16)),1.,4,cv2.LINE_AA,4)
         f=f*(1-l[...,None])+l[...,None]*np.array([90,214,255],'f4')+cv2.GaussianBlur(l,(0,0),8)[...,None]*np.array([40,90,130],'f4')

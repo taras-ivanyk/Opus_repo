@@ -818,7 +818,7 @@
    "l1": "HEAVIER",
    "x": 236,
    "at": 505,
-   "s1": 124,
+   "s1": 108,
    "color": "red",
    "for": 1.85
   },
@@ -827,8 +827,8 @@
    "when": "2+3.9",
    "l1": "THAN THE SUN",
    "x": 236,
-   "at": 612,
-   "s1": 84,
+   "at": 604,
+   "s1": 72,
    "color": "red",
    "for": 1.1
   },
@@ -896,6 +896,26 @@
   },
   {
    "type": "tag",
+   "when": "7+0.5",
+   "l1": "STRAIGHT DOWN: A PLATFORM IN THE OCEAN",
+   "x": 960,
+   "at": 150,
+   "s1": 66,
+   "color": "white",
+   "for": 3.4
+  },
+  {
+   "type": "tag",
+   "when": "12+0.4",
+   "l1": "PLAN A: A TOWER",
+   "x": 1330,
+   "at": 250,
+   "s1": 90,
+   "color": "white",
+   "for": 2.2
+  },
+  {
+   "type": "tag",
    "when": "13+3.4",
    "l1": "KONSTANTIN TSIOLKOVSKY, 1895",
    "x": 620,
@@ -913,6 +933,16 @@
    "s1": 72,
    "color": "white",
    "for": 2.7
+  },
+  {
+   "type": "tag",
+   "when": "16+3.95",
+   "l1": "PLAN B:",
+   "x": 330,
+   "at": 205,
+   "s1": 90,
+   "color": "white",
+   "for": 1.8
   },
   {
    "type": "tag",
@@ -954,23 +984,23 @@
   },
   {
    "type": "tag",
-   "when": "19+0.6",
+   "when": "19+1.4",
    "l1": "35,786 km",
    "x": 820,
    "at": 450,
    "s1": 110,
    "color": "yellow",
-   "for": 3.8
+   "for": 3.0
   },
   {
    "type": "tag",
-   "when": "19+0.6",
+   "when": "19+1.4",
    "l1": "TRUE SCALE",
    "x": 820,
    "at": 660,
    "s1": 62,
    "color": "white",
-   "for": 3.8
+   "for": 3.0
   },
   {
    "type": "tag",
@@ -1594,6 +1624,26 @@
   },
   {
    "type": "tag",
+   "when": "55+0.5",
+   "l1": "THE CABLE WAS ONLY PROBLEM 1",
+   "x": 960,
+   "at": 880,
+   "s1": 84,
+   "color": "white",
+   "for": 2.6
+  },
+  {
+   "type": "tag",
+   "when": "86+1.38",
+   "l1": "ONE PLACE IS LIGHT ENOUGH",
+   "x": 960,
+   "at": 640,
+   "s1": 100,
+   "color": "yellow",
+   "for": 1.36
+  },
+  {
+   "type": "tag",
    "when": "92+0.3",
    "l1": "ARTHUR C. CLARKE, SCIENCE FICTION WRITER",
    "x": 960,
@@ -1610,7 +1660,7 @@
    "at": 400,
    "s1": 150,
    "color": "yellow",
-   "for": 4.6
+   "for": 4.4
   },
   {
    "type": "tag",
@@ -1620,7 +1670,7 @@
    "at": 560,
    "s1": 110,
    "color": "white",
-   "for": 2.5
+   "for": 2.3
   },
   {
    "type": "tag",
@@ -1630,7 +1680,7 @@
    "at": 700,
    "s1": 60,
    "color": "white",
-   "for": 2.5
+   "for": 2.3
   }
  ],
  "sfx": []

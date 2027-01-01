@@ -3,18 +3,19 @@ S=json.load(open('shots_merged.json'))
 st=lambda w,l1,l2,f=2.6,c='yellow',**k:dict(type='stat',when=w,l1=l1,l2=l2,color=c,**{'for':f},**k)
 tg=lambda w,l,x,y,f=2.6,s=60,c='yellow',**k:dict(type='tag',when=w,l1=l,x=x,at=y,s1=s,color=c,**{'for':f},**k)
 H=[tg('1','A SPACE ELEVATOR',470,330,3.9,120),
-tg('2+2.45','THE CABLE:',236,395,2.55,72,'white'),tg('2+3.15','HEAVIER',236,505,1.85,124,'red'),tg('2+3.9','THAN THE SUN',236,612,1.1,84,'red'),
+tg('2+2.45','THE CABLE:',236,395,2.55,72,'white'),tg('2+3.15','HEAVIER',236,505,1.85,108,'red'),tg('2+3.9','THAN THE SUN',236,604,1.1,72,'red'),
 tg('3+0.4','SPACE SHUTTLE COLUMBIA, FEBRUARY 1996',960,960,2.,72,'white'),
 tg('5+0.7','THE BURNED END',1510,766,3.2,72,'red',point=[1165,766]),
 tg('6+0.9','19.7 km OF CABLE, LOST',960,860,3.6,110),tg('6+0.9','REAL PHOTO, 1996',960,970,3.6,62,'white'),
 st('8+1.9','SPACE ELEVATOR CABLE','100,000 km',2.),
 tg('9+3.9','NO ROCKET, NO FUEL',400,300,2.1,90),
+tg('7+0.5','STRAIGHT DOWN: A PLATFORM IN THE OCEAN',960,150,3.4,66,'white'),tg('12+0.4','PLAN A: A TOWER',1330,250,2.2,90,'white'),
 tg('13+3.4','KONSTANTIN TSIOLKOVSKY, 1895',620,420,2.1,72,'white'),
 tg('15+1.4','YURI ARTSUTANOV, LENINGRAD, 1960',960,960,2.7,72,'white'),
-tg('16+3.95','LOWER IT',330,330,1.8,120),tg('16+3.95','FROM SPACE',330,455,1.8,120),
+tg('16+3.95','PLAN B:',330,205,1.8,90,'white'),tg('16+3.95','LOWER IT',330,330,1.8,120),tg('16+3.95','FROM SPACE',330,455,1.8,120),
 tg('17+0.15','TWO SMALL SATELLITES, JUST RELEASED',960,960,1.9,72,'white'),
 st('18+1.1','SPACE STATION, ONE LAP','90 MINUTES',2.6),
-tg('19+0.6','35,786 km',820,450,3.8,110),tg('19+0.6','TRUE SCALE',820,660,3.8,62,'white'),
+tg('19+1.4','35,786 km',820,450,3.0,110),tg('19+1.4','TRUE SCALE',820,660,3.0,62,'white'),
 tg('20+1.5','THE DISH NEVER HAS TO MOVE',960,960,1.8,72,'white'),
 tg('21+0.5','DOWN: 36,000 km',820,450,5.8,80),tg('21+3.7','OUT: 64,000 km',1580,450,2.6,80,'blue'),
 tg('22+0.6','WANTS TO FALL',820,450,1.4,80,'red'),tg('22+2.6','WANTS TO FLY OFF',960,960,1.5,80,'blue'),
@@ -51,8 +52,9 @@ tg('82+2.2','FLIES AWAY',1250,450,1.7,70,'blue'),
 tg('83+4.6','ONE METRE OF THE RIBBON: UNDER 10 grams',960,95,2.9,80),
 st('89+1.','GRAVITY ON THE MOON','1/6',2.4,'green',y=850,scrim=0),
 st('91+1.4','ZYLON, ON THE MOON','48 kg',3.,'green'),
+tg('55+0.5','THE CABLE WAS ONLY PROBLEM 1',960,880,2.6,84,'white'),tg('86+1.38','ONE PLACE IS LIGHT ENOUGH',960,640,1.36,100),
 tg('92+0.3','ARTHUR C. CLARKE, SCIENCE FICTION WRITER',960,960,3.6,72,'white'),
-tg('93+0.3','ABOUT 50 YEARS',960,400,4.6,150),tg('93+2.4','AFTER EVERYBODY QUITS LAUGHING',960,560,2.5,110,'white'),tg('93+2.4','ARTHUR C. CLARKE',960,700,2.5,60,'white'),
+tg('93+0.3','ABOUT 50 YEARS',960,400,4.4,150),tg('93+2.4','AFTER EVERYBODY QUITS LAUGHING',960,560,2.3,110,'white'),tg('93+2.4','ARTHUR C. CLARKE',960,700,2.3,60,'white'),
 ]
 F=[]                                                                       # no sound effects at all
 from music import P as MP,END                                              # the pieces are laid and cut by music.py
