@@ -199,7 +199,7 @@
    "number": 16,
    "format": "chain",
    "date": "2027-01-05 09:20",
-   "stage": "script in the chain form written on 1 January (script.txt, meta.json, shots.json, state.md); next: voice am_michael 1.08, pictures, edit, one review"
+   "stage": "passed the final check on 2 January (review_2.json: publish); the file lies in the vidIQ library; upload to YouTube for its slot after 2 January 09:00"
   },
   {
    "id": "24",
@@ -250,7 +250,7 @@
    "format": "chain",
    "date": "2027-01-06 09:20",
    "note": "facts, numbers and drawings of the long film L02 (last chapter: air turns solid at about 300 km), leads to the film of 10 January",
-   "stage": "script in the chain form written on 1 January (script.txt, meta.json, shots.json, state.md); next: voice am_michael 1.08, pictures, edit, one review"
+   "stage": "cut on 1 January, first review running"
   }
  ]
 }

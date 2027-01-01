@@ -1,0 +1,140 @@
+{
+ "verdict": "publish",
+ "scores": {
+  "hook": 8,
+  "clarity": 8,
+  "beauty": 7,
+  "realism": 8,
+  "pacing": 8,
+  "payoff": 9,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1 (0.0-1.8): from the bow of a small boat, a round hole of blue sky in a wall of white cloud over dark sea. Slightly too neat, but it reads at once and stops the thumb",
+  "shot 2 (1.8-3.4): blue sky above a bright cloud edge, filmed through an aircraft window. Soft, real",
+  "shot 3 (3.4-4.7): the eye of a storm from above. Real, strong",
+  "shot 4 (4.7-5.5): nose of a silver bomb with a dark red tip. Real, clearly a bomb",
+  "shot 5 (5.5-6.6): dark storm eye, then a soft glowing flash in it that lights up the clouds. Readable as an explosion",
+  "shots 6-7 (6.6-10.0): huge fireball on the horizon, then a mushroom cloud. Real old film",
+  "shot 8 (10.0-12.0): small white ball in a large storm eye with FIREBALL 6 km and EYE 40 km. Clear comparison",
+  "shot 9 (12.0-13.5): whole storm in grey from above. Real",
+  "shot 10 (13.5-16.4): growing thunder clouds. Real, quiet",
+  "shot 11 (16.4-18.0): rack with four bombs, camera passes over it. Real",
+  "shot 12 (18.0-20.2): storm with more and more flashes popping up. Clear",
+  "shots 13-15 (20.2-23.8): three different nuclear explosions. Real, old, soft",
+  "shot 16 (23.8-26.1): palm tree bent by wind. Real",
+  "shot 17 (26.1-30.9): storm from above, MISSING AIR in the darker middle, white arrows pointing inwards. Clear",
+  "shot 18 (30.9-33.9): a two-storey house smokes, is hit and torn apart. Very soft old film in a band with blurred areas above and below, but nobody will miss what happens",
+  "shot 19 (33.9-35.2): the same kind of storm, still turning",
+  "shot 20 (35.2-37.5): storm off Florida, yellow cloud spreads along its arms. Clear with FALLOUT",
+  "shot 21 (37.5-39.0): the glow in the eye shrinks and disappears",
+  "shots 22-23 (39.0-42.9): old propeller plane, UNITED STATES WEATHER BUREAU, above the sea. Real photo",
+  "shots 24-25 (42.9-47.5): old black-and-white satellite picture of a hurricane. Real",
+  "shot 26 (47.5-50.5): eye of a storm seen from orbit, small black corner at the lower right. Real, soft",
+  "shot 27 (50.5-53.3): low sun over warm sea. Real",
+  "shot 28 (53.3-56.8): swirling oily film on blue water. Real photo with slight movement, recognisable",
+  "shot 29 (56.8-58.3): red liquid poured into a glass dish. Laboratory",
+  "shot 30 (58.3-60.0): breaking wave, wind blowing the spray off. Real",
+  "shot 31 (60.0-62.1): storm over an orange sea that turns blue behind it, WARM and COOLED. Clear map",
+  "shot 32 (62.1-65.6): the Great Lakes from space",
+  "shots 33-34 (65.6-69.6): glowing blue swirls, labelled SIMULATION",
+  "shot 35 (69.6-71.0): hurricane from the space station",
+  "shots 36-38 (71.0-74.2): grey cold sea, brown dust over the ocean, storm over land. Three labels, each fits",
+  "shot 39 (74.2-76.0): green sea from above, plain",
+  "shot 40 (76.0-77.9): city lights of Florida at night",
+  "shot 41 (77.9-81.3): road sign EVACUATION ROUTE with the hurricane symbol",
+  "shot 42 (81.3-85.0): wall of cloud under deep blue sky over calm sea, closes the circle to shot 1"
+ ],
+ "problems": [
+  {
+   "level": "minor",
+   "time": "40.9-42.9",
+   "shot": 23,
+   "what": "The captions 'American planes' and 'sprinkled a hurricane' lie across the engines and belly of the plane. The plane, its tail and its lettering stay fully recognisable.",
+   "fix": "Only if the film is rendered again for another reason: add cap_y of about 1430 for these two captions."
+  },
+  {
+   "level": "minor",
+   "time": "30.9-33.9",
+   "shot": 18,
+   "what": "The house film is very soft (only 322x240 available) and stands in a band between blurred areas. The label REAL TEST, 1953 explains the quality, and the action is stronger than the blur.",
+   "fix": "None needed. Replace only if a better copy turns up."
+  },
+  {
+   "level": "minor",
+   "time": "26.1-30.9",
+   "shot": 17,
+   "what": "A hair-thin grey oval outline, about 10 x 50 pixels, is left at the lower right (about x 1030, y 1870 at 30.0 s). It is a drawing remnant that lies under the YouTube interface. Some arrows are also cut by the frame edge as they enter.",
+   "fix": "None needed. When inflow.mp4 is next rendered, do not draw arrows of almost zero length or opacity."
+  },
+  {
+   "level": "minor",
+   "time": "65.6-69.6",
+   "shot": 33,
+   "what": "The simulation shows a North Atlantic storm near Greenland and Iceland, not a hurricane over a cooled sea. It is labelled SIMULATION, and the description says that it is a different one.",
+   "fix": "None needed."
+  },
+  {
+   "level": "minor",
+   "time": "47.5-50.5",
+   "shot": 26,
+   "what": "A small black wedge at the lower right edge; a few viewers may wonder for a moment.",
+   "fix": "None needed. On a new render, crop about 8 percent further left."
+  }
+ ],
+ "review_1_check": {
+  "blockers": [
+   "bomb as black oval, paper-moon fireball (4.7-6.6, 37.8-39.3): GONE. Checked frame by frame from 5.42 to 6.9: bomb photo, empty eye, one soft flash with a glowing edge, no disc, no oval, no flicker. The backwards flash at 37.5-39.0 ends in an empty eye",
+   "brown smudge on 'A bomb pushes air away': GONE. The house is recognisable from the first frame and is torn apart at 32.9-33.8",
+   "unreadable aircraft engine on the silver iodide line: GONE. The Weather Bureau plane stays until 42.9, then the 1969 picture of Debbie",
+   "sewage pipe on 'two degrees colder': GONE. The Great Lakes hold, and the label changes to -2 °C = -3.6 °F at 64.2",
+   "container with the brand OOCL: GONE. The evacuation sign holds over 'Don't stand there.' No commercial brand seen in any of the 42 shots; the lettering on the plane is a public authority of the time"
+  ],
+  "majors": [
+   "yellow bowl and pressure gauge: GONE. One storm picture with MISSING AIR, arrows running inwards, and the number from 29.0",
+   "eighteen hours against 530 megatons: GONE. 'After one day' = 720 megatons, above every total found; the label says ABOUT 530; the visible description is corrected (only the internal facts note in meta.json still says eighteen hours)",
+   "'that much heat' pointing to nothing: GONE. 'It gives off the heat of your bomb every 20 minutes.'",
+   "wind figure dropping without a source: GONE. 260 in every frame seen from 3.5 to 42.9 and from 50.3 to 66.6; it moves only for Debbie (182 to 126), the natural weakening, the 15 percent (221) and the dying storm",
+   "two sunsets and the painted film on the sea: GONE. One warm sea, then a real oil film",
+   "reused pictures: GONE to an acceptable degree. The land storm and the green sea are new; the Florida storm appears twice with different content, and the eye three times with a clear function"
+  ]
+ },
+ "sound_check": {
+  "new_lines": "13.5-16.3 and 20.3-21.1 fit their neighbours: level -13.7 and -12.9 dB against -13.0 to -14.0 around them, pitch 108 and 129 Hz inside the 110 to 128 Hz of the neighbours or 1 to 2 Hz outside it, similar tone colour. No hole or click found at the joints. Judged from measurements, not by ear",
+  "effects": "none planned. The four short sounds in hear.log are 14 to 18 dB below the voice; no planned effect or music hole belongs to them, and I regard them as remains of the separation",
+  "levels": "-14.3 LUFS, true peak -1.7 dB, music 13.4 LU below the voice. The phone value of 13.5 is slightly under the wanted 15 to 19, but listen.log reports 0 of 251 words heard differently",
+  "end": "the last word ends at 83.06, the music holds for about 1.5 s and then dies away (-46 dB, last frame -66 dB); not cut",
+  "track": "13.mp3 is not used in the neighbouring films 16, 24, 26 and 28",
+  "not_done": "hear.py and listen.py were not run again; their logs are newer than the film and agree with my own measurements"
+ },
+ "keep": [
+  "the circle from 'the sky is blue' at the start to 'Not even when the sky is blue.' at the end",
+  "the opening 0-7 s: boat in the eye, real eye, bomb, flash",
+  "MISSING AIR with the arrows, followed by the house",
+  "the scale picture FIREBALL 6 km / EYE 40 km",
+  "the steady wind figure of 260 km/h",
+  "the last line TOMORROW: A HOLE THROUGH THE EARTH, which now appears only after the last word"
+ ],
+ "facts_checked": [
+  {
+   "claim": "A hurricane gives off the heat of a ten-megaton bomb every 20 minutes",
+   "result": "true",
+   "source": "NOAA Hurricane Research Division, FAQ C5c, as quoted by Live Science (https://www.livescience.com/24383-can-you-stop-a-hurricane-by-nuking-it.html); the NOAA page itself cannot be opened from here"
+  },
+  {
+   "claim": "More than half a billion tonnes of air are missing in the middle",
+   "result": "true",
+   "source": "NOAA FAQ C5c, archived copy seen through the search result: a bit more than half a billion tons for an eye of 20 km radius, category 5 to 2 (https://webarchive.library.unt.edu/eot2008/20080916025904/http:/www.aoml.noaa.gov/hrd/tcfaq/C5c.html). It is an example for one eye, and the description says so"
+  },
+  {
+   "claim": "72 bombs a day (720 megatons) are more than all nuclear tests in history",
+   "result": "true",
+   "source": "Published totals combine to about 530 to 635 megatons (https://www.wikipedia.org/wiki/List_of_nuclear_tests and the French site laradioactivite); all below 720. ABOUT 530 is at the low end, and the description gives the range"
+  },
+  {
+   "claim": "The house film is from a test in 1953",
+   "result": "not confirmed",
+   "source": "Only the project's own source note (US Department of Energy, Nevada, 1953); it agrees with what I know of the 1953 house test, not looked up separately"
+  }
+ ]
+}
