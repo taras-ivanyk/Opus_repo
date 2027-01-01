@@ -1,14 +1,14 @@
 {
  "about": "status: todo, ready (final.mp4 passed the review), scheduled, published, idea (facts not checked yet)",
  "advice": {
-  "hook": "judge a hook by the share of people who do not swipe away. 'disaster' made the best start and the weakest one, so the kind of hook does not decide alone. Never go back to 'repeat'",
+  "hook": "judge a hook by the share of people who do not swipe away: the first four films stand in nearly the same order by this share and by views. Far ahead is the only one with a machine in danger, a real person and almost only original footage. A skyline, a tree and a mountain lost far more people in the first second. Never go back to 'repeat'",
   "length": "65-100 s in the chain format (the short form had 36-46 s)",
   "words": "show the exact term next to the plain word (BREATHING HOLES / SPIRACLES): the first viewers corrected an everyday word",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "format": "format_chain.md: 65-100 s, a chain of problem and fix, question title, last link without a fix, TOMORROW line at the end; test over four films from 4 January",
   "title": "a true question, not \"You Can't ...\": small channels break out with questions",
-  "curve": "retention curve of the first film (repeat): four of ten plays end in the first ten seconds, then only two more until the end. Against films of the same length seconds 4 to 9 are the weakest place (a fact and a number after the hook), the second half is among the best. So the next problem must come at second 4 or 5, not at 12 to 15; background facts come after it",
-  "topics": "first four films: a machine and a building started better than a tree and a mountain. A sign, no proof; the mountain came out in the afternoon as a replacement"
+  "curve": "two retention curves, the same hole in both: seconds 4 to 9. Each time the second sentence was background, a fact with a number ('The tallest one alive is ...', 'From its base to its top, seventeen kilometres of rock'). So the second sentence is already the next problem; names, records and sizes come after second 10. Whoever is still there at second 10 mostly stays",
+  "topics": "real people and machines at the limit, and what gave way first, see 'Direction from 7 January' in CLAUDE.md, topics 29 to 34"
  },
  "topics": [
   {
@@ -251,6 +251,54 @@
    "date": "2027-01-06 09:20",
    "note": "facts, numbers and drawings of the long film L02 (last chapter: air turns solid at about 300 km), leads to the film of 10 January",
    "stage": "cut on 1 January, first review running"
+  },
+  {
+   "id": "29",
+   "title": "What Happens When You Jump From 31 km?",
+   "status": "idea",
+   "format": "true event",
+   "priority": 1,
+   "note": "Joseph Kittinger, Excelsior III, 16 August 1960: the right glove lost its pressure on the way up, the hand swelled to twice its size, he jumped anyway. Opening: a man steps out of a gondola with the black sky behind him | not checked yet, from memory: check every number in two sources, and look for the original film first (US Air Force, US Navy, NASA: public domain; Wikimedia Commons, archive.org, images.nasa.gov)"
+  },
+  {
+   "id": "30",
+   "title": "Can a Human Survive 46 g?",
+   "status": "idea",
+   "format": "true event",
+   "priority": 1,
+   "note": "John Paul Stapp, rocket sled Sonic Wind No. 1, 10 December 1954: about 1,000 km/h, stopped in 1.4 seconds, blind for a while. Opening: the sled ignites, his face is pressed flat | not checked yet, from memory: check every number in two sources, and look for the original film first (US Air Force, US Navy, NASA: public domain; Wikimedia Commons, archive.org, images.nasa.gov)"
+  },
+  {
+   "id": "31",
+   "title": "Their Window Cracked 9 km Under the Sea",
+   "status": "idea",
+   "format": "true event",
+   "priority": 1,
+   "note": "Bathyscaphe Trieste, 23 January 1960, Piccard and Walsh: a loud crack on the way down, they went on to the bottom of the Challenger Deep. Opening: the steel sphere under water, the crack | not checked yet, from memory: check every number in two sources, and look for the original film first (US Air Force, US Navy, NASA: public domain; Wikimedia Commons, archive.org, images.nasa.gov)"
+  },
+  {
+   "id": "32",
+   "title": "Their Spaceship Spun Once a Second",
+   "status": "idea",
+   "format": "true event",
+   "priority": 1,
+   "note": "Gemini 8, 16 March 1966, Armstrong and Scott: a thruster stuck, about one turn per second, the view went grey, Armstrong stopped it with the re-entry thrusters. Opening: the Earth races past the window | not checked yet, from memory: check every number in two sources, and look for the original film first (US Air Force, US Navy, NASA: public domain; Wikimedia Commons, archive.org, images.nasa.gov)"
+  },
+  {
+   "id": "33",
+   "title": "The Plane Broke Apart Around Its Pilot",
+   "status": "idea",
+   "format": "true event",
+   "priority": 1,
+   "note": "SR-71, 25 January 1966, Bill Weaver: break-up above Mach 3 at about 24 km, he came down alive, his crew mate did not. Tell it with respect. Opening: the aircraft at full speed | not checked yet, from memory: check every number in two sources, and look for the original film first (US Air Force, US Navy, NASA: public domain; Wikimedia Commons, archive.org, images.nasa.gov)"
+  },
+  {
+   "id": "34",
+   "title": "NASA's Wing Broke in the Air",
+   "status": "idea",
+   "format": "true event",
+   "priority": 1,
+   "note": "Helios, June 2003: a wing longer than that of a jumbo jet, flown by solar power, folded up in turbulence near Hawaii, nobody on board. Opening: the wing bends into a U | not checked yet, from memory: check every number in two sources, and look for the original film first (US Air Force, US Navy, NASA: public domain; Wikimedia Commons, archive.org, images.nasa.gov)"
   }
  ]
 }

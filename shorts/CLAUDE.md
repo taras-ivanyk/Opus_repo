@@ -35,6 +35,15 @@ Standing wish of the owner (30 December 2026): the token limits are used every d
 
 Nothing useful left: stop. A weak or repeated video costs the channel more than unused tokens.
 
+## Direction from 7 January 2027
+
+Decided on 2 January 2027; the owner allowed changes of the plan that day ("change the plan whenever you think it is right"). Until then nothing changes: the finished films of 2 to 6 January go out as planned.
+
+1. **The long film is the main work, the Shorts come out of it.** One research a week, one film, three or four Shorts that are its chapters, each complete in itself: same facts, same footage, same voice. They go out after the film, because a Short can link only to a film that is public. A Short every day is no longer a duty: an empty day is better than a film without a strong first second.
+2. **Subject: real people and machines at the limit, and what gave way first.** With the original film of the event, without generated pictures. Topics 29 to 34; together they are one long film ("What Breaks First When Humans Go Too Far", working title). The people are real: names, dates and injuries only with two sources, the dead with respect, nothing invented.
+3. **First second:** a machine or a person in danger, moving, recognisable on a small screen. No landscape, no skyline, no view from above, no still. Second sentence: the next problem, no background before second 10.
+4. **Comparison on 15 January:** the first six films, the chain films (Jupiter, hurricane, hole) and the first true events, at the same age: the share who stay, then the views of the first two days, then subscribers. The best form gets the weeks after that.
+
 ## Who does what
 
 - The main conversation is long, and every step in it reads all of it again. It decides, starts helpers, looks once at the result and publishes.

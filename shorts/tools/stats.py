@@ -1,8 +1,8 @@
 """What works? Keeps the numbers of every published Short and compares them at the same age.
 python3 tools/stats.py stats.json rows.json [YYYY-MM-DD]     adds one line per video and prints the table and the advice
-rows.json: [{"title": "...", "views": 1000, "likes": 20, "comments": 0, "seconds": 30, "shares": 0, "engaged": 46.5, "stayed": 72.5, "url": "..."}, ...]
+rows.json: [{"title": "...", "views": 1000, "likes": 20, "comments": 0, "seconds": 30, "shares": 0, "engaged": 46.5, "stayed": 72.5, "first_day": 900, "url": "..."}, ...]
 seconds = average view duration; engaged = 100 * engaged_views / views of YouTube Analytics (watched past the first seconds), both from one request; stayed = the share in % that did not swipe away, only in YouTube Studio
-("viewed / swiped away"), it measures the hook. Everything but title and views may be missing. Never put "engaged" into "stayed": they are different measures.
+("viewed / swiped away"), it measures the hook. first_day = views on the day of publication from YouTube Analytics (field date), needs no run on that evening. Everything but title and views may be missing. Never put "engaged" into "stayed": they are different measures.
 stats.json: {"updated": date, "videos": [{"id", "title", "published", "length", "hook", "snaps": [[date, views, likes, comments, seconds, shares, engaged, stayed], ...]}]}, private: it is not kept in this repo
 Take the numbers every day from the same service at the same hour: the services lag behind YouTube Studio by some hours.
 topics.json gives the id, the day of publication and the kind of hook: disaster (it breaks in the first second), contradiction (two facts that do not fit), number (one striking figure), repeat (the title says what the voice says), chain (every film of 60 seconds or more: a chain of problem and fix, see format_chain.md)"""
@@ -18,6 +18,7 @@ for r in rows:
     v = V.get(r['title'])
     if not v: print('not in topics.json:', r['title']); continue
     if r.get('url'): v['url'] = r['url']
+    if r.get('first_day'): v['d1'] = r['first_day']
     old = next((s for s in v['snaps'] if s[0] == day), []); new = [day, r.get('views') or 0, r.get('likes') or 0, r.get('comments') or 0, r.get('seconds'), r.get('shares') or 0, r.get('engaged'), r.get('stayed')]
     v['snaps'] = [s for s in v['snaps'] if s[0] != day] + [[n if n is not None else (old + [None] * 8)[i] for i, n in enumerate(new)]]      # a second run on the same day fills the gaps
 S['videos'].sort(key=lambda v: v.get('published') or '9'); S['updated'] = day; age = lambda v, d: (dt.date.fromisoformat(d) - dt.date.fromisoformat(v['published'])).days
@@ -25,7 +26,7 @@ print(f"{'video':44} {'hook':13} {'age':>3} {'day 1':>6} {'views':>6} {'like%':>
 last = lambda v, i: next((q[i] for q in reversed(v['snaps']) if len(q) > i and q[i]), None); num = lambda x: '-' if x is None else f'{x:.0f}'
 for v in S['videos']:
     if not v['snaps']: continue
-    d, n, l, c = v['snaps'][-1][:4]; sec, eng, st = last(v, 4), last(v, 6), last(v, 7); seen = 100 * sec / v['length'] if sec and v.get('length') else None; e = [q[1] for q in v['snaps'] if age(v, q[0]) == 0]
+    d, n, l, c = v['snaps'][-1][:4]; sec, eng, st = last(v, 4), last(v, 6), last(v, 7); seen = 100 * sec / v['length'] if sec and v.get('length') else None; e = [v['d1']] if v.get('d1') else [q[1] for q in v['snaps'] if age(v, q[0]) == 0]
     print(f"{v['title'][:44]:44} {v.get('hook', '?'):13} {age(v, d):3} {e[0] if e else '-':>6} {n:6} {100 * l / n if n else 0:6.1f} {c:4} {num(st):>6} {num(eng):>6} {num(seen):>6}")
     two = next((q[1] for q in v['snaps'] if age(v, q[0]) >= 2), None); G.setdefault(v.get('hook', '?'), []).append((two, seen, st))      # views: the same age for everybody, the first count at two days or later
 mid = lambda a: sorted(a)[len(a) // 2] if a else None
