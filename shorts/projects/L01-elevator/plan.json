@@ -4,33 +4,36 @@
   {
    "file": "mus/1/12.wav",
    "when": "1",
-   "db": -13
+   "db": -13.5,
+   "ring": 1.3
   },
   {
    "file": "mus/2/11.wav",
-   "when": "22+3.861",
-   "db": -11.5
+   "when": "24+3.361",
+   "db": -11.5,
+   "ring": 1.6
   },
   {
    "file": "mus/3/20.wav",
-   "when": "52+7.927",
-   "db": -13.5
+   "when": "54+7.287",
+   "db": -14
   },
   {
    "file": "mus/4/01.wav",
-   "when": "62+3.130",
+   "when": "64+3.130",
    "db": -12.7,
    "ring": 0.95
   },
   {
    "file": "mus/5/15.wav",
-   "when": "62+6.430",
-   "db": -10
+   "when": "64+6.430",
+   "db": -10,
+   "ring": 0.9
   },
   {
    "file": "mus/6/20.wav",
-   "when": "81+8.024",
-   "db": -13.5
+   "when": "83+8.024",
+   "db": -14
   }
  ],
  "chapters": [
@@ -39,33 +42,43 @@
    "title": "The cable that snapped"
   },
   {
-   "at": "10",
+   "at": "12",
    "title": "An elevator with no building"
   },
   {
-   "at": "23",
+   "at": "25",
    "title": "What one kilogram costs"
   },
   {
-   "at": "39",
+   "at": "41",
    "title": "One atom"
   },
   {
-   "at": "53",
+   "at": "55",
    "title": "The climb"
   },
   {
-   "at": "71",
+   "at": "73",
    "title": "Everything in the way"
   },
   {
-   "at": "82",
+   "at": "84",
    "title": "Where it would work"
   }
  ],
  "shots": [
   {
    "at": "1",
+   "src": "g_climb.mp4",
+   "in": 0
+  },
+  {
+   "at": "2+2.19",
+   "src": "e05b.mp4",
+   "in": 0
+  },
+  {
+   "at": "3",
    "src": "nph/9605284_orig.jpg",
    "in": 0,
    "zoom": [
@@ -78,7 +91,7 @@
    ]
   },
   {
-   "at": "1+2.4",
+   "at": "3+2.4",
    "src": "a02.jpg",
    "in": 0,
    "zoom": [
@@ -87,16 +100,12 @@
    ]
   },
   {
-   "at": "2",
-   "src": "a03.jpg",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.1
-   ]
+   "at": "4",
+   "src": "r_tether.mp4",
+   "in": 0
   },
   {
-   "at": "3",
+   "at": "5",
    "src": "a04.jpg",
    "in": 0,
    "zoom": [
@@ -105,7 +114,7 @@
    ]
   },
   {
-   "at": "4",
+   "at": "6",
    "src": "a05.jpg",
    "in": 0,
    "zoom": [
@@ -114,49 +123,41 @@
    ]
   },
   {
-   "at": "5",
-   "src": "ph/platform.png",
+   "at": "7",
+   "src": "g_down.mp4",
    "in": 0,
-   "zoom": [
-    1.12,
-    1.0
-   ]
+   "speed": 0.97
   },
   {
-   "at": "6",
+   "at": "8",
    "src": "a06.mp4",
    "in": 0.2
   },
   {
-   "at": "7",
-   "src": "d_climb.mp4",
+   "at": "9",
+   "src": "g_roof.mp4",
    "in": 0
   },
   {
-   "at": "7+3.7",
+   "at": "9+3.7",
    "src": "f04.mp4",
    "in": 0.2
   },
   {
-   "at": "8",
+   "at": "10",
    "src": "a07.mp4",
    "in": 0,
-   "speed": 0.86
+   "speed": 0.81
   },
   {
-   "at": "9+1.7",
-   "src": "e05b.mp4",
-   "in": 0
-  },
-  {
-   "at": "10",
+   "at": "12",
    "src": "a08.mp4",
    "in": 0.2,
    "zoom": 1.22,
    "py": 0.15
   },
   {
-   "at": "11+2",
+   "at": "13+2",
    "src": "px30082138.jpg",
    "in": 0,
    "zoom": [
@@ -164,17 +165,17 @@
     1.05
    ],
    "py": [
-    0.88,
-    0.27
+    0.27,
+    0.18
    ]
   },
   {
-   "at": "11+5.6",
+   "at": "13+5.6",
    "src": "a09.mp4",
    "in": 0
   },
   {
-   "at": "11+7.9",
+   "at": "13+7.9",
    "src": "ph/tower.png",
    "in": 0,
    "zoom": [
@@ -183,7 +184,7 @@
    ]
   },
   {
-   "at": "12",
+   "at": "14",
    "src": "a10.mp4",
    "in": 0.2,
    "zoom": [
@@ -192,22 +193,18 @@
    ]
   },
   {
-   "at": "13",
+   "at": "15",
    "src": "a12.mp4",
    "in": 0,
    "speed": 0.78
   },
   {
-   "at": "14",
-   "src": "a14c.mp4",
-   "in": 0.1,
-   "zoom": [
-    1.12,
-    1.18
-   ]
+   "at": "16",
+   "src": "d_lower.mp4",
+   "in": 0
   },
   {
-   "at": "15",
+   "at": "17",
    "src": "c08c.mp4",
    "in": 2.1,
    "zoom": [
@@ -216,7 +213,7 @@
    ]
   },
   {
-   "at": "16",
+   "at": "18",
    "src": "c05.mp4",
    "in": 0,
    "speed": 0.9,
@@ -226,17 +223,17 @@
    ]
   },
   {
-   "at": "17",
+   "at": "19",
    "src": "d_reach.mp4",
    "in": 0
   },
   {
-   "at": "17+4.5",
+   "at": "19+4.5",
    "src": "a17.mp4",
    "in": 1
   },
   {
-   "at": "18",
+   "at": "20",
    "src": "px5504455.jpg",
    "in": 0,
    "zoom": [
@@ -247,46 +244,42 @@
    "py": 0.45
   },
   {
-   "at": "19",
+   "at": "21",
    "src": "d_both.mp4",
    "in": 0
   },
   {
-   "at": "20",
+   "at": "22",
    "src": "d_both.mp4",
    "in": 5.8
   },
   {
-   "at": "20+2",
+   "at": "22+2",
    "src": "a21.mp4",
    "in": 0.6
   },
   {
-   "at": "20+4.1",
+   "at": "22+4.1",
    "src": "d_both.mp4",
    "in": 10.9
   },
   {
-   "at": "21",
-   "src": "ph/nightcable.png",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.1
-   ]
+   "at": "23",
+   "src": "d_hang.mp4",
+   "in": 0
   },
   {
-   "at": "22",
+   "at": "24",
    "src": "a22.mp4",
    "in": 0.2
   },
   {
-   "at": "23",
+   "at": "25",
    "src": "a24.mp4",
    "in": 0.2
   },
   {
-   "at": "24+1.2",
+   "at": "26+1.2",
    "src": "a25.mp4",
    "in": 0.2,
    "zoom": [
@@ -295,43 +288,47 @@
    ]
   },
   {
-   "at": "25",
+   "at": "27",
    "src": "d_wire.mp4",
    "in": 0
   },
   {
-   "at": "27",
+   "at": "29",
    "src": "d_reach.mp4",
    "in": 4
   },
   {
-   "at": "28",
+   "at": "30",
    "src": "d_taper.mp4",
    "in": 0
   },
   {
-   "at": "29",
+   "at": "31",
    "src": "d_formula.mp4",
    "in": 0
   },
   {
-   "at": "30",
-   "src": "f01.mp4",
-   "in": 0.2,
-   "py": 0.62
+   "at": "32",
+   "src": "ph/sugarcable2.png",
+   "in": 0,
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "py": 0.95
   },
   {
-   "at": "30+3.8",
+   "at": "32+3.8",
    "src": "d_ask.mp4",
    "in": 0
   },
   {
-   "at": "31",
+   "at": "33",
    "src": "b05.mp4",
    "in": 0.2
   },
   {
-   "at": "32",
+   "at": "34",
    "src": "b06.mp4",
    "in": 0.2,
    "zoom": [
@@ -340,7 +337,7 @@
    ]
   },
   {
-   "at": "33",
+   "at": "35",
    "src": "vest.jpg",
    "in": 0,
    "zoom": [
@@ -350,41 +347,37 @@
    "py": 0.33
   },
   {
-   "at": "34",
-   "src": "b07c.mp4",
-   "in": 0,
-   "speed": 0.6,
-   "zoom": 1.65,
-   "px": 0.42,
-   "py": 0.8
+   "at": "36",
+   "src": "f08.mp4",
+   "in": 0
   },
   {
-   "at": "35",
+   "at": "37",
    "src": "f05.mp4",
    "in": 0
   },
   {
-   "at": "36",
+   "at": "38",
    "src": "b08.mp4",
    "in": 0.2
   },
   {
-   "at": "37",
+   "at": "39",
    "src": "f02.mp4",
    "in": 0.2
   },
   {
-   "at": "38",
+   "at": "40",
    "src": "d_list.mp4",
    "in": 0
   },
   {
-   "at": "39",
+   "at": "41",
    "src": "d_tube.mp4",
    "in": 0
   },
   {
-   "at": "40",
+   "at": "42",
    "src": "px320335.jpg",
    "in": 0,
    "zoom": [
@@ -394,7 +387,7 @@
    "py": 0.55
   },
   {
-   "at": "41",
+   "at": "43",
    "src": "cnt.jpg",
    "in": 0,
    "zoom": [
@@ -407,7 +400,7 @@
    ]
   },
   {
-   "at": "42",
+   "at": "44",
    "src": "a30.jpg",
    "in": 0,
    "zoom": [
@@ -421,7 +414,7 @@
    ]
   },
   {
-   "at": "43",
+   "at": "45",
    "src": "ph/ribbon.png",
    "in": 0,
    "zoom": [
@@ -430,114 +423,104 @@
    ]
   },
   {
-   "at": "43+4.1",
+   "at": "45+4.1",
    "src": "d_whole.mp4",
    "in": 0
   },
   {
-   "at": "44",
+   "at": "46",
    "src": "d_bars.mp4",
    "in": 0
   },
   {
-   "at": "46+3.7",
-   "src": "a23.mp4",
-   "in": 0,
-   "speed": 0.76,
-   "zoom": [
-    1.3,
-    1.4
-   ],
-   "py": 0.0
+   "at": "48+3.4",
+   "src": "d_contest.mp4",
+   "in": 0
   },
   {
-   "at": "48",
+   "at": "50",
    "src": "b11.mp4",
    "in": 0.2
   },
   {
-   "at": "49",
+   "at": "51",
    "src": "b19.mp4",
    "in": 0.2
   },
   {
-   "at": "49+4",
+   "at": "51+4",
    "src": "d_flaw.mp4",
    "in": 0
   },
   {
-   "at": "50+1.2",
+   "at": "52+1.2",
    "src": "d_bars2.mp4",
    "in": 0
   },
   {
-   "at": "51",
+   "at": "53",
    "src": "b21.mp4",
    "in": 0.2
   },
   {
-   "at": "52",
+   "at": "54",
    "src": "b14.mp4",
    "in": 0,
    "speed": 0.9
   },
   {
-   "at": "52+3.8",
+   "at": "54+3.8",
    "src": "d_flaws.mp4",
    "in": 0
   },
   {
-   "at": "53",
-   "src": "ph/hangdusk.png",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.14
-   ]
+   "at": "55",
+   "src": "d_morning.mp4",
+   "in": 0
   },
   {
-   "at": "55",
+   "at": "57",
    "src": "b23.mp4",
    "in": 0.2
   },
   {
-   "at": "56",
+   "at": "58",
    "src": "b24c.mp4",
    "in": 0
   },
   {
-   "at": "56+6.2",
+   "at": "58+6.2",
    "src": "b25.mp4",
    "in": 0.2
   },
   {
-   "at": "57",
+   "at": "59",
    "src": "b26.mp4",
    "in": 0.2
   },
   {
-   "at": "58",
+   "at": "60",
    "src": "d_robot.mp4",
    "in": 0
   },
   {
-   "at": "58+3.35",
+   "at": "60+3.35",
    "src": "b27.mp4",
    "in": 0.2
   },
   {
-   "at": "59",
+   "at": "61",
    "src": "b28.mp4",
    "in": 0.2
   },
   {
-   "at": "60",
+   "at": "62",
    "src": "f03.mp4",
    "in": 0.5,
    "speed": 1.4
   },
   {
-   "at": "60+2.4",
+   "at": "62+2.4",
    "src": "c14.mp4",
    "in": 0.2,
    "zoom": [
@@ -546,36 +529,38 @@
    ]
   },
   {
-   "at": "61",
+   "at": "63",
    "src": "e03.mp4",
    "in": 0
   },
   {
-   "at": "61+2.8",
-   "src": "ph/cabin.png",
+   "at": "63+2.8",
+   "src": "px13589103.jpg",
    "in": 0,
    "zoom": [
-    1.0,
-    1.1
-   ]
+    1.46,
+    1.56
+   ],
+   "px": 0.52,
+   "py": 0.73
   },
   {
-   "at": "62",
-   "src": "d_climbfar.mp4",
+   "at": "64",
+   "src": "d_ride.mp4",
    "in": 0
   },
   {
-   "at": "62+3.05",
+   "at": "64+3.05",
    "src": "c02.mp4",
    "in": 1.3
   },
   {
-   "at": "63",
+   "at": "65",
    "src": "e02.mp4",
    "in": 0.2
   },
   {
-   "at": "64",
+   "at": "66",
    "src": "c03.mp4",
    "in": 0.1,
    "zoom": [
@@ -584,7 +569,7 @@
    ]
   },
   {
-   "at": "65",
+   "at": "67",
    "src": "p_iss.jpg",
    "in": 0,
    "zoom": [
@@ -593,7 +578,7 @@
    ]
   },
   {
-   "at": "66",
+   "at": "68",
    "src": "p_floating.jpg",
    "in": 0,
    "zoom": [
@@ -603,70 +588,68 @@
    "py": 0.55
   },
   {
-   "at": "67",
-   "src": "ph/cabinfloor.png",
-   "in": 0,
-   "zoom": [
-    1.0,
-    1.1
-   ]
+   "at": "69",
+   "src": "g_floor.mp4",
+   "in": 0
   },
   {
-   "at": "68",
+   "at": "70",
    "src": "c04.mp4",
    "in": 0,
-   "speed": 0.71,
+   "speed": 0.9,
    "zoom": [
     1.12,
     1.18
    ]
   },
   {
-   "at": "69",
-   "src": "d_drop.mp4",
-   "in": 0
-  },
-  {
-   "at": "70",
-   "src": "d_mark.mp4",
+   "at": "70+2.4",
+   "src": "d_pass.mp4",
    "in": 0
   },
   {
    "at": "71",
-   "src": "ph/lookdown.png",
+   "src": "g_mug.mp4",
    "in": 0,
-   "zoom": [
-    1.0,
-    1.1
-   ]
+   "speed": 0.89
   },
   {
    "at": "72",
-   "src": "d_layer.mp4",
+   "src": "d_mark.mp4",
+   "in": 0
+  },
+  {
+   "at": "73",
+   "src": "d_night.mp4",
    "in": 0
   },
   {
    "at": "74",
+   "src": "d_layer.mp4",
+   "in": 0
+  },
+  {
+   "at": "76",
    "src": "c09.mp4",
    "in": 0.2
   },
   {
-   "at": "74+2.9",
+   "at": "76+2.9",
    "src": "c10.mp4",
    "in": 0.35
   },
   {
-   "at": "75",
-   "src": "c11.mp4",
-   "in": 0.3
+   "at": "77",
+   "src": "g_ship.mp4",
+   "in": 0
   },
   {
-   "at": "75+3.2",
+   "at": "78",
    "src": "d_ship.mp4",
    "in": 0
   },
   {
-   "at": "77",
+   "at": "79",
    "src": "ph/holes.png",
    "in": 0,
    "zoom": [
@@ -675,26 +658,28 @@
    ]
   },
   {
-   "at": "78",
-   "src": "ph/thumb1.png",
+   "at": "80",
+   "src": "a04.jpg",
    "in": 0,
    "zoom": [
-    1.0,
-    1.1
-   ]
+    1.6,
+    1.7
+   ],
+   "px": 0.75,
+   "py": 0.85
   },
   {
-   "at": "79",
+   "at": "81",
    "src": "d_wrap.mp4",
    "in": 0
   },
   {
-   "at": "80",
+   "at": "82",
    "src": "d_cut.mp4",
    "in": 0
   },
   {
-   "at": "81",
+   "at": "83",
    "src": "ph/fallsea.png",
    "in": 0,
    "zoom": [
@@ -703,7 +688,7 @@
    ]
   },
   {
-   "at": "81+1.9",
+   "at": "83+1.9",
    "src": "p_meteor.jpg",
    "in": 0,
    "zoom": [
@@ -714,17 +699,16 @@
    "py": 0.59
   },
   {
-   "at": "81+4.1",
-   "src": "px4792290.jpg",
+   "at": "83+4.1",
+   "src": "ph/twosheets1.png",
    "in": 0,
    "zoom": [
     1.0,
-    1.08
-   ],
-   "py": 0.6
+    1.07
+   ]
   },
   {
-   "at": "82",
+   "at": "84",
    "src": "p_globe.jpg",
    "in": 0,
    "zoom": [
@@ -734,12 +718,12 @@
    "py": 0.45
   },
   {
-   "at": "83",
+   "at": "85",
    "src": "e04.mp4",
    "in": 1.5
   },
   {
-   "at": "83+2.3",
+   "at": "85+2.3",
    "src": "p_earthfar.jpg",
    "in": 0,
    "zoom": [
@@ -749,7 +733,7 @@
    "py": 0.1
   },
   {
-   "at": "84",
+   "at": "86",
    "src": "c18.mp4",
    "in": 0.2,
    "zoom": [
@@ -758,17 +742,17 @@
    ]
   },
   {
-   "at": "85",
+   "at": "87",
    "src": "c07.mp4",
    "in": 0.2
   },
   {
-   "at": "86",
+   "at": "88",
    "src": "d_moon.mp4",
    "in": 0
   },
   {
-   "at": "87",
+   "at": "89",
    "src": "p_moonjump.jpg",
    "in": 0,
    "zoom": [
@@ -777,28 +761,28 @@
    ]
   },
   {
-   "at": "88",
+   "at": "90",
    "src": "d_result.mp4",
    "in": 0
   },
   {
-   "at": "89",
+   "at": "91",
    "src": "c19.mp4",
    "in": 0,
    "speed": 0.93
   },
   {
-   "at": "90",
+   "at": "92",
    "src": "c20.mp4",
    "in": 0.5
   },
   {
-   "at": "91",
+   "at": "93",
    "src": "d_stars.mp4",
    "in": 0
   },
   {
-   "at": "92",
+   "at": "94",
    "src": "p_earthmoon.jpg",
    "in": 0,
    "zoom": [
@@ -810,7 +794,47 @@
  "hud": [
   {
    "type": "tag",
-   "when": "1+0.4",
+   "when": "1",
+   "l1": "A SPACE ELEVATOR",
+   "x": 470,
+   "at": 330,
+   "s1": 120,
+   "color": "yellow",
+   "for": 3.9
+  },
+  {
+   "type": "tag",
+   "when": "2+2.45",
+   "l1": "THE CABLE:",
+   "x": 236,
+   "at": 395,
+   "s1": 72,
+   "color": "white",
+   "for": 2.55
+  },
+  {
+   "type": "tag",
+   "when": "2+3.15",
+   "l1": "HEAVIER",
+   "x": 236,
+   "at": 505,
+   "s1": 124,
+   "color": "red",
+   "for": 1.85
+  },
+  {
+   "type": "tag",
+   "when": "2+3.9",
+   "l1": "THAN THE SUN",
+   "x": 236,
+   "at": 612,
+   "s1": 84,
+   "color": "red",
+   "for": 1.1
+  },
+  {
+   "type": "tag",
+   "when": "3+0.4",
    "l1": "SPACE SHUTTLE COLUMBIA, FEBRUARY 1996",
    "x": 960,
    "at": 960,
@@ -820,7 +844,7 @@
   },
   {
    "type": "tag",
-   "when": "3+0.7",
+   "when": "5+0.7",
    "l1": "THE BURNED END",
    "x": 1510,
    "at": 766,
@@ -834,7 +858,7 @@
   },
   {
    "type": "tag",
-   "when": "4+0.9",
+   "when": "6+0.9",
    "l1": "19.7 km OF CABLE, LOST",
    "x": 960,
    "at": 860,
@@ -844,7 +868,7 @@
   },
   {
    "type": "tag",
-   "when": "4+0.9",
+   "when": "6+0.9",
    "l1": "REAL PHOTO, 1996",
    "x": 960,
    "at": 970,
@@ -854,7 +878,7 @@
   },
   {
    "type": "stat",
-   "when": "6+1.9",
+   "when": "8+1.9",
    "l1": "SPACE ELEVATOR CABLE",
    "l2": "100,000 km",
    "color": "yellow",
@@ -862,7 +886,7 @@
   },
   {
    "type": "tag",
-   "when": "7+3.9",
+   "when": "9+3.9",
    "l1": "NO ROCKET, NO FUEL",
    "x": 400,
    "at": 300,
@@ -872,47 +896,17 @@
   },
   {
    "type": "tag",
-   "when": "9+4.6",
-   "l1": "THE CABLE:",
-   "x": 240,
-   "at": 400,
-   "s1": 72,
-   "color": "white",
-   "for": 1.9
-  },
-  {
-   "type": "tag",
-   "when": "9+4.6",
-   "l1": "HEAVIER",
-   "x": 240,
-   "at": 515,
-   "s1": 124,
-   "color": "red",
-   "for": 1.9
-  },
-  {
-   "type": "tag",
-   "when": "9+5.5",
-   "l1": "THAN THIS",
-   "x": 240,
-   "at": 640,
-   "s1": 104,
-   "color": "red",
-   "for": 1.0
-  },
-  {
-   "type": "tag",
-   "when": "11+3.4",
+   "when": "13+3.4",
    "l1": "KONSTANTIN TSIOLKOVSKY, 1895",
-   "x": 960,
-   "at": 960,
+   "x": 620,
+   "at": 420,
    "s1": 72,
    "color": "white",
-   "for": 2.2
+   "for": 2.1
   },
   {
    "type": "tag",
-   "when": "13+1.4",
+   "when": "15+1.4",
    "l1": "YURI ARTSUTANOV, LENINGRAD, 1960",
    "x": 960,
    "at": 960,
@@ -922,7 +916,27 @@
   },
   {
    "type": "tag",
-   "when": "15+0.15",
+   "when": "16+3.95",
+   "l1": "LOWER IT",
+   "x": 330,
+   "at": 330,
+   "s1": 120,
+   "color": "yellow",
+   "for": 1.8
+  },
+  {
+   "type": "tag",
+   "when": "16+3.95",
+   "l1": "FROM SPACE",
+   "x": 330,
+   "at": 455,
+   "s1": 120,
+   "color": "yellow",
+   "for": 1.8
+  },
+  {
+   "type": "tag",
+   "when": "17+0.15",
    "l1": "TWO SMALL SATELLITES, JUST RELEASED",
    "x": 960,
    "at": 960,
@@ -932,7 +946,7 @@
   },
   {
    "type": "stat",
-   "when": "16+1.1",
+   "when": "18+1.1",
    "l1": "SPACE STATION, ONE LAP",
    "l2": "90 MINUTES",
    "color": "yellow",
@@ -940,7 +954,7 @@
   },
   {
    "type": "tag",
-   "when": "17+0.6",
+   "when": "19+0.6",
    "l1": "35,786 km",
    "x": 820,
    "at": 450,
@@ -950,7 +964,7 @@
   },
   {
    "type": "tag",
-   "when": "17+0.6",
+   "when": "19+0.6",
    "l1": "TRUE SCALE",
    "x": 820,
    "at": 660,
@@ -960,7 +974,7 @@
   },
   {
    "type": "tag",
-   "when": "18+1.5",
+   "when": "20+1.5",
    "l1": "THE DISH NEVER HAS TO MOVE",
    "x": 960,
    "at": 960,
@@ -970,7 +984,7 @@
   },
   {
    "type": "tag",
-   "when": "19+0.5",
+   "when": "21+0.5",
    "l1": "DOWN: 36,000 km",
    "x": 820,
    "at": 450,
@@ -980,7 +994,7 @@
   },
   {
    "type": "tag",
-   "when": "19+3.7",
+   "when": "21+3.7",
    "l1": "OUT: 64,000 km",
    "x": 1580,
    "at": 450,
@@ -990,7 +1004,7 @@
   },
   {
    "type": "tag",
-   "when": "20+0.6",
+   "when": "22+0.6",
    "l1": "WANTS TO FALL",
    "x": 820,
    "at": 450,
@@ -1000,7 +1014,7 @@
   },
   {
    "type": "tag",
-   "when": "20+2.6",
+   "when": "22+2.6",
    "l1": "WANTS TO FLY OFF",
    "x": 960,
    "at": 960,
@@ -1009,8 +1023,32 @@
    "for": 1.5
   },
   {
+   "type": "tag",
+   "when": "23+1.1",
+   "l1": "THE LOWER END",
+   "x": 560,
+   "at": 300,
+   "s1": 84,
+   "color": "yellow",
+   "for": 2.25
+  },
+  {
+   "type": "tag",
+   "when": "23+1.1",
+   "l1": "HANGS FREE",
+   "x": 560,
+   "at": 392,
+   "s1": 84,
+   "color": "yellow",
+   "for": 2.25,
+   "point": [
+    1135,
+    392
+   ]
+  },
+  {
    "type": "stat",
-   "when": "27+0.3",
+   "when": "29+0.3",
    "l1": "WE NEED",
    "l2": "36,000 km",
    "color": "yellow",
@@ -1018,7 +1056,7 @@
   },
   {
    "type": "tag",
-   "when": "28+2.5",
+   "when": "30+2.5",
    "l1": "THICKER TOWARDS THE SATELLITE",
    "x": 1240,
    "at": 420,
@@ -1028,27 +1066,27 @@
   },
   {
    "type": "tag",
-   "when": "28+2.5",
+   "when": "30+2.5",
    "l1": "WIDTH EXAGGERATED",
    "x": 1240,
-   "at": 720,
+   "at": 800,
    "s1": 56,
    "color": "white",
    "for": 4.3
   },
   {
    "type": "tag",
-   "when": "30+1.",
+   "when": "32+1.",
    "l1": "SUGAR, 1 kg",
-   "x": 420,
-   "at": 560,
+   "x": 480,
+   "at": 700,
    "s1": 120,
    "color": "yellow",
    "for": 2.6
   },
   {
    "type": "stat",
-   "when": "32+1.4",
+   "when": "34+1.4",
    "l1": "BEST STEEL ON SALE, FOR 1 kg",
    "l2": "100,000 SUNS",
    "color": "red",
@@ -1056,7 +1094,7 @@
   },
   {
    "type": "tag",
-   "when": "33+1.3",
+   "when": "35+1.3",
    "l1": "KEVLAR",
    "x": 330,
    "at": 540,
@@ -1066,7 +1104,7 @@
   },
   {
    "type": "tag",
-   "when": "35+0.2",
+   "when": "37+0.2",
    "l1": "ZYLON",
    "x": 1590,
    "at": 330,
@@ -1076,7 +1114,7 @@
   },
   {
    "type": "tag",
-   "when": "35+0.6",
+   "when": "37+0.6",
    "l1": "ITS CORDS HOLD",
    "x": 1590,
    "at": 455,
@@ -1086,7 +1124,7 @@
   },
   {
    "type": "tag",
-   "when": "35+0.6",
+   "when": "37+0.6",
    "l1": "THIS NASA BALLOON",
    "x": 1590,
    "at": 530,
@@ -1096,37 +1134,47 @@
   },
   {
    "type": "tag",
-   "when": "34+0.9",
+   "when": "36+0.9",
    "l1": "KEVLAR CABLE FOR 1 kg",
-   "x": 1500,
-   "at": 720,
+   "x": 450,
+   "at": 640,
    "s1": 62,
    "color": "white",
    "for": 3.7
   },
   {
    "type": "tag",
-   "when": "34+0.9",
+   "when": "36+0.9",
    "l1": "13,000,000 tonnes",
-   "x": 1500,
-   "at": 835,
+   "x": 450,
+   "at": 750,
    "s1": 104,
    "color": "red",
    "for": 3.7
   },
   {
    "type": "tag",
-   "when": "34+2.5",
-   "l1": "= ABOUT 130 AIRCRAFT CARRIERS",
-   "x": 1500,
-   "at": 945,
-   "s1": 66,
+   "when": "36+2.5",
+   "l1": "= ABOUT 130 OF THE",
+   "x": 450,
+   "at": 865,
+   "s1": 70,
    "color": "yellow",
    "for": 2.1
   },
   {
    "type": "tag",
-   "when": "36+1.",
+   "when": "36+2.5",
+   "l1": "LARGEST AIRCRAFT CARRIERS",
+   "x": 450,
+   "at": 945,
+   "s1": 70,
+   "color": "yellow",
+   "for": 2.1
+  },
+  {
+   "type": "tag",
+   "when": "38+1.",
    "l1": "ZYLON CABLE FOR 1 kg",
    "x": 1480,
    "at": 220,
@@ -1136,7 +1184,7 @@
   },
   {
    "type": "tag",
-   "when": "36+1.",
+   "when": "38+1.",
    "l1": "18,000 tonnes",
    "x": 1480,
    "at": 340,
@@ -1146,7 +1194,7 @@
   },
   {
    "type": "tag",
-   "when": "37+0.9",
+   "when": "39+0.9",
    "l1": "STILL ONLY 1 kg",
    "x": 960,
    "at": 170,
@@ -1156,7 +1204,7 @@
   },
   {
    "type": "tag",
-   "when": "37+2.1",
+   "when": "39+2.1",
    "l1": "NO SAFETY MARGIN",
    "x": 960,
    "at": 300,
@@ -1166,7 +1214,7 @@
   },
   {
    "type": "tag",
-   "when": "40+0.9",
+   "when": "42+0.9",
    "l1": "NANOTUBES: 20 TIMES STRONGER THAN STEEL WIRE",
    "x": 960,
    "at": 150,
@@ -1176,7 +1224,7 @@
   },
   {
    "type": "tag",
-   "when": "40+4.3",
+   "when": "42+4.3",
    "l1": "AT 1/6 OF THE WEIGHT",
    "x": 960,
    "at": 150,
@@ -1186,7 +1234,7 @@
   },
   {
    "type": "tag",
-   "when": "41+0.4",
+   "when": "43+0.4",
    "l1": "REAL CARBON NANOTUBES",
    "x": 1100,
    "at": 925,
@@ -1196,7 +1244,7 @@
   },
   {
    "type": "tag",
-   "when": "41+0.9",
+   "when": "43+0.9",
    "l1": "PULLED INTO A THREAD, ELECTRON MICROSCOPE",
    "x": 1100,
    "at": 1000,
@@ -1206,7 +1254,7 @@
   },
   {
    "type": "tag",
-   "when": "42+0.5",
+   "when": "44+0.5",
    "l1": "NASA CONCEPT ART, 2000",
    "x": 400,
    "at": 980,
@@ -1216,15 +1264,7 @@
   },
   {
    "type": "stat",
-   "when": "47+1.0",
-   "l1": "NASA CABLE CONTEST, 2005 TO 2011",
-   "l2": "NO WINNER",
-   "color": "red",
-   "for": 3.0
-  },
-  {
-   "type": "stat",
-   "when": "51+2.6",
+   "when": "53+2.6",
    "l1": "LONGEST NANOTUBES",
    "l2": "UP TO 65 cm",
    "color": "red",
@@ -1232,7 +1272,21 @@
   },
   {
    "type": "tag",
-   "when": "56+0.2",
+   "when": "55+2.2",
+   "l1": "THE CABLE",
+   "x": 330,
+   "at": 215,
+   "s1": 90,
+   "color": "white",
+   "for": 2.6,
+   "point": [
+    676,
+    215
+   ]
+  },
+  {
+   "type": "tag",
+   "when": "58+0.2",
    "l1": "NOVEMBER 2009 (STOCK FOOTAGE)",
    "x": 520,
    "at": 960,
@@ -1242,7 +1296,7 @@
   },
   {
    "type": "tag",
-   "when": "56+4.1",
+   "when": "58+4.1",
    "l1": "900 m OF CABLE",
    "x": 700,
    "at": 800,
@@ -1251,8 +1305,38 @@
    "for": 1.9
   },
   {
+   "type": "tag",
+   "when": "59+0.2",
+   "l1": "NASA LASER STATION",
+   "x": 1180,
+   "at": 905,
+   "s1": 72,
+   "color": "white",
+   "for": 3.1
+  },
+  {
+   "type": "tag",
+   "when": "59+0.2",
+   "l1": "(NOT THE ONE OF 2009)",
+   "x": 1180,
+   "at": 985,
+   "s1": 56,
+   "color": "white",
+   "for": 3.1
+  },
+  {
+   "type": "tag",
+   "when": "60+0.3",
+   "l1": "OUR PICTURE OF THE ROBOT",
+   "x": 480,
+   "at": 300,
+   "s1": 72,
+   "color": "white",
+   "for": 2.7
+  },
+  {
    "type": "stat",
-   "when": "58+3.6",
+   "when": "60+3.6",
    "l1": "PRIZE",
    "l2": "$900,000",
    "color": "green",
@@ -1260,27 +1344,37 @@
   },
   {
    "type": "tag",
-   "when": "62+0.5",
-   "l1": "TO THE STATION UP THERE",
-   "x": 1260,
-   "at": 150,
-   "s1": 70,
-   "color": "white",
-   "for": 2.5
-  },
-  {
-   "type": "tag",
-   "when": "62+1.1",
-   "l1": "7.5 DAYS",
-   "x": 1260,
-   "at": 275,
-   "s1": 190,
+   "when": "63+2.95",
+   "l1": "CABIN FOR 30 PEOPLE",
+   "x": 540,
+   "at": 250,
+   "s1": 100,
    "color": "yellow",
-   "for": 1.9
+   "for": 3.4
   },
   {
    "type": "tag",
-   "when": "62+3.15",
+   "when": "63+4.6",
+   "l1": "200 km/h",
+   "x": 540,
+   "at": 395,
+   "s1": 150,
+   "color": "yellow",
+   "for": 1.8
+  },
+  {
+   "type": "tag",
+   "when": "63+2.95",
+   "l1": "FOR COMPARISON: A CABLE CAR",
+   "x": 540,
+   "at": 980,
+   "s1": 56,
+   "color": "white",
+   "for": 3.4
+  },
+  {
+   "type": "tag",
+   "when": "64+3.15",
    "l1": "7.5 DAYS",
    "x": 1500,
    "at": 410,
@@ -1290,7 +1384,7 @@
   },
   {
    "type": "tag",
-   "when": "62+3.15",
+   "when": "64+3.15",
    "l1": "ONE WAY",
    "x": 1500,
    "at": 535,
@@ -1300,7 +1394,7 @@
   },
   {
    "type": "tag",
-   "when": "63+0.4",
+   "when": "65+0.4",
    "l1": "OBAYASHI: THE BUILDERS OF THIS TOWER",
    "x": 960,
    "at": 960,
@@ -1310,7 +1404,7 @@
   },
   {
    "type": "stat",
-   "when": "64+0.6",
+   "when": "66+0.6",
    "l1": "AFTER 2 HOURS",
    "l2": "400 km UP",
    "color": "yellow",
@@ -1318,7 +1412,7 @@
   },
   {
    "type": "stat",
-   "when": "67+2.6",
+   "when": "69+2.6",
    "l1": "YOUR WEIGHT AT 400 km",
    "l2": "88 %",
    "color": "yellow",
@@ -1326,7 +1420,7 @@
   },
   {
    "type": "tag",
-   "when": "70+0.6",
+   "when": "72+0.6",
    "l1": "23,500 km",
    "x": 955,
    "at": 420,
@@ -1336,7 +1430,7 @@
   },
   {
    "type": "tag",
-   "when": "70+3.5",
+   "when": "72+3.5",
    "l1": "LET GO ABOVE THIS AND YOU STAY IN ORBIT",
    "x": 1190,
    "at": 680,
@@ -1346,7 +1440,21 @@
   },
   {
    "type": "tag",
-   "when": "72+0.8",
+   "when": "73+0.5",
+   "l1": "THE CABLE",
+   "x": 590,
+   "at": 250,
+   "s1": 90,
+   "color": "white",
+   "for": 3.0,
+   "point": [
+    944,
+    250
+   ]
+  },
+  {
+   "type": "tag",
+   "when": "74+0.8",
    "l1": "400 km: THE SPACE STATION",
    "x": 1330,
    "at": 250,
@@ -1360,7 +1468,7 @@
   },
   {
    "type": "tag",
-   "when": "72+0.8",
+   "when": "74+0.8",
    "l1": "HEIGHTS TO SCALE",
    "x": 1330,
    "at": 335,
@@ -1370,7 +1478,7 @@
   },
   {
    "type": "tag",
-   "when": "73+0.7",
+   "when": "75+0.7",
    "l1": "EVERY CROSSING IS A RISK",
    "x": 1330,
    "at": 480,
@@ -1380,7 +1488,7 @@
   },
   {
    "type": "tag",
-   "when": "74+3.1",
+   "when": "76+3.1",
    "l1": "NASA TEST: A TINY PIECE HITS METAL",
    "x": 960,
    "at": 960,
@@ -1390,17 +1498,21 @@
   },
   {
    "type": "tag",
-   "when": "75+1.4",
-   "l1": "THE CABLE IS TIED TO A SHIP",
-   "x": 960,
-   "at": 960,
-   "s1": 72,
+   "when": "77+1.6",
+   "l1": "THE CABLE",
+   "x": 1330,
+   "at": 190,
+   "s1": 90,
    "color": "white",
-   "for": 1.7
+   "for": 2.9,
+   "point": [
+    975,
+    190
+   ]
   },
   {
    "type": "tag",
-   "when": "81+2.0",
+   "when": "83+2.0",
    "l1": "BURNS UP LIKE A METEOR",
    "x": 960,
    "at": 200,
@@ -1410,7 +1522,21 @@
   },
   {
    "type": "tag",
-   "when": "79+0.2",
+   "when": "80+0.1",
+   "l1": "THE REAL BREAK, 1996",
+   "x": 1440,
+   "at": 640,
+   "s1": 80,
+   "color": "white",
+   "for": 1.35,
+   "point": [
+    940,
+    640
+   ]
+  },
+  {
+   "type": "tag",
+   "when": "81+0.2",
    "l1": "IN THE MOVIES",
    "x": 960,
    "at": 170,
@@ -1420,7 +1546,7 @@
   },
   {
    "type": "tag",
-   "when": "79+3.6",
+   "when": "81+3.6",
    "l1": "ONLY IF IT BREAKS FAR OUT",
    "x": 960,
    "at": 170,
@@ -1430,7 +1556,7 @@
   },
   {
    "type": "tag",
-   "when": "80+2.2",
+   "when": "82+2.2",
    "l1": "FLIES AWAY",
    "x": 1250,
    "at": 450,
@@ -1440,7 +1566,7 @@
   },
   {
    "type": "tag",
-   "when": "81+4.6",
+   "when": "83+4.6",
    "l1": "ONE METRE OF THE RIBBON: UNDER 10 grams",
    "x": 960,
    "at": 95,
@@ -1450,7 +1576,7 @@
   },
   {
    "type": "stat",
-   "when": "87+1.",
+   "when": "89+1.",
    "l1": "GRAVITY ON THE MOON",
    "l2": "1/6",
    "color": "green",
@@ -1460,7 +1586,7 @@
   },
   {
    "type": "stat",
-   "when": "89+1.4",
+   "when": "91+1.4",
    "l1": "ZYLON, ON THE MOON",
    "l2": "48 kg",
    "color": "green",
@@ -1468,7 +1594,7 @@
   },
   {
    "type": "tag",
-   "when": "90+0.3",
+   "when": "92+0.3",
    "l1": "ARTHUR C. CLARKE, SCIENCE FICTION WRITER",
    "x": 960,
    "at": 960,
@@ -1478,7 +1604,7 @@
   },
   {
    "type": "tag",
-   "when": "91+0.3",
+   "when": "93+0.3",
    "l1": "ABOUT 50 YEARS",
    "x": 960,
    "at": 400,
@@ -1488,7 +1614,7 @@
   },
   {
    "type": "tag",
-   "when": "91+2.4",
+   "when": "93+2.4",
    "l1": "AFTER EVERYBODY QUITS LAUGHING",
    "x": 960,
    "at": 560,
@@ -1498,7 +1624,7 @@
   },
   {
    "type": "tag",
-   "when": "91+2.4",
+   "when": "93+2.4",
    "l1": "ARTHUR C. CLARKE",
    "x": 960,
    "at": 700,

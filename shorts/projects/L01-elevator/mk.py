@@ -9,27 +9,28 @@ def G(at,n,a=1.,b=1.1,**k):P(at,f'ph/{n}.png',a,b,**k)                          
 D=lambda at,n,i=0:V(at,'d_'+n,i)                                                            # diagram to scale
 E=dict(zoom=[1.12,1.18])                                                                    # views of the Earth with black borders
 # 1 the cable that snapped
-P('1','nph/9605284_orig.jpg',1.,1.,py=[.82,.4]);P('1+2.4','a02.jpg',1.1,1.);P('2','a03.jpg');P('3','a04.jpg',1.12,1.);P('4','a05.jpg',1.,1.1)
-G('5','platform',1.12,1.);V('6','a06');D('7','climb');V('7+3.7','f04',.2);V('8','a07',0,speed=.86);V('9+1.7','e05b',0)
+V('1','g_climb',0);V('2+2.19','e05b',0)
+P('3','nph/9605284_orig.jpg',1.,1.,py=[.82,.4]);P('3+2.4','a02.jpg',1.1,1.);V('4','r_tether',0);P('5','a04.jpg',1.12,1.);P('6','a05.jpg',1.,1.1)
+V('7','g_down',0,speed=.97);V('8','a06');V('9','g_roof',0);V('9+3.7','f04',.2);V('10','a07',0,speed=.81)
 # 2 an elevator with no building
-V('10','a08',zoom=1.22,py=.15);P('11+2','px30082138.jpg',1.,1.05,py=[.88,.27]);V('11+5.6','a09',0);G('11+7.9','tower',1.1,1.);V('12','a10',zoom=[1.05,1.08]);V('13','a12',0,speed=.78)
-V('14','a14c',.1,**E);V('15','c08c',2.1,zoom=[1.05,1.12]);V('16','c05',0,speed=.9,**E);D('17','reach');V('17+4.5','a17',1);P('18','px5504455.jpg',1.05,1.2,px=.25,py=.45)
-D('19','both');D('20','both',5.8);V('20+2','a21',.6);D('20+4.1','both',10.9);G('21','nightcable',1.,1.1);V('22','a22')
+V('12','a08',zoom=1.22,py=.15);P('13+2','px30082138.jpg',1.,1.05,py=[.27,.18]);V('13+5.6','a09',0);G('13+7.9','tower',1.1,1.);V('14','a10',zoom=[1.05,1.08]);V('15','a12',0,speed=.78)
+D('16','lower');V('17','c08c',2.1,zoom=[1.05,1.12]);V('18','c05',0,speed=.9,**E);D('19','reach');V('19+4.5','a17',1);P('20','px5504455.jpg',1.05,1.2,px=.25,py=.45)
+D('21','both');D('22','both',5.8);V('22+2','a21',.6);D('22+4.1','both',10.9);D('23','hang');V('24','a22')
 # 3 what one kilogram costs
-V('23','a24');V('24+1.2','a25',zoom=[1.,1.06]);D('25','wire');D('27','reach',4);D('28','taper');D('29','formula');V('30','f01',.2,py=.62);D('30+3.8','ask')
-V('31','b05');V('32','b06',**E);P('33','vest.jpg',1.05,1.2,py=.33);V('34','b07c',0,speed=.6,zoom=1.65,px=.42,py=.8);V('35','f05',0);V('36','b08');V('37','f02');D('38','list')
+V('25','a24');V('26+1.2','a25',zoom=[1.,1.06]);D('27','wire');D('29','reach',4);D('30','taper');D('31','formula');G('32','sugarcable2',1.12,1.2,py=.95);D('32+3.8','ask')
+V('33','b05');V('34','b06',**E);P('35','vest.jpg',1.05,1.2,py=.33);V('36','f08',0);V('37','f05',0);V('38','b08');V('39','f02');D('40','list')
 # 4 one atom
-D('39','tube');P('40','px320335.jpg',1.,1.14,py=.55);P('41','cnt.jpg',1.,1.05,py=[.7,1.]);P('42','a30.jpg',1.15,1.2,px=.18,py=[.05,1.]);G('43','ribbon');D('43+4.1','whole');D('44','bars')
-V('46+3.7','a23',0,speed=.76,zoom=[1.3,1.4],py=0.);V('48','b11');V('49','b19');D('49+4','flaw');D('50+1.2','bars2');V('51','b21');V('52','b14',0,speed=.9);D('52+3.8','flaws')
+D('41','tube');P('42','px320335.jpg',1.,1.14,py=.55);P('43','cnt.jpg',1.,1.05,py=[.7,1.]);P('44','a30.jpg',1.15,1.2,px=.18,py=[.05,1.]);G('45','ribbon');D('45+4.1','whole');D('46','bars');D('48+3.4','contest')
+V('50','b11');V('51','b19');D('51+4','flaw');D('52+1.2','bars2');V('53','b21');V('54','b14',0,speed=.9);D('54+3.8','flaws')
 # 5 the climb
-G('53','hangdusk',1.,1.14);V('55','b23');V('56','b24c',0);V('56+6.2','b25');V('57','b26');D('58','robot');V('58+3.35','b27');V('59','b28');V('60','f03',.5,speed=1.4);V('60+2.4','c14',**E)
-V('61','e03',0);G('61+2.8','cabin');D('62','climbfar');V('62+3.05','c02',1.3);V('63','e02');V('64','c03',.1,**E);P('65','p_iss.jpg');P('66','p_floating.jpg',1.,1.1,py=.55);G('67','cabinfloor');V('68','c04',0,speed=.71,**E);D('69','drop');D('70','mark')
+D('55','morning');V('57','b23');V('58','b24c',0);V('58+6.2','b25');V('59','b26');D('60','robot');V('60+3.35','b27');V('61','b28');V('62','f03',.5,speed=1.4);V('62+2.4','c14',**E)
+V('63','e03',0);P('63+2.8','px13589103.jpg',1.46,1.56,px=.52,py=.73);D('64','ride');V('64+3.05','c02',1.3);V('65','e02');V('66','c03',.1,**E);P('67','p_iss.jpg');P('68','p_floating.jpg',1.,1.1,py=.55);V('69','g_floor',0);V('70','c04',0,speed=.9,**E);D('70+2.4','pass');V('71','g_mug',0,speed=.89);D('72','mark')
 # 6 everything in the way
-G('71','lookdown');D('72','layer');V('74','c09');V('74+2.9','c10',.35);V('75','c11',.3);D('75+3.2','ship');G('77','holes');G('78','thumb1')
-D('79','wrap');D('80','cut');G('81','fallsea');P('81+1.9','p_meteor.jpg',3.2,3.5,px=.67,py=.59);P('81+4.1','px4792290.jpg',1.,1.08,py=.6)
+D('73','night');D('74','layer');V('76','c09');V('76+2.9','c10',.35);V('77','g_ship',0);D('78','ship');G('79','holes');P('80','a04.jpg',1.6,1.7,px=.75,py=.85)
+D('81','wrap');D('82','cut');G('83','fallsea');P('83+1.9','p_meteor.jpg',3.2,3.5,px=.67,py=.59);G('83+4.1','twosheets1',1.,1.07)
 # 7 where it would work
-P('82','p_globe.jpg',1.,1.12,py=.45);V('83','e04',1.5);P('83+2.3','p_earthfar.jpg',py=.1);V('84','c18',**E);V('85','c07');D('86','moon');P('87','p_moonjump.jpg')
-D('88','result');V('89','c19',0,speed=.93);V('90','c20',.5);D('91','stars');P('92','p_earthmoon.jpg')
+P('84','p_globe.jpg',1.,1.12,py=.45);V('85','e04',1.5);P('85+2.3','p_earthfar.jpg',py=.1);V('86','c18',**E);V('87','c07');D('88','moon');P('89','p_moonjump.jpg')
+D('90','result');V('91','c19',0,speed=.93);V('92','c20',.5);D('93','stars');P('94','p_earthmoon.jpg')
 
 def key(a):n,_,s=re.sub(r'\s','',a).partition('+');return int(n),float(s or 0)
 assert [key(s['at']) for s in S]==sorted(key(s['at']) for s in S)
@@ -61,6 +62,17 @@ src['d_climbfar.mp4']=dict(licence=ZI,**{'from':'the same cabin, small, in front
 src['f05.mp4']=dict(licence='public domain (NASA)',**{'from':'GSFC_20160519_SPB_m12262_Balloons: launch of a super pressure balloon in Wanaka, New Zealand, 17 May 2016; cropped, the caption of the film stays outside. Its load cords are PBO, sold as Zylon: ntrs.nasa.gov/citations/20070017848','url':'https://images.nasa.gov/details/GSFC_20160519_SPB_m12262_Balloons','cmd':f'.cache/venv/bin/python tools/nasa.py cut GSFC_20160519_SPB_m12262_Balloons 3.55 4.2 {W}/raw.mp4; ffmpeg -i raw.mp4 -vf crop=2540:1430:874:490,scale=1920:1080 {W}/f05.mp4'})
 src['cnt.jpg']=dict(licence='CC BY 3.0',credit='CSIRO ScienceImage 1074, "Carbon nanotubes being spun to form a yarn", CC BY 3.0',**{'from':'Wikimedia Commons, CSIRO ScienceImage 1074: carbon nanotubes being spun to form a yarn, electron microscope, 2005; three black scan lines removed','url':'https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1074_Carbon_nanotubes_being_spun_to_form_a_yarn.jpg','cmd':'the 1920 pixel version of the page, columns 1277, 1437 and 1597 filled from both sides'})
 src['d_result.mp4']=dict(licence='own work',**{'from':'own drawing on two real photos, the Earth (GSFC_20171208_Archive_e002012, NASA/NOAA) and the Moon (c07.mp4, Pexels 5509496): the same bag of sugar on the same steel cable, 100,000 Suns against 8 tonnes','url':'https://images.nasa.gov/details/GSFC_20171208_Archive_e002012','cmd':f'(in {W}) draw.py result 6.4'})
+CV="AI: generated with Canva's video generator for this video"
+for n,c,t in [('climb','canva_climb_1','0.0 to 4.7 s: the cabin climbs its rope above the clouds'),('roof','canva_climb_1','4.7 to 10.0 s: the roof of the cabin with the rollers on the rope'),('down','canva_climb_1','10.0 to 15.1 s: straight down along the rope to the platform in the ocean'),('floor','canva_2','0.0 to 5.0 s: a passenger stands on the floor of the cabin, a ball falls and stays there; the quiet end stretched'),('mug','canva_2','5.0 to 9.8 s: a mug falls out of the open door towards the clouds'),('ship','canva_2','9.8 to 15.1 s: a ship with the rope on its deck; sham letters on the funnel painted over')]:src[f'g_{n}.mp4']=dict(licence=CV,**{'from':f'ai_clips/{c}.mp4, {t}','url':'https://www.canva.com','cmd':f'(in {W}) clips.py {n}'})
+src['r_tether.mp4']=dict(src['a03.jpg'],**{'from':src['a03.jpg'].get('from','')+'; the satellite of the photo drifts away from the boom, its tether grows with it','cmd':f'(in {W}) satdrift.py 4.85'})
+src['d_lower.mp4']=dict(src['a14c.mp4'],**{'from':src['a14c.mp4'].get('from','')+'; the cable drawn in, it comes down until it touches the ground','cmd':src['a14c.mp4'].get('cmd','')+f'; (in {W}) overline.py lower 5.9'})
+src['d_hang.mp4']=dict(licence='Pexels',**{'from':'pexels photo 4571252: calm sea under a clear sky; the free end of the cable drawn in','url':'https://www.pexels.com/photo/4571252/','cmd':f'curl -L -A Mozilla/5.0 -o {W}/px4571252.jpg https://images.pexels.com/photos/4571252/pexels-photo-4571252.jpeg; (in {W}) overline.py hang 3.7'})
+src['d_morning.mp4']=dict(PX(13326421,'sunrise over the ocean, drone; the cable drawn in',1,7,'f06'));src['d_morning.mp4']['cmd']+=f'; (in {W}) overline.py morning 6.3'
+src['d_night.mp4']=dict(PX(11724190,'time lapse of the Milky Way over the sea; the cable drawn in',.3,10.6,'f07'));src['d_night.mp4']['cmd']+=f'; (in {W}) overline.py night 5.1'
+src['px13589103.jpg']=dict(licence='Pexels',**{'from':'pexels photo 13589103: cable car over Rio de Janeiro','url':'https://www.pexels.com/photo/13589103/','cmd':f'curl -L -A Mozilla/5.0 -o {W}/px13589103.jpg https://images.pexels.com/photos/13589103/pexels-photo-13589103.jpeg'})
+src['f08.mp4']=PX(6333333,'aircraft carrier, a museum ship in a bay, drone; cropped, the purple tint taken out',6,5.2,'raw');src['f08.mp4']['cmd']+=f'; ffmpeg -i raw.mp4 -vf "crop=1352:760:568:230,scale=1920:1080:flags=lanczos,colorchannelmixer=rr=.97:gg=1.04:bb=.93,eq=contrast=1.08:brightness=-0.02,unsharp=5:5:0.6" {W}/f08.mp4'
+src['d_robot.mp4']=dict(src['d_robot.mp4'],**{'from':'ph/robotclimb.png, the robot cut out, turned over so that its cells look down, and moved up its cable; the beam is drawn (the real one was infrared)'})
+for n,l,t in [('formula',3.3,'the inputs of our calculation'),('contest',6.9,'the cable contest of NASA: years, teams, winners'),('ride',3.4,'seven and a half days at 200 km/h, true scale'),('ship',5,'the ship pulls the cable aside'),('pass',5.1,'at 400 km the station flies past, the cabin only stands there; on a real photo of the Earth (GSFC_20171208_Archive_e002012, NASA/NOAA)')]:src[f'd_{n}.mp4']=dict(licence='own work',**{'from':'own drawing: '+t,'url':'','cmd':f'(in {W}) draw.py {n} {l}'})
 J={j['name']:(f,j) for f in ('photos.json','photos2.json','photos3.json','photos4.json','photos5.json','photos6.json') for j in json.load(open(f))}
 for s in S:
     if s['src'].startswith('ph/'):

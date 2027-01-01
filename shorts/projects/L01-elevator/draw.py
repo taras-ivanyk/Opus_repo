@@ -7,7 +7,7 @@ YEL,ORA,RED,WHI,GRE,GRY=(64,214,255),(40,150,255),(64,86,255),(255,255,255),(130
 ez=lambda u:(lambda v:v*v*(3-2*v))(min(1.,max(0.,u)));yy,xx=np.mgrid[0:H,0:W].astype('f4');rn=np.random.default_rng(5);rg=np.random.default_rng(4)
 S0=[(rn.integers(-300,W+900),rn.integers(-300,H+300),rn.uniform(70,235)*rn.random()**1.6,rn.uniform(.6,1.4)) for _ in range(1300)]
 VIG=(1-.28*(((xx-W/2)/W)**2+((yy-H/2)/H)**2))[...,None];_f={}
-CUE=dict(wire=dict(snap=6.8),formula=dict(a=-.2,b=.45,c=.8,d=1.3),list=dict(k=1.2,last=4.15),bars=dict(st=.3,zy=1.1,need=3.0,nt=6.2),bars2=dict(fall=.55),whole=dict(num=.9),flaws=dict(a=1.5),moon=dict(a=.9,b=2.2,c=4.7),result=dict(bag=.0,st=1.35,q=2.75,b=4.15),drop=dict(go=2.3),ask=dict(q=.9),ship=dict(sat=3.3,go=4.9,hit=6.9))
+CUE=dict(wire=dict(snap=6.8),formula=dict(a=-.2,b=.4,c=.75),contest=dict(y=.05,t=.55,w=3.85,shut=4.9),**{'pass':dict(by=1.6,you=2.95)},ride=dict(go=.3,end=2.45),list=dict(k=1.2,last=4.15),bars=dict(st=.3,zy=1.1,need=3.0,nt=6.2),bars2=dict(fall=.55),whole=dict(num=.9),flaws=dict(a=1.5),moon=dict(a=.9,b=2.2,c=4.7),result=dict(bag=.0,st=1.35,q=2.75,b=4.15),drop=dict(go=2.3),ask=dict(q=.9),ship=dict(sat=.15,go=1.45,hit=3.95))
 for a in sys.argv[3:]:
     if '=' in a:k,v=a.split('=');CUE[SC][k]=float(v)
 C=CUE.get(SC,{})
@@ -90,11 +90,15 @@ def s_wire(t):
     if fall:text(f,'BREAKS UNDER ITS OWN WEIGHT',X+70,top+58,76,RED,A(t,a+.35),'lm')
     text(f,'MOUNT EVEREST',1380,G-8.85*px-46,56,WHI,A(t,.3));text(f,'STEEL WIRE',X+60,top+150,64,WHI,A(t,.3)*(1-A(t,a,.1)),'lm');text(f,'TRUE HEIGHTS',1770,60,48,GRY,A(t,.3));return f
 def s_formula(t):
-    f=sky(t,.6)+band();R=[('STEEL WIRE','5 GPa   ·   7,900 kg/m³',C['a']),('HEIGHT OF THE SATELLITE','35,786 km',C['b']),('WEIGHT AT THE BOTTOM','1 kg',C['c'])]
-    for i,(l,v,a) in enumerate(R):text(f,l,900,200+i*130,66,GRY,A(t,a),'rm',600);text(f,v,960,200+i*130,88,YEL,A(t,a),'lm')
-    q=A(t,C['d'],.4);y=790;a_,b_='CABLE AREA  =  AREA AT THE BOTTOM  ×  e','DENSITY × LIFTING ENERGY / STRENGTH';la,lb=font(68,600).getlength(a_),font(50,600).getlength(b_);x=960-(la+lb+8)/2;text(f,a_,x,y,68,WHI,q,'lm',600);text(f,b_,x+la+8,y-46,50,YEL,q,'lm',600)
-    if q>0:cv2.line(f,(330,625),(int(330+1300*q),625),(70.,66.,62.),2,cv2.LINE_AA)
+    """the three numbers that go into the calculation (the formula itself stands in the description)"""
+    f=sky(t,.6)+band();text(f,'WHAT GOES INTO THE CALCULATION',960,190,72,GRY,A(t,-.2));R=[('STEEL WIRE','5 GPa   ·   7,900 kg/m³',C['a']),('HEIGHT OF THE SATELLITE','35,786 km',C['b']),('WEIGHT AT THE BOTTOM','1 kg',C['c'])]
+    for i,(l,v,a) in enumerate(R):text(f,l,900,400+i*170,76,WHI,A(t,a),'rm',600);text(f,v,970,400+i*170,106,YEL,A(t,a),'lm')
     return f
+def s_contest(t):
+    """NASA's Strong Tether Challenge: nasa.gov centennial-challenges/winners; arxiv.org/pdf/1810.03426"""
+    f=sky(t,.6)+band();h='NASA CONTEST FOR A STRONGER CABLE';text(f,h,960,170,84,GRY,A(t,-.2));q=A(t,C['shut'],.45)
+    if q>0:w=font(84,800).getlength(h);cv2.line(f,(int(960-w/2-24),174),(int(960-w/2-24+(w+48)*q),174),tuple(map(float,RED)),9,cv2.LINE_AA)
+    rows(f,[('YEARS','2005 TO 2011',WHI,C['y']),('TEAMS','MORE THAN 10',WHI,C['t']),('WINNERS','0',RED,C['w'])],400,1520,410,190,132,t);return f
 def rows(f,R,x0,x1,y,dy,s=104,t=0):
     for i,(l,v,c,a) in enumerate(R):
         q=A(t,a);text(f,l,x0,y+i*dy,s-14,WHI,q,'lm',600);text(f,v,x1,y+i*dy,s+8,c,q,'rm')
@@ -216,6 +220,22 @@ def s_drop(t):
         for i in range(12):q=max(0,d-i*9);cv2.circle(f,(int(x*16),int((yc+q)*16)),int((8-i*.55)*16),tuple(c*(1-i/12)**1.4 for c in RED),-1,cv2.LINE_AA,4) if d>i*9 else None
         cv2.circle(f,(int(x*16),int((yc+d)*16)),int(11*16),tuple(map(float,RED)),-1,cv2.LINE_AA,4)
     text(f,'YOU: STRAIGHT DOWN',840,yc+70,76,RED,A(t,C['go']+.2),'rm');text(f,'400 km UP, TRUE SCALE',200,1010,52,WHI,1.,'lm',600);return f
+def s_pass(t):
+    """400 km up: the station flies past at 28,000 km/h and that keeps it up, the cabin on the cable only stands there.  Heights to scale, the real Earth"""
+    R=3400.;px=R/6371.;X=960.;Y=790+R;hh=400*px;f=sky(t,.9);earth(f,X,Y,2*R,1.,300);mm=np.clip((R-np.hypot(xx-X,yy-Y))/3,0,1)[...,None];f*=1-.2*mm;yc=Y-R-hh;b=(t-C['by'])*.17
+    ring=np.exp(-((np.hypot(xx-X,yy-Y)-R-hh)/1.5)**2)*.55;f+=ring[...,None]*np.array(ORA,'f4');poly(f,[(X,-20),(X,Y-R+4)],w=6,glow=1.4);x,y=X+(R+hh)*math.sin(b),Y-(R+hh)*math.cos(b);sat(f,x,y,math.cos(b),math.sin(b),2.6)
+    text(f,'SPACE STATION',1420,yc-205,72,ORA,A(t,.1));text(f,'28,000 km/h',1420,yc-105,118,ORA,A(t,.1))
+    cv2.rectangle(f,(int(X-28),int(yc-40)),(int(X+28),int(yc+40)),(235.,235.,235.),-1);cv2.rectangle(f,(int(X-28),int(yc-22)),(int(X+28),int(yc+4)),(64.,48.,36.),-1)
+    text(f,'YOU',850,yc-40,118,YEL,A(t,C['you']),'rm');text(f,'JUST VERY HIGH UP',850,yc+62,72,YEL,A(t,C['you']),'rm');text(f,'400 km UP, TRUE SCALE',110,1010,52,WHI,1.,'lm',600);return f
+def s_ride(t):
+    """200 km/h: seven and a half days from the ground to the station; distances to scale"""
+    px,D,X,Y=.02354,300.,250.,640.;f=sky(t);earth(f,X,Y,D);top=X+D/2;S=top+35786*px;u=min(1.,max(0.,(t-C['go'])/(C['end']-C['go'])));x=top+34+(S-34-44-top)*u;poly(f,[(top-2,Y),(W+60,Y)]);poly(f,[(top,Y),(x,Y)],YEL,7,1.,(30,110,150))
+    for d in range(1,8):
+        q=top+(S-top)*d/7.5;g=x>q-4;cv2.line(f,(int(q),int(Y+26)),(int(q),int(Y+52)),tuple(map(float,YEL if g else (110,106,100))),4,cv2.LINE_AA);text(f,str(d),q,Y+92,64,YEL if g else (130,126,120),1,w=600)
+    for d in(-1,1):cv2.rectangle(f,(int(S-20),int(Y+d*64-42)),(int(S+20),int(Y+d*64+42)),(150.,96.,52.),-1)
+    cv2.rectangle(f,(int(S-22),int(Y-24)),(int(S+22),int(Y+24)),(215.,218.,222.),-1);text(f,'STATION',S+44,Y-66,64,WHI,1,'lm')
+    cv2.ellipse(f,(int(x-22),int(Y)),(20,19),0,90,270,(240.,240.,240.),-1,cv2.LINE_AA);cv2.ellipse(f,(int(x+22),int(Y)),(20,19),0,-90,90,(240.,240.,240.),-1,cv2.LINE_AA);cv2.rectangle(f,(int(x-22),int(Y-19)),(int(x+22),int(Y+19)),(240.,240.,240.),-1);cv2.rectangle(f,(int(x-6),int(Y-19)),(int(x+16),int(Y+19)),(60.,46.,36.),-1)
+    text(f,f'{7.5*u:.1f} DAYS',(top+S)/2,Y-235,210,YEL);text(f,'AT 200 km/h, TRUE SCALE',(top+S)/2,Y+210,56,WHI,1,w=600);return f
 SCN={'flaws':lambda t:s_whole(t,True)};fn=SCN.get(SC) or globals()['s_'+SC]
 def frame(t):return np.clip(fn(t)*VIG+4+rg.normal(0,3.4,(H//2,W//2)).repeat(2,0).repeat(2,1)[...,None],0,255).astype('u1')
 T=[a for a in sys.argv[3:] if '=' not in a]

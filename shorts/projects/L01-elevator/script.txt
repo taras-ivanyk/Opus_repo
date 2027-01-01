@@ -1,4 +1,6 @@
 # 1 The cable that snapped
+This is a space elevator.|.25
+Made of the best steel you can buy, its cable alone would be heavier than the Sun.|.6
 In February nineteen ninety-six, a cable snapped in space, and a satellite was gone.|.25
 The cable was thinner than a pencil, and almost twenty kilometres of it were out.|.3
 An electric arc had burned almost through it, at one single spot.|.5
@@ -7,7 +9,7 @@ Now here is the plan for a space elevator. It is more than sixty years old.|.25
 Take a cable like that. Make it five thousand times longer.|.25
 Hang it from the sky, and ride up it, all the way to space. No rocket, and no fuel on board.|.4
 On paper, it works. No law of physics forbids it.|.3
-So why can't we build it? Made of the best steel you can buy, the cable alone would be heavier than the Sun.|.7
+So why can't we build it?|.7
 # 2 An elevator with no building
 The obvious way up is a tower.|.2
 In eighteen ninety-five, a Russian schoolteacher called Konstantin Tsiolkovsky thought of the Eiffel Tower, and wondered what would happen if it never stopped.|.3
@@ -87,7 +89,7 @@ If it is cut low down, most of it flies away from the Earth.|.25
 The rest falls into the sea, or burns up on the way. One metre of that ribbon weighs less than two sheets of paper.|.7
 # 7 Where it would work
 So, can it be built? Maybe. But not here.|.25
-But the problem was never the elevator. The problem is the Earth.|.3
+The problem was never the elevator. The problem is the Earth.|.3
 It is simply too heavy.|1.4
 In twenty nineteen, two astronomers did the same calculation for another place.|.25
 A cable fixed to the Moon, hanging so far down towards the Earth that a rocket can reach it.|.3

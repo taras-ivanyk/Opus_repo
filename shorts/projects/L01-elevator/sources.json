@@ -5,12 +5,6 @@
   "url": "https://images.nasa.gov/details/sts075-701-087",
   "cmd": ".cache/venv/bin/python tools/nasa.py get sts075-701-087 work/L01-elevator/nph && ffmpeg -y -v error -i work/L01-elevator/nph/sts075-701-087_orig.jpg -vf \"crop=2619:1474:0:420,scale=2560:1440\" -q:v 2 work/L01-elevator/a02.jpg"
  },
- "a03.jpg": {
-  "licence": "public domain (NASA)",
-  "from": "sts075-711-024: TSS-1R far out on the thin tether",
-  "url": "https://images.nasa.gov/details/sts075-711-024",
-  "cmd": ".cache/venv/bin/python tools/nasa.py get sts075-711-024 work/L01-elevator/nph && ffmpeg -y -v error -i work/L01-elevator/nph/sts075-711-024_orig.jpg -vf \"crop=2400:1350:0:1050,scale=2560:1440\" -q:v 2 work/L01-elevator/a03.jpg"
- },
  "a04.jpg": {
   "licence": "public domain (NASA)",
   "from": "sts075-325-014: frayed end of the broken tether on the boom",
@@ -76,12 +70,6 @@
   "from": "pexels 11887096: steel wire rope slings",
   "url": "https://www.pexels.com/video/11887096/",
   "cmd": ".cache/venv/bin/python tools/pexels.py cut 11887096 3 5.6 work/L01-elevator/a22.mp4"
- },
- "a23.mp4": {
-  "licence": "Pexels",
-  "from": "pexels 5291373: worn frayed rope",
-  "url": "https://www.pexels.com/video/5291373/",
-  "cmd": ".cache/venv/bin/python tools/pexels.py cut 5291373 2 4.9 work/L01-elevator/a23.mp4"
  },
  "a24.mp4": {
   "licence": "Pexels",
@@ -209,12 +197,6 @@
   "url": "https://images.nasa.gov/details/jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
   "cmd": ".cache/venv/bin/python tools/nasa.py cut jsc2021m000811_WSTF-Hypervelocity_Impact_Testing 76.3 4.1 work/L01-elevator/c10.mp4"
  },
- "c11.mp4": {
-  "licence": "Pexels",
-  "from": "2096548: ship turning, seen from above",
-  "url": "https://www.pexels.com/video/2096548/",
-  "cmd": ".cache/venv/bin/python tools/pexels.py cut 2096548 2 6.75 work/L01-elevator/c11.mp4"
- },
  "c14.mp4": {
   "licence": "public domain (NASA)",
   "from": "jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition: ISS orbit, solar panels and aurora",
@@ -325,7 +307,7 @@
  },
  "d_robot.mp4": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "from": "ph/robotclimb.png, the robot cut out and moved up its cable",
+  "from": "ph/robotclimb.png, the robot cut out, turned over so that its cells look down, and moved up its cable; the beam is drawn (the real one was infrared)",
   "url": "",
   "cmd": "(in work/L01-elevator) climbrobot.py"
  },
@@ -365,12 +347,6 @@
   "url": "https://images.nasa.gov/details/GSFC_20160212_SDO_m12144_Year6",
   "cmd": ".cache/venv/bin/python tools/nasa.py cut GSFC_20160212_SDO_m12144_Year6 17 6.5 work/L01-elevator/e05.mp4; the hard left and right edge of the square picture faded to black"
  },
- "a14c.mp4": {
-  "licence": "public domain (NASA)",
-  "from": "jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4: Earth seen straight down from orbit",
-  "url": "https://images.nasa.gov/details/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4",
-  "cmd": ".cache/venv/bin/python tools/nasa.py cut \"jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4\" 200 7 work/L01-elevator/a14b.mp4; ffmpeg eq=contrast=1.3:saturation=1.35:brightness=-0.03"
- },
  "c08c.mp4": {
   "licence": "public domain (NASA)",
   "from": "KSC-20261202-MH-NAS01-0001-CSLI_Deployment_Imagery-M28865: CubeSats deployed from the ISS over Earth",
@@ -383,12 +359,6 @@
   "url": "https://www.pexels.com/video/7425571/",
   "cmd": ".cache/venv/bin/python tools/pexels.py cut 7425571 0 6.5 work/L01-elevator/b24.mp4; (in work/L01-elevator) fix6.py heli"
  },
- "b07c.mp4": {
-  "licence": "Pexels",
-  "from": "2943126: loaded container ship from the air; one logo blurred",
-  "url": "https://www.pexels.com/video/2943126/",
-  "cmd": ".cache/venv/bin/python tools/pexels.py cut 2943126 6 6.3 work/L01-elevator/b07.mp4; (in work/L01-elevator) fix6.py ship"
- },
  "d_wire.mp4": {
   "licence": "own work",
   "from": "own drawing: steel wire let down until it snaps, heights true",
@@ -397,9 +367,9 @@
  },
  "d_formula.mp4": {
   "licence": "own work",
-  "from": "own drawing: formula and inputs of our calculation",
+  "from": "own drawing: the inputs of our calculation",
   "url": "",
-  "cmd": "(in work/L01-elevator) draw.py formula 3.6"
+  "cmd": "(in work/L01-elevator) draw.py formula 3.3"
  },
  "d_list.mp4": {
   "licence": "own work",
@@ -423,19 +393,13 @@
   "licence": "own work",
   "from": "own drawing: the ship pulls the cable aside",
   "url": "",
-  "cmd": "(in work/L01-elevator) draw.py ship 6.9 sat=2.0 go=3.5 hit=5.7"
+  "cmd": "(in work/L01-elevator) draw.py ship 5"
  },
  "d_ask.mp4": {
   "licence": "own work",
   "from": "own drawing: a bag of sugar on the cable, the question",
   "url": "",
   "cmd": "(in work/L01-elevator) draw.py ask 4"
- },
- "d_drop.mp4": {
-  "licence": "own work",
-  "from": "own drawing: at 400 km the station flies past, what is let go falls; on a real photo of the Earth (GSFC_20171208_Archive_e002012, NASA/NOAA)",
-  "url": "",
-  "cmd": "(in work/L01-elevator) draw.py drop 6"
  },
  "d_stars.mp4": {
   "licence": "own work",
@@ -497,18 +461,6 @@
   "url": "https://www.pexels.com/photo/9099796/",
   "cmd": "curl -L -A Mozilla/5.0 -o work/L01-elevator/px9099796.jpg https://images.pexels.com/photos/9099796/pexels-photo-9099796.jpeg; (in work/L01-elevator) vest.py"
  },
- "px4792290.jpg": {
-  "licence": "Pexels",
-  "from": "pexels photo 4792290: hand lifting one of two sheets of white paper",
-  "url": "https://www.pexels.com/photo/4792290/",
-  "cmd": "curl -L -A Mozilla/5.0 -o work/L01-elevator/px4792290.jpg https://images.pexels.com/photos/4792290/pexels-photo-4792290.jpeg"
- },
- "f01.mp4": {
-  "licence": "Pexels",
-  "from": "pexels 6546261: sugar poured out of a paper bag",
-  "url": "https://www.pexels.com/video/6546261/",
-  "cmd": ".cache/venv/bin/python tools/pexels.py cut 6546261 0.3 5 work/L01-elevator/f01.mp4"
- },
  "f02.mp4": {
   "licence": "Pexels",
   "from": "pexels 5987613: sugar falling on sugar cubes",
@@ -533,18 +485,6 @@
   "url": "https://images.nasa.gov/details/NHQ202508030001",
   "cmd": ".cache/venv/bin/python tools/nasa.py get NHQ202508030001 work/L01-elevator; renamed p_meteor.jpg"
  },
- "d_climb.mp4": {
-  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video",
-  "from": "ai_clips/cabin_2048.webp, a cabin on its cable above the clouds: the cabin cut out and moved up the cable, the place behind it filled from the same picture",
-  "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
-  "cmd": "tools/matte.py work/L01-elevator/ai_clips/cabin_2048.webp work/L01-elevator/ai_clips/cabin_matte.png; (in work/L01-elevator) climb.py near 3.9"
- },
- "d_climbfar.mp4": {
-  "licence": "AI: Z-Image Turbo (Apache-2.0), generated for this video",
-  "from": "the same cabin, small, in front of a real NASA photo: iss038e007550, the edge of the Earth over the sea (public domain)",
-  "url": "https://images.nasa.gov/details/iss038e007550",
-  "cmd": ".cache/venv/bin/python tools/nasa.py get iss038e007550 work/L01-elevator/nph; (in work/L01-elevator) climb.py far 3.3"
- },
  "f05.mp4": {
   "licence": "public domain (NASA)",
   "from": "GSFC_20160519_SPB_m12262_Balloons: launch of a super pressure balloon in Wanaka, New Zealand, 17 May 2016; cropped, the caption of the film stays outside. Its load cords are PBO, sold as Zylon: ntrs.nasa.gov/citations/20070017848",
@@ -558,11 +498,101 @@
   "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1074_Carbon_nanotubes_being_spun_to_form_a_yarn.jpg",
   "cmd": "the 1920 pixel version of the page, columns 1277, 1437 and 1597 filled from both sides"
  },
- "ph/platform.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "cmd": "tools/photo.py work/L01-elevator/photos.json work/L01-elevator/ph_orig, then tools/upscale.py",
-  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A large floating ocean platform in the tropical Pacific at dawn, a thin black ribbon rises from its centre straight up into the clouds, small ship beside it, aerial view",
-  "seed": 23
+ "g_climb.mp4": {
+  "licence": "AI: generated with Canva's video generator for this video",
+  "from": "ai_clips/canva_climb_1.mp4, 0.0 to 4.7 s: the cabin climbs its rope above the clouds",
+  "url": "https://www.canva.com",
+  "cmd": "(in work/L01-elevator) clips.py climb"
+ },
+ "g_roof.mp4": {
+  "licence": "AI: generated with Canva's video generator for this video",
+  "from": "ai_clips/canva_climb_1.mp4, 4.7 to 10.0 s: the roof of the cabin with the rollers on the rope",
+  "url": "https://www.canva.com",
+  "cmd": "(in work/L01-elevator) clips.py roof"
+ },
+ "g_down.mp4": {
+  "licence": "AI: generated with Canva's video generator for this video",
+  "from": "ai_clips/canva_climb_1.mp4, 10.0 to 15.1 s: straight down along the rope to the platform in the ocean",
+  "url": "https://www.canva.com",
+  "cmd": "(in work/L01-elevator) clips.py down"
+ },
+ "g_floor.mp4": {
+  "licence": "AI: generated with Canva's video generator for this video",
+  "from": "ai_clips/canva_2.mp4, 0.0 to 5.0 s: a passenger stands on the floor of the cabin, a ball falls and stays there; the quiet end stretched",
+  "url": "https://www.canva.com",
+  "cmd": "(in work/L01-elevator) clips.py floor"
+ },
+ "g_mug.mp4": {
+  "licence": "AI: generated with Canva's video generator for this video",
+  "from": "ai_clips/canva_2.mp4, 5.0 to 9.8 s: a mug falls out of the open door towards the clouds",
+  "url": "https://www.canva.com",
+  "cmd": "(in work/L01-elevator) clips.py mug"
+ },
+ "g_ship.mp4": {
+  "licence": "AI: generated with Canva's video generator for this video",
+  "from": "ai_clips/canva_2.mp4, 9.8 to 15.1 s: a ship with the rope on its deck; sham letters on the funnel painted over",
+  "url": "https://www.canva.com",
+  "cmd": "(in work/L01-elevator) clips.py ship"
+ },
+ "r_tether.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "sts075-711-024: TSS-1R far out on the thin tether; the satellite of the photo drifts away from the boom, its tether grows with it",
+  "url": "https://images.nasa.gov/details/sts075-711-024",
+  "cmd": "(in work/L01-elevator) satdrift.py 4.85"
+ },
+ "d_lower.mp4": {
+  "licence": "public domain (NASA)",
+  "from": "jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4: Earth seen straight down from orbit; the cable drawn in, it comes down until it touches the ground",
+  "url": "https://images.nasa.gov/details/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4",
+  "cmd": ".cache/venv/bin/python tools/nasa.py cut \"jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_ 2021_210422-4KMP4\" 200 7 work/L01-elevator/a14b.mp4; ffmpeg eq=contrast=1.3:saturation=1.35:brightness=-0.03; (in work/L01-elevator) overline.py lower 5.9"
+ },
+ "d_hang.mp4": {
+  "licence": "Pexels",
+  "from": "pexels photo 4571252: calm sea under a clear sky; the free end of the cable drawn in",
+  "url": "https://www.pexels.com/photo/4571252/",
+  "cmd": "curl -L -A Mozilla/5.0 -o work/L01-elevator/px4571252.jpg https://images.pexels.com/photos/4571252/pexels-photo-4571252.jpeg; (in work/L01-elevator) overline.py hang 3.7"
+ },
+ "d_morning.mp4": {
+  "licence": "Pexels",
+  "from": "pexels 13326421: sunrise over the ocean, drone; the cable drawn in",
+  "url": "https://www.pexels.com/video/13326421/",
+  "cmd": ".cache/venv/bin/python tools/pexels.py cut 13326421 1 7 work/L01-elevator/f06.mp4; (in work/L01-elevator) overline.py morning 6.3"
+ },
+ "d_night.mp4": {
+  "licence": "Pexels",
+  "from": "pexels 11724190: time lapse of the Milky Way over the sea; the cable drawn in",
+  "url": "https://www.pexels.com/video/11724190/",
+  "cmd": ".cache/venv/bin/python tools/pexels.py cut 11724190 0.3 10.6 work/L01-elevator/f07.mp4; (in work/L01-elevator) overline.py night 5.1"
+ },
+ "px13589103.jpg": {
+  "licence": "Pexels",
+  "from": "pexels photo 13589103: cable car over Rio de Janeiro",
+  "url": "https://www.pexels.com/photo/13589103/",
+  "cmd": "curl -L -A Mozilla/5.0 -o work/L01-elevator/px13589103.jpg https://images.pexels.com/photos/13589103/pexels-photo-13589103.jpeg"
+ },
+ "f08.mp4": {
+  "licence": "Pexels",
+  "from": "pexels 6333333: aircraft carrier, a museum ship in a bay, drone; cropped, the purple tint taken out",
+  "url": "https://www.pexels.com/video/6333333/",
+  "cmd": ".cache/venv/bin/python tools/pexels.py cut 6333333 6 5.2 work/L01-elevator/raw.mp4; ffmpeg -i raw.mp4 -vf \"crop=1352:760:568:230,scale=1920:1080:flags=lanczos,colorchannelmixer=rr=.97:gg=1.04:bb=.93,eq=contrast=1.08:brightness=-0.02,unsharp=5:5:0.6\" work/L01-elevator/f08.mp4"
+ },
+ "d_contest.mp4": {
+  "licence": "own work",
+  "from": "own drawing: the cable contest of NASA: years, teams, winners",
+  "url": "",
+  "cmd": "(in work/L01-elevator) draw.py contest 6.9"
+ },
+ "d_ride.mp4": {
+  "licence": "own work",
+  "from": "own drawing: seven and a half days at 200 km/h, true scale",
+  "url": "",
+  "cmd": "(in work/L01-elevator) draw.py ride 3.4"
+ },
+ "d_pass.mp4": {
+  "licence": "own work",
+  "from": "own drawing: at 400 km the station flies past, the cabin only stands there; on a real photo of the Earth (GSFC_20171208_Archive_e002012, NASA/NOAA)",
+  "url": "",
+  "cmd": "(in work/L01-elevator) draw.py pass 5.1"
  },
  "ph/tower.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
@@ -570,11 +600,11 @@
   "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A colossal riveted iron lattice tower in the style of 1890s engineering rising through a layer of clouds and vanishing into the high dark blue sky, seen from the air at sunrise",
   "seed": 11
  },
- "ph/nightcable.png": {
+ "ph/sugarcable2.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "cmd": "tools/photo.py work/L01-elevator/photos2.json work/L01-elevator/ph_orig, then tools/upscale.py",
-  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A thin silver cable rising from the dark sea into a sky full of stars, moonlight on the water, long exposure, nobody",
-  "seed": 42
+  "cmd": "tools/photo.py work/L01-elevator/photos6.json work/L01-elevator/ph_orig, then tools/upscale.py",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A small plain brown paper bag of sugar, folded shut at the top, hanging from a steel hook at the lower end of one thick vertical braided steel cable, the cable runs straight up and leaves the picture at the top, plain dark grey background, strong side light, the bag in the lower third of the picture",
+  "seed": 112
  },
  "ph/ribbon.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
@@ -582,46 +612,22 @@
   "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Extreme close-up of a flat black woven ribbon of carbon fibre, one metre wide and thinner than paper, stretched tight vertically, bright sky behind it, fine weave visible",
   "seed": 15
  },
- "ph/hangdusk.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "cmd": "tools/photo.py work/L01-elevator/photos3.json work/L01-elevator/ph_orig, then tools/upscale.py",
-  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A single thin cable coming straight down out of an orange evening sky into the calm sea, far away, very wide view, tiny platform at its foot",
-  "seed": 73
- },
- "ph/cabin.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "cmd": "tools/photo.py work/L01-elevator/photos.json work/L01-elevator/ph_orig, then tools/upscale.py",
-  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Inside a round modern elevator cabin with wide curved windows and empty seats, outside the curved blue edge of the Earth and black sky, warm interior light, nobody inside",
-  "seed": 17
- },
- "ph/cabinfloor.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "cmd": "tools/photo.py work/L01-elevator/photos.json work/L01-elevator/ph_orig, then tools/upscale.py",
-  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A coffee cup standing still on a small table inside a cabin with a big window, outside the curved blue Earth far below and black space, nothing floats",
-  "seed": 18
- },
- "ph/lookdown.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "cmd": "tools/photo.py work/L01-elevator/photos2.json work/L01-elevator/ph_orig, then tools/upscale.py",
-  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Looking straight down along a thin black ribbon from very high above the Earth, the ribbon shrinks to a hair above blue ocean and tiny white clouds far below",
-  "seed": 41
- },
  "ph/holes.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
   "cmd": "tools/photo.py work/L01-elevator/photos.json work/L01-elevator/ph_orig, then tools/upscale.py",
   "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Macro photograph of a tightly stretched black carbon ribbon with a few tiny round holes punched through it, light shining through the holes",
   "seed": 25
  },
- "ph/thumb1.png": {
-  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
-  "cmd": "tools/photo.py work/L01-elevator/photos4.json work/L01-elevator/ph_orig, then tools/upscale.py",
-  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A torn black cable in space high above the curved blue Earth, the two frayed ends drifting apart with a wide gap between them, sunlight on the fibres, deep black sky, strong contrast",
-  "seed": 92
- },
  "ph/fallsea.png": {
   "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
   "cmd": "tools/photo.py work/L01-elevator/photos.json work/L01-elevator/ph_orig, then tools/upscale.py",
   "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A long thin black ribbon falling loosely out of the sky onto a calm ocean, curling on the surface of the water, evening light",
   "seed": 26
+ },
+ "ph/twosheets1.png": {
+  "licence": "AI: FLUX.2 klein 4B (Apache-2.0), generated for this video",
+  "cmd": "tools/photo.py work/L01-elevator/photos6.json work/L01-elevator/ph_orig, then tools/upscale.py",
+  "prompt": "Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Exactly two sheets of plain white paper lying side by side flat on a dark wooden table, seen from above at an angle, a small gap between the two sheets, soft window light, nothing else on the table",
+  "seed": 113
  }
 }

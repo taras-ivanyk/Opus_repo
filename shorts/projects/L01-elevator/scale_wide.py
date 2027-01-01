@@ -48,7 +48,7 @@ def frame(t):
     elif SC=='taper':
         h=np.linspace(0,66000,600);r0=6378.;pot=lambda q:398600/(r0+q)+.5*(7.292e-5*(r0+q))**2;g=(pot(0)-pot(h))/(pot(0)-pot(35786));w=1.6+ez((t-1.6)/2.2)*46*np.exp(3.2*(g-1))
         xs=top-2+h*px;poly=np.concatenate([np.stack([xs,Y-w],1),np.stack([xs,Y+w],1)[::-1]]);l=np.zeros((H,W),'f4');cv2.fillPoly(l,[np.int32(poly*16)],1.,cv2.LINE_AA,4)
-        sh=np.clip(1-np.abs(yy-Y)/(1e-3+np.interp(xx[0],xs,w))[None],0,1)**.5;f[:]=f*(1-l[...,None])+(l*(70+165*sh))[...,None]*np.array([1.,.97,.93],'f4')+cv2.GaussianBlur(l,(0,0),9)[...,None]*np.array([60,45,28],'f4');dot(S,s=7)
+        sh=np.clip(1-np.abs(yy-Y)/(1e-3+np.interp(xx[0],xs,w))[None],0,1)**.5;f[:]=f*(1-l[...,None])+(l*(70+165*sh))[...,None]*np.array([1.,.97,.93],'f4')+cv2.GaussianBlur(l,(0,0),9)[...,None]*np.array([60,45,28],'f4');sat(f,S,Y)
     elif SC=='wrap':
         L=15.7;ph=ez((t-.1)/(LEN*.95))*L;n=900;q=np.linspace(0,L,n);th=np.minimum(q,ph);fr=np.maximum(q-ph,0);an=-1.2+th;rr=1.02+.012*th/6.28
         X3=rr*np.cos(an)-fr*np.sin(an);Z3=rr*np.sin(an)+fr*np.cos(an);x=X+R*X3;y=Y+R*Z3*.34+(th/6.28-1)*13;hid=(Z3<0)&(np.hypot(x-X,y-Y)<R*.995);l=np.zeros((H,W),'f4')
@@ -56,6 +56,13 @@ def frame(t):
             if not(hid[i] or hid[i+1]) and max(abs(x[i]),abs(y[i]))<9000:cv2.line(l,(int(x[i]*16),int(y[i]*16)),(int(x[i+1]*16),int(y[i+1]*16)),1.,4,cv2.LINE_AA,4)
         f=f*(1-l[...,None])+l[...,None]*np.array([90,214,255],'f4')+cv2.GaussianBlur(l,(0,0),8)[...,None]*np.array([40,90,130],'f4')
     v=1-.28*(((xx-W/2)/W)**2+((yy-H/2)/H)**2)[...,None];return np.clip(f*v+4+rg.normal(0,3.4,(H//2,W//2)).repeat(2,0).repeat(2,1)[...,None],0,255).astype('u1')
+_s=None
+def sat(f,x,y):                                                           # the satellite as in the other drawings: an orange dot, with its name
+    global _s
+    if _s is None:
+        from PIL import Image,ImageDraw,ImageFont
+        F=ImageFont.truetype('../../.cache/fonts/BarlowCondensed-800.ttf',76);w=int(F.getlength('SATELLITE'))+20;im=Image.new('L',(w,100),0);ImageDraw.Draw(im).text((10,6),'SATELLITE',255,font=F);_s=np.asarray(im).astype('f4')[...,None]/255
+    c=(40.,150.,255.);l=np.zeros((H,W),'f4');cv2.circle(l,(int(x*16),int(y*16)),int(15*16),1.,-1,cv2.LINE_AA,4);o=np.zeros((H,W),'f4');cv2.circle(o,(int(x*16),int(y*16)),int(21*16),1.,-1,cv2.LINE_AA,4);f[:]=f*(1-o[...,None])+l[...,None]*np.array(c,'f4');h,w=_s.shape[:2];a,b=int(x-w/2),int(y+70);r=f[b:b+h,a:a+w];r[:]=r*(1-_s)+_s*np.array(c,'f4')
 rg=np.random.default_rng(4);rn0=np.random.default_rng(8).random((46,4));A=sys.argv[3:]
 if A:cv2.imwrite(f't_{SC}.jpg',np.hstack([cv2.resize(frame(float(t)),(640,360),interpolation=cv2.INTER_AREA) for t in A]))
 else:
