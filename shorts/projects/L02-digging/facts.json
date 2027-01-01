@@ -1,0 +1,590 @@
+{
+ "about": "Facts for L02. sure: high = two good sources or a measured number, medium = one good source or differing numbers, low = only as an estimate. The pages were read through search results, not opened one by one. State: 1 January 2027.",
+ "facts": [
+  {
+   "id": "well-depth",
+   "claim": "The Woodingdean well near Brighton is the deepest hole dug by hand; begun 1858, water struck on 16 March 1862",
+   "number": "391.6 m (1,285 ft)",
+   "sure": "high",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well",
+    "https://www.mybrightonandhove.org.uk/places/utilities/woodingdean-well/woodingdean-well",
+    "https://en.wikipedia.org/wiki/Woodingdean_Water_Well"
+   ],
+   "note": "deepest hand-dug WELL is the official wording"
+  },
+  {
+   "id": "well-plan",
+   "claim": "The planners expected water at about a third of that depth; at 400 ft there was none",
+   "number": "121 m (400 ft)",
+   "sure": "high",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well",
+    "https://www.mybrightonandhove.org.uk/places/utilities/woodingdean-well/woodingdean-well"
+   ],
+   "note": ""
+  },
+  {
+   "id": "well-floor",
+   "claim": "On the evening of 16 March 1862 the bricklayer at the bottom noticed that the thin floor he stood on was being pushed up by the water; the men climbed ladders in the dark for 45 minutes",
+   "number": "45 minutes",
+   "sure": "high",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well",
+    "https://www.thepostmagazine.co.uk/brightonhistory/journey-centre-earth-well-nearly",
+    "https://www.mybrightonandhove.org.uk/places/utilities/woodingdean-well/woodingdean-well"
+   ],
+   "note": "about 400 ft of water stood in the shaft within an hour or so: local history pages only, medium"
+  },
+  {
+   "id": "well-workers",
+   "claim": "Dug for a workhouse, with workhouse labour, by candlelight, spoil lifted with winches and buckets",
+   "number": "",
+   "sure": "medium",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well",
+    "https://www.amusingplanet.com/2021/07/the-deepest-hand-dug-well.html"
+   ],
+   "note": "one winchman fell to his death (mybrightonandhove only)"
+  },
+  {
+   "id": "empire",
+   "claim": "The well is deeper than the Empire State Building is high up to its roof",
+   "number": "381 m",
+   "sure": "high",
+   "sources": [
+    "https://uk.news.yahoo.com/victorian-well-sussex-deep-empire-040000540.html"
+   ],
+   "note": "without the antenna"
+  },
+  {
+   "id": "lake",
+   "claim": "20 November 1980: an oil rig on Lake Peigneur, Louisiana, opened a salt mine below; the lake ran into the mine, with the rig, 11 barges and about 65 acres of land; nobody died",
+   "number": "11 barges, about 3 hours",
+   "sure": "high",
+   "sources": [
+    "https://64parishes.org/entry/lake-peigneur-drilling-accident",
+    "https://clui.org/ludb/site/lake-peigneur-sinkhole",
+    "https://blog.thinkreliability.com/case-study-lake-peigneur",
+    "https://www.upi.com/amp/Archives/1980/11/21/Drilling-rig-breaks-into-salt-mine-cavity-draining-lake/6665343630800/"
+   ],
+   "note": "the federal report (MSHA, August 1981) did not name an exact cause because everything was under water"
+  },
+  {
+   "id": "lake-depth",
+   "claim": "The hole met the mine at its level of about 1,300 ft",
+   "number": "about 400 m",
+   "sure": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Peigneur",
+    "https://blog.thinkreliability.com/case-study-lake-peigneur"
+   ],
+   "note": "located afterwards by engineers of both companies; another source: bit stuck at 1,230 ft"
+  },
+  {
+   "id": "lake-barges",
+   "claim": "Days later, when the crater had filled, nine of the eleven barges came back up",
+   "number": "9 of 11",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Peigneur",
+    "https://www.damninteresting.com/lake-peigneur-the-swirling-vortex-of-doom/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "mponeng",
+   "claim": "Mponeng near Johannesburg is the deepest mine, still so in 2026; it is being extended to 4.2 km",
+   "number": "3.8 to 4 km",
+   "sure": "high",
+   "sources": [
+    "https://engineeringnews.co.za/article/worlds-deepest-mines-2026-06-26",
+    "https://dailyinvestor.com/mining/161780/south-african-gold-mine-has-more-tunnels-than-the-entire-new-york-subway-system/",
+    "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine"
+   ],
+   "note": ""
+  },
+  {
+   "id": "mponeng-heat",
+   "claim": "The rock down there has 60 to 66 degrees",
+   "number": "66 C (NPR: 140 F = 60 C)",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine",
+    "https://www.northcountrypublicradio.org/news/npr/248245685/underground-cities-and-ghost-miners-what-some-people-do-for-gold"
+   ],
+   "note": "say: more than sixty degrees"
+  },
+  {
+   "id": "mponeng-ice",
+   "claim": "A plant on the surface makes ice, pumped down as slurry to cool the air",
+   "number": "6,000 t a day",
+   "sure": "high",
+   "sources": [
+    "https://www.northcountrypublicradio.org/news/npr/248245685/underground-cities-and-ghost-miners-what-some-people-do-for-gold",
+    "https://www.mining.com/web/infographic-the-worlds-deepest-gold-mine/",
+    "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine"
+   ],
+   "note": ""
+  },
+  {
+   "id": "mponeng-way",
+   "claim": "About 4,000 people work there, the way to the rock face takes about an hour",
+   "number": "4,000; over an hour",
+   "sure": "medium",
+   "sources": [
+    "https://www.northcountrypublicradio.org/news/npr/248245685/underground-cities-and-ghost-miners-what-some-people-do-for-gold",
+    "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine"
+   ],
+   "note": ""
+  },
+  {
+   "id": "autocompression",
+   "claim": "Air that sinks in a shaft is squeezed by the air above it and warms itself (auto-compression)",
+   "number": "about 9.8 C per km, dry air",
+   "sure": "high",
+   "sources": [
+    "https://pic-pac.cap.ca/index.php/Issues/showpdf/article/v74n3.0-a4049.pdf",
+    "https://holtzvent.com.au/wp-content/uploads/2026/08/Mine_Refrigeration_Systems_HoltzVent_Publication_Ready.pdf"
+   ],
+   "note": "less in wet shafts; say: almost ten degrees"
+  },
+  {
+   "id": "rockburst",
+   "claim": "Rock under high stress can break violently into the tunnel: a rock burst",
+   "number": "fragments often around 10 m/s (estimates 3 to 26)",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rock_burst",
+    "https://www.saimm.co.za/Journal/v113n07p565.pdf",
+    "https://www.mdpi.com/2076-3417/13/21/11881"
+   ],
+   "note": "speeds are back-calculated, not measured: about as fast as a sprinter"
+  },
+  {
+   "id": "bacterium",
+   "claim": "2.8 km down in that mine lives Desulforudis audaxviator, for which the whole ecosystem is one species; no light, no oxygen, 60 C, energy from radioactive rock; named after a line in Jules Verne: descend, bold traveller",
+   "number": "2.8 km",
+   "sure": "high",
+   "sources": [
+    "https://newscenter.lbl.gov/2008/10/09/bold-traveler/",
+    "https://www.guinnessworldrecords.com/world-records/90647-smallest-ecosystem",
+    "https://astrobiology.com/2008/11/14/life-without-the-sun/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "old-water",
+   "claim": "In the Kidd Creek mine, Canada, water about 3 km down has been locked in for 1.5 to 2 billion years",
+   "number": "3 km, about 2 billion years",
+   "sure": "high",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/456058-oldest-water-non-meteoritical",
+    "https://macleans.ca/society/this-geologist-found-the-oldest-water-on-earth-in-a-canadian-mine/"
+   ],
+   "note": "the geologist tasted it: salty and bitter (secondary accounts)"
+  },
+  {
+   "id": "kola",
+   "claim": "Kola Superdeep Borehole SG-3: begun 24 May 1970, final depth 1989; a review of 2026 still calls it the deepest vertical hole",
+   "number": "12,262 m, 19 years",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+    "https://www.nature.com/articles/s43247-026-03246-z",
+    "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+   ],
+   "note": "some oil wells are longer, but they run sideways: say straight down"
+  },
+  {
+   "id": "kola-width",
+   "claim": "The hole is as wide as a dinner plate and closed with a welded metal cap",
+   "number": "23 cm (9 in)",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+    "https://www.zmescience.com/feature-post/natural-sciences/geology-and-paleontology/planet-earth/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "kola-heat",
+   "claim": "They expected about 100 degrees and found 180 (the 2026 review: 180 C at 10 km, 212 C at 12 km)",
+   "number": "100 expected, 180 or more found",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+    "https://www.nature.com/articles/s43247-026-03246-z",
+    "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "kola-break",
+   "claim": "27 September 1984: about five kilometres of pipe broke off and stayed in the hole; they drilled again from 7 km",
+   "number": "5 km of pipe",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+    "https://polarjournal.net/the-deepest-hole-on-earth-is-in-the-arctic/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "kola-finds",
+   "claim": "Water in cracks where nobody expected any, mud coming up full of hydrogen, and shells of about 24 kinds of microscopic plankton from 6 km down",
+   "number": "6 km, 24 kinds",
+   "sure": "medium",
+   "sources": [
+    "https://www.earthdate.org/episodes/kola-superdeep/",
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+    "https://science.howstuffworks.com/engineering/civil/kola-superdeep-borehole.htm"
+   ],
+   "note": "popular sources quoting the Soviet reports; the basalt that had been predicted was missing"
+  },
+  {
+   "id": "kola-closing",
+   "claim": "Near the bottom the rock behaved more like a plastic than a solid and the hole tended to close when the bit was pulled out",
+   "number": "",
+   "sure": "medium",
+   "sources": [
+    "https://www.damninteresting.com/the-deepest-hole/",
+    "https://www.earthdate.org/episodes/kola-superdeep/",
+    "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+   ],
+   "note": "a geologist will object to soft rock at 180 C: the 2026 review in Nature speaks of walls under critical stress and cracks. Safe wording: the walls were crushed in, solid rock, never molten"
+  },
+  {
+   "id": "kola-end",
+   "claim": "Work stopped in the early 1990s; heat and lack of money",
+   "number": "1992 (others: 1994)",
+   "sure": "medium",
+   "sources": [
+    "https://www.nature.com/articles/s43247-026-03246-z",
+    "https://www.damninteresting.com/the-deepest-hole/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "china-well",
+   "claim": "Shenditake-1 in the Taklamakan desert, begun 30 May 2023, finished February 2025: the first 10 km took about nine months, the last 910 m more than 300 days; problems: unstable walls, damaged tools",
+   "number": "10,910 m; 270 to 279 days and over 300 days",
+   "sure": "high",
+   "sources": [
+    "https://www.scmp.com/economy/china-economy/article/3299663/china-drills-ultra-deep-oil-well-help-shore-energy-needs",
+    "https://english.news.cn/20250220/e60a3888cf2744e4b10f73ff81477171/c.html",
+    "https://www.globaltimes.cn/page/202502/1328780.shtml"
+   ],
+   "note": ""
+  },
+  {
+   "id": "ktb",
+   "claim": "KTB, Bavaria, reached 9,101 m in October 1994; top 28 inches wide, bottom 6.5; about 265 to 280 C",
+   "number": "9,101 m; 71 cm to 17 cm",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/German_Continental_Deep_Drilling_Programme",
+    "https://www.gfz.de/fileadmin/gfz/sec42/image/sec64/image/KTB/Figure_5.pdf",
+    "https://www.helmholtz.de/en/newsroom/article/theworldsdeepestborehole/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "casing",
+   "claim": "Deep holes are lined with steel pipes, each one passing through the one above, and filled with heavy mud that pushes back",
+   "number": "",
+   "sure": "high",
+   "sources": [
+    "https://www.gfz.de/fileadmin/gfz/sec42/image/sec64/image/KTB/Figure_5.pdf",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7341117"
+   ],
+   "note": "like a telescope"
+  },
+  {
+   "id": "granite-limit",
+   "claim": "Lab test 2017: small holes in granite under heat and pressure creep and then fail; the authors give a limit of depth as a function of temperature",
+   "number": "H = 42,900 - 72.29 T (hole filled with fluid), H = 25,740 - 43.36 T (empty)",
+   "sure": "medium",
+   "sources": [
+    "https://www.sciencedirect.com/science/article/pii/S1674775516303006",
+    "https://www.researchgate.net/publication/320013068_Limit_of_crustal_drilling_depth"
+   ],
+   "note": "OWN use of their formula with 25 C per km: 12 km empty, 15 km filled; in cold ground like Kola (15 C per km) 16 and 21 km. An estimate, not a measured record"
+  },
+  {
+   "id": "steel-heat",
+   "claim": "Structural steel keeps only about half of its strength at 600 degrees",
+   "number": "half at about 590 to 600 C",
+   "sure": "high",
+   "sources": [
+    "https://www.sciencedirect.com/science/article/abs/pii/S0379711225001699",
+    "https://doi.org/10.3390/app112411833"
+   ],
+   "note": ""
+  },
+  {
+   "id": "microwave",
+   "claim": "A US company drills with microwaves instead of a bit: 118 m in granite in 2025, said to approach 1 km in July 2026",
+   "number": "118 m",
+   "sure": "medium",
+   "sources": [
+    "https://www.technologyreview.com/2025/07/22/1120545/geothermal-drilling-quaise/",
+    "https://geothermalinsider.com/learn/quaise-energy/"
+   ],
+   "note": "company statements"
+  },
+  {
+   "id": "crust",
+   "claim": "The crust is about 40 km thick under the continents, 6 to 7 km under the deep ocean",
+   "number": "40 km; 6 to 7 km",
+   "sure": "high",
+   "sources": [
+    "https://pubs.usgs.gov/publication/70242044",
+    "https://pubs.usgs.gov/gip/interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "mohole",
+   "claim": "Project Mohole began with the American Miscellaneous Society, founded half as a joke; agreed at a breakfast in La Jolla in April 1957",
+   "number": "1957",
+   "sure": "high",
+   "sources": [
+    "https://joidesresolution.org/a-foolish-and-unjustifiably-expensive-fiasco-the-beginnings-of-ocean-drilling/",
+    "https://en.wikipedia.org/wiki/Project_Mohole",
+    "https://publications.iodp.org/proceedings/335/104/104_3.htm"
+   ],
+   "note": ""
+  },
+  {
+   "id": "mohole-ship",
+   "claim": "Spring 1961 off Mexico: the ship CUSS I, held in place without an anchor by four motors, drilled 183 m into the floor below 3.5 km of water and brought up the first basalt of the ocean crust; John Steinbeck was on board and wrote about it in Life, 14 April 1961",
+   "number": "183 m, 13 m of basalt, 3,558 m of water",
+   "sure": "high",
+   "sources": [
+    "https://www.nationalacademies.org/cdn/materials/9fb9120b-1097-490d-b87f-51c67e7fa0aa",
+    "https://psu.pb.unizin.org/sciod/chapter/project-mohole/",
+    "https://eprints.soton.ac.uk/430513/2/Michibayashi_etal_2019_Oceanography_50_years_Hard_Rock_Ocean_Drilling.pdf",
+    "https://en.wikipedia.org/wiki/Project_Mohole"
+   ],
+   "note": "this way of holding a ship is used today by drill ships everywhere (dynamic positioning)"
+  },
+  {
+   "id": "mohole-end",
+   "claim": "The estimate rose from about 5 to more than 100 million dollars; Congress stopped it in 1966",
+   "number": "5 to over 100 million dollars",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Project_Mohole",
+    "https://oac.cdlib.org/findaid/ark:/13030/c87s7wnj"
+   ],
+   "note": "estimate of June 1966: 127.1 million"
+  },
+  {
+   "id": "mengxiang",
+   "claim": "The Chinese ship Meng Xiang, in service since November 2024 and built to drill 11 km, ended its first scientific trial in late September 2026: 865 m into the floor, 4.27 m of basalt",
+   "number": "865 m",
+   "sure": "high",
+   "sources": [
+    "https://www.marineinsight.com/chinas-deep-sea-drilling-ship-mengxiang-reaches-record-depth-in-south-china-sea/",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/02/chinese-deep-ocean-drilling-ship-brings-home-precious-south-china-sea-samples",
+    "http://en.chinagate.cn/2026-09/29/content_118716996.htm"
+   ],
+   "note": ""
+  },
+  {
+   "id": "no-mantle",
+   "claim": "Nobody has ever drilled through the crust into the mantle below (state: December 2026)",
+   "number": "",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity",
+    "https://en.wikipedia.org/wiki/Chiky%C5%AB",
+    "https://meetingorganizer.copernicus.org/EGU24/EGU24-20498.html"
+   ],
+   "note": "2023: 1,268 m of mantle rock cored at the Atlantis Massif, where the crust is missing and mantle rock lies open on the sea floor"
+  },
+  {
+   "id": "mantle-solid",
+   "claim": "The mantle is solid rock; it flows about as fast as fingernails grow; drawn correctly it would be green, not red",
+   "number": "",
+   "sure": "high",
+   "sources": [
+    "https://www.usgs.gov/faqs/are-tectonic-plates-floating-magma",
+    "https://www.scientificamerican.com/blog/observations/the-floor-is-usually-not-lava/",
+    "https://earthobservatory.sg/earth-science-education/earth-science-faqs/volcanoes/is-the-earth-s-mantle-made-of-liquid-magma"
+   ],
+   "note": ""
+  },
+  {
+   "id": "magma-hit",
+   "claim": "Magma has met a drill hole only about four times; in Hawaii in 2005 it rose into the hole from 2.5 km, at about 1,050 degrees",
+   "number": "4 times; 2,488 m",
+   "sure": "high",
+   "sources": [
+    "https://www.usgs.gov/observatories/hvo/news/volcano-watch-will-drilling-magma-start-a-volcanic-eruption",
+    "https://ui.adsabs.harvard.edu/abs/2008AGUFM.V23A2129T/abstract",
+    "https://energy.hawaii.gov/geothermal/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "diamond",
+   "claim": "A small brown diamond from Brazil, bought for about 20 dollars, held a grain of ringwoodite from 410 to 660 km down, with water locked inside",
+   "number": "about 1.4 percent water; 20 dollars",
+   "sure": "high",
+   "sources": [
+    "https://www.nature.com/articles/nature13080",
+    "https://www.chemistryworld.com/news/piece-of-earths-interior-ocean-found-in-diamond/7171.article",
+    "https://www.livescience.com/44057-diamond-inclusions-mantle-water-earth.html"
+   ],
+   "note": "the price is only in press reports (medium)"
+  },
+  {
+   "id": "deep-ocean",
+   "claim": "If the whole layer is as wet as that grain, it holds as much water as the oceans",
+   "number": "about one ocean or more",
+   "sure": "low",
+   "sources": [
+    "https://www.scientificamerican.com/article/rare-diamond-confirms-that-earths-mantle-holds-an-oceans-worth-of-water/",
+    "https://www.gia.edu/gems-gemology/summer-2018-diamonds-from-the-deep-diamonds-help-solve-the-enigma-of-earths-deep-water"
+   ],
+   "note": "ESTIMATE from a single grain: always say if"
+  },
+  {
+   "id": "heaviest",
+   "claim": "Gravity does not fall on the way down: it is strongest at the border of mantle and core",
+   "number": "10.68 m/s2 at 2,891 km; 80 kg show as 87",
+   "sure": "high",
+   "sources": [
+    "https://www.scienceabc.com/nature/why-earths-gravity-is-strongest-deep-underground-core-mantle-boundary",
+    "https://arxiv.org/pdf/1308.1342",
+    "calc.py (PREM, Dziewonski and Anderson 1981)"
+   ],
+   "note": "almost flat over the first 2,000 km: 80.1 kg at 12 km, 81.6 at 660 km; back to 80 at 3,265 km, 40 at 4,980 km, 0 at the centre"
+  },
+  {
+   "id": "core-mars",
+   "claim": "The iron core is larger than the planet Mars",
+   "number": "3,480 km against 3,390 km radius",
+   "sure": "high",
+   "sources": [
+    "https://www.nhm.uio.no/english/about/organization/research-collections/people/emeriti/rtronnes/1/epmd/short/pepi22-li-h-outer-core.pdf",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+   ],
+   "note": "the outer part is liquid"
+  },
+  {
+   "id": "stevenson",
+   "claim": "David Stevenson, Caltech, in Nature, 2003: pour 100,000 t or more of molten iron into a crack; it sinks, splits the rock below and lets it close above; a probe as big as a grapefruit reaches the core in about a week",
+   "number": "10^8 to 10^10 kg; 3,000 km; a week",
+   "sure": "high",
+   "sources": [
+    "https://www.nature.com/articles/423239a",
+    "https://www.caltech.edu/about/news/caltech-planetary-scientist-has-modest-proposal-sending-probe-earths-core-710",
+    "https://www.scientificamerican.com/blog/guest-blog/too-hard-for-science-journey-to-the-core-of-the-earth/",
+    "https://www.upi.com/Science_News/2003/05/25/Radical-plan-aims-to-probe-Earths-core/97561053873549/"
+   ],
+   "note": "a proposal, never tried; he himself called it probably impractical; the crack would need the energy of a few megatons"
+  },
+  {
+   "id": "lehmann",
+   "claim": "Inge Lehmann found the solid inner core in 1936 from earthquake waves; she kept her data on cards in oatmeal boxes",
+   "number": "1936",
+   "sure": "high",
+   "sources": [
+    "https://www.amnh.org/learn-teach/curriculum-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core",
+    "https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core"
+   ],
+   "note": ""
+  },
+  {
+   "id": "centre",
+   "claim": "The inner core is about as hot as the surface of the Sun and under 3.6 million atmospheres; at the centre you weigh nothing",
+   "number": "5,500 to 6,200 K; 364 GPa",
+   "sure": "high",
+   "sources": [
+    "https://www.esrf.fr/news/general/Earth-Center-Hotter",
+    "https://www.eurekalert.org/news-releases/620134",
+    "calc.py"
+   ],
+   "note": "the temperature is an estimate from lab experiments"
+  },
+  {
+   "id": "fall",
+   "claim": "Through a hole without air the fall to the other side takes 38 minutes",
+   "number": "38 min (42 for uniform density)",
+   "sure": "high",
+   "sources": [
+    "https://pubs.aip.org/aapt/ajp/article-abstract/83/3/231/1057885",
+    "https://arxiv.org/pdf/1308.1342"
+   ],
+   "note": ""
+  },
+  {
+   "id": "antipode",
+   "claim": "From almost anywhere in the 48 states the other side is the Indian Ocean, not China",
+   "number": "",
+   "sure": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antipodes_on_Earth",
+    "https://www.geographyrealm.com/whats-on-the-other-side-of-the-world/"
+   ],
+   "note": ""
+  },
+  {
+   "id": "air-drag",
+   "claim": "Two physicists computed the fall with air: 1.8 years to the centre even for something shaped like an airliner; deep down the air acts more like a solid than a gas",
+   "number": "1.8 years",
+   "sure": "high",
+   "sources": [
+    "https://arxiv.org/abs/1606.01852",
+    "https://www.snexplores.org/article/falling-through-earth-might-be-long-and-fruitless-trip"
+   ],
+   "note": "independent support for our own calculation"
+  },
+  {
+   "id": "solid-nitrogen",
+   "claim": "At room temperature nitrogen becomes a solid crystal under enough pressure, made in laboratories between diamonds; up to 20 percent oxygen does not change that",
+   "number": "2.54 GPa = 25,400 atm (others: 2 to 2.4 GPa)",
+   "sure": "high",
+   "sources": [
+    "https://www.csec.ed.ac.uk/research-highlights/structure-determination-%CE%B6-nitrogen",
+    "https://arxiv.org/pdf/cond-mat/0111482",
+    "https://ui.adsabs.harvard.edu/abs/2004PhRvB..70m4105S"
+   ],
+   "note": "for air itself no measured freezing point was found; the published formula for air (Lemmon 2000) extrapolates to 3.0 GPa"
+  },
+  {
+   "id": "own-air",
+   "claim": "OWN CALCULATION: open shaft, walls kept at 20 C. The air pressure doubles about every 6 km, at about 113 km the air is as heavy as water, at 260 to 310 km it is solid",
+   "number": "6 km; 113 km; about 300 km",
+   "sure": "medium",
+   "sources": [
+    "calc.py (real equation of state of air, Lemmon 2000)"
+   ],
+   "note": "ESTIMATE of a thought experiment. With walls as hot as the rock the air never freezes, but it is as heavy as water at about 570 km"
+  },
+  {
+   "id": "own-pyramids",
+   "claim": "OWN CALCULATION: a shaft one metre wide to the centre is about 5 million m3 of rock, nearly two Great Pyramids (2.6 million m3)",
+   "number": "5.0 million m3",
+   "sure": "high",
+   "sources": [
+    "calc.py",
+    "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+   ],
+   "note": ""
+  },
+  {
+   "id": "own-years",
+   "claim": "OWN CALCULATION: at the pace of Kola the centre would take about 10,000 years",
+   "number": "9,900 years",
+   "sure": "high",
+   "sources": [
+    "calc.py"
+   ],
+   "note": ""
+  }
+ ]
+}
