@@ -200,7 +200,9 @@
    "format": "chain",
    "date": "2027-01-05 09:20",
    "stage": "passed the final check on 2 January; on YouTube since 2 January 00:12 (private, opens by itself), uploaded with the owner's connector",
-   "video_id": "8fpo_JHuk54"
+   "video_id": "8fpo_JHuk54",
+   "length": 85.0,
+   "published_with": "connector"
   },
   {
    "id": "24",
@@ -245,13 +247,16 @@
   {
    "id": "28",
    "title": "What If You Jumped Into a Hole Through the Earth?",
-   "status": "todo",
+   "status": "scheduled",
    "folder": "28-hole",
    "number": 17,
    "format": "chain",
    "date": "2027-01-06 09:20",
    "note": "facts, numbers and drawings of the long film L02 (last chapter: air turns solid at about 300 km), leads to the film of 10 January",
-   "stage": "first review 2 January: fix (review_1.json); repair running"
+   "stage": "two reviews, last point (a face on the field) repaired and looked at; on YouTube since 2 January 00:32, private, opens by itself. The screen promises the long film L02 for Sunday 10 January",
+   "video_id": "6XUJvUoyQus",
+   "length": 75.8,
+   "published_with": "connector"
   },
   {
    "id": "29",

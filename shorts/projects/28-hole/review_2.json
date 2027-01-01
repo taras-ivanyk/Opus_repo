@@ -1,0 +1,153 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 8,
+  "clarity": 8,
+  "beauty": 7,
+  "realism": 7,
+  "pacing": 7,
+  "payoff": 8,
+  "originality": 8
+ },
+ "summary": "Both blockers and all five major problems of review_1 are gone in final.mp4. One shot still stops it: in the landing on the field (32.1 to 34.1 s) one real face is open and another is a visible smudge. I tested a one-line repair on that clip: start it later and crop tighter. No new footage is needed. After that change, look only at 32.1 to 34.5 s and publish; no further full review is needed.",
+ "cold_look": [
+  "Written from the cold sheets before I read the narration or the first review.",
+  "shot 1 (0.0-2.4): a person in a red suit and white helmet falls into a huge round pit and gets small. Understood at once, nearly photographic.",
+  "shot 2 (2.4-4.1): tan boots and jeans walk on icy ground, seen from above. Real. A different person from the jumper.",
+  "shot 3 (4.1-6.0): the Earth cut open with a thin black hole through it. Clear drawing.",
+  "shot 4 (6.0-7.6): glowing lava under dark rock. Real.",
+  "shot 5 (7.6-9.3): a dark shaft in hot rock is pinched shut. Clear drawing.",
+  "shot 6 (9.3-12.0): a shaft with smooth walls, glowing rock turns grey. Drawing, a little abstract.",
+  "shot 7 (12.0-13.0): the red jumper falls down a stone tube.",
+  "shots 8-9 (13.0-16.9): a spark runs through the cut Earth and comes out at the bottom. Clear.",
+  "shot 10 (16.9-19.3): white vapour pours over the rim into the pit from shot 1. Clear.",
+  "shots 11-12 (19.3-24.75): a shaft in the ground below a sunset fills with blue layers that get closer together; depths on the left, x2 to x16 on the right. Understood with its labels.",
+  "shot 13 (24.75-28.0): the red jumper in the stone tube again, getting smaller.",
+  "shot 14 (28.0-29.6): a skydiver with a small pale parachute above a town. Looks real.",
+  "shot 15 (29.6-32.1): a dark blue parachute against a grey sky. Real, a little soft.",
+  "shot 16 (32.1-34.5): two people under a glider skim over a field, helpers beside them. Real.",
+  "shot 17 (34.5-36.0): the red jumper, the tube gets misty.",
+  "shot 18 (36.0-37.75): a scuba diver from below. Real.",
+  "shot 19 (37.75-39.75): the red jumper in a blue, water-like tube.",
+  "shot 20 (39.75-41.9): brown shoes and beige trousers walk over paving with leaves. Real, good light.",
+  "shots 21-22 (41.9-46.6): a hand tilts a water bottle; a standing bottle turns to ice. Clear.",
+  "shot 23 (46.6-49.5): ice crystals close up. Real, slightly soft.",
+  "shot 24 (49.5-53.0): blue flow in a shaft, a block of ice-like matter rises. Understood.",
+  "shots 25-26 (53.0-55.8): a person in red with a white helmet stands on a glowing white floor in a rock shaft, then closer. One whole, believable figure.",
+  "shots 27-30 (55.8-62.4): a hand writes formulas; an old metal press; a laser bench; white vapour. Laboratory, clear.",
+  "shot 31 (62.4-65.5): a shovel in snow. Real.",
+  "shot 32 (65.5-67.4): vapour comes down over the person in red. Clear.",
+  "shot 33 (67.4-71.3): zoom out from the top of the hole to the whole cut Earth, a short yellow piece beside a long dashed line. Clear.",
+  "shots 34-35 (71.3-75.75): the person in red on the white floor, then a view up a well to a blue sky. Clear and strong."
+ ],
+ "earlier_problems": [
+  {
+   "time": "53.0-55.8, 65.5-67.4, 71.3-73.4",
+   "was": "blocker, broken man in red",
+   "now": "gone. At full size the suit is red from shoulder to ankle with folds, the boots and gloves are dark, the helmet is white. No straight colour edges in any of the four shots. Only the neck stays very dark, not noticeable on a phone."
+  },
+  {
+   "time": "39.8-41.9",
+   "was": "blocker, shoe brand",
+   "now": "gone. Plain brown shoes, no mark readable. A WALKER: 5 km/h / YOU: 3 km/h is readable and covers nothing."
+  },
+  {
+   "time": "46.6-49.5",
+   "was": "major, gauge contradicts the number",
+   "now": "gone. One ice clip, two labels one after the other, about 1.25 s each, readable, no overlap. The gauge is out of the description as well."
+  },
+  {
+   "time": "67.4-71.3",
+   "was": "major, ball in the pipe",
+   "now": "gone. The zoom out has finished when DONE: 300 km / TO GO: 6,071 km appears at 69.3; it stays 2 s. 3.9 s long, but it has its own movement."
+  },
+  {
+   "time": "16.9-19.3",
+   "was": "major, clouds without a hole",
+   "now": "gone. The air clearly falls into the hole from the first picture; best repair of the film."
+  },
+  {
+   "time": "19.3-24.75",
+   "was": "major, unexplained lines",
+   "now": "gone. THE AIR IN THE HOLE with its arrow from 19.4, EACH LAYER CARRIES / ALL THE AIR ABOVE from 20.15 to 21.95, numbers from about 22.2; x16 is complete by 23.6 and stays about 1.1 s. Nothing overlaps; 24 km / x16 stands just above the caption."
+  },
+  {
+   "time": "24.75-28.0",
+   "was": "major, damaged free-fall clip",
+   "now": "gone. One calm 3.25 s shot of the jumper, the label comes at 25.9. Fine."
+  },
+  {
+   "time": "59.4-60.7",
+   "was": "minor, readable plates",
+   "now": "gone. No readable words, no visible repair marks."
+  },
+  {
+   "time": "32.9-34.1",
+   "was": "minor, woman's face",
+   "now": "only half solved, see the first problem below."
+  }
+ ],
+ "problems": [
+  {
+   "level": "blocker",
+   "time": "32.1-34.1",
+   "shot": 16,
+   "what": "Broken rule: face of a real person. At about 32.4 to 32.7 a helper in a red and blue shirt looks straight into the camera. He is closer and clearer than the woman whose face was blurred, and nobody touched him. About 33.0 to 34.0 the seated woman has a brown smudge instead of a head, which is what lessons.md forbids ('Never black out or smear a face: it looks censored or like a picture error'). Many viewers on a phone will miss both, but it is a broken rule and costs one line to repair.",
+   "fix": "In edit.json, shot src/softland2.mp4: set in 3.45, speed 0.62, px 0.63, py 0.92, zoom 1.8 to 1.8 (now: in 1.75, speed 0.9, px 0.62 to 0.72, zoom 1.55 to 1.45). Times 32.125 to 34.4583 and the labels stay. It then uses 3.45 to 4.90 of the 5.0 s clip; the source has 60 pictures a second, so the slower speed stays smooth. I cut this crop as a test: empty field, glider just above the grass, no bystander, no smudge, no lettering of the wing. Render again and look at 32.1 to 34.5."
+  },
+  {
+   "level": "minor",
+   "time": "36.0-37.0",
+   "shot": 18,
+   "what": "Faint lettering of a diving brand ('...sub') on the diver's shorts. Grey on black, partly under the caption from 36.2. A normal viewer will not read it.",
+   "fix": "Optional in the same render: darken the shorts. Not a reason to wait."
+  },
+  {
+   "level": "minor",
+   "time": "34.2-34.5",
+   "shot": 16,
+   "what": "The caption 'But it keeps getting' lies over the small glider for about a quarter of a second.",
+   "fix": "The tighter crop above moves the glider up; only the feet still touch the caption. Nothing more needed."
+  },
+  {
+   "level": "minor",
+   "time": "2.4-4.1",
+   "shot": 2,
+   "what": "The boots belong to another person than the jumper in red. Known, and the reason for keeping them (do not show the white floor before 53 s) is good.",
+   "fix": "None."
+  }
+ ],
+ "description_check": "It fits the pictures now in the film: clouds and gauge are gone, the walker, laser, shovel and nitrogen vapour are in, AI parts and the music credit are named, ai is true. Optional: say that the real vapour was also put into the generated hole and landing pictures.",
+ "sound": "My measurement of the finished file: -14.4 LUFS, true peak -1.9 dBFS, the level falls steadily to about -49 dB at the end, so the music dies away and is not cut. No black or frozen pictures longer than half a second. No effects are planned (sfx is empty). The log of the last hear.py run lists eight quiet sounds 14 to 19 dB below the voice with very low confidence, no holes in the music, music 14.4 LU below the voice. The log of listen.py reports one extra 'at' at 26.1 s: I transcribed that passage three times with different borders and it was never there, so there is no doubled word. I cannot listen myself.",
+ "keep": [
+  "The first picture and the first sentence.",
+  "The vapour falling into the hole at 16.9 and the labelled shaft after it.",
+  "The repaired man in red in all four shots.",
+  "The spark through the Earth with the minutes, the running depth and speed.",
+  "The bottle that freezes, and 'At room temperature'.",
+  "The honest labels AN ESTIMATE, CALCULATION, SOLID FROM 260 TO 310 km.",
+  "The last two lines with the well and the sky, and the calm second after them."
+ ],
+ "facts_checked": [
+  {
+   "claim": "New label: each layer carries all the air above",
+   "result": "true",
+   "source": "definition of pressure in a column of air at rest; same statement as the voice"
+  },
+  {
+   "claim": "DONE 300 km, TO GO 6,071 km",
+   "result": "true",
+   "source": "6,371 - 300 = 6,071; the 300 km is the film's own labelled calculation"
+  },
+  {
+   "claim": "Water turns to ice at room temperature at about 9,000 times normal pressure",
+   "result": "true",
+   "source": "search summary, page not opened: ice VI forms at about 0.9 GPa at room temperature, https://pmc.ncbi.nlm.nih.gov/articles/PMC3093461"
+  },
+  {
+   "claim": "Nitrogen is solid at room temperature at about 25,000 times normal pressure",
+   "result": "not confirmed by me",
+   "source": "my one search returned nothing on it; unchanged by the repair, the first reviewer found it right, sources are in meta.json"
+  }
+ ]
+}
