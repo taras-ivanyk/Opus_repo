@@ -1,5 +1,5 @@
 {
- "about": "Facts for L02. sure: high = two good sources or a measured number, medium = one good source or differing numbers, low = only as an estimate. The pages were read through search results, not opened one by one. State: 1 January 2027.",
+ "about": "Facts for L02. sure: high = two good sources or a measured number, medium = one good source or differing numbers, low = only as an estimate. The pages were read through search results, not opened one by one. State: 1 January 2027. lines: where the script says it (script.txt without the # lines); an empty list means a reserve that is not in the film.",
  "facts": [
   {
    "id": "well-depth",
@@ -11,7 +11,11 @@
     "https://www.mybrightonandhove.org.uk/places/utilities/woodingdean-well/woodingdean-well",
     "https://en.wikipedia.org/wiki/Woodingdean_Water_Well"
    ],
-   "note": "deepest hand-dug WELL is the official wording"
+   "note": "deepest hand-dug WELL is the official wording",
+   "lines": [
+    7,
+    9
+   ]
   },
   {
    "id": "well-plan",
@@ -22,7 +26,10 @@
     "https://www.guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well",
     "https://www.mybrightonandhove.org.uk/places/utilities/woodingdean-well/woodingdean-well"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    7
+   ]
   },
   {
    "id": "well-floor",
@@ -34,7 +41,12 @@
     "https://www.thepostmagazine.co.uk/brightonhistory/journey-centre-earth-well-nearly",
     "https://www.mybrightonandhove.org.uk/places/utilities/woodingdean-well/woodingdean-well"
    ],
-   "note": "about 400 ft of water stood in the shaft within an hour or so: local history pages only, medium"
+   "note": "about 400 ft of water stood in the shaft within an hour or so: local history pages only, medium",
+   "lines": [
+    10,
+    11,
+    12
+   ]
   },
   {
    "id": "well-workers",
@@ -45,7 +57,10 @@
     "https://www.guinnessworldrecords.com/world-records/761162-deepest-hand-dug-well",
     "https://www.amusingplanet.com/2021/07/the-deepest-hand-dug-well.html"
    ],
-   "note": "one winchman fell to his death (mybrightonandhove only)"
+   "note": "one winchman fell to his death (mybrightonandhove only)",
+   "lines": [
+    8
+   ]
   },
   {
    "id": "empire",
@@ -55,7 +70,10 @@
    "sources": [
     "https://uk.news.yahoo.com/victorian-well-sussex-deep-empire-040000540.html"
    ],
-   "note": "without the antenna"
+   "note": "without the antenna",
+   "lines": [
+    9
+   ]
   },
   {
    "id": "lake",
@@ -68,7 +86,12 @@
     "https://blog.thinkreliability.com/case-study-lake-peigneur",
     "https://www.upi.com/amp/Archives/1980/11/21/Drilling-rig-breaks-into-salt-mine-cavity-draining-lake/6665343630800/"
    ],
-   "note": "the federal report (MSHA, August 1981) did not name an exact cause because everything was under water"
+   "note": "the federal report (MSHA, August 1981) did not name an exact cause because everything was under water",
+   "lines": [
+    13,
+    14,
+    15
+   ]
   },
   {
    "id": "lake-depth",
@@ -79,7 +102,10 @@
     "https://en.wikipedia.org/wiki/Lake_Peigneur",
     "https://blog.thinkreliability.com/case-study-lake-peigneur"
    ],
-   "note": "located afterwards by engineers of both companies; another source: bit stuck at 1,230 ft"
+   "note": "located afterwards by engineers of both companies; another source: bit stuck at 1,230 ft",
+   "lines": [
+    13
+   ]
   },
   {
    "id": "lake-barges",
@@ -90,7 +116,10 @@
     "https://en.wikipedia.org/wiki/Lake_Peigneur",
     "https://www.damninteresting.com/lake-peigneur-the-swirling-vortex-of-doom/"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    15
+   ]
   },
   {
    "id": "mponeng",
@@ -102,7 +131,10 @@
     "https://dailyinvestor.com/mining/161780/south-african-gold-mine-has-more-tunnels-than-the-entire-new-york-subway-system/",
     "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    18
+   ]
   },
   {
    "id": "mponeng-heat",
@@ -113,7 +145,10 @@
     "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine",
     "https://www.northcountrypublicradio.org/news/npr/248245685/underground-cities-and-ghost-miners-what-some-people-do-for-gold"
    ],
-   "note": "say: more than sixty degrees"
+   "note": "say: more than sixty degrees",
+   "lines": [
+    19
+   ]
   },
   {
    "id": "mponeng-ice",
@@ -125,7 +160,10 @@
     "https://www.mining.com/web/infographic-the-worlds-deepest-gold-mine/",
     "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    19
+   ]
   },
   {
    "id": "mponeng-way",
@@ -136,7 +174,8 @@
     "https://www.northcountrypublicradio.org/news/npr/248245685/underground-cities-and-ghost-miners-what-some-people-do-for-gold",
     "https://en.wikipedia.org/wiki/Mponeng_Gold_Mine"
    ],
-   "note": ""
+   "note": "",
+   "lines": []
   },
   {
    "id": "autocompression",
@@ -147,7 +186,10 @@
     "https://pic-pac.cap.ca/index.php/Issues/showpdf/article/v74n3.0-a4049.pdf",
     "https://holtzvent.com.au/wp-content/uploads/2026/08/Mine_Refrigeration_Systems_HoltzVent_Publication_Ready.pdf"
    ],
-   "note": "less in wet shafts; say: almost ten degrees"
+   "note": "less in wet shafts; say: almost ten degrees",
+   "lines": [
+    20
+   ]
   },
   {
    "id": "rockburst",
@@ -159,7 +201,10 @@
     "https://www.saimm.co.za/Journal/v113n07p565.pdf",
     "https://www.mdpi.com/2076-3417/13/21/11881"
    ],
-   "note": "speeds are back-calculated, not measured: about as fast as a sprinter"
+   "note": "speeds are back-calculated, not measured: about as fast as a sprinter",
+   "lines": [
+    22
+   ]
   },
   {
    "id": "bacterium",
@@ -171,7 +216,11 @@
     "https://www.guinnessworldrecords.com/world-records/90647-smallest-ecosystem",
     "https://astrobiology.com/2008/11/14/life-without-the-sun/"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    23,
+    24
+   ]
   },
   {
    "id": "old-water",
@@ -182,7 +231,8 @@
     "https://www.guinnessworldrecords.com/world-records/456058-oldest-water-non-meteoritical",
     "https://macleans.ca/society/this-geologist-found-the-oldest-water-on-earth-in-a-canadian-mine/"
    ],
-   "note": "the geologist tasted it: salty and bitter (secondary accounts)"
+   "note": "the geologist tasted it: salty and bitter (secondary accounts)",
+   "lines": []
   },
   {
    "id": "kola",
@@ -194,7 +244,12 @@
     "https://www.nature.com/articles/s43247-026-03246-z",
     "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
    ],
-   "note": "some oil wells are longer, but they run sideways: say straight down"
+   "note": "some oil wells are longer, but they run sideways: say straight down",
+   "lines": [
+    26,
+    27,
+    31
+   ]
   },
   {
    "id": "kola-width",
@@ -205,7 +260,10 @@
     "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
     "https://www.zmescience.com/feature-post/natural-sciences/geology-and-paleontology/planet-earth/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole/"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    26
+   ]
   },
   {
    "id": "kola-heat",
@@ -217,7 +275,10 @@
     "https://www.nature.com/articles/s43247-026-03246-z",
     "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    29
+   ]
   },
   {
    "id": "kola-break",
@@ -228,7 +289,10 @@
     "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
     "https://polarjournal.net/the-deepest-hole-on-earth-is-in-the-arctic/"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    27
+   ]
   },
   {
    "id": "kola-finds",
@@ -240,7 +304,10 @@
     "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
     "https://science.howstuffworks.com/engineering/civil/kola-superdeep-borehole.htm"
    ],
-   "note": "popular sources quoting the Soviet reports; the basalt that had been predicted was missing"
+   "note": "popular sources quoting the Soviet reports; the basalt that had been predicted was missing",
+   "lines": [
+    28
+   ]
   },
   {
    "id": "kola-closing",
@@ -252,7 +319,10 @@
     "https://www.earthdate.org/episodes/kola-superdeep/",
     "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
    ],
-   "note": "a geologist will object to soft rock at 180 C: the 2026 review in Nature speaks of walls under critical stress and cracks. Safe wording: the walls were crushed in, solid rock, never molten"
+   "note": "a geologist will object to soft rock at 180 C: the 2026 review in Nature speaks of walls under critical stress and cracks. Safe wording: the walls were crushed in, solid rock, never molten",
+   "lines": [
+    30
+   ]
   },
   {
    "id": "kola-end",
@@ -263,7 +333,8 @@
     "https://www.nature.com/articles/s43247-026-03246-z",
     "https://www.damninteresting.com/the-deepest-hole/"
    ],
-   "note": ""
+   "note": "",
+   "lines": []
   },
   {
    "id": "china-well",
@@ -275,7 +346,10 @@
     "https://english.news.cn/20250220/e60a3888cf2744e4b10f73ff81477171/c.html",
     "https://www.globaltimes.cn/page/202502/1328780.shtml"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    34
+   ]
   },
   {
    "id": "ktb",
@@ -287,7 +361,10 @@
     "https://www.gfz.de/fileadmin/gfz/sec42/image/sec64/image/KTB/Figure_5.pdf",
     "https://www.helmholtz.de/en/newsroom/article/theworldsdeepestborehole/"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    33
+   ]
   },
   {
    "id": "casing",
@@ -298,7 +375,10 @@
     "https://www.gfz.de/fileadmin/gfz/sec42/image/sec64/image/KTB/Figure_5.pdf",
     "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7341117"
    ],
-   "note": "like a telescope"
+   "note": "like a telescope",
+   "lines": [
+    33
+   ]
   },
   {
    "id": "granite-limit",
@@ -309,7 +389,11 @@
     "https://www.sciencedirect.com/science/article/pii/S1674775516303006",
     "https://www.researchgate.net/publication/320013068_Limit_of_crustal_drilling_depth"
    ],
-   "note": "OWN use of their formula with 25 C per km: 12 km empty, 15 km filled; in cold ground like Kola (15 C per km) 16 and 21 km. An estimate, not a measured record"
+   "note": "OWN use of their formula with 25 C per km: 12 km empty, 15 km filled; in cold ground like Kola (15 C per km) 16 and 21 km. An estimate, not a measured record",
+   "lines": [
+    35,
+    36
+   ]
   },
   {
    "id": "steel-heat",
@@ -320,7 +404,8 @@
     "https://www.sciencedirect.com/science/article/abs/pii/S0379711225001699",
     "https://doi.org/10.3390/app112411833"
    ],
-   "note": ""
+   "note": "",
+   "lines": []
   },
   {
    "id": "microwave",
@@ -331,7 +416,8 @@
     "https://www.technologyreview.com/2025/07/22/1120545/geothermal-drilling-quaise/",
     "https://geothermalinsider.com/learn/quaise-energy/"
    ],
-   "note": "company statements"
+   "note": "company statements",
+   "lines": []
   },
   {
    "id": "crust",
@@ -342,7 +428,10 @@
     "https://pubs.usgs.gov/publication/70242044",
     "https://pubs.usgs.gov/gip/interior"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    38
+   ]
   },
   {
    "id": "mohole",
@@ -354,7 +443,10 @@
     "https://en.wikipedia.org/wiki/Project_Mohole",
     "https://publications.iodp.org/proceedings/335/104/104_3.htm"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    39
+   ]
   },
   {
    "id": "mohole-ship",
@@ -367,7 +459,11 @@
     "https://eprints.soton.ac.uk/430513/2/Michibayashi_etal_2019_Oceanography_50_years_Hard_Rock_Ocean_Drilling.pdf",
     "https://en.wikipedia.org/wiki/Project_Mohole"
    ],
-   "note": "this way of holding a ship is used today by drill ships everywhere (dynamic positioning)"
+   "note": "this way of holding a ship is used today by drill ships everywhere (dynamic positioning)",
+   "lines": [
+    40,
+    41
+   ]
   },
   {
    "id": "mohole-end",
@@ -378,7 +474,10 @@
     "https://en.wikipedia.org/wiki/Project_Mohole",
     "https://oac.cdlib.org/findaid/ark:/13030/c87s7wnj"
    ],
-   "note": "estimate of June 1966: 127.1 million"
+   "note": "estimate of June 1966: 127.1 million",
+   "lines": [
+    41
+   ]
   },
   {
    "id": "mengxiang",
@@ -390,7 +489,10 @@
     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/02/chinese-deep-ocean-drilling-ship-brings-home-precious-south-china-sea-samples",
     "http://en.chinagate.cn/2026-09/29/content_118716996.htm"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    42
+   ]
   },
   {
    "id": "no-mantle",
@@ -402,7 +504,10 @@
     "https://en.wikipedia.org/wiki/Chiky%C5%AB",
     "https://meetingorganizer.copernicus.org/EGU24/EGU24-20498.html"
    ],
-   "note": "2023: 1,268 m of mantle rock cored at the Atlantis Massif, where the crust is missing and mantle rock lies open on the sea floor"
+   "note": "2023: 1,268 m of mantle rock cored at the Atlantis Massif, where the crust is missing and mantle rock lies open on the sea floor",
+   "lines": [
+    43
+   ]
   },
   {
    "id": "mantle-solid",
@@ -414,7 +519,10 @@
     "https://www.scientificamerican.com/blog/observations/the-floor-is-usually-not-lava/",
     "https://earthobservatory.sg/earth-science-education/earth-science-faqs/volcanoes/is-the-earth-s-mantle-made-of-liquid-magma"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    44
+   ]
   },
   {
    "id": "magma-hit",
@@ -426,7 +534,8 @@
     "https://ui.adsabs.harvard.edu/abs/2008AGUFM.V23A2129T/abstract",
     "https://energy.hawaii.gov/geothermal/"
    ],
-   "note": ""
+   "note": "",
+   "lines": []
   },
   {
    "id": "diamond",
@@ -438,7 +547,10 @@
     "https://www.chemistryworld.com/news/piece-of-earths-interior-ocean-found-in-diamond/7171.article",
     "https://www.livescience.com/44057-diamond-inclusions-mantle-water-earth.html"
    ],
-   "note": "the price is only in press reports (medium)"
+   "note": "the price is only in press reports (medium)",
+   "lines": [
+    45
+   ]
   },
   {
    "id": "deep-ocean",
@@ -449,7 +561,8 @@
     "https://www.scientificamerican.com/article/rare-diamond-confirms-that-earths-mantle-holds-an-oceans-worth-of-water/",
     "https://www.gia.edu/gems-gemology/summer-2018-diamonds-from-the-deep-diamonds-help-solve-the-enigma-of-earths-deep-water"
    ],
-   "note": "ESTIMATE from a single grain: always say if"
+   "note": "ESTIMATE from a single grain: always say if",
+   "lines": []
   },
   {
    "id": "heaviest",
@@ -461,7 +574,12 @@
     "https://arxiv.org/pdf/1308.1342",
     "calc.py (PREM, Dziewonski and Anderson 1981)"
    ],
-   "note": "almost flat over the first 2,000 km: 80.1 kg at 12 km, 81.6 at 660 km; back to 80 at 3,265 km, 40 at 4,980 km, 0 at the centre"
+   "note": "almost flat over the first 2,000 km: 80.1 kg at 12 km, 81.6 at 660 km; back to 80 at 3,265 km, 40 at 4,980 km, 0 at the centre",
+   "lines": [
+    46,
+    47,
+    48
+   ]
   },
   {
    "id": "core-mars",
@@ -472,7 +590,10 @@
     "https://www.nhm.uio.no/english/about/organization/research-collections/people/emeriti/rtronnes/1/epmd/short/pepi22-li-h-outer-core.pdf",
     "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
    ],
-   "note": "the outer part is liquid"
+   "note": "the outer part is liquid",
+   "lines": [
+    48
+   ]
   },
   {
    "id": "stevenson",
@@ -485,7 +606,14 @@
     "https://www.scientificamerican.com/blog/guest-blog/too-hard-for-science-journey-to-the-core-of-the-earth/",
     "https://www.upi.com/Science_News/2003/05/25/Radical-plan-aims-to-probe-Earths-core/97561053873549/"
    ],
-   "note": "a proposal, never tried; he himself called it probably impractical; the crack would need the energy of a few megatons"
+   "note": "a proposal, never tried; he himself called it probably impractical; the crack would need the energy of a few megatons",
+   "lines": [
+    49,
+    50,
+    51,
+    52,
+    53
+   ]
   },
   {
    "id": "lehmann",
@@ -496,7 +624,10 @@
     "https://www.amnh.org/learn-teach/curriculum-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core",
     "https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    54
+   ]
   },
   {
    "id": "centre",
@@ -508,7 +639,11 @@
     "https://www.eurekalert.org/news-releases/620134",
     "calc.py"
    ],
-   "note": "the temperature is an estimate from lab experiments"
+   "note": "the temperature is an estimate from lab experiments",
+   "lines": [
+    54,
+    55
+   ]
   },
   {
    "id": "fall",
@@ -519,7 +654,10 @@
     "https://pubs.aip.org/aapt/ajp/article-abstract/83/3/231/1057885",
     "https://arxiv.org/pdf/1308.1342"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    58
+   ]
   },
   {
    "id": "antipode",
@@ -530,7 +668,10 @@
     "https://en.wikipedia.org/wiki/Antipodes_on_Earth",
     "https://www.geographyrealm.com/whats-on-the-other-side-of-the-world/"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    58
+   ]
   },
   {
    "id": "air-drag",
@@ -541,7 +682,10 @@
     "https://arxiv.org/abs/1606.01852",
     "https://www.snexplores.org/article/falling-through-earth-might-be-long-and-fruitless-trip"
    ],
-   "note": "independent support for our own calculation"
+   "note": "independent support for our own calculation",
+   "lines": [
+    2
+   ]
   },
   {
    "id": "solid-nitrogen",
@@ -553,7 +697,11 @@
     "https://arxiv.org/pdf/cond-mat/0111482",
     "https://ui.adsabs.harvard.edu/abs/2004PhRvB..70m4105S"
    ],
-   "note": "for air itself no measured freezing point was found; the published formula for air (Lemmon 2000) extrapolates to 3.0 GPa"
+   "note": "for air itself no measured freezing point was found; the published formula for air (Lemmon 2000) extrapolates to 3.0 GPa",
+   "lines": [
+    63,
+    64
+   ]
   },
   {
    "id": "own-air",
@@ -563,7 +711,18 @@
    "sources": [
     "calc.py (real equation of state of air, Lemmon 2000)"
    ],
-   "note": "ESTIMATE of a thought experiment. With walls as hot as the rock the air never freezes, but it is as heavy as water at about 570 km"
+   "note": "ESTIMATE of a thought experiment. With walls as hot as the rock the air never freezes, but it is as heavy as water at about 570 km",
+   "lines": [
+    2,
+    3,
+    57,
+    59,
+    60,
+    61,
+    62,
+    63,
+    65
+   ]
   },
   {
    "id": "own-pyramids",
@@ -574,7 +733,8 @@
     "calc.py",
     "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
    ],
-   "note": ""
+   "note": "",
+   "lines": []
   },
   {
    "id": "own-years",
@@ -584,7 +744,10 @@
    "sources": [
     "calc.py"
    ],
-   "note": ""
+   "note": "",
+   "lines": [
+    31
+   ]
   }
  ]
 }
