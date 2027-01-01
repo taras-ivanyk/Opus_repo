@@ -2,9 +2,11 @@
  "about": "status: todo, ready (final.mp4 passed the review), scheduled, published, idea (facts not checked yet)",
  "advice": {
   "hook": "judge a hook by the share of people who do not swipe away. 'disaster' is well ahead of 'repeat' so far, one video each: a sign, no proof. Never go back to 'repeat'. Keep the even test of the other three: use the kind that was used least",
-  "length": "35-45 s until the numbers say otherwise",
+  "length": "65-100 s in the chain format (the short form had 36-46 s)",
   "words": "show the exact term next to the plain word (BREATHING HOLES / SPIRACLES): the first viewers corrected an everyday word",
-  "updated": "2026-12-30"
+  "updated": "2027-01-01",
+  "format": "format_chain.md: 65-100 s, a chain of problem and fix, question title, last link without a fix, TOMORROW line at the end; test over four films from 4 January",
+  "title": "a true question, not \"You Can't ...\": small channels break out with questions"
  },
  "topics": [
   {
@@ -49,7 +51,7 @@
   },
   {
    "id": "05",
-   "title": "You Can't Hang a Cable From Space",
+   "title": "What If We Hung a Cable From Space?",
    "status": "scheduled",
    "length": 39.1,
    "hook": "disaster",
@@ -61,7 +63,8 @@
    "stage": "after 16:05 on 3 January replace \"today at 16:05 CET on this channel\" in the description with the link to the long film",
    "date": "2027-01-03 09:20",
    "video_id": "-4-lx5HtcrI",
-   "published_with": "vidIQ"
+   "published_with": "vidIQ",
+   "old_title": "You Can't Hang a Cable From Space"
   },
   {
    "id": "06",
@@ -142,11 +145,13 @@
   },
   {
    "id": "16",
-   "title": "You Can't Land on Jupiter",
+   "title": "What If You Tried to Land on Jupiter?",
    "status": "todo",
    "folder": "16-jupiter",
    "note": "facts, script and shot list are ready in the folder; producer: keep the corrected sentences (office on the ground floor; by NASA's numbers) | order for a second session, see parallel.md, slot 4 January",
-   "number": 15
+   "number": 15,
+   "format": "chain",
+   "date": "2027-01-04 09:20"
   },
   {
    "id": "17",
@@ -183,15 +188,17 @@
   },
   {
    "id": "23",
-   "title": "You Can't Stop a Hurricane With a Bomb",
+   "title": "What If We Nuked a Hurricane?",
    "status": "todo",
    "folder": "23-hurricane",
    "note": "facts, script and shot list are ready in the folder; producer: the voice says 'It had already begun to turn' (two sources), never 'because' about 1998 (the hurricane center calls the cold water a possible cause); a replacement for 1947 is in objections.md | order for a second session, see parallel.md, slot 5 January",
-   "number": 16
+   "number": 16,
+   "format": "chain",
+   "date": "2027-01-05 09:20"
   },
   {
    "id": "24",
-   "title": "You Can't Build a Bridge Across the Atlantic",
+   "title": "Could We Build a Bridge Across the Atlantic?",
    "status": "scheduled",
    "folder": "24-atlantic",
    "number": 13,
@@ -200,7 +207,8 @@
    "hook": "number",
    "tagline": false,
    "video_id": "8X4je1I1tGg",
-   "published_with": "vidIQ"
+   "published_with": "vidIQ",
+   "old_title": "You Can't Build a Bridge Across the Atlantic"
   },
   {
    "id": "25",
@@ -227,6 +235,16 @@
    "folder": "27-everest",
    "since": "2026-12-30T21:00Z",
    "note": "facts and script are being written"
+  },
+  {
+   "id": "28",
+   "title": "What If You Jumped Into a Hole Through the Earth?",
+   "status": "todo",
+   "folder": "28-hole",
+   "number": 17,
+   "format": "chain",
+   "date": "2027-01-06 09:20",
+   "note": "facts, numbers and drawings of the long film L02 (last chapter: air turns solid at about 300 km), leads to the film of 10 January"
   }
  ]
 }

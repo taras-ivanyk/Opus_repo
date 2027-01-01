@@ -28,6 +28,8 @@ The evening task works like this: get views, engaged views, likes, comments, sha
 
 ## 2. Topic and script
 
+**From 4 January 2027 on the form is `shorts/format_chain.md` (read it first): 65 to 100 seconds, a chain of problem and fix, a question as title, `TOMORROW: ...` in the calm second at the end. Where this section says otherwise (length, title "You can't build X"), the chain counts.**
+
 Take the first `todo` topic that can be shown with real footage for at least two thirds of its length. When fewer than 3 `todo` topics are left, turn two ideas into topics: check the facts first.
 
 Script in `script.txt`, 75-105 words, 30-46 seconds, English:

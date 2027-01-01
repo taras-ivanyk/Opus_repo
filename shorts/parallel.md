@@ -1,5 +1,7 @@
 # Order for a second Claude (a Claude Code project or another session)
 
+**On hold since 1 January 2027, 14:15: the first session makes 16 and 23 itself, in the new form (`format_chain.md`). Ask the owner before you start anything from this page.**
+
 Two machines make Shorts for the channel "It Won't Hold" at the same time. This page is your whole order: the owner has only told you to read it. Work alone, ask nothing.
 
 ## Who does what

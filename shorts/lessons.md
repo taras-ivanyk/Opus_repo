@@ -100,3 +100,4 @@ General rules learned from reviews and from the owner. Read before every Short, 
 
 **Publishing**
 - YouTube upload quotas of Metricool and Buffer reset at 09:00 Warsaw time. Publish at 09:20, not late at night.
+- Small channels in our field break out with a chain (problem, fix, next problem) of 65 to 120 seconds and a question as title, not with a list of reasons in 40 seconds under a title that gives the answer away. Form and numbers: `format_chain.md`.
