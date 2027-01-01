@@ -1,0 +1,107 @@
+{
+ "chalk": {
+  "what": "Chalk cliffs of Etretat (the same chalk as in Sussex)",
+  "address": "https://www.pexels.com/photo/spectacular-cliffs-of-etretat-in-normandy-29032545/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "rock": {
+  "what": "Rock surface",
+  "address": "https://www.pexels.com/photo/a-close-up-shot-of-a-rock-surface-11624970/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "basalt": {
+  "what": "Dark rock surface",
+  "address": "https://www.pexels.com/photo/a-close-up-shot-of-a-rock-surface-11624977/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "granite": {
+  "what": "Granite",
+  "address": "https://www.pexels.com/photo/rough-surface-of-a-granite-stone-12106844/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "green": {
+  "what": "Green stone with veins",
+  "address": "https://www.pexels.com/photo/dark-blue-green-gray-surface-with-cracks-7794473/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "salt": {
+  "what": "Wall of the salt mine Salina Turda",
+  "address": "https://www.pexels.com/photo/salty-walls-and-lamps-in-cave-of-mine-5207320/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "lava": {
+  "what": "Lava surface",
+  "address": "https://www.pexels.com/photo/close-up-of-red-lava-magma-surface-14918662/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "web": {
+  "what": "Lava from above",
+  "address": "https://www.pexels.com/photo/close-up-of-lava-17732702/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "ice": {
+  "what": "Ice crystals",
+  "address": "https://www.pexels.com/photo/full-frame-shot-of-snowflakes-326240/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "frost": {
+  "what": "Snow crystals",
+  "address": "https://www.pexels.com/photo/crystals-of-snow-on-the-ground-during-winter-season-6608608/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "water": {
+  "what": "Under water",
+  "address": "https://www.pexels.com/photo/underwater-photography-of-deep-sea-932638/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "sky": {
+  "what": "Evening sky",
+  "address": "https://www.pexels.com/photo/green-grass-field-with-dark-sky-1136454/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "pipes": {
+  "what": "Steel pipes",
+  "address": "https://www.pexels.com/photo/wall-with-various-thick-shabby-pipes-6163727/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "ripple": {
+  "what": "Dark water surface",
+  "address": "https://www.pexels.com/photo/ripples-on-dark-water-surface-8891606/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "worker": {
+  "what": "Worker with helmet from behind",
+  "address": "https://www.pexels.com/photo/back-view-of-a-worker-wearing-a-helmet-walking-by-a-machinery-16368437/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "empire": {
+  "what": "Empire State Building",
+  "address": "https://www.pexels.com/photo/empire-state-building-15106545/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "lamp": {
+  "what": "Old lantern",
+  "address": "https://www.pexels.com/photo/black-and-brown-lantern-on-table-6145852/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "rig": {
+  "what": "Rig at sea",
+  "address": "https://www.pexels.com/photo/steel-tower-rig-in-the-middle-of-the-ocean-5912225/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "ship": {
+  "what": "Drill ship, darkened to an outline",
+  "address": "https://www.pexels.com/photo/29190138/",
+  "licence": "Pexels licence (free, also commercial, no credit needed)"
+ },
+ "earth": {
+  "what": "Earth: NASA Blue Marble",
+  "address": "https://www.npmjs.com/package/three-globe (earth-blue-marble.jpg)",
+  "licence": "NASA, public domain"
+ },
+ "clouds": {
+  "what": "Clouds over the Earth",
+  "address": "https://www.npmjs.com/package/three-globe (clouds.png)",
+  "licence": "MIT licence of the package"
+ }
+}
