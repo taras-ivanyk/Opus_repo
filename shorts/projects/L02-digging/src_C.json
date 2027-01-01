@@ -15,6 +15,20 @@
  },
  {
   "line": 39,
+  "shot": 1,
+  "file": "src/39_a_coast.mp4",
+  "shows": "A grey, misty California coast: surf, beach and green bluffs from the air (not La Jolla, no house).",
+  "fits": "similar",
+  "label": "CALIFORNIA COAST",
+  "moment": 3.5,
+  "source": "https://www.pexels.com/video/13175376/",
+  "licence": "Pexels licence",
+  "credit": "Pexels",
+  "cmd": ".cache/venv/bin/python tools/pexels.py cut 13175376 2 7.0 work/L02-digging/src/39_a_coast.mp4",
+  "second": "Better, if it can be downloaded: File:2022-06-08 USA, CA, San Diego DSC 2501 DxO.jpg (Commons, CC BY 4.0, Laurens R. Krol)"
+ },
+ {
+  "line": 39,
   "shot": 2,
   "file": "src/39_b_sketch.mp4",
   "shows": "Hands sketch on a paper pad on a wooden table next to a glass of coffee, from above.",
@@ -26,6 +40,20 @@
   "credit": "Pexels",
   "cmd": ".cache/venv/bin/python tools/pexels.py cut 854136 3 7.0 work/L02-digging/src/39_b_sketch.mp4",
   "second": "https://www.pexels.com/video/852423/"
+ },
+ {
+  "line": 40,
+  "shot": 1,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. No free photograph of CUSS I found: Commons has only Mohopix-1/3.gif (public domain, about 250x290, too small) and \"Mohole drilling platform.jpg\" (a model, 605x768). A modern drill ship would be dishonest as \"the ship of 1961\".",
+  "second": "https://commons.wikimedia.org/wiki/File:Mohopix-1.gif"
+ },
+ {
+  "line": 40,
+  "shot": 2,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. To fetch later: File:John Steinbeck.jpg (public domain, 5449x3556; check that it shows the writer around 1960) or File:John Steinbeck 1962.jpg (public domain tag for Sweden, disputed, only 496x695). File:JohnSteinbeck.JPG (White House, public domain, 1892x2364) is the safest licence.",
+  "second": "https://commons.wikimedia.org/wiki/File:JohnSteinbeck.JPG"
  },
  {
   "line": 41,
@@ -56,6 +84,20 @@
   "second": ""
  },
  {
+  "line": 42,
+  "shot": 3,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. No free video of a core on deck found. To fetch later (photo, similar): File:Ocean core sediments on the Polarstern.jpg, CC BY 3.0, Hannes Grobe/AWI, 1956x1218.",
+  "second": "https://commons.wikimedia.org/wiki/File:Ocean_core_sediments_on_the_Polarstern.jpg"
+ },
+ {
+  "line": 43,
+  "shot": 1,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. Pexels has only sunlit shallow reefs. To fetch later: File:Expl6426 - broken pillow lava.jpg (NOAA, public domain, 1920x1080).",
+  "second": "https://commons.wikimedia.org/wiki/File:Expl6426_-_broken_pillow_lava.jpg"
+ },
+ {
   "line": 44,
   "shot": 1,
   "file": "src/44_a_lava.mp4",
@@ -68,6 +110,20 @@
   "credit": "Pexels",
   "cmd": ".cache/venv/bin/python tools/pexels.py cut 17675069 6 5.0 work/L02-digging/src/44_a_lava.mp4",
   "second": "https://www.pexels.com/video/13438865/"
+ },
+ {
+  "line": 44,
+  "shot": 2,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. To fetch later: File:Peridotite mantle xenolith in basalt (near Mount Trumbull, Arizona, USA) (40590968485).jpg, CC BY 2.0, James St. John, 3407x2483; second: File:Kilbourne Hole embedded xenolith.jpg, CC0, 4000x3000.",
+  "second": ""
+ },
+ {
+  "line": 44,
+  "shot": 3,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. No Pexels video of green sand. To fetch later: File:Papakolea Beach sand low mag 052915.JPG, CC0, Wilson44691, 3000x2046.",
+  "second": "https://commons.wikimedia.org/wiki/File:Papakolea_Beach_sand_low_mag_052915.JPG"
  },
  {
   "line": 45,
@@ -84,6 +140,20 @@
   "second": "https://www.pexels.com/photo/19038661/"
  },
  {
+  "line": 45,
+  "shot": 2,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. Pexels shows only cut clear stones. To fetch later: File:Diamond crystal, 0,7 ct.jpg, CC BY 4.0, Tõnu Pani, 3211x2405 (colour not seen: may not be brown).",
+  "second": ""
+ },
+ {
+  "line": 45,
+  "shot": 3,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. To fetch later: File:BlueRingwoodite.jpg, CC BY 3.0, Jasperox, only 639x558, laboratory crystal: label MADE IN A LABORATORY.",
+  "second": "https://commons.wikimedia.org/wiki/File:BlueRingwoodite.jpg"
+ },
+ {
   "line": 47,
   "shot": 1,
   "file": "src/47_a_scale.mp4",
@@ -98,6 +168,49 @@
   "second": "https://www.pexels.com/photo/7991906/"
  },
  {
+  "line": 48,
+  "shot": 2,
+  "file": "src/48_b_meteorite.jpg",
+  "shows": "A sawn and etched slice of an iron meteorite on a plain orange ground.",
+  "fits": "exact",
+  "label": "PIECE OF A BROKEN SMALL PLANET",
+  "moment": 0,
+  "source": "https://images.nasa.gov/details/0700437",
+  "licence": "Public domain (NASA)",
+  "credit": "NASA/MSFC",
+  "cmd": ".cache/venv/bin/python tools/nasa.py get 0700437 <folder> ; copied to src",
+  "second": "File:Octahedrite (Gibeon Meteorite) 2.jpg (Commons, CC BY 2.0, James St. John, 3189x2620; not downloadable now)",
+  "note": "only 1536x1024"
+ },
+ {
+  "line": 49,
+  "shot": 2,
+  "file": "src/49_b_mars.jpg",
+  "shows": "The whole planet Mars on black.",
+  "fits": "exact",
+  "label": "",
+  "moment": 0,
+  "source": "https://images.nasa.gov/details/PIA00407",
+  "licence": "Public domain (NASA)",
+  "credit": "NASA/JPL/USGS",
+  "cmd": ".cache/venv/bin/python tools/nasa.py get PIA00407 <folder> ; resized to 3000x3000",
+  "second": "PIA02653"
+ },
+ {
+  "line": 50,
+  "shot": 1,
+  "file": "src/50_a_caltech.jpg",
+  "shows": "A white campus building with arches and a lawn at Caltech (the Athenaeum).",
+  "fits": "exact",
+  "label": "CALTECH, PASADENA",
+  "moment": 0,
+  "source": "https://commons.wikimedia.org/wiki/File:Caltech_Athenaeum_Exterior.jpg",
+  "licence": "CC BY 2.0",
+  "credit": "Nick Webb, \"Caltech Athenaeum Exterior\", CC BY 2.0, Wikimedia Commons",
+  "cmd": "curl -A \"shorts-footage/1.0 (generic client)\" -o work/L02-digging/src/50_a_caltech.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Caltech_Athenaeum_Exterior.jpg/3840px-Caltech_Athenaeum_Exterior.jpg",
+  "second": "File:Beckman auditorium, Caltech.jpg (CC BY 1.0)"
+ },
+ {
   "line": 50,
   "shot": 2,
   "file": "src/50_b_pages.mp4",
@@ -110,6 +223,13 @@
   "credit": "Pexels",
   "cmd": ".cache/venv/bin/python tools/pexels.py cut 7809632 0 7.0 work/L02-digging/src/50_b_pages.mp4",
   "second": "https://www.pexels.com/video/1793334/"
+ },
+ {
+  "line": 51,
+  "shot": 1,
+  "file": "",
+  "why": "No real long deep crack from above found (Pexels: drought mud and canyons only). To look at later, not seen: File:USGS Kīlauea multimediaFile-2079.jpg (public domain, 4032x3024); File:Fissure in the ground – Almannagjá.jpg (CC0, upright, crop). Otherwise drawing.",
+  "second": ""
  },
  {
   "line": 51,
@@ -166,6 +286,20 @@
   "credit": "NASA/SDO",
   "cmd": ".cache/venv/bin/python tools/nasa.py cut GSFC_20160624_SDO_m12292_Bursts 5 6.8 work/L02-digging/src/55_a_sun.mp4",
   "second": "GSFC_20160624_SDO_m12292_TwistingSolarMaterial"
+ },
+ {
+  "line": 55,
+  "shot": 2,
+  "file": "",
+  "why": "Wikimedia upload server answered 429 (too many requests) on every try for over 30 minutes. To fetch later: File:Inge Lehman.jpg, 1932 portrait by Even Neuhaus, tagged public domain (the page also names a Royal Library CC licence: check before use), 3370x4922.",
+  "second": "https://commons.wikimedia.org/wiki/File:Inge_Lehman.jpg"
+ },
+ {
+  "line": 55,
+  "shot": 3,
+  "file": "",
+  "why": "No seismograph clip on Pexels or NASA. To fetch later (photo): File:Seismic Recorder.jpg, National Park Service, public domain, 4288x2848, smoked drum.",
+  "second": "https://commons.wikimedia.org/wiki/File:Seismic_Recorder.jpg"
  },
  {
   "line": 55,
