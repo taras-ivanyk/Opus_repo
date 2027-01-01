@@ -1,0 +1,235 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 5,
+  "clarity": 7,
+  "beauty": 7,
+  "realism": 5,
+  "pacing": 7,
+  "payoff": 8,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1 (0.0-1.8): a hand with black nails holds a red heart balloon in front of Jupiter, then the balloon drops. Looks fake: rectangular pieces of the forearm are missing and the planet shows through, a jagged bite is cut out at the thumb, and a dashed line of red crumbs hangs in space",
+  "shot 2: the heart shrinks to a dot over brown swirls. Reads as falling, but like a sticker being scaled down",
+  "shot 3: Jupiter turning, looks real",
+  "shot 4: a small metal capsule in front of Jupiter, acceptable cut-out",
+  "shot 5: zoom-blur dive into the clouds, clear",
+  "shot 6: city lights at night, a line runs from one city to another, real and clear",
+  "shot 7: a torn or flapping white and orange parachute, real",
+  "shots 8, 9, 11: a blunt object glowing in a plasma jet, real and strong",
+  "shot 10: the Sun with spots, real",
+  "shot 12: unknown white machinery with straps and cables outdoors, a crane behind. Real, but nobody can say what it is",
+  "shot 13: red American truck turning at a petrol station; names and number plate readable",
+  "shot 14: metal probe hanging in a workshop, a hand below it, real",
+  "shot 15: old picture of Jupiter with an arrow, clear",
+  "shot 16: fire outside a window above the Earth, real, a little milky",
+  "shot 17: three striped parachutes, real, beautiful",
+  "shot 18: flight over brown clouds, believable",
+  "shots 19-20: leather armchair and lamp in the clouds, obviously staged, funny and clear",
+  "shot 21: camera sinks below the armchair, the heart falls past. Clear; the heart is half transparent",
+  "shot 22: hot-air balloon in silhouette at dusk, real; a faint company logo on the balloon",
+  "shot 23: moving cloud bands of Jupiter, real",
+  "shots 24-25: red heart falls over the swirls, pink cut-out edge, then shrinks to a dot",
+  "shot 26: burner flame inside a hot-air balloon, real",
+  "shots 27-28: a lighter goes out, a candle wick goes out, real and clear",
+  "shot 29: blue glowing reactor pool, real",
+  "shot 30: silver balloon carries the armchair, generated but attractive",
+  "shot 31: blurry brown smudges, cannot be named",
+  "shot 32: dark back of a long-haired person at dusk, a still photo",
+  "shot 33: colourful hot-air balloon in a blue sky, real",
+  "shot 34: grey-blue swirls of Jupiter, real",
+  "shot 35: red STOP button, clear",
+  "shot 36: the reactor going dark, clear",
+  "shot 37: blurry orange fog with visible blocks",
+  "shot 38: dough pieces rising on a tray, real, dark and greenish",
+  "shot 39: green signal line goes flat, clear",
+  "shot 40: black hole in brown fog, moody",
+  "shot 41: patches of the silver balloon vanish with orange outlines while a perfect glass ball stays. Digital wipe, not melting",
+  "shot 42: glowing crucible pours metal, real",
+  "shot 43: steelworks, sparks, real, strong",
+  "shot 44: grey sea with a clear horizon in fog, real",
+  "shots 45, 47: yellow-orange ink or flames, abstract, both alike; shot 46 fades from swirls into the same ink",
+  "shot 48: small red heart over brown clouds",
+  "shot 49: small red heart shrinks to a point over dark blue clouds, good last picture"
+ ],
+ "problems": [
+  {
+   "level": "blocker",
+   "time": "0.0-1.75",
+   "shot": 1,
+   "what": "The first frame, which decides everything, is a broken cut-out. Two rectangular holes are punched through the tattooed forearm, a stepped bite is missing at the thumb, and red dashes from the balloon's old edge stay hanging in space after it has left (clear at 0.9 and 1.5 s). The balloon also has a pink fringe and shrinks while it slides across the wrist. A stranger thinks 'bad collage' and swipes.",
+   "fix": "Redo the mask of hand.mp4 for opener.mp4: fill the arm completely (or crop or paint out the tattoo and keep only hand and wrist), close the gap at the thumb, erase the red dashes from the hand layer, pull the balloon mask in by 2-3 pixels and recolour the edge. Keep the balloon at full size until it has left the fingers, then let it drop straight down."
+  },
+  {
+   "level": "blocker",
+   "time": "23.1-25.4",
+   "shot": 13,
+   "what": "Brands and private data are readable: Chevron sign, HYUNDAI on the trailer, the haulage company's name on the door, the maker's badge, and the full number plate.",
+   "fix": "Blur or paint out the plate, door lettering, trailer logo and petrol sign, or take another loaded truck without lettering."
+  },
+  {
+   "level": "major",
+   "time": "0.0-1.75",
+   "shot": 1,
+   "what": "The text '11 EARTHS WIDE. NO FLOOR.' gives away the answer to the title before the film starts, and talks about something else than the voice ('You let go of a helium balloon'). Headline, label and caption compete in 1.75 s, and the label sits on top of the balloon. The contradiction 'helium, but it falls' is not in the big text. format_chain.md point 1 wants a loop that only the last line closes.",
+   "fix": "Replace the headline with the contradiction, e.g. 'FULL OF HELIUM. IT FALLS.'; put IMPOSSIBLE #15 in the black area clear of the balloon."
+  },
+  {
+   "level": "major",
+   "time": "74.5-75.9",
+   "shot": 41,
+   "what": "'First the balloon melts': patches are wiped away with orange outlines while the round glass outline stays perfect, the ropes stay tight and the chair does not move. The gauge says 190 to 400 km, yet we are back in the sunny clouds of the 20 °C layer, directly after a black abyss at 182 km. The fall stops being believable here.",
+   "fix": "Remove the remaining sphere outline, let the chair drop out of the frame as the skin opens, and put the scene on the dark red-black background of shot 40. Or use a real close-up of plastic film shrinking and melting in heat."
+  },
+  {
+   "level": "major",
+   "time": "82.0-87.2",
+   "shot": 45,
+   "what": "5 s of the same yellow-orange ink for three sentences ('biggest in the solar system', 'no surface', 'never hear a splash'). It looks like fire or dye, not like an ocean, and the energy drops just before the ending. Likely place to leave.",
+   "fix": "Use ink in one shot only. For 'The biggest in the solar system' show the whole of Jupiter; for 'You never hear a splash' show the red heart sinking into fog without any impact."
+  },
+  {
+   "level": "major",
+   "time": "78.7-82.0",
+   "shot": 44,
+   "what": "The voice says 'the sky gets thicker and thicker', the picture is already a cold grey sea of water with waves and a clear horizon for 3.3 s. Two sentences later we hear that it has no surface, which is exactly what this picture shows. It also jumps from white-hot steel to a grey winter day.",
+   "fix": "78.7-80.9: thickening dark orange fog (as in shots 37 and 40). Cut to the sea only on 'ocean' at 80.9, graded dark orange and with the horizon hidden in fog."
+  },
+  {
+   "level": "major",
+   "time": "56.5-63.4",
+   "shot": 31,
+   "what": "The weakest link of the chain and the likeliest exit in the middle: the wind breaks nothing and needs no fix, so 6.5 s do not push the story. The pictures do not help: a blurry brown smudge with visible blocks for 'more than five hundred kilometres an hour' (no feeling of speed), then the dark still photo of a head, then a cheerful balloon in a blue Earth sky.",
+   "fix": "Cut 'You're flying along with it.' with shot 33 (61.7-63.4) and let the hair line answer itself, or at least replace shot 31 by sharp clouds racing past (the source of shot 18, speeded up)."
+  },
+  {
+   "level": "major",
+   "time": "43.7-47.0",
+   "shot": 24,
+   "what": "The heart has a ragged pink fringe at large size and no blur or light from its surroundings; in shots 2, 25 and 49 it is simply scaled down in place. It is the running object of the film and looks like a sticker every time.",
+   "fix": "Use the repaired mask from shot 1 in all heart shots (2, 21, 24, 25, 48, 49), tint the heart with the colour of the scene, and add slight drift and some haze in front as it gets smaller."
+  },
+  {
+   "level": "major",
+   "time": "21.6-23.1",
+   "shot": 12,
+   "what": "Nobody knows this machine: white box, straps, a power supply. All other test shots have a label, this one has none, and '80 kg' under '228 × EARTH'S GRAVITY' stands there without saying what weighs 80 kg.",
+   "fix": "Label it 'REAL CENTRIFUGE TEST' and change the number to 'YOU: 80 kg', so that the next card 'FEEL LIKE 18 TONNES' completes the sentence."
+  },
+  {
+   "level": "minor",
+   "time": "66.8-68.8",
+   "shot": 37,
+   "what": "Soft fog with visible blocks, enlarged too far.",
+   "fix": "Add fine grain and less enlargement, or reuse shot 18 graded dark orange."
+  },
+  {
+   "level": "minor",
+   "time": "44.0-45.5",
+   "shot": 24,
+   "what": "'HELIUM 1.7 × HEAVIER' is loose wording: it is 1.7 times as heavy, which is 70 % heavier.",
+   "fix": "Write '1.7 × AS HEAVY'."
+  },
+  {
+   "level": "minor",
+   "time": "33.7-66.0",
+   "shot": 19,
+   "what": "The gauge stands still at '80 km DOWN 20 °C' for over 30 s, also over the burner, lighter and candle close-ups. At 33.7-36 s '20 °C' is written twice, and at 44, 58 and 71 s it is stacked directly on the big number.",
+   "fix": "Hide the gauge from 39.7 to 65.9 s and bring it back when the reactor goes off. In shots 19-20 write only '= 68 °F', and hide the gauge while a big number is shown."
+  },
+  {
+   "level": "minor",
+   "time": "19.3-25.2",
+   "shot": 11,
+   "what": "Order of events: peak braking (228 g) came about one minute after entry, but the voice says it after 'Two minutes later'. A careful viewer may hear it as a sequence.",
+   "fix": "No new voice needed; if the voice is recorded again anyway: 'It brakes so hard ...' first, then 'Two minutes later, half the shield is gone.'"
+  },
+  {
+   "level": "minor",
+   "time": "74.5-76.2",
+   "shot": 41,
+   "what": "'OUR ESTIMATES' appears only at 76.2 s, but the depth and temperature for the melting balloon are already our own estimate.",
+   "fix": "Start the label at 74.5 s."
+  },
+  {
+   "level": "minor",
+   "time": "39.7-41.1",
+   "shot": 22,
+   "what": "A company logo with Chinese characters is faintly visible on the dark balloon.",
+   "fix": "Darken the balloon until the logo disappears."
+  },
+  {
+   "level": "minor",
+   "time": "41.2-48.7",
+   "shot": 23,
+   "what": "Obvious comment: why not fill the balloon with pure hydrogen? It is lighter than this sky. The description does not answer it.",
+   "fix": "Add one line to the description: pure hydrogen would float, but lifts only weakly."
+  },
+  {
+   "level": "minor",
+   "time": "90.5-91.8",
+   "shot": 49,
+   "what": "'TOMORROW: NUKING A HURRICANE' is a promise. In topics.json film 23 is still 'todo' for 5 January, with no edit yet.",
+   "fix": "Publish with this line only if film 23 is certain for 5 January; otherwise use 'NEXT:'."
+  }
+ ],
+ "keep": [
+  "the opening sentence 'You let go of a helium balloon, and it falls' and its solution at 45.6 s ('That's why yours fell')",
+  "the last lines 'On Jupiter, everything falls. Nothing lands.': a real ending that answers the title, with 1.4 s of calm and the heart as a last red dot",
+  "the chain parachute - heat shield - parachute - balloon - hot sky - no oxygen - reactor - reactor off: every link follows except the wind",
+  "London to Paris in seven seconds with the line over the real night picture",
+  "the real NASA plasma tests beside the Sun, with the two temperatures",
+  "the armchair in the clouds and the camera sinking below it",
+  "the lighter and candle going out, the signal going flat, the steel pouring",
+  "sound: no synthetic effects at all (sfx is empty), -14.2 LUFS, true peak -1.1 dB, music 12.8 LU below the voice, no holes; after the last word the music dies away to -39 dB and is not cut off. hear.py names two sounds at 58.9 and 60.9 s, 21 dB below the voice; in the spectrogram they look like leftovers of spoken consonants, not effects. Checked by measurement, not by ear",
+  "the title: a true question in normal English; the length of 91.8 s is right for the form; generated pictures fill only about 10 % of the time"
+ ],
+ "facts_checked": [
+  {
+   "claim": "Arrival at 47 km per second; London to Paris in seven seconds",
+   "result": "true",
+   "source": "NASA gives about 106,000 mph = 47.4 km/s (science.nasa.gov/mission/galileo-jupiter-atmospheric-probe); recalculated 344 / 47.4 = 7.3 s"
+  },
+  {
+   "claim": "228 g, 80 kg feel like 18 tonnes; gas at 16,000 °C, more than twice as hot as the Sun's surface",
+   "result": "true",
+   "source": "NASA Galileo probe pages: 228 g about a minute after entry, roughly 16,000 °C; recalculated 18.2 t and 2.9 times 5,500 °C"
+  },
+  {
+   "claim": "Half the heat shield is gone (152 to 70 kg)",
+   "result": "true for the loss; the starting mass of 152 kg was not confirmed in my search",
+   "source": "79 kg lost from the front shield by ablation alone: arxiv.org/pdf/2607.23895; 82 of 152 kg = 54 %. The 152 kg comes from the project's own source SP-4231"
+  },
+  {
+   "claim": "The probe went silent about 150 km down, after 58 minutes, in oven heat",
+   "result": "true; the depth depends on the zero point",
+   "source": "NASA: 58 minutes of data, failure at 22.7 atmospheres; 156 km of descent after the parachute opened (jpl.nasa.gov, galileo-probe-suggests-planetary-science-reappraisal). Another NASA page says 200 km. The 150 °C was not found directly, but fits my calculation (427 K at about 135-140 km below 1 bar)"
+  },
+  {
+   "claim": "20 °C at about 80 km below the cloud tops",
+   "result": "plausible, own calculation, named as such in the description",
+   "source": "recalculated: 64-68 km below the 1 bar level plus 10-20 km to the cloud tops"
+  },
+  {
+   "claim": "Wind of more than 500 km/h at that depth",
+   "result": "true",
+   "source": "Atkinson and others, Nature 388, 1997: nearly constant 170 m/s = 612 km/h below 4 bar (nature.com/articles/41718)"
+  },
+  {
+   "claim": "The biggest ocean in the solar system, without a surface",
+   "result": "true as NASA's wording",
+   "source": "science.nasa.gov/jupiter/jupiter-facts: 'the largest ocean in the solar system - an ocean made of hydrogen instead of water', no true surface"
+  },
+  {
+   "claim": "Helium is too heavy for Jupiter's sky, so the balloon falls",
+   "result": "true; the label should say '1.7 times as heavy'",
+   "source": "recalculated: 4.003 / 2.29 = 1.75 for hydrogen and helium only, 1.7 with the heavier gases"
+  },
+  {
+   "claim": "Depths at which balloon, gold and steel melt (200, 640, 850 km)",
+   "result": "not confirmed, own estimate, labelled from 76.2 s",
+   "source": "meta.json, calc.py; not recalculated by me"
+  }
+ ]
+}
