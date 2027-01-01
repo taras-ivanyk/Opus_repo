@@ -4,11 +4,12 @@
   {
    "id": "L01",
    "title": "Why We Still Can't Build a Space Elevator",
-   "status": "making",
+   "status": "scheduled",
    "from_short": "05",
-   "stage": "6 passed (third review: cleared once the click at 2:15.2 was gone; gone, true peak -1.14 dB). Uploading to Metricool for Sunday 3 January 16:05 Warsaw",
+   "stage": "Scheduled in Metricool (uuid -8531059215055368440) for Sunday 3 January 16:05 Warsaw with thumbnail, AI label and first comment. After 16:10: check that it is public, that the thumbnail shows (needs a verified channel) and that the first comment is there",
    "since": "2026-12-31T09:05Z",
-   "folder": "L01-elevator"
+   "folder": "L01-elevator",
+   "date": "2027-01-03 16:05"
   },
   {
    "id": "L02",
