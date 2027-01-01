@@ -207,14 +207,16 @@
   {
    "id": "26",
    "title": "You Can't Build a 5 km Skyscraper",
-   "status": "ready",
+   "status": "scheduled",
    "folder": "26-skyscraper",
    "note": "passed the final check on 31 December; upload on 1 January at 09:01, when the daily upload of the publishing service is free again",
    "number": 12,
    "date": "2027-01-01 09:20",
    "length": 39.0,
    "hook": "contradiction",
-   "tagline": true
+   "tagline": true,
+   "video_id": "aahRRKi3Vgs",
+   "published_with": "Windsor"
   },
   {
    "id": "27",
