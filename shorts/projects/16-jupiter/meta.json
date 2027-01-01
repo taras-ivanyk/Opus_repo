@@ -1,71 +1,360 @@
 {
- "title": "You Can't Land on Jupiter",
- "description": "Jupiter has no ground: going down, the hydrogen gets denser and hotter until it behaves like a liquid, and nowhere on the way is there a surface. We know the way down from one visitor. On 7 December 1995 the probe of NASA's Galileo mission hit Jupiter at about 47 kilometres per second. The gas in front of it heated up to about 16,000 °C, and more than half of the heat shield was gone after two minutes: 152 kilograms became 70. Then the probe sank under a parachute and measured for 58 minutes, until the heat silenced its transmitter, at about 150 °C and 23 times the air pressure on Earth. What came after that nobody saw. The order in which it melted (parachute, aluminium, titanium) and the ten hours until everything was vapour are estimates from the time of the mission. The probe was never meant to land, it was built to measure on the way down.\n\nSources: NASA (Jupiter Facts; Galileo Jupiter Atmospheric Probe; Mission to Jupiter: A History of the Galileo Project, SP-4231), JPL (Galileo End of Mission press kit, 2003), NASA Space Science Data Center (Galileo Probe Entry Timeline), The Baltimore Sun, 1 December 1995 (what melts when).\n\n#shorts #science #space #jupiter",
+ "title": "What If You Tried to Land on Jupiter?",
+ "other_titles": [
+  "How Far Can You Fall Into Jupiter?",
+  "Why Does a Balloon Fall on Jupiter?"
+ ],
+ "first_frame_text": "11 EARTHS WIDE. NO FLOOR.",
+ "label": "IMPOSSIBLE #15",
+ "end_line": "TOMORROW: NUKING A HURRICANE",
+ "hook": "contradiction",
+ "description": "Jupiter has no ground: its sky of hydrogen only gets thicker and hotter, until it is an ocean without a surface. This film follows one way down, from the glow of the heat shield past a layer as warm as a living room to the depth where nothing solid is left.\n\nHOW WE GOT OUR NUMBERS\nMeasured by the probe of NASA's Galileo mission on 7 December 1995: 47 km per second on arrival, 16,000 °C in the gas in front of it, braking with up to 228 times the gravity of Earth (80 kg feel like 18 tonnes), more than half of the heat shield gone after two minutes, 58 minutes of data on the way down. The last ones came from about 150 °C and 22 times the air pressure on Earth.\nCalculated by us from its measurements: 20 °C (68 °F) lies about 80 km below the cloud tops, at 6 times the pressure on Earth, like 50 metres under water. Helium is 1.7 times as heavy as the gas around it, so the balloon falls.\nOur estimates: the depths at which plastic, gold and steel melt (about 200, 640 and 850 km). The balloon full of heated Jupiter air with a small reactor is a thought experiment; for eight tonnes it would be about 50 metres wide.\nLeft out: the radiation around Jupiter. And no human survives 228 g, that is why we say: let's say you do.\n\nREAL AND DRAWN\nReal: the pictures of Jupiter and the Sun, the heat shield tests and the probe (NASA), the flames, the oven, the metal. Composed from real photos or drawn: the falling balloon, the armchair in the clouds, the silver balloon, the planet cut open. Nobody has ever seen the way down.\n\nSOURCES\nNASA: Jupiter Facts; Galileo Jupiter Atmospheric Probe; Mission to Jupiter, a History of the Galileo Project (SP-4231)\nJPL: Galileo End of Mission press kit; The New Aerial Explorers (balloons for Jupiter)\nNASA Space Science Data Center: Galileo Probe Entry Timeline; Jupiter Fact Sheet\nA. Seiff and others, Journal of Geophysical Research 103, 1998 (temperature and pressure on the way down)\nD. Atkinson and others, Nature 388, 1997 (wind)\n\nWhat next: a real lightsaber, or a race against a volcano?",
+ "hashtags": "#shorts #science #space #jupiter",
+ "description_note": "Put the music credit word for word before the line \"What next\", the hashtags after it. Check REAL AND DRAWN against the finished film.",
  "tags": [
-  "Jupiter",
-  "space",
-  "NASA",
-  "Galileo probe",
-  "planets",
+  "jupiter",
+  "land on jupiter",
+  "what if",
   "gas giant",
-  "atmospheric entry",
+  "galileo probe",
+  "nasa",
+  "space",
+  "planets",
+  "helium balloon",
   "physics",
-  "science explained"
+  "atmosphere of jupiter",
+  "science"
  ],
  "category": "EDUCATION",
  "ai": true,
+ "first_sentences": [
+  "You let go of a helium balloon, and it falls. (chosen: seen without sound, needs no knowledge, and the last line takes up its word)",
+  "Your parachute opened an hour ago, and you are still falling.",
+  "There is a place on Jupiter as warm as your living room. It has no floor.",
+  "You are in a wind of five hundred kilometres an hour, and your hair doesn't move.",
+  "You fall into the biggest ocean in the solar system, and there is no splash."
+ ],
+ "links": [
+  {
+   "link": "47 km/s, no parachute survives it, so a heat shield",
+   "used": true
+  },
+  {
+   "link": "the shield glows hotter than the Sun, half of it goes, and it brakes with 228 g; NASA's probe survived it, we pretend you do",
+   "used": true
+  },
+  {
+   "link": "the parachute carries you into a layer as warm as a living room, but it has no floor",
+   "used": true
+  },
+  {
+   "link": "so a balloon, but helium is too heavy for a sky of hydrogen (explains the first sentence)",
+   "used": true
+  },
+  {
+   "link": "so hot sky, but nothing burns without oxygen",
+   "used": true
+  },
+  {
+   "link": "so a small reactor; now you hang in a 500 km/h wind and feel nothing",
+   "used": true
+  },
+  {
+   "link": "but you came to land: reactor off, 150 km, oven heat, the probe went silent here",
+   "used": true
+  },
+  {
+   "link": "everything you brought melts, and the sky turns into an ocean without a surface: no fix",
+   "used": true
+  },
+  {
+   "link": "radiation belts on the way in, so a titanium box as on the Juno probe",
+   "used": false,
+   "why": "25 words, no picture anyone can film, and the next problem does not follow from it"
+  },
+  {
+   "link": "you weigh two and a half times as much",
+   "used": false,
+   "why": "true, but nothing follows from it; a label at most"
+  },
+  {
+   "link": "the pressure of a 50 m dive",
+   "used": false,
+   "why": "only as a label in line 12"
+  },
+  {
+   "link": "the solid core as a last hope",
+   "used": false,
+   "why": "nobody knows its edge; stands in the objections"
+  }
+ ],
  "facts": [
   {
-   "claim": "You can't land on Jupiter: there is no ground",
-   "source": "NASA, Jupiter Facts: Jupiter 'doesn't have a true surface', a spacecraft would have nowhere to land: https://science.nasa.gov/jupiter/jupiter-facts/ ; https://earthsky.org/space/jupiter-doesnt-have-a-surface-how/"
+   "claim": "There is no ground on Jupiter; deep down the hydrogen gas becomes a liquid, the largest ocean in the solar system, without a surface",
+   "number": "no surface",
+   "sources": [
+    "https://science.nasa.gov/jupiter/jupiter-facts/",
+    "https://www.space.com/the-universe/jupiter/how-can-jupiter-have-no-surface-a-dive-into-a-planet-so-big-it-could-swallow-1-000-earths"
+   ],
+   "sure": "high",
+   "lines": [
+    13,
+    26,
+    28,
+    29,
+    30,
+    32
+   ],
+   "note": "'Largest ocean' is NASA's wording. Above 33 K and 13 bar hydrogen has no border between gas and liquid."
   },
   {
-   "claim": "In 1995 NASA dropped a probe into it",
-   "source": "Entry on 7 December 1995, 5:04 p.m. EST: NASA Space Science Data Center, https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html ; https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe/"
+   "claim": "A helium balloon falls on Jupiter",
+   "number": "helium 4.00 against 2.32 g/mol: 1.7 times as heavy at the same temperature and pressure",
+   "sources": [
+    "calc.py with the mixture measured by the probe (helium to hydrogen 0.157)",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+    "https://ntrs.nasa.gov/citations/19770038871"
+   ],
+   "sure": "high",
+   "lines": [
+    1,
+    15,
+    16,
+    31
+   ],
+   "note": "Sagan and Salpeter 1976: a floating creature on Jupiter would have to pump the helium out. A party balloon (28 cm, 3 g of rubber) falls with about 23 km/h at 1 bar."
   },
   {
-   "claim": "It came in so fast: about 47 km/s (label in shot 4)",
-   "source": "https://nssdc.gsfc.nasa.gov/planetary/galileo.html : 47 kilometres per second; JPL: over 106,000 miles per hour, https://www2.jpl.nasa.gov/galileo/mission/journey-arrival.html"
+   "claim": "Speed on arrival",
+   "number": "47 km/s (170,700 km/h)",
+   "sources": [
+    "https://nssdc.gsfc.nasa.gov/planetary/galileo.html",
+    "https://astro.sci.muni.cz/pub/galileo/probe_mission_events.html"
+   ],
+   "sure": "high",
+   "lines": [
+    3
+   ],
+   "note": ""
   },
   {
-   "claim": "The gas in front got twice as hot as the surface of the Sun",
-   "source": "JPL, Galileo End of Mission press kit: the probe withstood temperatures twice as hot as the Sun's surface: https://www.jpl.nasa.gov/news/press_kits/galileo-end.pdf ; NASA: 16,000 C about a minute after entry, https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe/ (14,000 K at https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-084E ). The Sun's surface has about 5,500 C, so 'twice' is careful"
+   "claim": "London to Paris in seven seconds",
+   "number": "344 km / 47.4 km/s = 7.3 s",
+   "sources": [
+    "calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    4
+   ],
+   "note": "straight line"
   },
   {
-   "claim": "The heat shield held, but more than half of it was gone (also the text hook 'disaster')",
-   "source": "NASA SP-4231, Mission to Jupiter: 152 kg became 70 kg in the first two minutes: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf ; measured in flight: 79 +/- 4 kg of the front shield lost, Journal of Spacecraft and Rockets 34(6), 1997: https://scispace.com/pdf/galileo-probe-heat-shield-ablation-experiment-1npcs8zxen.pdf"
+   "claim": "The gas in front of the shield was more than twice as hot as the surface of the Sun",
+   "number": "16,000 °C against 5,500 °C",
+   "sources": [
+    "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe",
+    "https://www.jpl.nasa.gov/news/press_kits/galileo-end.pdf"
+   ],
+   "sure": "high",
+   "lines": [
+    6
+   ],
+   "note": "JPL writes 'twice as hot', NASA's number gives 2.9 times: 'more than twice' fits both"
   },
   {
-   "claim": "The parachute opened",
-   "source": "NASA Space Science Data Center, Galileo Probe Entry Timeline: main parachute deployed at 5:05:54 p.m. EST, https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html"
+   "claim": "Half the shield was gone after two minutes",
+   "number": "152 kg became 70 kg (54 % gone); measured in flight 79 ± 4 kg of the front",
+   "sources": [
+    "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4231.pdf",
+    "https://scispace.com/pdf/galileo-probe-heat-shield-ablation-experiment-1npcs8zxen.pdf"
+   ],
+   "sure": "high",
+   "lines": [
+    7
+   ],
+   "note": ""
   },
   {
-   "claim": "After fifty-eight minutes the heat killed its radio",
-   "source": "JPL: 'Fifty-eight minutes into its descent, high temperatures silenced the probe's transmitters': https://www.jpl.nasa.gov/news/press_kits/galileo-end.pdf ; 57.6 minutes of signal: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-084E ; J. Taylor et al., Galileo Telecommunications: the radio failed from the heat 61.4 minutes after entry (counted from the entry, not from the descent), https://descanso.jpl.nasa.gov/monograph/series13/DeepCommo_Chapter4--141029.pdf"
+   "claim": "You weigh as much as a loaded truck",
+   "number": "228 g; 80 kg feel like 18.2 tonnes",
+   "sources": [
+    "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe",
+    "calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    8
+   ],
+   "note": "the press kit of 1995 expected 230; one older page says 350"
   },
   {
-   "claim": "About 150 C and 23 times the pressure on Earth at the end (label in shot 8)",
-   "source": "NASA: data from a depth with 23 times the pressure at the Earth's surface, https://science.nasa.gov/mission/galileo/ and the press kit https://www.jpl.nasa.gov/news/press_kits/galileo-end.pdf ; quick-look summary of the probe team: 23 bar, 305 F (152 C): https://astro.sci.muni.cz/pub/galileo/first_science_summary.html"
+   "claim": "A NASA probe survived exactly that in 1995",
+   "number": "entry on 7 December 1995",
+   "sources": [
+    "https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html",
+    "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe"
+   ],
+   "sure": "high",
+   "lines": [
+    9
+   ],
+   "note": ""
   },
   {
-   "claim": "First the parachute melted, then the aluminum, then the titanium",
-   "source": "Calculated, not observed. The Baltimore Sun, 1 December 1995: the parachute melts less than two hours after entry, by ten hours aluminium and titanium parts are vapour: https://www.baltimoresun.com/news/bs-xpm-1995-12-01-1995335125-story.html ; same order: https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/galileo-project ; times (105 minutes, 40 minutes more, about 6.5 hours more): https://encyclopedia.pub/entry/29485 . The description says that these are estimates"
+   "claim": "The layer as warm as a living room",
+   "number": "20 °C at 6.2 bar, 64 km below the 1 bar level, about 80 km below the cloud tops",
+   "sources": [
+    "calc.py: dry adiabat from 166 K at 1 bar; it reaches 22 bar at 133 km and 427 K, as the probe measured",
+    "https://ntrs.nasa.gov/citations/19990019508",
+    "https://doi.org/10.1029/98JE01766"
+   ],
+   "sure": "high",
+   "lines": [
+    12,
+    13
+   ],
+   "note": "OWN CALCULATION. The cloud tops lie 10 to 20 km above the 1 bar level. The pressure equals 53 m of sea water. The probe was there after about 23 minutes on its parachute."
   },
   {
-   "claim": "The gas thickens into a liquid, with no surface in between",
-   "source": "NASA, Jupiter Facts: deeper down the pressure turns the hydrogen gas into a liquid: https://science.nasa.gov/jupiter/jupiter-facts/ ; above 33 K and 13 bar hydrogen has no sharp boundary between gas and liquid: https://en.wikipedia.org/wiki/Atmosphere_of_Jupiter"
+   "claim": "The sky is mostly hydrogen",
+   "number": "86 % of the molecules (by volume), helium almost all of the rest",
+   "sources": [
+    "calc.py",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+   ],
+   "sure": "high",
+   "lines": [
+    15
+   ],
+   "note": "the fact sheet has the older 90 %"
   },
   {
-   "claim": "Ten hours in, there was nothing left to land",
-   "source": "NASA estimate: by 3:00 a.m. EST on 8 December 1995 the probe was completely vaporized, that is 9 hours 56 minutes after entry: https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html ; https://science.nasa.gov/solar-system/resources/faq/what-was-the-galileo-probe-and-what-did-it-do-at-jupiter/"
+   "claim": "A balloon full of heated Jupiter air floats",
+   "number": "for 8 tonnes about 50 m wide, 50 to 100 degrees warmer than outside, 5 to 14 megawatts of heat",
+   "sources": [
+    "calc.py",
+    "https://www.jpl.nasa.gov/news/the-new-aerial-explorers-self-inflating-solar-heated-balloons"
+   ],
+   "sure": "medium",
+   "lines": [
+    17,
+    19,
+    20
+   ],
+   "note": "OWN ESTIMATE, a thought experiment. JPL names hot-gas balloons as promising for Jupiter, heated by the Sun and by the planet, not by a reactor."
   },
   {
-   "claim": "11 Earths wide (text hook 'contradiction')",
-   "source": "NASA, Jupiter Facts, https://science.nasa.gov/jupiter/jupiter-facts/ , and NASA's film of Hubble's Jupiter picture (images.nasa.gov/details/GSFC_20190808_HST_m13279_Jupiter): '11 times wider than Earth'"
+   "claim": "No oxygen, no flame",
+   "number": "no free oxygen, only traces bound in water",
+   "sources": [
+    "https://science.nasa.gov/jupiter/jupiter-facts/"
+   ],
+   "sure": "high",
+   "lines": [
+    18
+   ],
+   "note": "a candle, not a match: the head of a match brings its own oxygen"
   },
   {
-   "claim": "London to Paris in 7 seconds (text hook 'number')",
-   "source": "344 km in a straight line / 47 km per second = 7.3 seconds; speed: https://nssdc.gsfc.nasa.gov/planetary/galileo.html"
+   "claim": "The wind at that depth",
+   "number": "170 m/s = 610 km/h below 4 bar, almost constant; early report: up to 330 mph = 530 km/h",
+   "sources": [
+    "https://www.nature.com/articles/41718",
+    "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe"
+   ],
+   "sure": "high",
+   "lines": [
+    21,
+    22
+   ],
+   "note": "'more than five hundred' fits both. Measured at one place, 6.5 degrees north."
+  },
+  {
+   "claim": "Silence after 58 minutes, in oven heat",
+   "number": "57.6 minutes of signal; about 150 °C and 22 to 23 bar; 133 km below 1 bar = about 150 km below the cloud tops",
+   "sources": [
+    "https://www.jpl.nasa.gov/news/press_kits/galileo-end.pdf",
+    "https://nssdc.gsfc.nasa.gov/planetary/galileo.html",
+    "https://astro.sci.muni.cz/pub/galileo/first_science_summary.html",
+    "https://ntrs.nasa.gov/citations/19990019508"
+   ],
+   "sure": "high",
+   "lines": [
+    24,
+    25
+   ],
+   "note": "61 minutes after the entry, 58 after the start of the descent"
+  },
+  {
+   "claim": "What melts where",
+   "number": "polyester film 255 °C: 200 km; gold 1,064 °C: 640 km; steel 1,400 to 1,450 °C: 830 to 860 km",
+   "sources": [
+    "calc.py"
+   ],
+   "sure": "medium",
+   "lines": [
+    27
+   ],
+   "note": "OWN ESTIMATE: the measured profile continued downwards. NASA's estimate for its probe: parachute, then aluminium, then titanium, all vapour after about ten hours (https://nssdc.gsfc.nasa.gov/planetary/galileo_probe_time.html)"
+  },
+  {
+   "claim": "Eleven Earths wide (first frame)",
+   "number": "142,984 km against 12,756 km at the equator: 11.2 times",
+   "sources": [
+    "https://science.nasa.gov/jupiter/jupiter-facts/"
+   ],
+   "sure": "high",
+   "lines": [
+    1
+   ],
+   "note": ""
+  },
+  {
+   "claim": "Reserve: the electronics of the Juno probe sit in a titanium box because of the radiation",
+   "number": "walls 1 cm, 200 kg",
+   "sources": [
+    "https://www.jpl.nasa.gov/news/juno-armored-up-to-go-to-jupiter/"
+   ],
+   "sure": "high",
+   "lines": [],
+   "note": "for the comments"
   }
- ]
+ ],
+ "objections": [
+  {
+   "objection": "The radiation would kill you long before.",
+   "answer": "Very likely. Jupiter's radiation belts are so strong that NASA's Juno probe keeps its computer in a titanium box. The film starts where the air begins, and it says that we only pretend you survive."
+  },
+  {
+   "objection": "Nobody survives 228 g.",
+   "answer": "Right. The probe did, you would not. That is what \"let's say you do, too\" means."
+  },
+  {
+   "objection": "Fill the balloon with pure hydrogen, then you need no reactor.",
+   "answer": "That floats, but only just: pure hydrogen carries 13 percent of the weight of the gas it pushes aside. For eight tonnes you would have to bring more than fifty tonnes of hydrogen. Heated Jupiter air is there for free, that is why JPL looked at hot-gas balloons for Jupiter."
+  },
+  {
+   "objection": "Twenty degrees in hydrogen at six bar does not feel like a living room.",
+   "answer": "Right, only the temperature is the same. Hydrogen carries heat away fast, the air contains ammonia, and you need a mask."
+  },
+  {
+   "objection": "Jupiter may have a solid core.",
+   "answer": "Nobody knows its edge. The gravity measured by Juno fits a core that is mixed far out into the hydrogen, without a border, under many thousand degrees. Nothing solid arrives there."
+  },
+  {
+   "objection": "A rubber balloon would freeze at −140 °C.",
+   "answer": "At the cloud tops rubber is brittle, so take a foil balloon. It falls just the same. In the warm layer a rubber one falls too, with about 17 km/h."
+  },
+  {
+   "objection": "Under a parachute the air does rush past your hair.",
+   "answer": "Yes, that is why the line comes only when the balloon holds you: then you move with the wind and feel nothing of it."
+  },
+  {
+   "objection": "NASA says the wind was 330 miles an hour, others say 400.",
+   "answer": "The first report had up to 330 mph, the corrected analysis of 1997 has 170 m/s, that is 380 mph. We say more than 500 km/h, which is true for both."
+  }
+ ],
+ "words": 274,
+ "seconds_estimate": 94
 }

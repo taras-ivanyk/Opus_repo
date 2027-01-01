@@ -1,0 +1,324 @@
+{
+ "title": "What If You Jumped Into a Hole Through the Earth?",
+ "other_titles": [
+  "How Deep Is a Hole With No Bottom?",
+  "Could You Fall Through the Whole Earth?"
+ ],
+ "first_frame_text": "12,742 km STRAIGHT DOWN",
+ "label": "IMPOSSIBLE #17",
+ "end_line": "SUNDAY: THE WHOLE STORY, IN 9 MINUTES",
+ "hook": "contradiction",
+ "description": "If you jumped into an open hole through the Earth, you would not come out on the other side, because the air falls in with you: a little more than a hundred kilometres down it is as heavy as water, and at about three hundred it is solid. That is our own calculation of a hole that nobody can dig; the real holes, and what closed each of them, are the story of our long film on Sunday, 10 January.\n\nHOW WE GOT OUR NUMBERS\nWe took the standard model of the Earth (PREM), the published formula for real air (Lemmon and others, 2000) and a person of 80 kg, and let both fall. We cheat: the walls never move and stay at 20 °C, the far end is dry, the Earth does not turn, and you survive everything.\nThe pressure doubles every six kilometres near the top. The air is as heavy as water at about 113 km, presses water to ice at about 150 km and becomes solid somewhere between 260 and 310 km. You need three to seven days to get there.\nWithout air you would be on the other side after 38 minutes.\nMeasured in laboratories: nitrogen, four fifths of our air, is a crystal at room temperature under about 25,000 times the normal pressure, also with up to 20 percent oxygen in it. For air itself we had to extend the published formula, that is why we say about three hundred.\nIf the walls were as hot as the real rock, the air would stay a thick hot fluid. You would still not come out.\n\nREAL AND DRAWN\nReal: the jump, Madrid and New Zealand, the parachute, the water, the laboratory tool. The water in the bottle freezes here because it is very cold, down there pressure would do it. Drawn: the Earth cut open, the air in the shaft, the solid ground.\n\nSOURCES\nFall through the Earth: A. Klotz, American Journal of Physics 83, 2015; with air: T. Concannon and G. Giordano, arXiv 1606.01852\nSolid nitrogen at room temperature: arXiv cond-mat/0111482; with oxygen: Physical Review B 70, 134105, 2004\nIce at room temperature (ice VI): water.lsbu.ac.uk/water/ice_vi.html\nOther side of the world: geodatos.net (Madrid), Wikipedia (Weber, New Zealand)\n\nWhat next: a planet on which you weigh twice as much, or a man shrunk to the size of an ant?",
+ "hashtags": "#shorts #science #earth #physics",
+ "description_note": "Put the music credit word for word before the line \"What next\", the hashtags after it. When the long film is public (Sunday 10 January, 16:05), put its link into the first paragraph. Check REAL AND DRAWN against the finished film.",
+ "tags": [
+  "hole through the earth",
+  "fall through the earth",
+  "what if",
+  "gravity",
+  "center of the earth",
+  "solid air",
+  "pressure",
+  "physics",
+  "earth",
+  "geology",
+  "thought experiment",
+  "science"
+ ],
+ "category": "EDUCATION",
+ "ai": true,
+ "first_sentences": [
+  "This hole has no bottom. You jump, and days later, you land. (chosen: three short pictures that cannot all be true, and the last two lines take it back word for word)",
+  "You have been falling for three days, and a walker would overtake you.",
+  "You fall into a hole through the Earth, and you need a shovel to get any further.",
+  "You are falling through the Earth, and the water in your bottle turns to ice at room temperature.",
+  "You should come out in New Zealand in thirty-eight minutes. You never do."
+ ],
+ "links": [
+  {
+   "link": "the rock glows and squeezes the hole shut, so we cheat: the walls hold, and so do you",
+   "used": true
+  },
+  {
+   "link": "the other end is the bottom of an ocean, so start in Madrid",
+   "used": true
+  },
+  {
+   "link": "thirty-eight minutes, but if you can fall in, so can the air, and it is squeezed by its own weight",
+   "used": true
+  },
+  {
+   "link": "you fall fast, but the thick air becomes your parachute",
+   "used": true
+  },
+  {
+   "link": "now you cannot crash, but soon the air is as heavy as water and you are slower than a walker",
+   "used": true
+  },
+  {
+   "link": "you want a drink, but the pressure has turned it to ice",
+   "used": true
+  },
+  {
+   "link": "the pressure does the same to the air: you land on it",
+   "used": true
+  },
+  {
+   "link": "so dig, but the air above falls in again, and the centre is still 6,000 km away: no fix",
+   "used": true
+  },
+  {
+   "link": "the Earth turns, so dig from pole to pole",
+   "used": false,
+   "why": "true, but then the sea at the North Pole needs a fix as well, ten seconds before anybody jumps; stands in the objections"
+  },
+  {
+   "link": "put a lid on the hole",
+   "used": false,
+   "why": "works on paper (38 minutes) and would take the end away; stands in the objections"
+  },
+  {
+   "link": "the air becomes poisonous at 17 km, no human has lived through more than the pressure at 36 km",
+   "used": false,
+   "why": "covered by \"so do you\"; the numbers are ready for the comments"
+  },
+  {
+   "link": "a block of lead to sink faster",
+   "used": false,
+   "why": "you only land sooner, and the numbers would differ from the long film"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Earth, from side to side",
+   "number": "12,742 km",
+   "sources": [
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    1,
+    2
+   ],
+   "note": "mean radius 6,371 km"
+  },
+  {
+   "claim": "The rock down there glows and closes every hole",
+   "number": "about 1,300 °C at 150 km; deepest hole ever 12.3 km",
+   "sources": [
+    "projects/L02-digging/calc.py",
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+   ],
+   "sure": "high",
+   "lines": [
+    3,
+    4
+   ],
+   "note": "more in the long film"
+  },
+  {
+   "claim": "From most of the United States the other side is the Indian Ocean",
+   "number": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antipodes_on_Earth",
+    "https://www.geographyrealm.com/whats-on-the-other-side-of-the-world/"
+   ],
+   "sure": "high",
+   "lines": [
+    5
+   ],
+   "note": "same sentence as in the long film"
+  },
+  {
+   "claim": "Opposite Madrid lies a village in New Zealand",
+   "number": "40.4 N, 3.7 W is opposite 40.4 S, 176.3 E: Weber, Tararua district, 135 people in 2023",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Weber,_New_Zealand",
+    "https://www.geodatos.net/en/antipodes/spain/madrid"
+   ],
+   "sure": "high",
+   "lines": [
+    6
+   ],
+   "note": "geodatos names Dannevirke, 29 km away, as the nearest town"
+  },
+  {
+   "claim": "Thirty-eight minutes to the other side",
+   "number": "38.1 minutes, without air",
+   "sources": [
+    "https://pubs.aip.org/aapt/ajp/article-abstract/83/3/231/1057885",
+    "https://arxiv.org/pdf/1308.1342",
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    7
+   ],
+   "note": "the label WITHOUT AIR belongs to it; top speed 9.9 km/s"
+  },
+  {
+   "claim": "The pressure doubles every six kilometres near the top",
+   "number": "2 atm at 6.0 km, 4.1 at 12, 8.2 at 18, 16.6 at 24",
+   "sources": [
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    9
+   ],
+   "note": "OWN CALCULATION. Only down to about 45 km, later more slowly: that is why it says near the top"
+  },
+  {
+   "claim": "The fall",
+   "number": "200 km/h at the top, 18 km/h at 40 km after 48 minutes, 3.1 km/h at 113 km after 16 hours",
+   "sources": [
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "medium",
+   "lines": [
+    10,
+    11,
+    13,
+    14
+   ],
+   "note": "OWN CALCULATION. A parachute brings you down with about 18 to 20 km/h, a walker does 5."
+  },
+  {
+   "claim": "The air becomes as heavy as water",
+   "number": "1,000 kg per cubic metre at 113 km",
+   "sources": [
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "medium",
+   "lines": [
+    13
+   ],
+   "note": "OWN CALCULATION with walls at 20 °C; with hot walls at about 570 to 600 km"
+  },
+  {
+   "claim": "The water in the bottle turns to ice from pressure alone",
+   "number": "0.89 GPa = 8,800 atmospheres at 20 °C; 148.5 km",
+   "sources": [
+    "https://water.lsbu.ac.uk/water/ice_vi.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093461",
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    15,
+    16
+   ],
+   "note": "ice VI: the pressure is measured, the depth is calculated"
+  },
+  {
+   "claim": "The air turns solid, and you land",
+   "number": "260 to 310 km; three to seven days",
+   "sources": [
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "medium",
+   "lines": [
+    1,
+    17,
+    18
+   ],
+   "note": "OWN CALCULATION, the voice says so in line 19. Same numbers as in the long film."
+  },
+  {
+   "claim": "Laboratories have made solid nitrogen at room temperature",
+   "number": "2 to 2.5 GPa = about 25,000 atmospheres; the same with up to 20 percent oxygen",
+   "sources": [
+    "https://www.csec.ed.ac.uk/research-highlights/structure-determination-%CE%B6-nitrogen",
+    "https://arxiv.org/pdf/cond-mat/0111482",
+    "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.70.134105"
+   ],
+   "sure": "high",
+   "lines": [
+    20
+   ],
+   "note": "nitrogen is 78 percent of the air"
+  },
+  {
+   "claim": "More air falls in when you dig",
+   "number": "the pressure at the floor is the weight of the air above, and the hole is open at the top",
+   "sources": [
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    21
+   ],
+   "note": "follows from the calculation"
+  },
+  {
+   "claim": "The centre is still six thousand kilometres down",
+   "number": "6,371 - 300 = 6,071 km",
+   "sources": [
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    22
+   ],
+   "note": ""
+  },
+  {
+   "claim": "Two physicists calculated the fall with air: it takes years",
+   "number": "1.8 years to the centre even for something shaped like an airliner; deep down the air acts more like a solid",
+   "sources": [
+    "https://arxiv.org/abs/1606.01852",
+    "https://www.snexplores.org/article/falling-through-earth-might-be-long-and-fruitless-trip"
+   ],
+   "sure": "high",
+   "lines": [],
+   "note": "independent support, for the comments"
+  },
+  {
+   "claim": "Reserve: how far a human could live",
+   "number": "oxygen in normal air becomes poisonous at about 17 km (1.6 bar of oxygen); the highest pressure a human has lived through is 71 bar (Comex, Marseille 1992), reached at 36 km",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/119005-deepest-dive-in-a-hyperbaric-chamber",
+    "projects/L02-digging/calc.py"
+   ],
+   "sure": "medium",
+   "lines": [],
+   "note": "for the comments"
+  }
+ ],
+ "objections": [
+  {
+   "objection": "Air cannot be solid at room temperature.",
+   "answer": "Not at normal pressure. Under about 25,000 atmospheres nitrogen, four fifths of our air, is a crystal at room temperature, also with up to 20 percent oxygen in it. For air itself we found no measured value, so the film says about three hundred; our range is 260 to 310 km."
+  },
+  {
+   "objection": "You would be dead long before.",
+   "answer": "Yes, that is why we cheat: the walls hold, and so do you. In plain air the oxygen becomes poisonous at about 17 km, and no human has lived through more than the pressure at 36 km."
+  },
+  {
+   "objection": "The Earth turns, you would hit the wall.",
+   "answer": "Yes, unless the hole runs from pole to pole. In thick air you would only slide along the wall. We left the rotation out, and the description says so."
+  },
+  {
+   "objection": "Cool walls at 300 km are nonsense.",
+   "answer": "Right, the real rock glows there, and the film says that we cheat. With hot walls the air stays fluid, but it is as heavy as water at about 600 km, and you still do not come out."
+  },
+  {
+   "objection": "In air as heavy as water a person would float.",
+   "answer": "The body is squeezed as well, and below 150 km its water is ice, which is heavier. So you stay a little heavier than the air, at the closest point only by about 3 percent, and sink. Somebody with a lot of fat could stop just above the floor."
+  },
+  {
+   "objection": "Just put a lid on it and pump out the air.",
+   "answer": "Then it works, on paper: 38 minutes. But both ends need a lid, and the pumps would have to empty a hole of 12,742 km. We jump into an open hole."
+  },
+  {
+   "objection": "Gravity gets weaker on the way down.",
+   "answer": "Only in a ball that is equally dense everywhere. The iron core is so heavy that gravity even grows a little on the first 2,900 km."
+  },
+  {
+   "objection": "If you dig the solid air away, you do get further.",
+   "answer": "You would have to lift it 300 km. On the way up it turns into thick gas again and falls back in."
+  }
+ ],
+ "words": 252,
+ "seconds_estimate": 86
+}

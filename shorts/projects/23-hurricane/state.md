@@ -1,0 +1,19 @@
+# 23 Hurricane in the chain form: state on 1 January 2027
+
+Finished: `script.txt`, `meta.json` (title, description, facts, objections, links, first sentences), `shots.json`, `calc.py`. No voice, no picture yet.
+`hooks.json` and `objections.md` belong to the old 40-second script (its text is in git); the new objections are in `meta.json`.
+
+## Uncertain
+1. **The film on the sea** has the weakest sources: a patent application and an article by one of its authors, no reviewed paper. The wind at which it breaks up is given as 10 m/s in one and 13 to 14 m/s in the other; "a strong breeze" (Beaufort 6) covers both.
+2. **"More than half a billion tonnes"** is NOAA's example for one eye (20 km radius, category 5 to 2), not a number for every hurricane.
+3. **72 bombs a day** uses NOAA's own comparison, the low end of its estimate. A specialist may say: far more. Nobody can say: fewer.
+4. **Not used on purpose**: the press release of the cooling study says that the energy equals "more than 100 times" what the United States used in 2019. Our own calculation gives 1.6 times (21,000 km³ by 2 °C = 1.7 × 10^20 joules). Do not put this number on the screen.
+5. **The end of a hurricane**: three ways, not all. Wind that changes with height is missing in the voice.
+6. This question became famous through politics. No politician, no quotation, no hint in picture, title or comment. No damaged houses, no people in danger, never a storm that is known for its victims. Best storm for the whole film: Hurricane Kristy (October 2024, eastern Pacific), as far as we remember category 5 with 260 km/h, far from any land, no damage: check that in the report of the National Hurricane Center before it gets a label.
+7. The pages were read through search results, not opened one by one. Wikimedia Commons was too busy on 1 January and answered only one search (satellite films of hurricane eyes, public domain, named in `shots.json`): the view from inside the eye, Ivy Mike, the Stormfury aircraft and Debbie 1969 still have to be found and their licences checked.
+
+## For the editor
+- Everything depends on the first picture: the blue hole from inside, filmed from an aircraft. If no film exists, take a photo of the eye wall and move through it (tools/depth.py).
+- After every plan the same calm picture of the spiral with the same number: that is the joke, do not explain it.
+- The second hook is line 5, the turn is line 11 (radioactive, then a short silence), the serious place is line 25: no wind number, no effect.
+- Simulation in line 22: the picture is a NASA simulation, not the one of the study.

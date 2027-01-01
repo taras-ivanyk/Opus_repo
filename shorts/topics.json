@@ -151,7 +151,8 @@
    "note": "facts, script and shot list are ready in the folder; producer: keep the corrected sentences (office on the ground floor; by NASA's numbers) | order for a second session, see parallel.md, slot 4 January",
    "number": 15,
    "format": "chain",
-   "date": "2027-01-04 09:20"
+   "date": "2027-01-04 09:20",
+   "stage": "script in the chain form written on 1 January (script.txt, meta.json, shots.json, state.md); next: voice am_michael 1.08, pictures, edit, one review"
   },
   {
    "id": "17",
@@ -194,7 +195,8 @@
    "note": "facts, script and shot list are ready in the folder; producer: the voice says 'It had already begun to turn' (two sources), never 'because' about 1998 (the hurricane center calls the cold water a possible cause); a replacement for 1947 is in objections.md | order for a second session, see parallel.md, slot 5 January",
    "number": 16,
    "format": "chain",
-   "date": "2027-01-05 09:20"
+   "date": "2027-01-05 09:20",
+   "stage": "script in the chain form written on 1 January (script.txt, meta.json, shots.json, state.md); next: voice am_michael 1.08, pictures, edit, one review"
   },
   {
    "id": "24",
@@ -244,7 +246,8 @@
    "number": 17,
    "format": "chain",
    "date": "2027-01-06 09:20",
-   "note": "facts, numbers and drawings of the long film L02 (last chapter: air turns solid at about 300 km), leads to the film of 10 January"
+   "note": "facts, numbers and drawings of the long film L02 (last chapter: air turns solid at about 300 km), leads to the film of 10 January",
+   "stage": "script in the chain form written on 1 January (script.txt, meta.json, shots.json, state.md); next: voice am_michael 1.08, pictures, edit, one review"
   }
  ]
 }

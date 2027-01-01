@@ -1,97 +1,725 @@
-[
- {
-  "words": "You can't stop a hurricane with a bomb.",
-  "see": "From orbit, straight into the eye of a hurricane: a white flash, and within the first second a ring races outwards over the clouds. The spiral keeps turning.",
-  "from": "own: flash and ring added to real footage from the space station, a storm over the open sea: nasa: hurricane flyover (Expedition_69_Space_Station_Flies_Over_Hurricane_Franklin_Replay). To scale: fireball about 6 km wide, eye 30 to 60 km. The ring runs at the speed of sound, so it is a time-lapse; the description must call it a simulation"
+{
+ "about": {
+  "about": "Shot list of Short 23 (IMPOSSIBLE #16, Tuesday 5 January 2027). kind: footage (Pexels, Adobe Stock free collection, Wikimedia, US government films), NASA, photo, drawing. mute: what a stranger understands without sound. sec: estimate at 195 words a minute plus the pauses, the voice decides. from: NASA addresses exist in the library (checked by search on 1 January 2027, not looked at); Wikimedia was too busy that day, its files are still to be checked.",
+  "journey": "One storm over the open sea from the first to the last picture, always seen from above between two plans. Every plan ends with the same picture: the spiral, unchanged.",
+  "figure": "The wind in the upper corner is the running joke: 260 km/h = 160 mph (category 5, an example). It flickers at every plan and goes back to 260. Only twice another number: Debbie 182 to 126 (measured, 1969), simulation 260 to 221. Small beside it the number of bombs: 1, then 72 a day. In line 25 the wind number is gone.",
+  "real_share": "88 % of the time is real footage or photos (kinds footage, NASA, photo), the rest is drawing",
+  "seconds": 86.5,
+  "shots": 46
  },
- {
-  "words": "Not even a nuclear one.",
-  "see": "The real thing: a fireball rises out of the sea and swallows the horizon.",
-  "from": "commons: File:Ivy Mike test.ogv (US Department of Energy, public domain, 1280x720, 28 s). Label: REAL TEST, 1952: 10 MEGATONS"
- },
- {
-  "words": "A hurricane gives off the heat",
-  "see": "Towering storm clouds boil upwards, lightning flickers inside them.",
-  "from": "pexels: cumulonimbus time lapse lightning; reserve nasa: lightning from space station"
- },
- {
-  "words": "of a ten-megaton bomb, every twenty minutes.",
-  "see": "The hurricane from straight above, one whole day in two seconds: 72 flashes light up one after the other, all over the spiral.",
-  "from": "own: satellite picture of the storm turned slowly, 72 small flashes to scale. Label: 72 A DAY"
- },
- {
-  "words": "The shock wave passes.",
-  "see": "A wall of pressure races across water and trees. They bend, and a moment later they stand still again.",
-  "from": "commons: US test films of the 1950s, shock wave over trees or sea (AtomicBlastsOperationsGreenhouseThroughUphotKnothole.webm, US government, check the licence), no houses and no dummies"
- },
- {
-  "words": "The storm stays.",
-  "see": "The same eye from orbit, sharp and round, still turning.",
-  "from": "nasa: hurricane flyover (Franklin, another moment; reserve jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701)"
- },
- {
-  "words": "And now it's radioactive.",
-  "see": "The brown cloud of the bomb is caught by the storm and drawn out along its arms like milk in coffee.",
-  "from": "own: a simple flow simulation on the satellite picture: a brown cloud starts in the eye and follows the spiral for one day"
- },
- {
-  "words": "In nineteen forty-seven, a bomber",
-  "see": "A four-engine bomber of the 1940s flies above a grey sea of clouds.",
-  "from": "pexels: B-17 bomber in flight (photograph 36944365, no video found) cut out and put over moving clouds; paint over markings. Label: SHOWN: A B-17"
- },
- {
-  "words": "dropped dry ice into one.",
-  "see": "White crushed ice pours into the picture, cold fog falls from it.",
-  "from": "pexels: dry ice pellets fog (8326542 shows the pellets, 9694235 the fog)"
- },
- {
-  "words": "The hurricane turned back,",
-  "see": "Map: a white line runs from Florida out to sea, stops, bends sharply and comes straight back to the coast.",
-  "from": "own: real track of October 1947 (NOAA HURDAT2) over a NASA Blue Marble map; turn of 135 degrees about 670 km east of Jacksonville"
- },
- {
-  "words": "and hit Georgia.",
-  "see": "Storm surf breaks over an empty pier under a black sky.",
-  "from": "pexels: storm surge waves pier dark sky (no people, no damaged houses)"
- },
- {
-  "words": "People blamed the ice.",
-  "see": "Newspapers race through an old printing press, too fast to read.",
-  "from": "pexels: vintage newspaper printing press rollers (no readable names)"
- },
- {
-  "words": "It had already begun to turn.",
-  "see": "The same map: a second line, a storm of 1906, runs out to sea and makes the same sharp turn. No aircraft near it.",
-  "from": "own: same map with the track of the hurricane of October 1906 (NOAA HURDAT2). Label: 1906, NO AIRCRAFT"
- },
- {
-  "words": "A hurricane is an engine,",
-  "see": "The whole storm from above in fast motion, turning like a wheel.",
-  "from": "nasa: hurricane simulation (GSFC_20171113_Hurricanes_m12772_Aerosols) or GOES time-lapse"
- },
- {
-  "words": "and it runs on warm water.",
-  "see": "Low sun over a flat tropical sea, haze rises, clouds grow out of it.",
-  "from": "pexels: tropical ocean sunrise clouds building time lapse aerial"
- },
- {
-  "words": "No bomb can touch that.",
-  "see": "Nothing but sea to the horizon in every direction, seen from high up.",
-  "from": "pexels: open ocean aerial horizon; reserve nasa: Pacific Ocean from space station"
- },
- {
-  "words": "But in nineteen ninety-eight, one crossed a trail",
-  "see": "Temperature map: a red sea with one long blue streak in it. A white spiral moves straight towards the streak.",
-  "from": "nasa svs: svs.gsfc.nasa.gov/1068 and /1065 (sea temperature from the TRMM satellite, clouds from GOES, 22 August to 3 September 1998, public domain, small format, address not open in this environment); otherwise own: redraw it from public data, tracks of Bonnie and Danielle from NOAA HURDAT2. Label: DANIELLE"
- },
- {
-  "words": "of cold water, and its winds dropped.",
-  "see": "The spiral lies over the blue. Its eye fills up, its arms fray.",
-  "from": "own or nasa svs: same map, closer. Label: CATEGORY 2 TO 1"
- },
- {
-  "words": "Another hurricane had left it there.",
-  "see": "One week earlier: the first storm crawls across the red sea and draws the blue streak behind it like a brush. Hold to the last frame.",
-  "from": "nasa svs: same animation, first half (22 to 28 August 1998), or own as above. Label: BONNIE, A WEEK EARLIER"
- }
-]
+ "lines": [
+  {
+   "line": 1,
+   "text": "You are standing in a hurricane, and the sky is blue.",
+   "start": 0,
+   "seconds": 3.7,
+   "shots": [
+    {
+     "see": "Inside the eye: a ring of white cloud walls all around, above it a round piece of blue sky and the sun",
+     "kind": "footage",
+     "search": [
+      "hurricane eye inside aircraft",
+      "hurricane eye stadium effect",
+      "hurricane hunters eye"
+     ],
+     "mute": "A calm blue hole in a storm",
+     "sec": 2.0,
+     "label": "THE BOMB GOES HERE / IMPOSSIBLE #16",
+     "from": "NOAA or US Air Force Hurricane Hunters (US government), Wikimedia Commons",
+     "note": "The best picture of the film. The aircraft moves from the first frame on."
+    },
+    {
+     "see": "From space, straight down into the eye: a round hole in the clouds with the sea at its bottom",
+     "kind": "NASA",
+     "search": [
+      "hurricane eye from space shuttle"
+     ],
+     "mute": "The same hole from above",
+     "sec": 1.7,
+     "from": "nasa sts043-073-099 (Hurricane Fefa, 1991)"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "text": "This is the eye. So this is where you put the bomb.",
+   "start": 3.7,
+   "seconds": 4.1,
+   "shots": [
+    {
+     "see": "The whole white spiral from the space station, with a small dark hole in the middle",
+     "kind": "NASA",
+     "search": [
+      "hurricane space station flyover"
+     ],
+     "mute": "A giant storm, a tiny eye",
+     "sec": 2.0,
+     "figure": "WIND 260 km/h = 160 mph",
+     "from": "Wikimedia Commons, public domain: 'Hurricane Kristy's Clear Eye (CIRA 2024-10-23 - nolabels).webm' (GOES satellite, 7 s); reserve: nasa Expedition_69_Space_Station_Flies_Over_Hurricane_Franklin_Replay"
+    },
+    {
+     "see": "A small dark dot drops into the hole, and a white flash lights up the clouds from inside",
+     "kind": "drawing",
+     "search": [
+      "flash inside clouds"
+     ],
+     "mute": "Something explodes in the eye",
+     "sec": 2.0,
+     "from": "flash added to the clip before"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "text": "Ten megatons.",
+   "start": 7.8,
+   "seconds": 0.9,
+   "shots": [
+    {
+     "see": "A real fireball grows out of the sea and fills the horizon",
+     "kind": "footage",
+     "search": [
+      "Ivy Mike test",
+      "hydrogen bomb test 1952"
+     ],
+     "mute": "A real hydrogen bomb",
+     "sec": 0.9,
+     "label": "REAL TEST, 1952: 10 MEGATONS",
+     "from": "Wikimedia Commons, File:Ivy Mike test.ogv (US Department of Energy)"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "text": "The fireball is six kilometres wide. The eye is about forty.",
+   "start": 8.7,
+   "seconds": 3.7,
+   "shots": [
+    {
+     "see": "The same test from far away: the cloud climbs high above the sea",
+     "kind": "footage",
+     "search": [
+      "Ivy Mike mushroom cloud"
+     ],
+     "mute": "It is gigantic",
+     "sec": 1.7,
+     "from": "as in line 3"
+    },
+    {
+     "see": "From above, true to scale: a bright dot in a big round hole in the clouds",
+     "kind": "drawing",
+     "search": [
+      "hurricane eye from above"
+     ],
+     "mute": "Tiny inside the eye",
+     "sec": 1.9,
+     "label": "6 km / 40 km",
+     "from": "dot drawn on sts043-073-099"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "text": "And the hurricane? It gives off that much heat every twenty minutes.",
+   "start": 12.4,
+   "seconds": 4.0,
+   "shots": [
+    {
+     "see": "The spiral turns on as if nothing had happened",
+     "kind": "NASA",
+     "search": [
+      "hurricane from space station"
+     ],
+     "mute": "The storm does not care",
+     "sec": 2.0,
+     "figure": "WIND 260 km/h = 160 mph",
+     "from": "the same storm, another moment; also Commons: Into the eye of Major Hurricane Bud (CIRA 2018-06-12).webm"
+    },
+    {
+     "see": "Storm clouds boil up like towers, lightning inside them",
+     "kind": "footage",
+     "search": [
+      "cumulonimbus time lapse lightning",
+      "storm clouds boiling time lapse"
+     ],
+     "mute": "The storm is the bigger machine",
+     "sec": 2.0,
+     "label": "THE HEAT OF 10 MEGATONS, EVERY 20 MINUTES"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "text": "So you bring more bombs. Seventy-two a day, just to keep up.",
+   "start": 16.4,
+   "seconds": 4.2,
+   "shots": [
+    {
+     "see": "A long row of bombs in a hall",
+     "kind": "photo",
+     "search": [
+      "B83 nuclear bomb training",
+      "thermonuclear bombs museum row"
+     ],
+     "mute": "More bombs",
+     "sec": 1.9,
+     "from": "US government photo, Wikimedia Commons"
+    },
+    {
+     "see": "Flash after flash lights up all over the turning spiral, and a counter runs up to 72",
+     "kind": "drawing",
+     "search": [
+      "hurricane satellite view"
+     ],
+     "mute": "A bomb every twenty minutes",
+     "sec": 2.3,
+     "label": "72 A DAY",
+     "figure": "BOMBS 1 to 72, WIND 260 km/h = 160 mph",
+     "from": "flashes to scale on a satellite picture"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "text": "After eighteen hours, that's more than all nuclear tests in history.",
+   "start": 20.6,
+   "seconds": 3.7,
+   "shots": [
+    {
+     "see": "A real test over the desert",
+     "kind": "footage",
+     "search": [
+      "nuclear test Nevada 1950s"
+     ],
+     "mute": "One test",
+     "sec": 1.2,
+     "label": "ALL TESTS EVER: 530 MEGATONS",
+     "from": "US Department of Energy films, Wikimedia Commons"
+    },
+    {
+     "see": "A real test over an atoll",
+     "kind": "footage",
+     "search": [
+      "nuclear test Pacific atoll"
+     ],
+     "mute": "The next one",
+     "sec": 1.2
+    },
+    {
+     "see": "A real test under water throws a white column out of the sea",
+     "kind": "footage",
+     "search": [
+      "underwater nuclear test",
+      "Operation Crossroads Baker"
+     ],
+     "mute": "All of them together",
+     "sec": 1.2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "text": "Forget the heat, then. Go for the wind.",
+   "start": 24.3,
+   "seconds": 2.7,
+   "shots": [
+    {
+     "see": "Palm trees bend in a storm, leaves tear off",
+     "kind": "footage",
+     "search": [
+      "palm trees hurricane wind",
+      "palm trees storm wind"
+     ],
+     "mute": "The wind is the problem",
+     "sec": 2.7,
+     "figure": "WIND 260 km/h = 160 mph",
+     "note": "no houses, no damage, no people"
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "text": "It blows because air is missing in the middle, more than half a billion tonnes of it.",
+   "start": 27.0,
+   "seconds": 5.5,
+   "shots": [
+    {
+     "see": "A cut through the hurricane: over the eye the air lies lower, like a dent, and from all sides wind runs into it",
+     "kind": "drawing",
+     "search": [
+      "hurricane cross section"
+     ],
+     "mute": "A dent in the air",
+     "sec": 2.7,
+     "label": "MISSING AIR: MORE THAN 500,000,000 TONNES",
+     "from": "own, real cloud textures, clean lines"
+    },
+    {
+     "see": "The needle of an old barometer drops",
+     "kind": "footage",
+     "search": [
+      "barometer needle close up",
+      "aneroid barometer"
+     ],
+     "mute": "The pressure falls",
+     "sec": 2.7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "text": "A bomb pushes air away. It doesn't bring any.",
+   "start": 32.4,
+   "seconds": 3.0,
+   "shots": [
+    {
+     "see": "The shock wave of a real test races through trees: they bend, and a moment later they stand still again",
+     "kind": "footage",
+     "search": [
+      "nuclear blast trees shock wave",
+      "atomic test forest 1953"
+     ],
+     "mute": "The blast passes, nothing stays",
+     "sec": 3.0,
+     "label": "REAL TEST",
+     "from": "US test films of the 1950s, Wikimedia Commons: AtomicBlastsOperationsGreenhouseThroughUphotKnothole.webm",
+     "note": "no houses and no dummies"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "text": "The storm goes on. Only now, it's radioactive.",
+   "start": 35.5,
+   "seconds": 2.9,
+   "shots": [
+    {
+     "see": "The spiral from space, unchanged",
+     "kind": "NASA",
+     "search": [
+      "hurricane from space station"
+     ],
+     "mute": "Still there",
+     "sec": 1.3,
+     "figure": "WIND 260 km/h = 160 mph",
+     "from": "the same storm as in line 2"
+    },
+    {
+     "see": "From the eye a dirty yellow cloud spreads along the arms of the spiral, towards a coast",
+     "kind": "drawing",
+     "search": [
+      "hurricane satellite spiral"
+     ],
+     "mute": "Now the storm is poisoned",
+     "sec": 1.6,
+     "label": "FALLOUT",
+     "from": "simple flow on a satellite picture"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "text": "All right, no bomb.",
+   "start": 38.4,
+   "seconds": 1.4,
+   "shots": [
+    {
+     "see": "The red cover of a switch snaps shut",
+     "kind": "footage",
+     "search": [
+      "red switch safety cover",
+      "toggle switch cover close up"
+     ],
+     "mute": "No more bombs",
+     "sec": 1.4
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "text": "In nineteen sixty-nine, American planes sprinkled a hurricane with silver iodide,",
+   "start": 39.8,
+   "seconds": 3.8,
+   "shots": [
+    {
+     "see": "An old American research aircraft with propellers above the clouds",
+     "kind": "photo",
+     "search": [
+      "Project Stormfury aircraft",
+      "hurricane research aircraft 1960s",
+      "WC-121 hurricane hunter"
+     ],
+     "mute": "Old aircraft fly to the storm",
+     "sec": 1.9,
+     "label": "PROJECT STORMFURY",
+     "from": "NOAA photo library, US Navy (US government)"
+    },
+    {
+     "see": "Flares burn under a wing and leave white smoke behind",
+     "kind": "footage",
+     "search": [
+      "cloud seeding flares wing",
+      "cloud seeding aircraft"
+     ],
+     "mute": "They sprinkle something",
+     "sec": 1.9,
+     "label": "SILVER IODIDE: FREEZES THE WATER IN CLOUDS"
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "text": "and its wind fell by thirty per cent.",
+   "start": 43.6,
+   "seconds": 2.7,
+   "shots": [
+    {
+     "see": "The real Hurricane Debbie on a grey satellite picture of 1969, the number beside it falls",
+     "kind": "photo",
+     "search": [
+      "Hurricane Debbie 1969 satellite"
+     ],
+     "mute": "The wind drops",
+     "sec": 2.7,
+     "label": "HURRICANE DEBBIE, 18 AUGUST 1969",
+     "figure": "WIND 182 to 126 km/h",
+     "from": "ESSA 9 satellite, NOAA, Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "text": "A triumph.",
+   "start": 46.3,
+   "seconds": 1.0,
+   "shots": [
+    {
+     "see": "The wheels of an old aircraft touch the runway",
+     "kind": "footage",
+     "search": [
+      "propeller aircraft landing wheels",
+      "vintage plane landing"
+     ],
+     "mute": "Home, and proud",
+     "sec": 1.0
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "text": "Then it turned out that hurricanes do that on their own.",
+   "start": 47.3,
+   "seconds": 3.7,
+   "shots": [
+    {
+     "see": "Satellite film of another hurricane: the ring around the eye dissolves, and a wider one forms",
+     "kind": "footage",
+     "search": [
+      "eyewall replacement cycle satellite",
+      "hurricane double eyewall"
+     ],
+     "mute": "It happens by itself",
+     "sec": 1.9,
+     "label": "NO AIRCRAFT NEAR IT",
+     "from": "NOAA satellite loop"
+    },
+    {
+     "see": "The spiral from space: the number sinks by itself and climbs back",
+     "kind": "NASA",
+     "search": [
+      "hurricane from space station"
+     ],
+     "mute": "And it comes back",
+     "sec": 1.9,
+     "figure": "WIND 260, 200, 260 km/h",
+     "from": "nasa GSFC_20171004_m12738_RapidIntensification or a flyover clip"
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "text": "So you take away its fuel, warm sea water.",
+   "start": 51.0,
+   "seconds": 3.0,
+   "shots": [
+    {
+     "see": "Low sun over a flat warm sea, haze rises from the water",
+     "kind": "footage",
+     "search": [
+      "tropical sea sunrise haze",
+      "warm ocean steam sunrise"
+     ],
+     "mute": "Warm sea feeds it",
+     "sec": 3.0
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "text": "You cover the sea with a thin film, so it can't evaporate.",
+   "start": 54.0,
+   "seconds": 3.9,
+   "shots": [
+    {
+     "see": "A shiny film spreads over water, colours run across it",
+     "kind": "footage",
+     "search": [
+      "oil film on water rainbow",
+      "iridescent film water macro"
+     ],
+     "mute": "A skin on the water",
+     "sec": 2.0
+    },
+    {
+     "see": "Under the film the water lies as flat as glass",
+     "kind": "footage",
+     "search": [
+      "calm water surface close up",
+      "smooth water mirror"
+     ],
+     "mute": "Sealed",
+     "sec": 2.0
+    }
+   ]
+  },
+  {
+   "line": 19,
+   "text": "In the lab, that works.",
+   "start": 57.9,
+   "seconds": 1.8,
+   "shots": [
+    {
+     "see": "A long glass tank in a laboratory: a fan blows over the water, and the surface stays smooth",
+     "kind": "footage",
+     "search": [
+      "wind wave tank laboratory",
+      "wave flume laboratory"
+     ],
+     "mute": "It works in the tank",
+     "sec": 1.8
+    }
+   ]
+  },
+  {
+   "line": 20,
+   "text": "Up to a strong breeze.",
+   "start": 59.7,
+   "seconds": 1.9,
+   "shots": [
+    {
+     "see": "Out at sea the wind tears white foam off the waves",
+     "kind": "footage",
+     "search": [
+      "storm waves foam wind",
+      "spindrift ocean storm"
+     ],
+     "mute": "The film is gone",
+     "sec": 1.9,
+     "figure": "WIND 260 km/h = 160 mph"
+    }
+   ]
+  },
+  {
+   "line": 21,
+   "text": "So you cool the sea: almost as much water as in the Great Lakes, two degrees colder.",
+   "start": 61.6,
+   "seconds": 5.5,
+   "shots": [
+    {
+     "see": "A temperature map of the ocean: the sea is red, one patch turns blue",
+     "kind": "NASA",
+     "search": [
+      "sea surface temperature map hurricane"
+     ],
+     "mute": "The sea is cooled",
+     "sec": 1.8,
+     "from": "nasa GSFC_20171004_m12738_RapidIntensification, blue patch drawn"
+    },
+    {
+     "see": "The Great Lakes from space",
+     "kind": "NASA",
+     "search": [
+      "Great Lakes satellite"
+     ],
+     "mute": "That much water",
+     "sec": 1.8,
+     "label": "21,000 km³ = 5,000 CUBIC MILES",
+     "from": "nasa GSFC_20171208_Archive_e001937"
+    },
+    {
+     "see": "A thick pipe pours cold water into the sea",
+     "kind": "footage",
+     "search": [
+      "large pipe discharge water sea",
+      "dredging pipe water"
+     ],
+     "mute": "Pumping cold water",
+     "sec": 1.8,
+     "label": "−2 °C = −3.6 °F"
+    }
+   ]
+  },
+  {
+   "line": 22,
+   "text": "In the computer, that makes the hurricane fifteen per cent weaker.",
+   "start": 67.1,
+   "seconds": 3.7,
+   "shots": [
+    {
+     "see": "A hurricane in a computer, drawn in fine coloured lines",
+     "kind": "NASA",
+     "search": [
+      "hurricane simulation"
+     ],
+     "mute": "Tested in a computer",
+     "sec": 1.9,
+     "label": "SIMULATION",
+     "from": "nasa GSFC_20171113_Hurricanes_m12772_Aerosols (another simulation than the study: say so in the description)"
+    },
+    {
+     "see": "The same storm closer: the number beside it sinks a little",
+     "kind": "NASA",
+     "search": [
+      "hurricane simulation"
+     ],
+     "mute": "Hardly weaker",
+     "sec": 1.9,
+     "figure": "WIND 260 to 221 km/h"
+    }
+   ]
+  },
+  {
+   "line": 23,
+   "text": "Hurricanes do die. Over cold water, in dry air, or over land.",
+   "start": 70.8,
+   "seconds": 3.9,
+   "shots": [
+    {
+     "see": "A spiral frays, its eye fills with clouds",
+     "kind": "NASA",
+     "search": [
+      "hurricane cloud-covered eye"
+     ],
+     "mute": "It falls apart",
+     "sec": 1.1,
+     "from": "nasa GSFC_20171208_Archive_e001043"
+    },
+    {
+     "see": "Grey, cold sea",
+     "kind": "footage",
+     "search": [
+      "cold grey ocean",
+      "north atlantic waves"
+     ],
+     "mute": "Cold water",
+     "sec": 0.9,
+     "label": "COLD WATER"
+    },
+    {
+     "see": "Yellow desert dust drifts over the Atlantic",
+     "kind": "NASA",
+     "search": [
+      "Saharan dust Atlantic"
+     ],
+     "mute": "Dry air",
+     "sec": 0.9,
+     "label": "DRY AIR",
+     "from": "nasa GSFC_20150224_CALIPSO_m11775_Saharan_Dust_CloseUp"
+    },
+    {
+     "see": "The spiral reaches a coast",
+     "kind": "NASA",
+     "search": [
+      "hurricane landfall satellite"
+     ],
+     "mute": "Land",
+     "sec": 0.9,
+     "label": "LAND"
+    }
+   ]
+  },
+  {
+   "line": 24,
+   "text": "You can't order the first two.",
+   "start": 74.8,
+   "seconds": 2.1,
+   "shots": [
+    {
+     "see": "An empty sea to the horizon, seen from high above",
+     "kind": "footage",
+     "search": [
+      "open ocean aerial horizon"
+     ],
+     "mute": "Nobody can bring you that",
+     "sec": 2.1
+    }
+   ]
+  },
+  {
+   "line": 25,
+   "text": "And the third is where you live.",
+   "start": 76.9,
+   "seconds": 2.6,
+   "shots": [
+    {
+     "see": "A coast at night from the space station: the lights of towns run along the sea like a necklace",
+     "kind": "NASA",
+     "search": [
+      "Florida at night space station",
+      "Gulf coast night space station"
+     ],
+     "mute": "People live there",
+     "sec": 2.6
+    }
+   ]
+  },
+  {
+   "line": 26,
+   "text": "So the best plan is still this one. Don't stand there.",
+   "start": 79.5,
+   "seconds": 3.7,
+   "shots": [
+    {
+     "see": "A blue road sign with a white arrow: evacuation route, palm trees behind it",
+     "kind": "photo",
+     "search": [
+      "hurricane evacuation route sign"
+     ],
+     "mute": "The way out",
+     "sec": 1.9,
+     "from": "Wikimedia Commons or Pexels"
+    },
+    {
+     "see": "Cars drive inland on a long straight road, dark clouds behind them",
+     "kind": "footage",
+     "search": [
+      "highway cars storm clouds",
+      "road traffic dark clouds"
+     ],
+     "mute": "People leave in time",
+     "sec": 1.9
+    }
+   ]
+  },
+  {
+   "line": 27,
+   "text": "Not even when the sky is blue.",
+   "start": 83.2,
+   "seconds": 3.4,
+   "shots": [
+    {
+     "see": "Back in the eye, seen from the water: sun and blue sky, and the white wall of cloud comes closer",
+     "kind": "footage",
+     "search": [
+      "eye of hurricane from ship",
+      "towering cloud wall over sea blue sky"
+     ],
+     "mute": "Blue sky, and the wall comes",
+     "sec": 3.4,
+     "label": "TOMORROW: A HOLE THROUGH THE EARTH",
+     "note": "another view than the first shot; stays until the last note"
+    }
+   ]
+  }
+ ]
+}

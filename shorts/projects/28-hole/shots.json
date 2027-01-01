@@ -1,0 +1,666 @@
+{
+ "about": {
+  "about": "Shot list of Short 28 (IMPOSSIBLE #17, Wednesday 6 January 2027). kind: footage (Pexels, Adobe Stock free collection, Wikimedia), NASA, photo, drawing. mute: what a stranger understands without sound. sec: estimate at 195 words a minute plus the pauses, the voice decides. from: what the long film L02 already has (src_*.json there); take other seconds of its clips, the long film comes four days later.",
+  "journey": "One fall, from the rim to the floor. The boots of the jumper come back: rim (line 1), landing (line 1), on the white ground (line 23). The shaft is always the same drawing.",
+  "figure": "A depth line at the left edge from line 10 on, true to scale against the whole way to the centre (6,371 km), so that the viewer sees how short the way is. 0 km, 200 km/h | 40 km, 48 minutes, 18 km/h | 113 km, 16 hours, 3 km/h | 150 km, 30 hours | 300 km, days later. Speeds and times: calc.py of L02.",
+  "real_share": "76 % of the time is real footage or photos (kinds footage, NASA, photo), the rest is drawing",
+  "seconds": 85.5,
+  "shots": 43
+ },
+ "lines": [
+  {
+   "line": 1,
+   "text": "This hole has no bottom. You jump, and days later, you land.",
+   "start": 0,
+   "seconds": 4.0,
+   "shots": [
+    {
+     "see": "The camera flies to the rim of a huge round hole in the ground; somebody runs, jumps, and the dark swallows them",
+     "kind": "footage",
+     "search": [
+      "base jump cave",
+      "Sotano de las Golondrinas jump",
+      "jumping into sinkhole"
+     ],
+     "mute": "A jump into the dark",
+     "sec": 2.1,
+     "label": "12,742 km STRAIGHT DOWN / IMPOSSIBLE #17",
+     "note": "no face; the jump begins in the first second"
+    },
+    {
+     "see": "Two boots touch down on something pale and hard, in the dark",
+     "kind": "footage",
+     "search": [
+      "boots on ice dark close up",
+      "boots landing snow night"
+     ],
+     "mute": "They land on something",
+     "sec": 1.9,
+     "figure": "DAYS LATER",
+     "note": "do not say or show yet what it is"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "text": "The hole goes right through the Earth.",
+   "start": 4.0,
+   "seconds": 2.4,
+   "shots": [
+    {
+     "see": "The Earth cut open: a thin black hole runs right through the middle",
+     "kind": "drawing",
+     "search": [
+      "Earth cut open"
+     ],
+     "mute": "A hole through the Earth",
+     "sec": 2.4,
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 59_A_through"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "text": "Down there, the rock glows, and it squeezes any hole shut.",
+   "start": 6.4,
+   "seconds": 3.6,
+   "shots": [
+    {
+     "see": "Glowing rock under a broken black crust",
+     "kind": "footage",
+     "search": [
+      "lava crust glowing",
+      "molten rock close up"
+     ],
+     "mute": "It glows down there",
+     "sec": 1.8,
+     "from": "pexels 7923692 (used in the long film, other seconds)"
+    },
+    {
+     "see": "The walls of a deep hole bulge and close",
+     "kind": "drawing",
+     "search": [
+      "borehole closing"
+     ],
+     "mute": "The hole closes",
+     "sec": 1.8,
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 28_A_closing"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "text": "So we cheat: the walls hold, and stay cool. So do you.",
+   "start": 10.0,
+   "seconds": 4.0,
+   "shots": [
+    {
+     "see": "The glow goes out, the walls become smooth and stand still",
+     "kind": "drawing",
+     "search": [
+      "smooth shaft wall"
+     ],
+     "mute": "The walls behave",
+     "sec": 2.0,
+     "label": "WE CHEAT: WALLS AT 20 °C",
+     "from": "own, same hole as before"
+    },
+    {
+     "see": "Hands close a helmet strap and pull down the goggles, a deep breath, from behind",
+     "kind": "footage",
+     "search": [
+      "skydiver putting on goggles",
+      "helmet strap close up"
+     ],
+     "mute": "Somebody gets ready",
+     "sec": 2.0,
+     "note": "no face"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "text": "From most of the United States, you'd come out under the Indian Ocean.",
+   "start": 14.0,
+   "seconds": 4.2,
+   "shots": [
+    {
+     "see": "The globe turns from America to its other side: nothing but blue sea",
+     "kind": "NASA",
+     "search": [
+      "Earth from space rotating",
+      "Blue Marble rotation"
+     ],
+     "mute": "The other side is water",
+     "sec": 2.1,
+     "label": "EXACTLY OPPOSITE"
+    },
+    {
+     "see": "Dark blue water from below, the light far above",
+     "kind": "footage",
+     "search": [
+      "deep ocean looking up",
+      "underwater dark blue light rays"
+     ],
+     "mute": "The bottom of an ocean",
+     "sec": 2.1,
+     "label": "INDIAN OCEAN"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "text": "So you start in Madrid. The other end is a village in New Zealand,",
+   "start": 18.2,
+   "seconds": 4.4,
+   "shots": [
+    {
+     "see": "Madrid from above, red roofs around a big square",
+     "kind": "footage",
+     "search": [
+      "Madrid aerial",
+      "Madrid Plaza Mayor drone"
+     ],
+     "mute": "A dry place to start",
+     "sec": 2.2,
+     "label": "MADRID"
+    },
+    {
+     "see": "Green hills with sheep and a small road",
+     "kind": "footage",
+     "search": [
+      "New Zealand hills sheep",
+      "New Zealand farmland aerial"
+     ],
+     "mute": "A dry place to come out",
+     "sec": 2.2,
+     "label": "WEBER, NEW ZEALAND. POPULATION: 135"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "text": "just thirty-eight minutes away.",
+   "start": 22.6,
+   "seconds": 1.8,
+   "shots": [
+    {
+     "see": "A bright dot shoots through the cut-open Earth from one side to the other, a clock runs to 38:00",
+     "kind": "drawing",
+     "search": [
+      "Earth cut open"
+     ],
+     "mute": "It should be quick",
+     "sec": 1.8,
+     "label": "WITHOUT AIR",
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 59_A_through"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "text": "But if you can fall in, so can the air.",
+   "start": 24.5,
+   "seconds": 3.4,
+   "shots": [
+    {
+     "see": "Clouds pour over the edge of a mountain like a waterfall",
+     "kind": "footage",
+     "search": [
+      "cloud waterfall mountain",
+      "fog flowing over ridge"
+     ],
+     "mute": "Air can fall",
+     "sec": 1.7
+    },
+    {
+     "see": "White mist sinks into a dark round shaft",
+     "kind": "footage",
+     "search": [
+      "mist falling into hole",
+      "fog sinking dark"
+     ],
+     "mute": "It falls in, too",
+     "sec": 1.7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "text": "It's squeezed by its own weight. Near the top, the pressure doubles every six kilometres.",
+   "start": 27.8,
+   "seconds": 4.9,
+   "shots": [
+    {
+     "see": "The air in the hole as a stack of layers, each one flatter and darker than the one above",
+     "kind": "drawing",
+     "search": [
+      "air column layers"
+     ],
+     "mute": "Squeezed by its own weight",
+     "sec": 2.5,
+     "label": "6 km ×2 | 12 km ×4 | 18 km ×8 | 24 km ×16",
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 61_A_doubles"
+    },
+    {
+     "see": "The needle of a pressure gauge climbs",
+     "kind": "footage",
+     "search": [
+      "pressure gauge needle",
+      "manometer close up"
+     ],
+     "mute": "The pressure climbs",
+     "sec": 2.5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "text": "At first, you fall at two hundred kilometres an hour.",
+   "start": 32.8,
+   "seconds": 3.3,
+   "shots": [
+    {
+     "see": "A skydiver, seen from above, falls fast towards the clouds far below",
+     "kind": "footage",
+     "search": [
+      "skydiver free fall from above",
+      "skydiving point of view"
+     ],
+     "mute": "Falling at full speed",
+     "sec": 1.6,
+     "label": "200 km/h = 124 mph",
+     "figure": "0 km"
+    },
+    {
+     "see": "The wall of a deep shaft rushes upwards",
+     "kind": "footage",
+     "search": [
+      "falling down shaft camera",
+      "deep well camera going down"
+     ],
+     "mute": "Down the shaft",
+     "sec": 1.6
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "text": "Forty kilometres down, the air is so thick that it is your parachute.",
+   "start": 36.0,
+   "seconds": 4.2,
+   "shots": [
+    {
+     "see": "A parachute opens, and the fall turns into floating",
+     "kind": "footage",
+     "search": [
+      "parachute opening",
+      "parachute canopy deploy"
+     ],
+     "mute": "Much slower now",
+     "sec": 2.1
+    },
+    {
+     "see": "The canopy hangs almost still in the evening light",
+     "kind": "footage",
+     "search": [
+      "parachute sunset slow",
+      "paraglider sunset"
+     ],
+     "mute": "Almost floating",
+     "sec": 2.1,
+     "label": "18 km/h = 11 mph",
+     "figure": "40 km, 48 MINUTES"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "text": "That's nice, because now you can't crash. But it keeps getting thicker.",
+   "start": 40.3,
+   "seconds": 4.0,
+   "shots": [
+    {
+     "see": "Two feet touch the grass softly as somebody lands under a parachute",
+     "kind": "footage",
+     "search": [
+      "parachute landing feet grass"
+     ],
+     "mute": "No crash",
+     "sec": 2.0
+    },
+    {
+     "see": "The air in the shaft gets darker and denser, layer by layer",
+     "kind": "drawing",
+     "search": [
+      "air column"
+     ],
+     "mute": "It goes on getting thicker",
+     "sec": 2.0,
+     "figure": "40 to 100 km",
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 61_A_doubles, continued"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "text": "Past a hundred kilometres, the air is as heavy as water.",
+   "start": 44.3,
+   "seconds": 3.6,
+   "shots": [
+    {
+     "see": "A diver hangs motionless in dark blue water",
+     "kind": "footage",
+     "search": [
+      "freediver deep blue",
+      "freediver sinking"
+     ],
+     "mute": "Like deep water",
+     "sec": 1.8
+    },
+    {
+     "see": "The diver sinks slowly, away from the light",
+     "kind": "footage",
+     "search": [
+      "freediver descending dark"
+     ],
+     "mute": "Only sinking",
+     "sec": 1.8,
+     "label": "AIR, AS HEAVY AS WATER",
+     "figure": "113 km, 16 HOURS"
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "text": "You sink more slowly than you walk.",
+   "start": 47.9,
+   "seconds": 2.5,
+   "shots": [
+    {
+     "see": "The shoes of a walker on a pavement, calm steps",
+     "kind": "footage",
+     "search": [
+      "walking shoes pavement close up",
+      "feet walking street"
+     ],
+     "mute": "Slower than this",
+     "sec": 2.5,
+     "label": "YOU: 3 km/h. A WALKER: 5 km/h"
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "text": "You want a drink. But at a hundred and fifty, the water in your bottle is ice.",
+   "start": 50.3,
+   "seconds": 5.5,
+   "shots": [
+    {
+     "see": "A hand lifts a clear bottle of water",
+     "kind": "footage",
+     "search": [
+      "hand water bottle close up",
+      "clear bottle water"
+     ],
+     "mute": "Something to drink",
+     "sec": 1.6
+    },
+    {
+     "see": "The water in a bottle turns to ice from top to bottom within a second or two",
+     "kind": "footage",
+     "search": [
+      "supercooled water bottle freezing",
+      "instant ice water bottle"
+     ],
+     "mute": "It freezes at once",
+     "sec": 2.3,
+     "label": "ABOUT 150 km, 20 °C",
+     "note": "the clip shows very cold water that freezes at a knock; the description says so"
+    },
+    {
+     "see": "Needles of ice grow through water, very close",
+     "kind": "footage",
+     "search": [
+      "ice crystals growing macro",
+      "water freezing macro"
+     ],
+     "mute": "Ice",
+     "sec": 1.6
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "text": "At room temperature. That's what pressure does.",
+   "start": 55.8,
+   "seconds": 2.5,
+   "shots": [
+    {
+     "see": "A thermometer on a wall shows twenty degrees",
+     "kind": "footage",
+     "search": [
+      "room thermometer close up",
+      "wall thermometer"
+     ],
+     "mute": "It is not cold",
+     "sec": 1.1,
+     "label": "20 °C = 68 °F"
+    },
+    {
+     "see": "A heavy press comes down slowly",
+     "kind": "footage",
+     "search": [
+      "hydraulic press close up",
+      "hydraulic press slow"
+     ],
+     "mute": "Pressure does it",
+     "sec": 1.4,
+     "label": "9,000 TIMES THE PRESSURE ABOVE"
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "text": "And at about three hundred, it does the same to the air.",
+   "start": 58.3,
+   "seconds": 4.1,
+   "shots": [
+    {
+     "see": "At the bottom of the shaft the air turns white and hard, crystals grow across it",
+     "kind": "drawing",
+     "search": [
+      "air column solid"
+     ],
+     "mute": "The air freezes",
+     "sec": 2.4,
+     "label": "ABOUT 300 km: AN ESTIMATE",
+     "figure": "300 km",
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 65_A_solid"
+    },
+    {
+     "see": "The white ground closes the shaft from wall to wall",
+     "kind": "drawing",
+     "search": [
+      "solid floor shaft"
+     ],
+     "mute": "The hole has a floor",
+     "sec": 1.7,
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 65_A_solid"
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "text": "So this is where you land. On solid air.",
+   "start": 62.4,
+   "seconds": 3.2,
+   "shots": [
+    {
+     "see": "A tiny person stands on the white floor at the bottom of the shaft, far above them a dot of light",
+     "kind": "drawing",
+     "search": [
+      "person in shaft"
+     ],
+     "mute": "Standing on solid air",
+     "sec": 1.8,
+     "figure": "300 km, DAYS LATER",
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 67_A_landed"
+    },
+    {
+     "see": "A heel knocks on the pale ground: it is hard",
+     "kind": "footage",
+     "search": [
+      "boot heel on ice close up",
+      "boots on frozen ground"
+     ],
+     "mute": "It holds",
+     "sec": 1.5
+    }
+   ]
+  },
+  {
+   "line": 19,
+   "text": "That's our own calculation.",
+   "start": 65.6,
+   "seconds": 1.4,
+   "shots": [
+    {
+     "see": "A hand writes numbers and a curve on paper",
+     "kind": "footage",
+     "search": [
+      "writing equations paper close up",
+      "hand writing formulas"
+     ],
+     "mute": "Somebody calculated this",
+     "sec": 1.4,
+     "label": "OUR CALCULATION"
+    }
+   ]
+  },
+  {
+   "line": 20,
+   "text": "But laboratories have already done it with nitrogen, and that's most of our air.",
+   "start": 67.0,
+   "seconds": 4.6,
+   "shots": [
+    {
+     "see": "A small steel press between two fingers: the tool with two diamonds that squeezes gases",
+     "kind": "photo",
+     "search": [
+      "diamond anvil cell"
+     ],
+     "mute": "The tool from the laboratory",
+     "sec": 2.3,
+     "label": "25,000 TIMES THE PRESSURE OF THE AIR",
+     "from": "the photo of the long film (Wikimedia Commons, licence noted there)"
+    },
+    {
+     "see": "A laser beam runs through a dark laboratory",
+     "kind": "footage",
+     "search": [
+      "laser laboratory dark",
+      "laser experiment physics"
+     ],
+     "mute": "Done in a laboratory",
+     "sec": 2.3
+    }
+   ]
+  },
+  {
+   "line": 21,
+   "text": "You can dig. But for every shovel you take out, more air falls in from above.",
+   "start": 71.6,
+   "seconds": 5.2,
+   "shots": [
+    {
+     "see": "A shovel bites into hard white ground",
+     "kind": "footage",
+     "search": [
+      "shovel hard snow close up",
+      "digging ice shovel"
+     ],
+     "mute": "Digging on",
+     "sec": 2.6
+    },
+    {
+     "see": "White mist flows back into the hole and fills it",
+     "kind": "footage",
+     "search": [
+      "dry ice fog filling",
+      "fog flowing into bowl"
+     ],
+     "mute": "It fills up again",
+     "sec": 2.6
+    }
+   ]
+  },
+  {
+   "line": 22,
+   "text": "And the centre of the Earth is still six thousand kilometres down.",
+   "start": 76.8,
+   "seconds": 4.1,
+   "shots": [
+    {
+     "see": "The Earth cut open, true to scale: a tiny dot just under the surface, the long way to the middle below it",
+     "kind": "drawing",
+     "search": [
+      "Earth cut open scale"
+     ],
+     "mute": "Hardly begun",
+     "sec": 2.6,
+     "label": "DONE: 300 km. TO GO: 6,071 km",
+     "from": "drawings of the long film, work/L02-digging/d (earth.py, pieces.py), drawn again in 9:16: 59_A_through, with the depth line"
+    },
+    {
+     "see": "A look down into a black shaft",
+     "kind": "footage",
+     "search": [
+      "looking down deep shaft",
+      "black hole well from above"
+     ],
+     "mute": "Endless dark",
+     "sec": 1.5
+    }
+   ]
+  },
+  {
+   "line": 23,
+   "text": "So the hole does have a bottom.",
+   "start": 80.9,
+   "seconds": 2.5,
+   "shots": [
+    {
+     "see": "The boots on the pale ground again, from another side, a little light falls on them from above",
+     "kind": "footage",
+     "search": [
+      "boots standing on ice",
+      "boots snow light from above"
+     ],
+     "mute": "This is the bottom",
+     "sec": 2.5
+    }
+   ]
+  },
+  {
+   "line": 24,
+   "text": "It's the sky.",
+   "start": 83.4,
+   "seconds": 2.1,
+   "shots": [
+    {
+     "see": "From the bottom of a deep round shaft, looking up: a small disc of blue sky, a cloud crosses it",
+     "kind": "footage",
+     "search": [
+      "looking up from bottom of well",
+      "sinkhole sky from below"
+     ],
+     "mute": "Only the sky above",
+     "sec": 2.1,
+     "label": "SUNDAY: THE WHOLE STORY, IN 9 MINUTES",
+     "note": "another view than the last shot of the long film; stays until the last note"
+    }
+   ]
+  }
+ ]
+}

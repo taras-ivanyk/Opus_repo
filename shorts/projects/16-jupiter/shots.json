@@ -1,97 +1,827 @@
-[
- {
-  "words": "You can't land on Jupiter.",
-  "see": "0.0-1.75 s. From the first frame a white and yellow fireball roars past, burning pieces tear off and fly at the camera, the picture shakes. Behind it brown and white cloud bands rush closer. Text hook on top: HALF THE HEAT SHIELD / GONE.",
-  "from": "nasa: art001m1203451716, 318-322 s (real plasma and sparks outside the window of NASA's Orion on its return from the Moon; crop the window frame out). own: the clouds of nasa: PIA22424 (real photo, Juno) rush closer behind the plasma instead of the Earth"
+{
+ "about": {
+  "about": "Shot list of Short 16 (IMPOSSIBLE #15, Monday 4 January 2027). kind: footage (Pexels, Adobe Stock free collection, Wikimedia), NASA, photo, drawing (also everything composed from real photos). mute: what a stranger understands without sound. sec: estimate at 195 words a minute plus the pauses, the voice decides. from: an address that exists in the NASA library (checked by search on 1 January 2027, not looked at).",
+  "journey": "One way down, seen from your eyes. Two things come back: the gauge and the red balloon. The balloon falls in lines 1, 16, 31 and 32, each time smaller.",
+  "figure": "A narrow gauge at the left edge from line 3 on: depth below the cloud tops and temperature. 0 km −140 °C | 80 km 20 °C (stands still in lines 20 to 22) | 150 km 150 °C | 200 km 255 °C | 640 km 1,060 °C | 850 km 1,430 °C | then the number fades out: no ground, no end. Miles and Fahrenheit small beside it.",
+  "real_share": "77 % of the time is real footage or photos (kinds footage, NASA, photo), the rest is drawing",
+  "seconds": 94.3,
+  "shots": 50
  },
- {
-  "words": "In nineteen ninety-five,",
-  "see": "1.75-3.7 s. The real probe before its flight: a silver metal ball above its dark cone-shaped shield, the camera slides along it. Label: GALILEO PROBE / 7 DECEMBER 1995.",
-  "from": "nasa: ARC-1984-AC84-0228-3 (photo of the real probe and heat shield; crop to the hardware, the two technicians must not be seen), depth and dolly"
- },
- {
-  "words": "NASA dropped a probe into it anyway.",
-  "see": "3.7-5.7 s. Seen from behind: the small closed cone falls away from us towards endless swirling clouds and shrinks to a dot. Only clouds up to all edges, never the whole planet: that one is kept for the last line.",
-  "from": "own: probe cut out of a photo, falling onto nasa: PIA22687 (real photo, Juno; camera dives in). Photo of the probe: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A small closed space probe seen from behind and slightly above, a blunt dark brown cone about one metre wide with a rounded pale back cover, scorched carbon texture, hard sunlight from the left, plain black background"
- },
- {
-  "words": "It came in so fast, the gas in front",
-  "see": "5.7-8.2 s. A blunt body from the side in a stream of hot gas: right in front of it stands a blinding glowing layer. That layer is what the voice talks about. Label: 47 km/s.",
-  "from": "nasa: ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb, 170-184 s (real test of heat shield material in the arc jet; turn it so that the glowing side points down)"
- },
- {
-  "words": "got twice as hot as the surface of the Sun.",
-  "see": "8.2-11.0 s. The real surface of the Sun in visible light with a dark sunspot. Labels one after the other: SUN 5,500 °C, then GAS AT THE PROBE 16,000 °C.",
-  "from": "nasa: GSFC_20170804_SDO_m12105_SunSpot, 3-8 s (visible light, right third of the picture; the ultraviolet films do not show the surface)"
- },
- {
-  "words": "The heat shield held.",
-  "see": "11.0-12.4 s. The shield from the front: orange glow, crumbs tear off, but it does not break. Label: 152 kg, then 70 kg.",
-  "from": "nasa: ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb, 192-206 s (same test, other view)"
- },
- {
-  "words": "The parachute opened.",
-  "see": "12.4-13.7 s. A white parachute snaps open in the dark.",
-  "from": "nasa: ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb, 137-139 s (real parachute test in a wind tunnel; darken the lamps of the hall)"
- },
- {
-  "words": "Then, after fifty-eight minutes,",
-  "see": "13.7-15.5 s. The silver ball hangs small under its parachute in a brown dusk that gets darker, lightning far below. Label: 150 °C / 23 x EARTH'S PRESSURE.",
-  "from": "photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A small silver metal ball with round ports hanging on long thin lines under a wide white parachute, seen from slightly above and far away, in an endless hazy brown and orange sky with towering dark clouds below, last light from above, no ground, no horizon (own: slow sinking, fog drifts, lightning inside the clouds below)"
- },
- {
-  "words": "the heat killed its radio.",
-  "see": "15.5-17.2 s. The wave on an old green measuring screen jumps, breaks into noise and dies to a flat line; the crackle of the radio stops at the same moment.",
-  "from": "pexels: oscilloscope signal wave, oscilloscope screen close up, tv static noise"
- },
- {
-  "words": "But the probe kept falling.",
-  "see": "17.2-18.9 s. The ball sinks past the camera, from the last light into the dark below. Looking down: nothing.",
-  "from": "own: ball and parachute cut out of the photo of the shot before, camera tilts down with them. Background pexels: flying through dark clouds, dark storm clouds from above"
- },
- {
-  "words": "First the parachute melted.",
-  "see": "18.9-20.4 s. Close: holes open in the white cloth, their edges shrink back and drip. No flames and no smoke, there is no oxygen on Jupiter. Small label: ESTIMATE. NOBODY SAW THIS.",
-  "from": "own: holes that grow and sag, made from the photo's own pixels. Photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. Macro photograph of tightly stretched white woven parachute cloth with a seam and one cord, warm orange light shining through from below, dark background. Or pexels: plastic melting close up, melting nylon"
- },
- {
-  "words": "Then the aluminum.",
-  "see": "20.4-21.7 s. Bright silver metal goes soft and runs.",
-  "from": "pexels: molten aluminium pouring foundry close up, liquid metal flowing (found: 5121753, flowing molten steel, as a reserve)"
- },
- {
-  "words": "Then the titanium.",
-  "see": "21.7-23.2 s. The moment the story is about: the ball itself glows from red to white, sags and lets go of the first heavy drops. No flames.",
-  "from": "own: simulate the sagging ball (colour follows the temperature up to white, drops fall straight down). Photo: Photorealistic photograph, natural light, sharp, 35mm lens, no text, no logos. A silver titanium metal ball with small round ports floating in dense dark orange haze, filling half of the picture, glowing dull red on its lower half, no fire, no smoke, no ground"
- },
- {
-  "words": "And still no ground.",
-  "see": "23.2-24.7 s. The camera dives straight down through dark red-brown fog, faster and faster. Nothing comes.",
-  "from": "pexels: flying down through clouds, dark smoke rising black background (own: brown grade, movement upwards = falling)"
- },
- {
-  "words": "There isn't any. The gas just thickens",
-  "see": "24.7-27.3 s. A real sea in thick fog: where the sky ends and the water begins cannot be found.",
-  "from": "pexels: foggy sea no horizon, misty ocean drone, fog over calm water"
- },
- {
-  "words": "into a liquid, with no surface in between.",
-  "see": "27.3-30.0 s. Falling on in one single shot: wisps of fog become slow heavy swirls, like cream in coffee, without a cut and without a line.",
-  "from": "own: slow cross-fade in the same direction of movement and the same brown gold colour from pexels: fog clouds close up to pexels: ink swirling in water macro, milk in coffee slow motion"
- },
- {
-  "words": "Ten hours in, there was nothing left to land.",
-  "see": "30.0-32.95 s. The last white-hot drop hangs in the glow, gets smaller, becomes a thread of vapour and is gone. Label: 10 HOURS AFTER ENTRY (NASA ESTIMATE).",
-  "from": "own: simulate the shrinking glowing drop and its vapour over the swirls of the shot before, darker"
- },
- {
-  "words": "The probe never touched down on Jupiter.",
-  "see": "32.95-35.35 s. Real clouds of Jupiter from above, a slow glide. Nothing is on them.",
-  "from": "nasa: PIA22687, PIA22424 or PIA21981 (real photos, Juno; not the one used in shot 3), depth and pan"
- },
- {
-  "words": "It became Jupiter.",
-  "see": "35.35-37.6 s. In one movement the camera pulls back: swirls become bands, bands become a ball. For the first time the whole planet, calm, turning in black space. The last frame stays.",
-  "from": "nasa: PIA02873 or PIA22946 (real full-disc photos), turned with tools/globe.py; start inside the clouds, end with the whole planet"
- }
-]
+ "lines": [
+  {
+   "line": 1,
+   "text": "You let go of a helium balloon, and it falls.",
+   "start": 0,
+   "seconds": 3.4,
+   "shots": [
+    {
+     "see": "An open hand lets go of a red balloon, and the balloon drops instead of rising, high above brown and white bands of cloud",
+     "kind": "drawing",
+     "search": [
+      "hand releasing red balloon",
+      "red balloon floating away sky"
+     ],
+     "mute": "A balloon falls down",
+     "sec": 1.7,
+     "label": "11 EARTHS WIDE. NO FLOOR. / IMPOSSIBLE #15",
+     "from": "a real balloon clip, cut out and turned upside down, over a real Juno photo: nasa PIA25016, PIA22947 or PIA26077",
+     "note": "The balloon must move from the very first frame. Everything else stays still."
+    },
+    {
+     "see": "From above: the red balloon falls away from us and gets small over the swirls of Jupiter",
+     "kind": "drawing",
+     "search": [
+      "red balloon from above",
+      "Juno cloud tops"
+     ],
+     "mute": "It falls towards a strange planet",
+     "sec": 1.7,
+     "from": "the same cut-out, nasa PIA22947"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "text": "This is Jupiter, and you are here to land on it.",
+   "start": 3.4,
+   "seconds": 3.6,
+   "shots": [
+    {
+     "see": "The whole of Jupiter turns in black space, with its stripes and the red spot",
+     "kind": "NASA",
+     "search": [
+      "Jupiter Hubble rotation",
+      "Jupiter global map rotating"
+     ],
+     "mute": "Jupiter",
+     "sec": 2.2,
+     "from": "nasa GSFC_20190808_HST_m13279_Jupiter"
+    },
+    {
+     "see": "A small blunt capsule, seen from behind, flies towards the planet, which fills more and more of the picture",
+     "kind": "drawing",
+     "search": [
+      "Galileo probe",
+      "space capsule behind"
+     ],
+     "mute": "Something small flies into it",
+     "sec": 1.5,
+     "from": "capsule cut out of a real photo, over the Hubble picture"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "text": "You arrive at forty-seven kilometres a second.",
+   "start": 7.1,
+   "seconds": 2.6,
+   "shots": [
+    {
+     "see": "Real stripes and whirls of cloud rush towards us, faster and faster",
+     "kind": "NASA",
+     "search": [
+      "Juno close flyby",
+      "Jupiter cloud tops"
+     ],
+     "mute": "A dive at insane speed",
+     "sec": 2.6,
+     "label": "47 km/s = 106,000 mph",
+     "figure": "0 km, −140 °C",
+     "from": "nasa PIA26077, PIA22947, one long camera dive"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "text": "London to Paris in seven seconds.",
+   "start": 9.7,
+   "seconds": 2.1,
+   "shots": [
+    {
+     "see": "Europe at night from the space station: a bright line shoots from the lights of London to the lights of Paris",
+     "kind": "NASA",
+     "search": [
+      "English Channel night space station",
+      "London Paris night from space"
+     ],
+     "mute": "Two cities, one flash",
+     "sec": 2.1,
+     "label": "344 km IN 7 SECONDS",
+     "from": "nasa iss028e024360 (north-west Europe at night), line drawn on top"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "text": "No parachute survives that. So first, a heat shield.",
+   "start": 11.8,
+   "seconds": 3.0,
+   "shots": [
+    {
+     "see": "A parachute snaps open at enormous speed and tears apart",
+     "kind": "NASA",
+     "search": [
+      "supersonic parachute test failure",
+      "parachute wind tunnel test tear"
+     ],
+     "mute": "The parachute breaks",
+     "sec": 1.5,
+     "label": "REAL TEST",
+     "from": "nasa JPL-20201110-M2020f-0001 or the Ames reel below; if no clip shows a tear, take the violent opening and drop the label"
+    },
+    {
+     "see": "A dark, blunt cone stands in a workshop: the real heat shield of the Jupiter probe",
+     "kind": "NASA",
+     "search": [
+      "Galileo probe deceleration module",
+      "heat shield workshop"
+     ],
+     "mute": "A thick shield instead",
+     "sec": 1.5,
+     "from": "nasa ARC-1984-AC84-0228-3, S89-42091 (crop the technicians out)"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "text": "The gas in front of it gets more than twice as hot as the surface of the Sun.",
+   "start": 14.8,
+   "seconds": 5.7,
+   "shots": [
+    {
+     "see": "From the side: a blunt block in a stream of hot gas, and right in front of it a blinding layer glows",
+     "kind": "NASA",
+     "search": [
+      "arc jet heat shield test",
+      "Ames arc jet"
+     ],
+     "mute": "Gas in front of it glows",
+     "sec": 2.9,
+     "label": "16,000 °C = 28,800 °F",
+     "from": "nasa ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb, 170-184 s"
+    },
+    {
+     "see": "The boiling surface of the Sun with a dark sunspot",
+     "kind": "NASA",
+     "search": [
+      "sunspot close up",
+      "Sun surface visible light"
+     ],
+     "mute": "The Sun for comparison",
+     "sec": 2.9,
+     "label": "SURFACE OF THE SUN: 5,500 °C",
+     "from": "nasa GSFC_20170804_SDO_m12105_SunSpot (visible light, not the ultraviolet films)"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "text": "Two minutes later, half the shield is gone.",
+   "start": 20.5,
+   "seconds": 2.7,
+   "shots": [
+    {
+     "see": "The glowing shield from the front, crumbs tear off it",
+     "kind": "NASA",
+     "search": [
+      "arc jet test front view",
+      "heat shield ablation"
+     ],
+     "mute": "The shield burns away",
+     "sec": 2.7,
+     "label": "152 kg, then 70 kg",
+     "from": "the same Ames reel, 192-206 s"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "text": "And it brakes so hard that you weigh as much as a loaded truck.",
+   "start": 23.2,
+   "seconds": 4.6,
+   "shots": [
+    {
+     "see": "The long arm of a centrifuge whirls round in a hall, faster and faster",
+     "kind": "NASA",
+     "search": [
+      "human centrifuge training",
+      "Ames 20-G centrifuge"
+     ],
+     "mute": "Crushing force",
+     "sec": 2.3,
+     "label": "228 × EARTH'S GRAVITY",
+     "from": "nasa HD 049 Mercury_Gemini_Apollo_Resource Reel 1 (no faces)"
+    },
+    {
+     "see": "A fully loaded truck comes straight at us, low on its wheels",
+     "kind": "footage",
+     "search": [
+      "loaded dump truck front",
+      "heavy truck low angle"
+     ],
+     "mute": "You weigh like this truck",
+     "sec": 2.3,
+     "label": "80 kg FEEL LIKE 18 TONNES"
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "text": "In nineteen ninety-five, a NASA probe survived that.",
+   "start": 27.8,
+   "seconds": 3.0,
+   "shots": [
+    {
+     "see": "The real probe before its flight: a silver ball and its dark shield in a clean room",
+     "kind": "photo",
+     "search": [
+      "Galileo probe assembly 1989",
+      "Galileo probe descent module"
+     ],
+     "mute": "The real machine",
+     "sec": 1.5,
+     "label": "GALILEO PROBE, 7 DECEMBER 1995",
+     "from": "nasa 89PC-0698, S89-42091, slow camera move (tools/depth.py)"
+    },
+    {
+     "see": "A telescope picture of Jupiter: a thin circle marks a dark spot between two bands, where the probe fell in",
+     "kind": "NASA",
+     "search": [
+      "Hubble Galileo probe entry site"
+     ],
+     "mute": "It fell in here",
+     "sec": 1.5,
+     "label": "IT FELL IN HERE",
+     "from": "nasa PIA01259 (Hubble, the real entry site)"
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "text": "Let's say you do, too.",
+   "start": 30.8,
+   "seconds": 1.9,
+   "shots": [
+    {
+     "see": "An astronaut's thick glove gives a thumbs-up",
+     "kind": "NASA",
+     "search": [
+      "astronaut glove thumbs up",
+      "spacewalk glove close up"
+     ],
+     "mute": "You are fine, apparently",
+     "sec": 1.9
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "text": "Now the parachute. You sink through the clouds,",
+   "start": 32.7,
+   "seconds": 2.6,
+   "shots": [
+    {
+     "see": "A parachute opens above us, seen from below through a window",
+     "kind": "NASA",
+     "search": [
+      "Orion parachute deployment",
+      "parachute opening from capsule"
+     ],
+     "mute": "Now the parachute works",
+     "sec": 1.3,
+     "from": "nasa GP011149 or \"A2 chutes to splashdown\""
+    },
+    {
+     "see": "We sink through thick clouds, graded to a warm grey-brown",
+     "kind": "footage",
+     "search": [
+      "flying down through clouds",
+      "descending through clouds window"
+     ],
+     "mute": "Sinking through clouds",
+     "sec": 1.3,
+     "figure": "the gauge runs: 0 to 80 km, −140 to 20 °C"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "text": "until it's twenty degrees, like in your living room.",
+   "start": 35.3,
+   "seconds": 3.1,
+   "shots": [
+    {
+     "see": "Small in the picture, something hangs in the endless brown clouds and gives warm light",
+     "kind": "drawing",
+     "search": [
+      "brown clouds haze",
+      "lamp light in fog"
+     ],
+     "mute": "What hangs there?",
+     "sec": 1.3,
+     "from": "the same scene as the next shot, from far away"
+    },
+    {
+     "see": "An armchair and a lit floor lamp hang in the clouds: a living room without walls",
+     "kind": "drawing",
+     "search": [
+      "armchair floor lamp",
+      "brown clouds haze"
+     ],
+     "mute": "A living room in the sky",
+     "sec": 1.8,
+     "label": "20 °C = 68 °F / PRESSURE LIKE 50 m UNDER WATER",
+     "figure": "80 km, 20 °C",
+     "from": "photo of a real armchair and lamp, cut out, light from the lamp on the clouds around it",
+     "note": "The picture people will remember. It must look photographed: one light, soft shadows on the haze, the chair sways a little."
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "text": "The nicest place on Jupiter. It just has no floor.",
+   "start": 38.3,
+   "seconds": 3.5,
+   "shots": [
+    {
+     "see": "The armchair from the side: its legs stand on nothing",
+     "kind": "drawing",
+     "search": [
+      "armchair side view",
+      "brown clouds"
+     ],
+     "mute": "No floor under the chair",
+     "sec": 1.7
+    },
+    {
+     "see": "Straight down past the chair: a slipper falls and disappears, below there is only darker cloud",
+     "kind": "drawing",
+     "search": [
+      "slipper falling",
+      "looking down clouds"
+     ],
+     "mute": "The slipper never lands",
+     "sec": 1.7
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "text": "So you need a balloon.",
+   "start": 41.8,
+   "seconds": 1.7,
+   "shots": [
+    {
+     "see": "A huge hot-air balloon fills and rises off a field",
+     "kind": "footage",
+     "search": [
+      "hot air balloon inflating",
+      "hot air balloon filling close up"
+     ],
+     "mute": "A balloon could hold you",
+     "sec": 1.7
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "text": "But the sky here is mostly hydrogen, and helium is too heavy for it.",
+   "start": 43.5,
+   "seconds": 4.5,
+   "shots": [
+    {
+     "see": "A balance with two glass balls of the same size: the one with helium sinks, the one with Jupiter's sky goes up",
+     "kind": "drawing",
+     "search": [
+      "old balance scale",
+      "glass balls scale"
+     ],
+     "mute": "Helium is the heavy one",
+     "sec": 2.6,
+     "label": "HELIUM: 1.7 × AS HEAVY AS THIS SKY",
+     "from": "photo of a real balance, the two sides move"
+    },
+    {
+     "see": "The clouds of Jupiter glide by, close",
+     "kind": "NASA",
+     "search": [
+      "Jupiter clouds close",
+      "Juno Jupiter belts"
+     ],
+     "mute": "This is that sky",
+     "sec": 1.9,
+     "label": "86 % HYDROGEN",
+     "from": "nasa PIA25016"
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "text": "That's why yours fell.",
+   "start": 48.0,
+   "seconds": 1.6,
+   "shots": [
+    {
+     "see": "Far below us, tiny, the red balloon is still falling",
+     "kind": "drawing",
+     "search": [
+      "red balloon small",
+      "brown haze"
+     ],
+     "mute": "There goes the red balloon",
+     "sec": 1.6
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "text": "So you fill it with hot sky.",
+   "start": 49.5,
+   "seconds": 2.4,
+   "shots": [
+    {
+     "see": "From inside a hot-air balloon: the burner roars and the flame shoots up",
+     "kind": "footage",
+     "search": [
+      "hot air balloon burner flame inside",
+      "balloon burner close up"
+     ],
+     "mute": "Hot gas lifts",
+     "sec": 2.4,
+     "label": "HOT JUPITER AIR FLOATS"
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "text": "But there's no oxygen here. You can't even light a candle.",
+   "start": 51.9,
+   "seconds": 3.7,
+   "shots": [
+    {
+     "see": "A lighter is struck again and again and only gives sparks",
+     "kind": "footage",
+     "search": [
+      "lighter sparks no flame",
+      "lighter not working close up"
+     ],
+     "mute": "No flame",
+     "sec": 1.8
+    },
+    {
+     "see": "A candle flame shrinks and dies under a glass, a thread of smoke is left",
+     "kind": "footage",
+     "search": [
+      "candle going out under glass",
+      "candle extinguished smoke"
+     ],
+     "mute": "Without oxygen it dies",
+     "sec": 2.0,
+     "label": "OXYGEN: NONE"
+    }
+   ]
+  },
+  {
+   "line": 19,
+   "text": "A nuclear reactor, then. A small one.",
+   "start": 55.6,
+   "seconds": 2.5,
+   "shots": [
+    {
+     "see": "Deep under water the core of a small reactor lights up in blue",
+     "kind": "footage",
+     "search": [
+      "TRIGA reactor pulse",
+      "Cherenkov radiation reactor pool"
+     ],
+     "mute": "A small nuclear reactor",
+     "sec": 2.5,
+     "label": "REAL RESEARCH REACTOR",
+     "from": "Wikimedia Commons, US government or CC BY"
+    }
+   ]
+  },
+  {
+   "line": 20,
+   "text": "On paper, it works.",
+   "start": 58.1,
+   "seconds": 1.4,
+   "shots": [
+    {
+     "see": "The armchair hangs under a huge silver balloon and does not sink any more",
+     "kind": "drawing",
+     "search": [
+      "silver balloon",
+      "armchair"
+     ],
+     "mute": "It holds",
+     "sec": 1.4,
+     "label": "OUR CALCULATION: 50 m WIDE",
+     "figure": "stands still: 80 km, 20 °C"
+    }
+   ]
+  },
+  {
+   "line": 21,
+   "text": "The wind blows at more than five hundred kilometres an hour, and your hair doesn't move.",
+   "start": 59.6,
+   "seconds": 5.1,
+   "shots": [
+    {
+     "see": "Real time-lapse: the bands of cloud on Jupiter race past each other",
+     "kind": "NASA",
+     "search": [
+      "Jupiter hot spots Cassini",
+      "Jupiter cloud motion movie"
+     ],
+     "mute": "A violent wind",
+     "sec": 2.6,
+     "label": "MORE THAN 500 km/h = 310 mph",
+     "from": "nasa GSFC_20130314_Jupiter_m11204_HotSpots (made from Cassini pictures; NASA's probe fell into such a hot spot)"
+    },
+    {
+     "see": "Long hair from behind: not one strand moves",
+     "kind": "footage",
+     "search": [
+      "long hair from behind still",
+      "hair back view close up"
+     ],
+     "mute": "And the hair hangs still",
+     "sec": 2.6
+    }
+   ]
+  },
+  {
+   "line": 22,
+   "text": "You're flying along with it.",
+   "start": 64.7,
+   "seconds": 1.9,
+   "shots": [
+    {
+     "see": "A hot-air balloon and the clouds around it drift side by side at the same speed",
+     "kind": "footage",
+     "search": [
+      "hot air balloon above clouds drone",
+      "balloon drifting with clouds"
+     ],
+     "mute": "Balloon and wind move together",
+     "sec": 1.9
+    }
+   ]
+  },
+  {
+   "line": 23,
+   "text": "But you came to land. So you switch the reactor off.",
+   "start": 66.6,
+   "seconds": 3.8,
+   "shots": [
+    {
+     "see": "A finger presses a heavy red button",
+     "kind": "footage",
+     "search": [
+      "pressing red button industrial",
+      "emergency stop button press"
+     ],
+     "mute": "Switched off",
+     "sec": 1.9
+    },
+    {
+     "see": "The blue glow under water goes dark",
+     "kind": "footage",
+     "search": [
+      "reactor pool blue glow"
+     ],
+     "mute": "The reactor is dead",
+     "sec": 1.9,
+     "figure": "the gauge starts to run again",
+     "from": "the clip of line 19, darkened"
+    }
+   ]
+  },
+  {
+   "line": 24,
+   "text": "A hundred and fifty kilometres down, it's as hot as an oven.",
+   "start": 70.4,
+   "seconds": 3.9,
+   "shots": [
+    {
+     "see": "We sink through dark red-brown smoke",
+     "kind": "footage",
+     "search": [
+      "dark smoke rising",
+      "brown smoke close up"
+     ],
+     "mute": "Deeper and darker",
+     "sec": 1.7,
+     "figure": "80 to 150 km"
+    },
+    {
+     "see": "A cake rises behind the glass of a glowing oven",
+     "kind": "footage",
+     "search": [
+      "cake rising oven",
+      "oven window baking"
+     ],
+     "mute": "As hot as an oven",
+     "sec": 2.2,
+     "label": "150 °C = 300 °F"
+    }
+   ]
+  },
+  {
+   "line": 25,
+   "text": "This is where NASA's probe went silent.",
+   "start": 74.2,
+   "seconds": 2.5,
+   "shots": [
+    {
+     "see": "The green wave on an old oscilloscope trembles and goes flat",
+     "kind": "footage",
+     "search": [
+      "oscilloscope flat line",
+      "old oscilloscope green wave"
+     ],
+     "mute": "The signal dies",
+     "sec": 2.5,
+     "label": "LAST SIGNAL, AFTER 58 MINUTES",
+     "figure": "150 km, 150 °C",
+     "note": "the music gets thin here, the crackle of the radio stops with the line"
+    }
+   ]
+  },
+  {
+   "line": 26,
+   "text": "And still no ground.",
+   "start": 76.8,
+   "seconds": 1.4,
+   "shots": [
+    {
+     "see": "Straight down into black fog: nothing",
+     "kind": "footage",
+     "search": [
+      "black fog",
+      "dark clouds from above"
+     ],
+     "mute": "Still nothing below",
+     "sec": 1.4
+    }
+   ]
+  },
+  {
+   "line": 27,
+   "text": "First the balloon melts. Then your wedding ring. Then the reactor.",
+   "start": 78.2,
+   "seconds": 3.7,
+   "shots": [
+    {
+     "see": "Thin plastic film shrinks, tears and drips in the heat",
+     "kind": "footage",
+     "search": [
+      "plastic film melting",
+      "plastic melting close up"
+     ],
+     "mute": "The balloon melts",
+     "sec": 1.1,
+     "label": "200 km"
+    },
+    {
+     "see": "Gold sinks together in a small glowing crucible",
+     "kind": "footage",
+     "search": [
+      "melting gold jeweller",
+      "gold melting crucible"
+     ],
+     "mute": "The gold ring melts",
+     "sec": 1.3,
+     "label": "640 km"
+    },
+    {
+     "see": "White-hot steel runs",
+     "kind": "footage",
+     "search": [
+      "molten steel pouring",
+      "liquid steel close up"
+     ],
+     "mute": "The steel melts",
+     "sec": 1.3,
+     "label": "850 km / OUR ESTIMATES"
+    }
+   ]
+  },
+  {
+   "line": 28,
+   "text": "And the sky gets thicker and thicker, until it's an ocean.",
+   "start": 81.9,
+   "seconds": 3.6,
+   "shots": [
+    {
+     "see": "Grey fog over a calm sea: no line between air and water",
+     "kind": "footage",
+     "search": [
+      "foggy sea no horizon",
+      "fog over calm water"
+     ],
+     "mute": "Where does the sky end?",
+     "sec": 1.8
+    },
+    {
+     "see": "Without a cut, wisps of fog turn into slow, heavy swirls",
+     "kind": "footage",
+     "search": [
+      "ink in water slow",
+      "milk in water macro"
+     ],
+     "mute": "Air turns into liquid",
+     "sec": 1.8
+    }
+   ]
+  },
+  {
+   "line": 29,
+   "text": "The biggest in the solar system, and it has no surface.",
+   "start": 85.5,
+   "seconds": 3.6,
+   "shots": [
+    {
+     "see": "Golden brown swirls, slow as honey, fill the picture",
+     "kind": "footage",
+     "search": [
+      "golden liquid swirl",
+      "honey swirl macro"
+     ],
+     "mute": "An ocean of something else",
+     "sec": 1.8,
+     "label": "AN OCEAN OF HYDROGEN"
+    },
+    {
+     "see": "Jupiter cut open: from light cloud to dark liquid in one smooth shading, without a line anywhere",
+     "kind": "drawing",
+     "search": [
+      "Jupiter cross section"
+     ],
+     "mute": "No border to hit",
+     "sec": 1.8,
+     "label": "NO SURFACE",
+     "from": "own, in the style of the long film: real textures, clean lines"
+    }
+   ]
+  },
+  {
+   "line": 30,
+   "text": "You never hear a splash.",
+   "start": 89.0,
+   "seconds": 2.0,
+   "shots": [
+    {
+     "see": "The dark swirls close over us, without a sound",
+     "kind": "footage",
+     "search": [
+      "dark liquid swirl slow",
+      "black ink water"
+     ],
+     "mute": "Silence",
+     "sec": 2.0,
+     "note": "the music pauses for this line: nothing is heard"
+    }
+   ]
+  },
+  {
+   "line": 31,
+   "text": "On Jupiter, everything falls.",
+   "start": 91.0,
+   "seconds": 1.5,
+   "shots": [
+    {
+     "see": "High up in the last light, the small red balloon is still falling past the clouds",
+     "kind": "drawing",
+     "search": [
+      "red balloon small",
+      "Jupiter clouds evening light"
+     ],
+     "mute": "The balloon is still falling",
+     "sec": 1.5,
+     "note": "true: a party balloon falls only about 23 km in the first hour. Other distance, other light than the first shot, otherwise it looks as if the film starts again."
+    }
+   ]
+  },
+  {
+   "line": 32,
+   "text": "Nothing lands.",
+   "start": 92.5,
+   "seconds": 1.8,
+   "shots": [
+    {
+     "see": "The red balloon gets smaller until it is a dot and gone",
+     "kind": "drawing",
+     "search": [
+      "red balloon dot"
+     ],
+     "mute": "It never lands",
+     "sec": 1.8,
+     "label": "TOMORROW: NUKING A HURRICANE",
+     "note": "stays until the last note"
+    }
+   ]
+  }
+ ]
+}

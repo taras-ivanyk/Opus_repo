@@ -1,66 +1,327 @@
 {
- "title": "You Can't Stop a Hurricane With a Bomb",
- "description": "A hurricane is not a thing that can break, it is an engine that keeps running: water evaporates from a warm sea and gives its heat back when it turns into rain. By NOAA's estimate that is at least the heat of a ten-megaton bomb every twenty minutes, and only a small part of it becomes wind. A shock wave changes nothing for long, because the low pressure in the eye is missing air: to turn a category 5 into a category 2, you would have to add more than half a billion tonnes of it. Nobody has ever tried, so this is a calculation and not a test, and the fallout would travel on with the wind. On 13 October 1947 a US Air Force B-17 dropped crushed dry ice into a hurricane off Florida, and the storm turned round and struck Savannah, Georgia; later studies found that the ice was almost certainly not the cause. What does weaken a hurricane is cold water. At the end of August 1998 Hurricane Danielle crossed the cold trail that Hurricane Bonnie had stirred up from below about a week before, and fell from a strong category 2 to a weak category 1, until it reached warm water again. NASA satellites saw the trail; the National Hurricane Center names it as the possible, but not certain, main cause.\n\nSources: NOAA Hurricane Research Division (why bombs do not work, and the first seeding of 1947); NASA Earth Observatory and F. Wentz et al., Science, 2000 (the cold trail); National Hurricane Center (report on Danielle, 1998); H. E. Willoughby et al., Bulletin of the American Meteorological Society, 1985, and EARTH Magazine (the storm of 1947).\n\n#shorts #science #hurricane #weather",
+ "title": "What If We Nuked a Hurricane?",
+ "other_titles": [
+  "Could a Bomb Stop a Hurricane?",
+  "How Do You Stop a Hurricane?"
+ ],
+ "first_frame_text": "THE BOMB GOES HERE",
+ "label": "IMPOSSIBLE #16",
+ "end_line": "TOMORROW: A HOLE THROUGH THE EARTH",
+ "hook": "contradiction",
+ "description": "A hurricane cannot be blown up, because it is not a thing but an engine that runs on warm sea water. This film tries the bomb first, then the gentler plans that were really tested or calculated, and shows where each of them breaks.\n\nHOW WE GOT OUR NUMBERS\nThe bomb: nobody has ever tried it, so this part is a calculation. NOAA compares the heat of a hurricane with a ten-megaton bomb every twenty minutes, at the low end of its estimate. That makes 72 bombs a day. After eighteen hours it is 540 megatons; all nuclear tests in history add up to about 530.\nThe missing air: to turn a hurricane of category 5 into one of category 2, more than half a billion tonnes of air would have to be added to an eye 40 km wide (NOAA). After a shock wave the pressure is what it was before.\nSilver iodide: on 18 August 1969 the wind of Hurricane Debbie fell from 182 to 126 km/h after the flights. NOAA says today that the inner ring of such a storm often changes like this by itself.\nThe film on the water: in a laboratory tank it cut evaporation by about 70 percent, but it breaks up in wind of 10 to 14 metres per second, a strong breeze.\nThe cold sea: a computer study of 2022 cooled 21,000 cubic kilometres of water by 2 °C. The Great Lakes hold about 22,700.\nThe wind in the corner of the picture is an example, a storm of category 5.\n\nREAL AND DRAWN\nReal: the hurricanes from space and from aircraft, the nuclear tests, the sea. Drawn on real pictures: the flash in the eye, the 72 flashes, the cut through the storm, the fallout.\n\nIf a hurricane comes to you: follow your local authorities, and stay inside when the eye passes. The other half follows within minutes.\n\nSOURCES\nNOAA Hurricane Research Division: Tropical Cyclone Myths; 50th Anniversary of Hurricane Debbie Seeding\nH. Willoughby and others, Project STORMFURY, Bulletin of the American Meteorological Society 66, 1985\nIAEA Bulletin 40/4, 1998 (all nuclear tests)\nJ. Hlywiak and D. Nolan, Communications Earth and Environment 3, 2022 (cooling the sea)\nM. Alamaro, K. Emanuel and others: film on water, patent application US 2012/0128422\nUS EPA: Physical Features of the Great Lakes\n\nWhat next: an invisible man who can see, or one sheet of paper folded 42 times?",
+ "hashtags": "#shorts #science #hurricane #weather",
+ "description_note": "Put the music credit word for word before the line \"What next\", the hashtags after it. Check REAL AND DRAWN against the finished film.",
  "tags": [
   "hurricane",
-  "hurricane science",
+  "nuke a hurricane",
+  "what if",
+  "nuclear bomb",
+  "stop a hurricane",
+  "eye of the hurricane",
+  "project stormfury",
   "weather",
   "storm",
-  "heat engine",
-  "NOAA",
+  "noaa",
   "physics",
-  "science explained"
+  "science"
  ],
  "category": "EDUCATION",
  "ai": true,
+ "first_sentences": [
+  "You are standing in a hurricane, and the sky is blue. (chosen: a real picture that contradicts itself, leads straight to the bomb, and the last line comes back to it)",
+  "Your bomb has just gone off, and the hurricane has not noticed.",
+  "You brought a nuclear bomb, and it is the small explosion here.",
+  "You fly into a hurricane, and the wind stops.",
+  "You drop ten megatons on a hurricane. Twenty minutes later it has made up for them."
+ ],
+ "links": [
+  {
+   "link": "the calm eye is the place for the bomb, but the fireball is small in it",
+   "used": true
+  },
+  {
+   "link": "one bomb is twenty minutes of the storm, so 72 a day, more than all tests in history",
+   "used": true
+  },
+  {
+   "link": "so forget the heat and go for the wind, but it blows because air is missing, and a bomb brings none",
+   "used": true
+  },
+  {
+   "link": "the storm goes on, and now it is radioactive, so no bomb",
+   "used": true
+  },
+  {
+   "link": "so silver iodide: minus thirty per cent, but hurricanes do that on their own",
+   "used": true
+  },
+  {
+   "link": "so take its fuel away with a film on the sea: works up to a strong breeze",
+   "used": true
+  },
+  {
+   "link": "so cool the sea: nearly the Great Lakes, and the storm is fifteen per cent weaker",
+   "used": true
+  },
+  {
+   "link": "what really ends it is cold water, dry air or land, and land is where you live: no fix",
+   "used": true
+  },
+  {
+   "link": "dry ice from a bomber in 1947, the storm turned round and hit Savannah",
+   "used": false,
+   "why": "it had already begun to turn; there were victims, and it draws weather-control comments"
+  },
+  {
+   "link": "the cold trail of another hurricane (Danielle crossed the trail of Bonnie, 1998)",
+   "used": false,
+   "why": "the most beautiful one, but the hurricane center calls the cause uncertain; good for a film of its own"
+  },
+  {
+   "link": "ice instead of pumps: about 400 cubic kilometres",
+   "used": false,
+   "why": "the same link as the cold sea, only another number"
+  },
+  {
+   "link": "powder that soaks up the water of the clouds",
+   "used": false,
+   "why": "breaks at the same place: far too little against the size of the storm"
+  }
+ ],
  "facts": [
   {
-   "claim": "A hurricane gives off the heat of a ten-megaton bomb every twenty minutes",
-   "source": "NOAA Hurricane Research Division, aoml.noaa.gov/hrd/tcfaq/C5c.html: 5 to 20 x 10^13 W, 'equivalent to a 10-megaton nuclear bomb exploding every 20 minutes'; same text prh.noaa.gov/cphc/pages/FAQ/Myths_Modifications.php. NOAA's second calculation gives more, 6 x 10^14 W: aoml.noaa.gov/hrd/tcfaq/D7.html and pbs.org/wgbh/nova/article/hurricane-power"
+   "claim": "In the eye the sky can be blue and the wind light; around it the strongest wind",
+   "number": "eye usually 30 to 65 km wide, we say about forty",
+   "sources": [
+    "https://www.noaa.gov/education/explainers/hurricane-safety-explained",
+    "https://www.livescience.com/15805-calm-hurricane-eye.html",
+    "https://www.meteo.physik.uni-muenchen.de/~roger/manuskripte/A11.html"
+   ],
+   "sure": "high",
+   "lines": [
+    1,
+    2,
+    4,
+    27
+   ],
+   "note": "a copy of NOAA's own answer A11; not every eye is clear"
   },
   {
-   "claim": "The shock wave passes, the storm stays",
-   "source": "aoml.noaa.gov/hrd/tcfaq/C5c.html: a shock wave does not raise the barometric pressure after it has passed, because that pressure is the weight of the air above; about ten tonnes of air on every square metre, nine in the strongest hurricanes; half a billion tonnes would have to be added to an eye of 20 km radius"
+   "claim": "The fireball of a ten-megaton bomb is about six kilometres wide",
+   "number": "Ivy Mike, 1 November 1952: 10.4 megatons, fireball 5.8 to 6.6 km",
+   "sources": [
+    "https://time.com/4096424/ivy-mike-history/",
+    "https://en.wikipedia.org/wiki/Elugelab"
+   ],
+   "sure": "high",
+   "lines": [
+    3,
+    4
+   ],
+   "note": ""
   },
   {
-   "claim": "And now it's radioactive",
-   "source": "same page: the fallout would move with the trade winds and reach land; K. Emanuel (MIT): 'I think the most likely outcome is you'd have a radioactive hurricane', nationalgeographic.com/environment/article/beyond-nukes-how-scientists-dream-of-killing-hurricanes, and npr.org/2006/06/09/5475155/icebergs-a-bombs-and-other-hurricane-cure-alls"
+   "claim": "A hurricane gives off the heat of ten megatons every twenty minutes",
+   "number": "5 to 20 × 10^13 W",
+   "sources": [
+    "https://www.aoml.noaa.gov/hrd/tcfaq/C5c.html",
+    "https://noaa.gov/node/10835"
+   ],
+   "sure": "high",
+   "lines": [
+    5
+   ],
+   "note": "NOAA's own comparison, at the low end: with the upper number it is every three to four minutes. Heat, not wind: only a small part becomes wind."
   },
   {
-   "claim": "In 1947 a bomber dropped dry ice into a hurricane",
-   "source": "aoml.noaa.gov/hurricane_blog/70th-anniversary-of-the-first-hurricane-seeding-experiment/: 13 October 1947, Air Force B-17, crushed dry ice, 667 km east of Jacksonville; smithsonianmag.com/air-space-magazine/climate-control-181122/: about 180 pounds"
+   "claim": "72 bombs a day, and after eighteen hours more than all tests in history",
+   "number": "3 an hour; 18 h = 540 megatons; all tests about 530 (510 up to 1980)",
+   "sources": [
+    "calc.py",
+    "https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull40-4/40405080211.pdf",
+    "https://www.ctbto.org/nuclear-testing/the-effects-of-nuclear-testing/general-overview-of-theeffects-of-nuclear-testing/"
+   ],
+   "sure": "high",
+   "lines": [
+    6,
+    7
+   ],
+   "note": "OWN CALCULATION from two published numbers"
   },
   {
-   "claim": "The hurricane turned back and hit Georgia, people blamed the ice",
-   "source": "same NOAA page: a left turn of 135 degrees, then due west, Savannah on 15 October; the public blamed the seeding; earthmagazine.org/article/benchmarks-october-13-1947-disaster-project-cirrus/"
+   "claim": "Air is missing in the middle",
+   "number": "half a tonne over every square metre, a bit more than half a billion tonnes for an eye of 20 km radius, only to get from category 5 to 2",
+   "sources": [
+    "https://www.aoml.noaa.gov/hrd/tcfaq/C5c.html",
+    "calc.py"
+   ],
+   "sure": "high",
+   "lines": [
+    9,
+    10
+   ],
+   "note": "our check: 39 hPa over 1,257 km²; to calm it completely about twice as much. After the shock wave the pressure is again the weight of the air above."
   },
   {
-   "claim": "It had already begun to turn",
-   "source": "H. E. Willoughby et al., Project STORMFURY: A Scientific Chronicle, Bulletin of the American Meteorological Society 66, 1985: 'apparently not the result of seeding', after Mook, Hoover and Hoover, Monthly Weather Review 85, 1957, journals.ametsoc.org/view/journals/bams/66/5/1520-0477_1985_066_0505_psasc_2_0_co_2.pdf; the turn had begun before the seeding: earthmagazine.org (same article) and utmsi.utexas.edu/science-and-the-sea/radio-program/bad-seeds/"
+   "claim": "The storm would go on, radioactive",
+   "number": "the fallout would travel with the trade winds and reach land",
+   "sources": [
+    "https://www.aoml.noaa.gov/hrd/tcfaq/C5c.html",
+    "https://www.nationalgeographic.com/environment/article/beyond-nukes-how-scientists-dream-of-killing-hurricanes"
+   ],
+   "sure": "high",
+   "lines": [
+    11
+   ],
+   "note": "K. Emanuel (MIT): the most likely result is a radioactive hurricane. Nobody has tried it."
   },
   {
-   "claim": "A hurricane is an engine that runs on warm water",
-   "source": "svs.gsfc.nasa.gov/stories/hurricanes/: hurricanes as engines that draw their energy from warm tropical water; oceanservice.noaa.gov/facts/how-hurricanes-form.html: at least 26.5 C down to 50 m"
+   "claim": "1969: planes seeded a hurricane with silver iodide and its wind fell by thirty per cent",
+   "number": "Debbie, 18 August: 98 to 68 knots = 182 to 126 km/h, 31 %; 20 August: 183 to 156 km/h, 15 %",
+   "sources": [
+    "https://www.aoml.noaa.gov/hurricane_blog/50th-anniversary-of-hurricane-debbie-seeding",
+    "https://www.pubmed.gov/17838124/",
+    "https://paperspast.natlib.govt.nz/newspapers/CHP19700822.2.35"
+   ],
+   "sure": "high",
+   "lines": [
+    13,
+    14
+   ],
+   "note": "Navy and weather service, Project Stormfury"
   },
   {
-   "claim": "In 1998 one crossed a trail of cold water, and its winds dropped",
-   "source": "earthobservatory.nasa.gov/features/HurricaneHeart/heart_5.php: Danielle, 'from a high Category 2 storm to a low Category 1'; F. Wentz et al., Satellite Measurements of Sea Surface Temperature Through Clouds, Science 288, 2000, science.sciencemag.org/content/288/5467/847. Doubt: nhc.noaa.gov/data/tcr/AL041998_Danielle.pdf: the cooled water 'may have been the main cause of weakening, but this is uncertain'"
+   "claim": "Hurricanes do that on their own",
+   "number": "eyewall replacement; the results were natural changes or could not be told from them; project ended in 1983",
+   "sources": [
+    "https://www.aoml.noaa.gov/hurricane_blog/50th-anniversary-of-hurricane-debbie-seeding",
+    "https://www.aoml.noaa.gov/hrd/tcfaq/C4.html",
+    "https://journals.ametsoc.org/view/journals/bams/66/5/1520-0477_1985_066_0505_psasc_2_0_co_2.pdf"
+   ],
+   "sure": "high",
+   "lines": [
+    15,
+    16
+   ],
+   "note": ""
   },
   {
-   "claim": "Another hurricane had left the trail",
-   "source": "same sources: Hurricane Bonnie, about a week earlier; svs.gsfc.nasa.gov/1068/ and svs.gsfc.nasa.gov/1065"
+   "claim": "A hurricane runs on warm sea water",
+   "number": "at least 26.5 °C",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/how-hurricanes-form.html",
+    "https://oceanexplorer.noaa.gov/facts/hurricanes.html"
+   ],
+   "sure": "high",
+   "lines": [
+    17
+   ],
+   "note": ""
   },
   {
-   "claim": "Text hook: one day of a hurricane beats all nuclear tests",
-   "source": "72 times 10 = 720 megatons a day with NOAA's low number. All tests ever: 530 megatons, IAEA Bulletin 40/4, 1998, after UNSCEAR, iaea.org/sites/default/files/publications/magazines/bulletin/bull40-4/40405080211.pdf; 510 megatons up to 1980: ctbto.org/nuclear-testing/the-effects-of-nuclear-testing/general-overview-of-theeffects-of-nuclear-testing/"
+   "claim": "A thin film on the water works in the laboratory, up to a strong breeze",
+   "number": "evaporation 70 to 75 % lower up to 13 to 14 m/s; breaks up from about 10 m/s on. Strong breeze (Beaufort 6) = 10.8 to 13.8 m/s",
+   "sources": [
+    "https://patents.google.com/patent/US20120128422A1/en",
+    "https://malamaro.com/wp-content/uploads/2021/07/WMA_April_2006.pdf",
+    "https://slate.com/news-and-politics/2010/05/what-would-happen-if-a-hurricane-hit-the-oil-slick-in-the-gulf.html"
+   ],
+   "sure": "medium",
+   "lines": [
+    18,
+    19,
+    20
+   ],
+   "note": "patent application and an article by one of its authors, not reviewed papers; the test with plain oil of 2002 showed the same: torn apart, no effect at high wind"
   },
   {
-   "claim": "Text hook: 250 km/h",
-   "source": "nhc.noaa.gov/aboutsshws.php: category 5 begins at 252 km/h (157 mph)"
+   "claim": "Cooling almost as much water as in the Great Lakes by two degrees makes the storm fifteen per cent weaker",
+   "number": "21,000 km³ (260,000 km² of sea), up to 2 °C, 15 %; Great Lakes 22,684 km³: 93 %",
+   "sources": [
+    "https://www.nature.com/articles/s43247-022-00519-1",
+    "https://www.eurekalert.org/news-releases/964349",
+    "https://www.epa.gov/greatlakes/physical-features-great-lakes"
+   ],
+   "sure": "high",
+   "lines": [
+    21,
+    22
+   ],
+   "note": "computer study, University of Miami 2022, its largest case"
   },
   {
-   "claim": "Label: real test of 1952, ten megatons; fireball about 6 km wide, eye of a hurricane 30 to 60 km",
-   "source": "Ivy Mike, 10.4 megatons: time.com/4096424/ivy-mike-history/; fireball 5.8 to 6.6 km: en.wikipedia.org/wiki/Elugelab; eye: aoml.noaa.gov/hrd/tcfaq/A11.html"
+   "claim": "Hurricanes die over cold water, in dry air or over land",
+   "number": "in the first day over land a hurricane loses about half of its strength",
+   "sources": [
+    "https://oceanexplorer.noaa.gov/facts/hurricanes.html",
+    "https://hurricanescience.org/science/science/hurricanedecay/index.html",
+    "https://www.nature.com/articles/s41586-020-2867-7"
+   ],
+   "sure": "high",
+   "lines": [
+    23,
+    24,
+    25
+   ],
+   "note": "not a complete list: wind that changes with height tears them apart, too. The voice does not say \"only\"."
+  },
+  {
+   "claim": "The wind in the corner",
+   "number": "category 5 begins at 252 km/h = 157 mph",
+   "sources": [
+    "https://www.nhc.noaa.gov/aboutsshws.php"
+   ],
+   "sure": "high",
+   "lines": [],
+   "note": "260 km/h is an example"
+  },
+  {
+   "claim": "Reserve: 1947, dry ice, Savannah; 1998, Danielle and Bonnie",
+   "number": "",
+   "sources": [
+    "https://www.aoml.noaa.gov/hurricane_blog/70th-anniversary-of-the-first-hurricane-seeding-experiment/",
+    "https://earthobservatory.nasa.gov/features/HurricaneHeart/heart_5.php",
+    "https://www.nhc.noaa.gov/data/tcr/AL041998_Danielle.pdf"
+   ],
+   "sure": "medium",
+   "lines": [],
+   "note": "not in the film"
   }
- ]
+ ],
+ "objections": [
+  {
+   "objection": "You compare the bomb with the heat of the rain. Only a little of that becomes wind.",
+   "answer": "Right, that is why the voice says heat. Measured by the wind alone, ten megatons are still only about eight hours of an average hurricane, and the warm sea goes on feeding it."
+  },
+  {
+   "objection": "Nobody has tried it, so you cannot know.",
+   "answer": "True, it is a calculation, and the description says so. But the argument with the pressure does not depend on the size of the bomb: when the shock wave is gone, the same air is missing as before."
+  },
+  {
+   "objection": "Heat would push even more air out of the eye.",
+   "answer": "Possible. We only say what is certain: a bomb does not bring the missing air."
+  },
+  {
+   "objection": "Stormfury did work, the wind fell.",
+   "answer": "It fell by 31 percent on 18 August and by 15 on 20 August 1969. In between, Debbie recovered without help, and a second ring of clouds had formed. NOAA says that the experts could draw no positive conclusion from it."
+  },
+  {
+   "objection": "Wind shear kills most hurricanes, you left it out.",
+   "answer": "Yes, wind that changes with height tears many apart. The voice names three ways to die and does not say that there are only three."
+  },
+  {
+   "objection": "That was not oil in the laboratory.",
+   "answer": "Right, it was a layer one molecule thick, that is why the voice only says \"a thin film\". Plain oil was tested as well: no effect in strong wind."
+  },
+  {
+   "objection": "With more pumps it would work.",
+   "answer": "The study cooled an area larger than Oregon, 21,000 cubic kilometres of water, and the storm was 15 percent weaker. And all of it has to be in the right place a few days before."
+  },
+  {
+   "objection": "Somebody famous asked for this.",
+   "answer": "Do not answer, do not pin. NOAA has received this question in every season for decades."
+  }
+ ],
+ "words": 251,
+ "seconds_estimate": 87
 }
