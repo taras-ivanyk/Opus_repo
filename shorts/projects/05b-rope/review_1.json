@@ -1,0 +1,160 @@
+{
+ "verdict": "fix",
+ "scores": {
+  "hook": 8,
+  "clarity": 6,
+  "beauty": 7,
+  "realism": 7,
+  "pacing": 7,
+  "payoff": 7,
+  "originality": 8
+ },
+ "cold_look": [
+  "shot 1: a thick grey steel cable hangs over the Earth, its strands tear in the middle, the lower half drops away, a frayed end like a broom stays; computer-made but believable, the Earth looks filmed",
+  "shot 2: an old drum-shaped satellite over clouds; real photo, still",
+  "shot 3: the whole Earth on black, the night edge moves off at the left; real satellite picture, nothing else happens",
+  "shot 4: diagram, a small flat cartoon satellite lowers a white line to the Earth, 36,000 km, true scale; drawn, clear",
+  "shot 5: a huge white truss tower with cylinders runs down to the Earth; old concept art, does not look real",
+  "shot 6: black and white close-up of steel cable on a drum, most of it out of focus; real photo",
+  "shot 7: diagram, a wire hangs from a small plate above dark mountains, grows from 29 to 65 km and breaks at the top, tiny Mount Everest beside it; drawn, clear",
+  "shot 8: a crane hook under an iron ball against blue sky; real; the hook is empty, perhaps 'nothing on it'",
+  "shot 9: a worker with a helmet among big coils of steel wire; real photo",
+  "shot 10: Brooklyn Bridge, main cables, tower, American flag; real footage; no reason visible why it is here",
+  "shot 11: tip of a blunt pencil pointing down on grey; real close-up; puzzling without words",
+  "shot 12: close-up of thick twisted steel ropes; real photo, third steel close-up",
+  "shot 13: the Earth in front of a steel cable that grows wider than the Earth; drawn, striking",
+  "shot 14: the same cable, glowing rings around a light shrink to a dot in front of it; drawn, probably the solar system",
+  "shot 15: a laboratory microscope over a glass slide; real, nothing happens",
+  "shot 16: grey microscope picture of threads pulled out of a ragged edge; real, a stranger cannot name it",
+  "shot 17: the Earth again, the camera dives towards South America; real satellite picture",
+  "shot 18: a tailor measures a man's arm with a tape; real",
+  "shot 19: a man with open arms in a field at sunset, a yellow measuring line grows from his hand; real photo, the warmest frame of the film"
+ ],
+ "problems": [
+  {
+   "level": "blocker",
+   "time": "16.0-17.7",
+   "shot": 10,
+   "what": "'So make it thicker higher up' is the idea the whole second half rests on, and it is never shown. The viewer gets the Brooklyn Bridge, whose cables have the same thickness everywhere and look thinner towards the tower. The clip stands only for the word 'cable'. One day after the Atlantic bridge film it also looks like a leftover from yesterday.",
+   "fix": "Replace the bridge with a picture of the taper: the steel cable of shot 1 hanging over the Earth, thin as a thread at the bottom of the frame and clearly thick at the top. Drawings plus the NASA painting already fill 34 % of the film. If another drawing is too much, use real footage of a hanging icicle, which has exactly this shape."
+  },
+  {
+   "level": "major",
+   "time": "12.9-14.4",
+   "shot": 8,
+   "what": "The voice says 'Nothing is attached to it' while the frame is filled with what is attached to this cable: a heavy iron ball and a hook. 'Empty hook' can be guessed, but taken literally the picture shows the opposite of the film's main claim, with the yellow word 'Nothing' right under the ball.",
+   "fix": "Show a bare steel cable whose lower end hangs free in the frame, without ball or hook."
+  },
+  {
+   "level": "major",
+   "time": "3.2-8.6",
+   "shot": 3,
+   "what": "Right after the strong hook, the same Earth disc on black fills three shots in a row (3, 4, 5) for 5.4 s. Shots 3 and 4 are the stillest of the film (average motion 13 and 11 pixels per second, 144 in shot 1). The same disc returns in shots 13 and 17, 10 of 38 seconds in all; qa.py reports 0 % reuse because the files have different names.",
+   "fix": "Cut shot 3 to about 1.3 s (3.2-4.5) and start shot 4 there, so the cable is already going down while the voice says 'kilometres up'."
+  },
+  {
+   "level": "major",
+   "time": "33.0-34.9",
+   "shot": 18,
+   "what": "The tailor gives the punchline away 2 s early: the voice has only said 'The longest one so far' and we already see an arm being measured. For a moment it sounds like the longest arm. Shot 19 then shows a measured arm again, so the last line lands on something already seen (lessons.md: keep the object of the punchline out until the last line).",
+   "fix": "Stay with the nanotubes here, for example the camera running along the bright thread of src/sem.jpg to its tip, in a crop that shot 16 does not show. The first arm appears at 34.9."
+  },
+  {
+   "level": "major",
+   "time": "23.4-26.2",
+   "shot": 14,
+   "what": "The biggest surprise of the film is out of step. The cable overtakes the rings at about 24.0 s, when neither voice nor label has said what they are. At the words 'solar system' (about 25.2-26.1) the solar system is already a dot about 100 pixels wide.",
+   "fix": "In space.py, s_solar, stretch the run so that the cable overtakes the outer ring at about 25.2 s, on the word 'solar'. Let the shot last until about 26.4, into the pause before 'On paper'. The label can stay at 24.95."
+  },
+  {
+   "level": "major",
+   "time": "30.3-33.0",
+   "shot": 17,
+   "what": "'We need 36,000 kilometres' is the first half of the punchline, but the picture is a plain zoom into a satellite map, the fifth use of the same Earth. No cable, no start, no end, so the needed length cannot be seen.",
+   "fix": "Draw the white cable of shot 4 into dive.mp4, from the upper edge to the point below the satellite, so that the camera falls along it. Keep the label."
+  },
+  {
+   "level": "major",
+   "time": "8.6-10.4",
+   "shot": 6,
+   "what": "The turn of the story ('But hang up sixty-five kilometres') lies on the blurriest frame: one sharp strand, the rest grey smear, and a cable lying on a drum instead of hanging. The drawing that shows exactly this sentence starts 0.7 s after the number is spoken.",
+   "fix": "End shot 6 at 9.6 and start wire.mp4 there (about 3.3 s long), with the snap unchanged at 12.1 s."
+  },
+  {
+   "level": "major",
+   "time": "10.4-12.9",
+   "shot": 7,
+   "what": "The label 'MOUNT EVEREST' is part of the drawing, so qa.py cannot check it. It reaches x 1021 at y 1023-1063, the right edge just below the middle, where YouTube puts the Like button. With the usual 192 pixel margin only 'MOUNT EV' stays readable. It also stands on one line with the red '65 km', so it can be read as '65 km Mount Everest'.",
+   "fix": "In space.py, s_wire, set the label in two lines (MOUNT / EVEREST) and move peak and label from x 850 to about x 770."
+  },
+  {
+   "level": "major",
+   "time": "23.4-26.2",
+   "shot": 14,
+   "what": "Contradiction with the long film of the same day, to be repaired there and not in this Short. At 137.5-141.8 s the long film draws the cable about a third as wide as the Earth at the satellite and labels it 'WIDTH EXAGGERATED', while it is talking about steel. This Short says the steel cable is wider than the solar system at that very place, so the drawn width is far too small, not exaggerated.",
+   "fix": "In work/L01-elevator/edit.json change the label 'WIDTH EXAGGERATED' to 'NOT TO SCALE'."
+  },
+  {
+   "level": "minor",
+   "time": "26.2-28.8",
+   "shot": 15,
+   "what": "2.5 s of an ordinary microscope without any action. Over it stands 'A NEW IMPOSSIBLE THING EVERY DAY' while the voice says 'one material could do it'. At 28.7 s the single word 'it.' stands alone as a caption.",
+   "fix": "End shot 15 at 27.8, with the channel line at 26.25-27.75, and let shot 16 start there; 'REAL NANOTUBES' stays at 28.95. Split the caption as 'one material / could do it.'"
+  },
+  {
+   "level": "minor",
+   "time": "21.4-26.2",
+   "shot": 13,
+   "what": "At both edges of the giant cable, strands end in flat cuts and leave steps in the outline that move with the cable (clear at 24.1 and 25.6 s, left edge). It looks like a drawing error on the largest object of the film.",
+   "fix": "In space.py, cable(), strands at the back are dropped too early: raise the limit d*.12 in the line 'keep=' to about d*.3 and render shots 13 and 14 again."
+  },
+  {
+   "level": "minor",
+   "time": "14.4-16.0",
+   "shot": 9,
+   "what": "Nose and mouth of the worker can be seen in profile under the helmet. He is hardly recognisable (safety glasses, hood, looking down), so this is not a blocker, but the channel's rule is no faces.",
+   "fix": "Take a neighbouring photo of the same Pexels series without the face, or crop so that only the helmet and back stay in the frame."
+  }
+ ],
+ "keep": [
+  "Shot 1 with text and voice: the cable tears within the first second, and picture, 'NOTHING ON IT. IT SNAPS ANYWAY.' and voice each say something different",
+  "Shot 7: the wire beside Mount Everest at true height, breaking at the top on the word 'snaps' at 12.1 s, a second disaster at the right moment",
+  "Shot 9: the label '65 km OF 2 mm WIRE / 1.6 TONNES' between real coils of wire",
+  "Shot 13: 'WIDER THAN THE EARTH' appears just after the cable becomes wider, the strongest picture after the hook",
+  "Shot 19: last sentence, sunset, and a 65 cm line honestly a little shorter than the arm; 1.3 s of calm after the last word",
+  "Sound: no effects planned and none heard by hear.py, no holes, music 12.3 LU below the voice (16.0 on a phone), -14.3 LUFS. The music swells once after the last word and dies away by itself. The track was not used in the last three Shorts",
+  "Title, description, credits and the announcement of the long film (title, 16:05, eight minutes) are correct"
+ ],
+ "facts_checked": [
+  {
+   "claim": "By the top the steel cable is wider than the solar system, out to Neptune",
+   "result": "true",
+   "source": "[Pugno 2006](https://pugno.dicam.unitn.it/NP_PDF/56-JPCM06.pdf), read as a search summary: cross-section ratio for steel about 10^33. Recomputed with 5 GPa and 7,900 kg/m3: 1.69 x 10^33, so 2 mm become 549 AU, 9.1 times the orbit of Neptune. The drawing has the right proportion"
+  },
+  {
+   "claim": "The longest nanotube so far is 65 cm, about as long as an arm",
+   "result": "true",
+   "source": "[Chemistry World](https://www.chemistryworld.com/research/nanotubes-grow-to-record-lengths/6365.article): just over half a metre in 2013; [Nature Communications 2019](https://acris.aalto.fi/ws/portalfiles/portal/37819320/s41467_019_12519_5_1.pdf): up to 650 mm. Read as search summaries; a search on 1 January 2027 found nothing longer"
+  },
+  {
+   "claim": "65 km of the best steel snap under their own weight",
+   "result": "true",
+   "source": "[Cambridge, 5 GPa steel wire](https://brearley.msm.cam.ac.uk/abstracts/scifer.html), read as a search summary. Recomputed: 64.5 km, 65.2 km with fading gravity. True for the strongest wire on sale, hung up near the ground. meta.json names a 7 GPa laboratory steel, which would reach about 90 km. Let down from the satellite it would be about 8,260 km; the description says about 8,000"
+  },
+  {
+   "claim": "65 km of 2 mm wire weigh 1.6 tonnes",
+   "result": "true",
+   "source": "recomputed: 1,613 kg"
+  },
+  {
+   "claim": "The cable is wider than the Earth from about 5,500 km up",
+   "result": "true",
+   "source": "recomputed: equal at 5,466 km"
+  },
+  {
+   "claim": "The numbers agree with the long film (65 km, 36,000 km, 65 cm, NASA concept 2000)",
+   "result": "true",
+   "source": "script.txt and edit.json of work/L01-elevator and frames of final_v4.mp4. All shared numbers agree; only the label 'WIDTH EXAGGERATED' contradicts, see problems"
+  }
+ ]
+}
