@@ -50,16 +50,18 @@
   {
    "id": "05",
    "title": "You Can't Hang a Cable From Space",
-   "status": "making",
-   "length": 37.8,
+   "status": "scheduled",
+   "length": 39.1,
    "hook": "disaster",
    "tagline": true,
-   "note": "new version with real pictures and own drawings, in review; slot 3 January 09:20, the day of the long film",
    "old_date": "2027-01-02 09:20",
    "number": 14,
    "folder": "05b-rope",
    "since": "2027-01-01T03:03Z",
-   "stage": "repaired after review 1 (1 January 06:10 Warsaw), qa/listen/hear clean. Next: second independent review after 09:00, then upload and a reminder for 3 January 09:01"
+   "stage": "after 16:05 on 3 January replace \"today at 16:05 CET on this channel\" in the description with the link to the long film",
+   "date": "2027-01-03 09:20",
+   "video_id": "-4-lx5HtcrI",
+   "published_with": "vidIQ"
   },
   {
    "id": "06",
@@ -190,14 +192,15 @@
   {
    "id": "24",
    "title": "You Can't Build a Bridge Across the Atlantic",
-   "status": "ready",
+   "status": "scheduled",
    "folder": "24-atlantic",
-   "note": "passed the second review on 1 January 00:53; upload on 2 January at 09:01 (one upload a day) or earlier through a second service",
    "number": 13,
    "date": "2027-01-02 09:20",
    "length": 36.0,
    "hook": "number",
-   "tagline": false
+   "tagline": false,
+   "video_id": "8X4je1I1tGg",
+   "published_with": "vidIQ"
   },
   {
    "id": "25",
