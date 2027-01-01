@@ -1,0 +1,259 @@
+{
+ "opener.mp4": {
+  "licence": "own, GENERATED picture (FLUX.2 klein 4B, Apache-2.0)",
+  "cmd": "tools/photo.py gen/jobs.json gen/out; tools/upscale.py --scale 2; python scenes.py opener (movement)",
+  "prompt": "Photograph from a small boat in the exact middle of the eye of a hurricane, looking up and out: the sea around is calm and deep blue, a gigantic circular wall of white storm clouds rises all around the horizon like a stadium, many kilometres high, and above it a round hole of clear deep blue sky with the bright sun. No people, no boat visible. Ultra wide angle, natural daylight, high clarity, realistic documentary photo.",
+  "seed": 21
+ },
+ "ending.mp4": {
+  "licence": "own, GENERATED picture (FLUX.2 klein 4B, Apache-2.0)",
+  "cmd": "the same; s/p6.py removes the moon; python scenes.py ending (movement)",
+  "prompt": "Photograph taken at the surface of a calm deep blue sea inside the eye of a hurricane: the upper half of the tall frame is clear saturated deep blue sky with a small bright sun, and across the whole horizon stands a colossal curved white wall of cumulonimbus storm cloud, many kilometres high, sunlit at the top and dark grey with rain at its foot, coming closer. No people, no boat. Wide angle, natural daylight, realistic documentary photo.",
+  "seed": 5
+ },
+ "bomb.mp4": {
+  "licence": "own composition of the files named",
+  "from": "iss040e045634 (eye of Typhoon Neoguri, 2014, from the space station), bomb and flash drawn",
+  "cmd": "python scenes.py bomb"
+ },
+ "scale.mp4": {
+  "licence": "own composition of the files named",
+  "from": "iss040e045634, 6 km and 40 km drawn to scale to each other",
+  "cmd": "python scenes.py scale"
+ },
+ "many.mp4": {
+  "licence": "own composition of the files named",
+  "from": "sts043-073-099 (Hurricane Fefa, 1991), flashes drawn",
+  "cmd": "python scenes.py many"
+ },
+ "cut.mp4": {
+  "licence": "own composition of the files named",
+  "from": "iss040e045634 as cloud texture, rest drawn",
+  "cmd": "python scenes.py cut"
+ },
+ "fallout.mp4": {
+  "licence": "own composition of the files named",
+  "from": "GSFC_20171208_Archive_e001043 (Arthur, 2014), fallout drawn",
+  "cmd": "python scenes.py fallout"
+ },
+ "cool.mp4": {
+  "licence": "own composition of the files named",
+  "from": "GSFC_20171208_Archive_e001043, colours of the sea drawn",
+  "cmd": "python scenes.py cool"
+ },
+ "cover.mp4": {
+  "licence": "own composition of the files named",
+  "from": "Pexels 1570919 and Adobe Stock 363510101",
+  "cmd": "python scenes.py cover"
+ },
+ "src/maysak.jpg": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/iss043e078169",
+  "cmd": "nasa.py get; turned by 90 degrees (straight down, there is no top)",
+  "note": "eye of Typhoon Maysak, 2015"
+ },
+ "src/issA.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/Expedition_69_Space_Station_Flies_Over_Hurricane_Franklin_Replay",
+  "cmd": "nasa.py cut 320 14; ffmpeg eq=contrast=1.75",
+  "note": "Hurricane Franklin, 2023"
+ },
+ "src/iss2.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/Expedition_69_Space_Station_Flies_Over_Hurricane_Franklin_Replay",
+  "cmd": "nasa.py cut 454 9"
+ },
+ "src/sim.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20171113_Hurricanes_m12772_Aerosols",
+  "cmd": "nasa.py cut 66 24",
+  "note": "another simulation than the study of line 22"
+ },
+ "src/dust.mp4": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20150224_CALIPSO_m11775_Saharan_Dust_CloseUp",
+  "cmd": "nasa.py cut 2 8",
+  "note": "animation from satellite data"
+ },
+ "src/lakes.jpg": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001972",
+  "cmd": "nasa.py get; brighter"
+ },
+ "nasa/GSFC_20171208_Archive_e001043_orig.jpg": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001043",
+  "cmd": "nasa.py get",
+  "note": "Arthur, 2014"
+ },
+ "src/florida.jpg": {
+  "licence": "public domain (NASA)",
+  "url": "https://images.nasa.gov/details/iss025e010716",
+  "cmd": "nasa.py get; white line cut off, brighter"
+ },
+ "src/orbit.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/704576278",
+  "cmd": "asset_license_and_download_stock; tools/cut.py",
+  "note": "photo of NASA, its rotation animated by the author"
+ },
+ "src/spiral.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/345000847",
+  "cmd": "asset_license_and_download_stock; tools/cut.py",
+  "note": "satellite picture, its rotation probably animated by the author"
+ },
+ "src/film.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/363510101",
+  "cmd": "asset_license_and_download_stock; tools/cut.py",
+  "note": "soap film"
+ },
+ "src/palm.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/230027044",
+  "cmd": "asset_license_and_download_stock; tools/cut.py",
+  "note": "tropical storm"
+ },
+ "src/gauge.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/682801897",
+  "cmd": "asset_license_and_download_stock; tools/cut.py",
+  "note": "pressure gauge of a compressor, not a barometer"
+ },
+ "src/plane.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/1335174794",
+  "cmd": "asset_license_and_download_stock; tools/cut.py",
+  "note": "modern transport aircraft"
+ },
+ "src/wave.mp4": {
+  "licence": "Adobe Stock (free collection)",
+  "url": "https://stock.adobe.com/588931901",
+  "cmd": "asset_license_and_download_stock; tools/cut.py",
+  "note": ""
+ },
+ "src/boil.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/15412345/",
+  "cmd": "pexels.py cut"
+ },
+ "src/grey.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/1879456/",
+  "cmd": "pexels.py cut"
+ },
+ "src/empty.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/1570919/",
+  "cmd": "pexels.py cut"
+ },
+ "src/road.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/18087915/",
+  "cmd": "pexels.py cut"
+ },
+ "src/lab.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/8486033/",
+  "cmd": "pexels.py cut"
+ },
+ "src/sunsea.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/5542386/",
+  "cmd": "pexels.py cut"
+ },
+ "src/pipe.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/5535467/",
+  "cmd": "pexels.py cut"
+ },
+ "src/calm.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/9209847/",
+  "cmd": "pexels.py cut"
+ },
+ "src/clouds.mp4": {
+  "licence": "Pexels",
+  "url": "https://www.pexels.com/video/3129724/",
+  "cmd": "pexels.py cut"
+ },
+ "wm/bombs.jpg": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:B-61_bomb_rack.jpg",
+  "cmd": "wm_get.py, 1280 px",
+  "note": "US Department of Defense, 1986, probably trainers"
+ },
+ "wm/kiko.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:Hurricane_Kiko’s_Stunning,_Spinning_Eye_(CIRA_2025-09-06_-_portrait).webm",
+  "cmd": "get4.py; ffmpeg",
+  "note": "NOAA/CIRA, GOES satellite"
+ },
+ "wm/inside.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:Flying_into_the_eye_of_Hurricane_Irma.webm",
+  "cmd": "ffmpeg -ss 184 -t 9",
+  "note": "NOAA (Rob Mitchell), 5 September 2017"
+ },
+ "wm/engine.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:Flying_into_the_eye_of_Hurricane_Irma.webm",
+  "cmd": "ffmpeg -ss 130 -t 8",
+  "note": "NOAA (Nick Underwood)"
+ },
+ "wm/debbie.jpg": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:Hurricane_Debbie_August_18,_1969.jpg",
+  "cmd": "1280 px",
+  "note": "NOAA, ESSA 8"
+ },
+ "wm/sign.jpg": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:FEMA_-_38218_-_Hurricane_Evacuation_Route_Road_sign_in_Texas.jpg",
+  "cmd": "1280 px",
+  "note": "FEMA, 2008"
+ },
+ "wm/dc6.jpg": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:DC-6s_US_Weather_Bureau_in_flight.jpg",
+  "cmd": "1280 px",
+  "note": "NOAA photo library"
+ },
+ "wm/ivy.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:Ivy_Mike_test.ogv",
+  "cmd": "cut.py",
+  "note": "US Department of Energy"
+ },
+ "wm/ivy2.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:Ivy_Mike_test.ogv",
+  "cmd": "cut.py",
+  "note": "US Department of Energy"
+ },
+ "wm/t1.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:Operation_Upshot_test.ogv",
+  "cmd": "ffmpeg",
+  "note": "US Department of Energy"
+ },
+ "wm/t2.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:AtomicBlastsOperationsGreenhouseThroughUphotKnothole.webm",
+  "cmd": "ffmpeg",
+  "note": "US Department of Energy"
+ },
+ "wm/t3.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:AtomicBlastsOperationsGreenhouseThroughUphotKnothole.webm",
+  "cmd": "ffmpeg",
+  "note": "US Department of Energy"
+ },
+ "wm/blast.mp4": {
+  "licence": "public domain (US government)",
+  "url": "https://commons.wikimedia.org/wiki/File:AtomicBlastsOperationsGreenhouseThroughUphotKnothole.webm",
+  "cmd": "ffmpeg",
+  "note": "US Department of Energy"
+ }
+}

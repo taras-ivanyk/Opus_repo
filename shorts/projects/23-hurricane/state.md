@@ -1,6 +1,6 @@
 # 23 Hurricane in the chain form: state on 1 January 2027
 
-Finished: `script.txt`, `meta.json` (title, description, facts, objections, links, first sentences), `shots.json`, `calc.py`. No voice, no picture yet.
+Finished: `script.txt`, `meta.json` (title, description, facts, objections, links, first sentences), `shots.json`, `calc.py`. 
 `hooks.json` and `objections.md` belong to the old 40-second script (its text is in git); the new objections are in `meta.json`.
 
 ## Uncertain
@@ -17,3 +17,8 @@ Finished: `script.txt`, `meta.json` (title, description, facts, objections, link
 - After every plan the same calm picture of the spiral with the same number: that is the joke, do not explain it.
 - The second hook is line 5, the turn is line 11 (radioactive, then a short silence), the serious place is line 25: no wind number, no effect.
 - Simulation in line 22: the picture is a NASA simulation, not the one of the study.
+
+# Film finished, 1 January 2027
+`final.mp4` 84.8 s. Order: `scenes.py NAME` (own scenes), `mk.py` (edit.json; splits seg_raw.json into seg.json), `compose.py`, `shrink.sh` (file below 95 MB, true peak below -1 dB). gen/jobs.json = the two generated pictures (first and last shot).
+Wikimedia: originals were refused for 10 minutes at a time, ready-made sizes (thumb 1280 px, transcoded 480p/720p webm) came through with patience.
+The clip from inside the eye is Hurricane Irma, 2017 (NOAA): named in sources.json, not on the screen and not in the description.
