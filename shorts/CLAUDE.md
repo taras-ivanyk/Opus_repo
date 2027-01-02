@@ -43,6 +43,7 @@ Decided on 2 January 2027; the owner allowed changes of the plan that day ("chan
 2. **Subject: real people and machines at the limit, and what gave way first.** With the original film of the event, without generated pictures. Topics 29 to 34; together they are one long film ("What Breaks First When Humans Go Too Far", working title). The people are real: names, dates and injuries only with two sources, the dead with respect, nothing invented.
 3. **First second:** a machine or a person in danger, moving, recognisable on a small screen. No landscape, no skyline, no view from above, no still. Second sentence: the next problem, no background before second 10.
 4. **Comparison on 15 January:** the first six films, the chain films (Jupiter, hurricane, hole) and the first true events, at the same age: the share who stay, then the views of the first two days, then subscribers. The best form gets the weeks after that.
+5. **Growth rules** are in `.claude/skills/channel-growth/SKILL.md` (asked for by the owner on 2 January). Read it when you choose a subject, write a title or make a cover, when you publish, and when you judge how a film did.
 
 ## Who does what
 
