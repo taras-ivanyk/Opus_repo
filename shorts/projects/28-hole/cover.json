@@ -1,0 +1,26 @@
+{
+ "bg": [
+  {
+   "src": "opener.mp4",
+   "t": 0.3,
+   "zoom": 1.06,
+   "light": 1.08,
+   "contrast": 1.12,
+   "color": 1.25
+  }
+ ],
+ "text": [
+  {
+   "t": "THROUGH THE EARTH",
+   "y": 330,
+   "w": 860
+  },
+  {
+   "t": "NO BOTTOM",
+   "y": 470,
+   "w": 950,
+   "color": "y"
+  }
+ ],
+ "out": "cover.jpg"
+}
